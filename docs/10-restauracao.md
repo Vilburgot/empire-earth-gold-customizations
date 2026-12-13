@@ -17,6 +17,8 @@ Cada etapa importante guardou os arquivos anteriores na raiz local da coleção.
 | Nome sem espaço | `backup-elite-name-spacing-20261212-202707` |
 | Vozes AoC | `backup-ee-voice-pack-20261213-123242` |
 | Vozes base | `backup-ee-voice-pack-20261213-123243` |
+| Atualização 0.3-dev | `backup-update-0.3-dev-20261213-132651` |
+| 12 aldeões por mina | `backup-limite-minas-12-20261213-153414` |
 
 Esses são snapshots da instalação documentada. Os backups completos não são publicados. Os nomes refletem os momentos registrados pelo ambiente local; as páginas usam as datas de trabalho do usuário.
 
@@ -59,3 +61,6 @@ Trocar a DLL do mod não valida automaticamente os patches do EXE. O conjunto de
 | WAV existe, mas resposta muda | registro, caminho e carga sob demanda |
 
 São pontos derivados das falhas deste trabalho, não um diagnóstico automático de todo problema futuro.
+# Retorno da mineração animada e recuperação local
+
+Para desfazer somente a continuação do capítulo 17, use o script operacional outputs/Restaurar-antes-mineracao-animacao.ps1 do workspace, com os jogos fechados. O backup é backup-mining-animation-recovery-20261213-172130 na raiz da coleção. Ele restaura as três DLLs anteriores, o Advanced Mining 12 e os bancos existentes; retira os dbgraphics.dat que não existiam antes da etapa. Isso retorna ao Rock Thrower coletor sem animação recebido do Antigravity. A [cópia parametrizada](../archive/restoration/Restaurar-antes-mineracao-animacao.ps1) exige preencher os marcadores; os backups são locais e específicos desta instalação. Um retorno antigo não deve ser aplicado sobre mudanças posteriores sem revisar o que será sobrescrito.

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "confirmed": true,
+  "user_statement": "deu tudo certo",
+  "scope": "Aceitação pelo usuário das alterações de mineração, animação e recuperação descritas no capítulo 17.",
+  "local_commit_authorized": true,
+  "remote_push_authorized": false,
+  "release_authorized": false,
+  "design_rationale_requested": [
+    "Rock Thrower como soldado e coletor: reaproveitar força física e habilidades aguçadas de caça.",
+    "Aldeões homens ociosos procuram minérios para a subsistência de sua localidade."
+  ],
+  "limitations": "A confirmação não amplia os testes técnicos para multiplayer, campanhas completas ou partidas prolongadas não observadas."
+}

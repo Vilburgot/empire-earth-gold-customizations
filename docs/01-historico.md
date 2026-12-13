@@ -43,3 +43,7 @@ O teste no motor identificou que registrar o som não carrega automaticamente a 
 ## Publicação
 
 O usuário solicitou documentação detalhada em seu GitHub, escolheu um repositório público e acrescentou ao escopo os arquivos completos das vozes novas. A publicação reúne documentação, catálogos, relatórios, scripts históricos e 140 WAVs sintéticos. Executáveis, bancos completos, gravações originais e pesos dos modelos permanecem locais.
+
+## Limite de 12 aldeões por mina — 13/12/2026
+
+Em continuidade conjunta entre Codex e Antigravity, o usuário pediu para elevar de 6 para 12 o limite de aldeões por mina de ouro, pedra e ferro, mantendo as alterações locais até decidir o momento de publicar no GitHub. A engenharia reversa identificou o registro `Mining Limit` (`dbworld.dat`, índice 22, offset `636`) compartilhado entre o motor e `table_value(0x16)` do Age of AI, além da sobrescrita direta de `EEPlayer + 0xAE4` pelo poder `Advanced Mining` (`ID 47`, `dbcivpowers.dat`, offset `1492`) no AoC, alinhado de 7 para 12. Os testes nativos confirmaram 12 coletores simultâneos nas minas nos dois jogos, e o pacote local foi atualizado para `1.1.0`.

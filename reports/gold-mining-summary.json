@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "date": "2026-12-13",
+  "publication": false,
+  "dll_sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
+  "dll_copies": 3,
+  "native_checks": {
+    "ee": 4332,
+    "aoc": 4295
+  },
+  "native_quota": {
+    "normal": 12,
+    "advanced_mining_aoc": 16
+  },
+  "stress_citizens_each_game": 250,
+  "unit_object_database_preserved": true,
+  "game_executables_preserved": true,
+  "thunk_cases": 625,
+  "pending": [
+    "Long sessions and existing saves",
+    "Multiplayer and full campaigns not tested",
+    "Portable installer for this DLL extension not rebuilt"
+  ],
+  "report_stage": "Automated validation snapshot before the authorized local commit",
+  "commit_created_at_validation": false,
+  "repository_HEAD_at_validation": "57bc4b839cdbcb3409a78a2a4f113d5ba52de55f",
+  "user_validation_confirmed": true,
+  "user_validation_date": "2026-12-13"
+}

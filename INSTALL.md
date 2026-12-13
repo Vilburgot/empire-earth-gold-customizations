@@ -1,5 +1,7 @@
 # Instalar o Gold Customizations como complemento do Age of AI
 
+**Nota da instalação local em desenvolvimento:** a etapa de [mineração animada e recuperação](docs/17-mineracao-animada-e-recuperacao.md) usa uma DLL estendida e dois bancos de gráficos adicionais. Ela não está contida no ZIP 1.1.0 descrito neste guia. Não reaplique o pacote anterior sobre essa instalação; o usuário confirmou seu funcionamento, mas a distribuição da etapa nova ainda exige preparar e testar o instalador correspondente e receber uma ordem de publicação.
+
 Este pacote aplica as personalizações **em paralelo ao Age of AI**. Ele não instala nem substitui a DLL do mod principal. Inclui 24 patches diferenciais, os 140 WAVs completos e um instalador em Python com backup e desinstalação.
 
 ## Requisitos e compatibilidade
@@ -25,7 +27,7 @@ Baixe o mod principal de [Grille/Empire-Earth-Age-of-AI](https://github.com/Gril
 
 ## 2. Baixar e extrair o complemento
 
-Baixe `empire-earth-gold-customizations-addon-1.0.0.zip` na [release do complemento](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0). Extraia em uma pasta separada do jogo. Preserve a estrutura com `installer/` e `audio/generated/`.
+Baixe o arquivo ZIP do complemento (`empire-earth-gold-customizations-addon-1.1.0.zip` na árvore local atualizada, ou `empire-earth-gold-customizations-addon-1.0.0.zip` na [última release já publicada no GitHub](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)). Extraia em uma pasta separada do jogo. Preserve a estrutura com `installer/` e `audio/generated/`.
 
 O ZIP antigo `empire-earth-additional-voices.zip` contém apenas áudio. **Use o ZIP com “addon” no nome para instalar o conjunto completo.**
 
@@ -76,7 +78,7 @@ Também existem os atalhos `Install.ps1` e `Uninstall.ps1` para ambientes que pe
 py -3 installer/install.py verify --root "C:\Games\GOG\Empire Earth Gold"
 ```
 
-Abra o executável usual do jogo. Para testar 250 cidadãos, escolha um mapa original: o gerador próprio do Age of AI conserva sua limitação interna de 100. Para a sede, escolha o bônus Elite Units Department no AoC e comece na Idade Média ou depois. O Staff Car está na Siege Factory desde WW1, com velocidade-base 18 e três melhorias até 21.
+Abra o executável usual do jogo. Para testar 250 cidadãos, escolha um mapa original: o gerador próprio do Age of AI conserva sua limitação interna de 100. As minas de ouro, pedra e ferro aceitam até 12 aldeões simultâneos por mina (e o bônus Advanced Mining do AoC foi alinhado a 12 para não reduzir esse teto). Para a sede, escolha o bônus Elite Units Department no AoC e comece na Idade Média ou depois. O Staff Car está na Siege Factory desde WW1, com velocidade-base 18 e três melhorias até 21.
 
 As novas vozes entram na mistura com as originais. Não é necessário deixar Python, Chatterbox ou um modelo de IA aberto durante a partida.
 

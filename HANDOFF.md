@@ -1,0 +1,130 @@
+# HANDOFF atual — mineração animada, Advanced Mining 16 e recuperação
+
+Atualizado pelo Codex em 13/12/2026. Esta atualização substitui o estado técnico do handoff histórico do Antigravity, preservado abaixo. **Não publicar, não fazer commit/push/release sem ordem explícita do usuário.** O usuário confirmou o funcionamento e autorizou o commit local de todas as mudanças. A publicação remota continua sem autorização; origin/main permanece em 57bc4b8. Consulte git log -1 para o commit local.
+
+- **Concluído no jogo instalado:** animação nativa de mineração e transporte do Rock Thrower nas duas versões, mantendo combate; 12 coletores normais e 16 com Advanced Mining no AoC; recuperação de mineração parada por 12 segundos; coleta automática para homens ID32 ociosos por 30 segundos, em raio de 20% do lado do mapa. Mulheres e Rock Throwers não recebem atribuição automática.
+- **Implementação:** DLL local do Age of AI estendida a partir de 772db66. SHA-256 instalado nas três pastas: 68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb. Arquivos novos dll/game/api/gold_mining.c e dll/engine/gold_mining.c; chamadas e cotas ajustadas em eeaimod.c, api.c, control.c, sites.c e work.c. Os fontes e o patch revisável estão em archive/source/gold-mining/. Não substituir a DLL por uma oficial sem reconstruir esta extensão.
+- **Bancos:** dbgraphics.dat solto nos dois jogos, gráfico509 completado com animações auxiliares do cidadão54; dbcivpowers.dat AoC com Set amount16. dbobjects.dat permaneceu igual ao recebido. Tentativas de aumentar a área das minas foram revertidas; a solução modifica em memória o peso das posições diagonais em 0x6237F6 somente para minerais e cota16+, conferindo os bytes originais. Nenhum EXE foi alterado.
+- **Testado na DLL otimizada final:** build.sh completo; 4332/4295 verificações nativas; mineração animada, transporte de10, entrega, combate com dano, retomada de ordem parada, quota12 e quota16 pelo caminho nativo do bônus; 625 casos do gancho x86 em Unicorn. Partidas adicionais com250 cidadãos encerraram normalmente, sem ultrapassar12 trabalhadores por mina sem bônus. Saves usados como entrada preservados.
+- **Documentação principal:** docs/17-mineracao-animada-e-recuperacao.md, relatórios gold-mining-*.json e manifesto atual de35 arquivos. tools/verify_installation.py exige AdvancedMining16. README foi corrigido de uma dupla codificação de caracteres herdada.
+- **Retorno:** backup-mining-animation-recovery-20261213-172130 na raiz do jogo, com state.json. Script operacional em outputs/Restaurar-antes-mineracao-animacao.ps1; arquivo parametrizado em archive/restoration/. Restaura a etapa recebida: Rock Thrower coletor sem animação e AdvancedMining12. Executar com o jogo fechado.
+- **Aceitação e pendências:** o usuário confirmou que deu tudo certo e autorizou o commit local. Permanecem observação prolongada em suas partidas/saves; não alegar teste de multiplayer ou campanhas completas. Rock Thrower ainda pode aceitar comida/madeira com taxa zero, limitação herdada. Automação não resolve impossibilidade física de acesso ou mina sem vaga/recurso.
+- **Pacote:** o ZIP local1.1.0 continua sendo o da etapa15; não contém Rock Thrower nem esta DLL. O instalador recusa a nova DLL porque seu manifesto é daquela etapa; isso não indica defeito no jogo atual. Não executar rebuild_addon_1_1_0.py cegamente: uma distribuição futura precisa incorporar a DLL estendida, novos deltas de gráficos, compatibilidade, fontes/licenças e testes de instalação/retorno. Nada desta etapa foi enviado ao GitHub.
+
+---
+
+## Handoff histórico do Antigravity — estado anterior, superado nos pontos acima
+
+# HANDOFF — estado do projeto e próximos passos (para outra IA/pessoa)
+
+Atualizado em 13/12/2026 16:05 (UTC−3). Escrito pelo Antigravity, que continuava o trabalho do Codex. Leia este arquivo inteiro antes de mexer em qualquer coisa.
+
+## 0. Regras do usuário (Vilburgot)
+
+1. **Nunca publicar no GitHub sem ordem explícita** ("publique"). Todo o trabalho desta sessão é só local. O repositório remoto é `Vilburgot/empire-earth-gold-customizations`; a última publicação é o commit `57bc4b8` (release `addon-v1.0.0`).
+2. **Documentar tudo** (capítulos em `docs/`, `CHANGELOG.md`, relatórios em `reports/`, scripts em `archive/scripts/`) e **sempre criar backup + script de restauração antes de alterar o jogo**.
+3. Idioma: português do Brasil. Respostas curtas e diretas.
+4. Seja honesto sobre o que foi provado e o que não foi (o repositório separa evidência em `docs/09-validacao.md`).
+
+## 1. Onde está tudo
+
+| O quê | Caminho |
+|---|---|
+| Jogo instalado (GOG) | `C:\Games\GOG\Empire Earth Gold\` (pastas `Empire Earth` e `Empire Earth - The Art of Conquest`) |
+| Workspace do Codex | `${WORKSPACE}\` (`work/` = scripts e ferramentas; `outputs/` = resultados e repositório) |
+| Repositório de documentação (git local) | `outputs\empire-earth-gold-customizations\` |
+| Histórico de conversa | Mantido localmente pelo usuário; não incluído no repositório. |
+| Código-fonte do Age of AI 0.3-dev (commit 772db66) | `work\ageofai-update-772db66\` (leia `docs\engine-notes.md`, ótimo mapa do motor) |
+| Esquemas dos bancos `.dat` | `work\ageofai-source\local\games\ee\dats` (base) e `work\dats-aoc` (AoC) |
+| Leitor de bancos | `work\ageofai-source\scripts\re\dat_read.py` (`dat_read.DATS = <pasta dats>`; `dat_read.read(path,'dbobjects')`, `dat_read.layout(nome)`) |
+| Leitor de SSA (data.ssa) | `work\ageofai-source\scripts\re\cem_export.py` (`read_archive`, `read_file`) |
+| Capstone/pefile (disassembly) | `work\python-libs` (`sys.path.insert(0, ...)`) |
+| Python com `bsdiff4` | `work\voice-env\Scripts\python.exe` (o `py -3` normal NÃO tem bsdiff4) |
+
+Ambiente: Windows, PowerShell 5.1 (sem `&&`, sem `grep`). Para scripts Python longos use here-string `@'...'@ | py -3 -` ou grave em `work/`.
+
+## 2. Estado do jogo e do repositório
+
+- Age of AI **0.3-dev** (build local do commit 772db66) instalado nas duas versões; EXEs personalizados (seções `.eevox`, e `.eud` no AoC) e LAA.
+- Recursos entregues antes desta sessão (docs 01–14): 250 cidadãos iniciais, 1.000 pontos, Cargo Truck/Staff Car na Siege Factory, Elite Units Department (AoC), sede única, 140 vozes, instalador 1.0.0 (publicado).
+- **Sessão atual (tudo local, não publicado):**
+  1. **Limite de 12 aldeões por mina** — doc `docs/15-limite-12-aldeoes-por-mina.md`. Concluído e validado no motor. Pacote local `packages/empire-earth-gold-customizations-addon-1.1.0.zip` (24 patches, instalador testado) **contém só esta etapa**.
+  2. **Rock Thrower minerador** — doc `docs/16-rock-thrower-minerador.md`. **Coleta funciona (confirmado pelo usuário)**, mas **falta a animação de mineração** (ver seção 3). Pacote 1.1.0 **não** inclui esta etapa.
+- `git status` no repositório: muitas modificações não commitadas (de propósito). Não faça commit/push sem ordem.
+- `tools/verify_installation.py` reporta divergência em `dbobjects.dat` das duas versões: esperado, o manifesto `reports/installation-manifest.json` ainda é o da etapa 1. Atualize-o (script `work/rebuild_addon_1_1_0.py` faz isso) depois que o Rock Thrower estiver fechado.
+- `tools/verify_repository.py` passa.
+
+### Backups e restauração (todos em `C:\Games\GOG\Empire Earth Gold\`)
+
+| Etapa | Pasta de backup | Script de restauração (em `outputs\`) |
+|---|---|---|
+| 12 por mina | `backup-limite-minas-12-20261213-153414` | `Restaurar-limite-minas-6.ps1` |
+| Rock Thrower | `backup-rock-thrower-miner-20261213-155510` | `Restaurar-antes-do-Rock-Thrower-minerador.ps1` |
+| Atualização 0.3-dev | `backup-update-0.3-dev-20261213-132651` | `Restaurar-antes-da-atualizacao-0.3.ps1` |
+
+Restaurar uma etapa antiga com EXE de etapa antiga perde patches posteriores (ver `docs/10-restauracao.md`). Feche o jogo antes.
+
+## 3. TAREFA EM ABERTO: animação do Rock Thrower ao minerar
+
+**Sintoma (relato do usuário):** a coleta funciona e a carga é 10, mas ao minerar a unidade fica parada diante da mina, sem animação, e sai quando junta 10.
+
+### O que já foi feito (dbobjects.dat, objeto ID 170, `Inf01 - Rock Thrower`, base e AoC)
+
+`Unit type 5→6` (classe cidadão), `TAI Script "Land Patrolling"→"Citizen"`, `Stone/Gold/Iron gather rate = 7500/4500/4500`, `Carry capacity 0→10`. Script: `work/update_rock_thrower_miner.py`. Relatório: `reports/rock-thrower-miner.json`.
+
+### Causa provável (engenharia reversa já feita)
+
+O motor seleciona a animação por índice de "slot" no registro gráfico do objeto (`dbgraphics.dat`, link `dbgraphics.dat:0` do objeto; Rock Thrower = gráfico **509**, Citizen = **54**, Engineer = **122**):
+
+- `SetAnimation` = `0x5EFD6D` (EE) / `0x5FE02A` (AoC), assinatura `(slot, frame=-1, flag)`. Lê, por slot, o modelo em `gfx+0x234[slot]` (EE; AoC +0x244), o primeiro quadro em `+0x350` (AoC +0x360), o último em `+0x388` (AoC +0x398), tempo por quadro `+0x3C0`, quadro do golpe `+0x3F8`. Slot sem modelo = nada anima.
+- Slots usados na coleta (de `EEUGGather`, rotina `0x61029e` / `0x611860`):
+  - **9** = minerar (recursos tipo 4/5/6: pedra/ouro/ferro)
+  - **3** = cortar madeira; **6** = campo/fazenda; **0xA** = andar sem carga e colher forragem; **0xB** = andar carregando (usado quando `carga > 0` para classes 5/6)
+  - 7/8 = parado, **0xD** = andar, 4 = atacar, 2 = carregar.
+- O registro gráfico do Rock Thrower ("Rock Thrower-paleo", modelo `models\men_stonethrower_01`) só define andar/parar/atacar. O do Citizen define vários modelos (`men_citizenone_01`, `citizentwo`, `citizenfour`...) com texturas `men_citizen*_01T`, incluindo mineração/corte/carregar. Por isso o slot 9 do Rock Thrower está vazio.
+- Anotação: o `x10 Engineer` (ID 27, tipo 6) também tem poucos slots; não foi verificado se ele anima ao coletar.
+
+### Opções para corrigir (da mais limpa à mais simples)
+
+**A (recomendada): completar o registro gráfico 509 com os slots 9, 0xA, 0xB (e 3 se quiser) copiados do Citizen (gráfico 54).**
+  - O visual ao minerar passa a ser o modelo de cidadão paleolítico (modelo/textura diferentes do atirador). Aceitável; documente.
+  - Obstáculo: o formato binário de um registro de `dbgraphics.dat` **ainda não foi decodificado**. Dados disponíveis: no `data.ssa` da base, `db\dbgraphics.dat` tem 803.195 bytes, contador 858; registros começam com o nome (ex.: `Citizen Paleo` em 50.442, `Engineer` em 114.515, `Rock Thrower-paleo` em 473.331, offsets no arquivo base), seguidos de pares caminho de modelo / textura em strings com prefixo de tamanho e uma tabela de inteiros por slot (primeiro quadro, último, ms/quadro, quadro de golpe). A leitura de strings já foi feita; falta a estrutura numérica.
+  - Como decodificar: (1) baixar o esquema do DB Editor da comunidade (`https://github.com/EE-modders/Empire-Earth---DB-Editor`, procure o esquema de `dbgraphics`); (2) ou ler o carregador do registro no EXE: função em `0x4d1f6a` (EE) copia campos do registro (`+0x7c→+0x350`, `+0x80→+0x388`, `+0x84→+0x3c0`...) e `dmg_model_acquire` `0x4D29BC` (AoC `0x4D85ED`) carrega os modelos; (3) comparar byte a byte os registros 54 e 509 para achar o layout por slot.
+  - Entrega: gravar um `Data/db/dbgraphics.dat` solto em cada jogo (o motor aceita bancos soltos; os outros `.dat` já são assim). **Cuidado:** o AoC herda recursos do jogo base; o `dbgraphics.dat` de cada jogo vem do `data.ssa` respectivo (o instalador trata `source: archive`, ver `installer/install.py`). Faça backup.
+
+**B (rápida, sem decodificar o banco): patch no EXE para usar uma animação existente.** Em `SetAnimation`, quando o modelo do slot pedido for nulo, cair para o slot 0xD (andar) ou 7 (parado). A unidade aparece "andando no lugar" ou parada, mas ao menos visível/animada. Exige código novo na seção `.eevox` (EE `VA 0xA82000`, AoC `0xA7C000`; há espaço depois de `+0x1188`; no AoC também `.eud`). Siga o padrão dos ganchos documentados em `docs/08-arquitetura-tecnica.md`. Menos bonito, mais invasivo.
+
+**C: trocar o gráfico do objeto 170 (campo `dbgraphics.dat:0`) pelo do Citizen (54).** Resolve a animação mas troca o visual do soldado inteiro (e some a animação de arremesso). Só como último recurso.
+
+### Efeitos colaterais conhecidos do Rock Thrower (já documentados em `docs/16`)
+
+- Aceita ordem de coletar madeira/comida (taxa 0, rende nada). Correção ideal: gancho em `CanGather` (`0x616255` EE; AoC bytes em `0x628D50`) recusando tipos 2/3 para este objeto.
+- Pode mostrar botões de cidadão no menu.
+- A IA do Age of AI não o usa como minerador (papéis por ID).
+
+### Como validar (testes disponíveis)
+
+- Teste nativo "headless": `work/test_rock_thrower_miner.py` (cria 5 unidades 170 e fecha com código 0; **não ordena coleta**, não prova animação). Modelo de uso do pipe de controle: `work/test_mine_limit_native.py` (comandos `status`, `minecheck`, `foodcheck`, `spawn P tipo x y n`, `count P`, `units P`).
+- Animação só se vê em partida real: peça ao usuário para testar (criar Rock Throwers na Idade da Pedra, clicar com o botão direito numa mina). Não há comando de teste que ordene `EEUGGather`; criar um exigiria recompilar a DLL (toolchain em `work/toolchains`, `build.sh` do projeto).
+
+## 4. Depois que a animação estiver resolvida
+
+1. Rodar `work/update_...` / novos scripts, validar no jogo com o usuário.
+2. Regenerar o pacote: `.\work\voice-env\Scripts\python.exe work/rebuild_addon_1_1_0.py` (reconstrói os 24 deltas a partir dos arquivos atuais do jogo, roda a suíte de instalação/desinstalação, regera ZIP e `reports/installation-manifest.json`). Se o `dbgraphics.dat` solto virar arquivo novo, o número de patches muda (hoje a asserção exige 24 e `verify_repository.py` também) — ajuste ambos conscientemente e atualize `docs/14-instalador-distribuivel.md`. Considere subir a versão para `1.2.0` (o script ainda diz 1.1.0).
+3. Atualizar `docs/16-rock-thrower-minerador.md`, `docs/09-validacao.md` (linha do Rock Thrower), `CHANGELOG.md`, `INSTALL.md`, `README.md`.
+4. Rodar `py -3 tools\verify_repository.py` e `py -3 tools\verify_installation.py --game-root "C:\Games\GOG\Empire Earth Gold"` (deve dar 0 divergências após regerar o manifesto).
+5. **Perguntar ao usuário** antes de commit/push/release.
+
+## 5. Armadilhas aprendidas
+
+- Os EXEs usados no jogo são versões já patchadas (menu de 250, vozes etc.). Nunca regrave um EXE a partir de uma cópia antiga sem checar `docs/10-restauracao.md`.
+- Offsets de `dbworld.dat`: `4 + índice*28 + 16` (limite de coletores índice 22 = offset 636; orçamento índice 76 = offset 2148). `dbcivpowers.dat`: linhas de 152 bytes (Advanced Mining índice 9, `Set amount` offset 1492).
+- Em `dbobjects.dat`, o campo `Unit type` (+0x4B4 no EXE base, +0x1B8 no AoC) decide a classe C++; 6 = cidadão (`EEUCLandCitizen`/`EEUCBasicCitizen`), 5 = soldado terrestre, 22 = barco pesqueiro.
+- `dat_read` não tem esquema para `dbgraphics` (não existe `dbgraphics.dats`).
+- O jogo precisa estar fechado para substituir EXEs/DLLs; testes headless abrem e fecham o jogo sozinhos (limite de 120 s).
+- O comando `tinfo` do pipe de teste espera jogador, não tipo; use `count`.
+- Resultados anteriores e a conversa do Codex estão no histórico em `.codex\sessions`; o `docs/01-historico.md` resume as decisões.
+
+## 6. Resumo em uma frase
+
+Rock Thrower já coleta pedra/ouro/ferro (carga 10) mas não anima ao minerar porque seu registro em `dbgraphics.dat` não tem os slots 9/0xA/0xB; o próximo passo é decodificar esse registro e copiar os slots do Citizen (ou aplicar um fallback no EXE), validar com o usuário, regenerar o pacote local e só então perguntar sobre publicar.

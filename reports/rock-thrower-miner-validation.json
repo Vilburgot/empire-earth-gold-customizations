@@ -1,0 +1,54 @@
+[
+  {
+    "game": "Empire Earth",
+    "exit_code": 0,
+    "native_checks": 4332,
+    "save_unchanged": true,
+    "replies": [
+      [
+        "spawn 1 170 60 98 5",
+        "ok: 5 x type 170 (inf01_rock_thrower) for P1 at 60,98 queued\n"
+      ],
+      [
+        "tinfo 170",
+        "error: no player 170\n"
+      ],
+      [
+        "units",
+        "P1: 32:10 41:1 480:10\n"
+      ],
+      [
+        "units",
+        "error: control pipe not available (game not running?) [Errno 2] No such file or directory: '\\\\\\\\.\\\\pipe\\\\eeaimod28'\n"
+      ],
+      [
+        "units",
+        "error: control pipe not available (game not running?) [Errno 2] No such file or directory: '\\\\\\\\.\\\\pipe\\\\eeaimod28'\n"
+      ]
+    ]
+  },
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "exit_code": 0,
+    "native_checks": 4295,
+    "save_unchanged": true,
+    "replies": [
+      [
+        "spawn 1 170 60 98 5",
+        "ok: 5 x type 170 (inf01_rock_thrower) for P1 at 60,98 queued\n"
+      ],
+      [
+        "tinfo 170",
+        "error: no player 170\n"
+      ],
+      [
+        "units",
+        "P1: 32:10 41:1 480:10\n"
+      ],
+      [
+        "units",
+        "P1: 32:10 41:1 480:10\n"
+      ]
+    ]
+  }
+]

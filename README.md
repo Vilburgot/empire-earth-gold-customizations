@@ -2,13 +2,17 @@
 
 Registro técnico das alterações feitas para **Vilburgot**, entre **11 e 13 de dezembro de 2026**, em uma instalação GOG de Empire Earth Gold para Windows. Documenta o estado final, as tentativas corrigidas, os testes, as limitações e a recuperação dos arquivos.
 
-**Estado atual:** Age of AI **0.3-dev**, compilado localmente do commit `772db66`, com as personalizações preservadas. A release oficial consultada ainda é 0.2. O Staff Car passou a 18, com três melhorias até 21. [Detalhes e validação da atualização](docs/13-atualizacao-772db66-e-staff-car.md).
+**Estado atual:** Age of AI **0.3-dev**, compilado localmente do commit `772db66`, com as personalizações preservadas. A release oficial consultada ainda é 0.2. O Staff Car passou a 18, com três melhorias até 21 ([detalhes da atualização](docs/13-atualizacao-772db66-e-staff-car.md)), e as minas de ouro, pedra e ferro passaram a aceitar até **12 aldeões por mina** ([detalhes e validação das minas](docs/15-limite-12-aldeoes-por-mina.md)).
 
 Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of-AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Este repositório não é o jogo completo nem uma edição oficial do mod.
 
+**Atualização local validada pelo usuário, sem publicação:** mineração animada do Rock Thrower, cota de 16 com Advanced Mining no AoC e recuperação de mineração/coleta automática por aldeões homens. Essa etapa usa uma DLL local estendida do Age of AI. Consulte o [capítulo 17](docs/17-mineracao-animada-e-recuperacao.md) para a justificativa de design, os testes e os limites. O ZIP 1.1.0 abaixo registra a etapa anterior e não instala estes recursos; não o reaplique sobre essa instalação.
+
+O papel de soldado e minerador reaproveita a força física e as habilidades de caça atribuídas ao Rock Thrower para manter sua utilidade na economia da colônia. Já a busca de minérios por aldeões homens ociosos representa uma iniciativa local de subsistência, respeitando as tarefas do jogador, a proximidade dos recursos e as vagas disponíveis.
+
 ## Instalar junto ao Age of AI
 
-Já existe um pacote instalável para outros usuários: **[baixar o complemento 1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**. Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
+O pacote instalável local está atualizado na versão **1.1.0** ([cópia local do ZIP](packages/empire-earth-gold-customizations-addon-1.1.0.zip), aguardando autorização para publicação; a última release publicada no GitHub permanece a **[1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**). Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
 
 Siga o **[guia de instalação passo a passo](INSTALL.md)**. Requer Windows, Python 3.10+ e os arquivos GOG ingleses compatíveis. O instalador aceita o Age of AI oficial 0.2 e a build 772db66 documentada; outras versões são recusadas até validação. Não precisa de pip nem de um modelo de IA em execução.
 
@@ -29,6 +33,10 @@ Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do 
 | Menu de cidadãos iniciais até 250 | Sim | Sim |
 | Scripts de mapas originais com 250 posições | Sim | Sim |
 | Orçamento de civilização de 1.000 pontos | Sim | Sim |
+| Limite de 12 aldeões por mina (ouro, pedra e ferro) | Sim | Sim |
+| Bônus Advanced Mining para 16 coletores, com posições de trabalho ampliadas em memória | — | Local |
+| Rock Thrower com mineração animada e combate preservado | Local | Local |
+| Recuperação de mineração e coleta automática por aldeões homens ociosos | Local | Local |
 | Cargo Truck e Staff Car na Siege Factory desde WW1 | Sim | Sim |
 | Cargo Truck com capacidade 12 | Sim | Sim |
 | Staff Car com velocidade 18 → 19 → 20 → 21 | Sim | Sim |
@@ -54,6 +62,9 @@ Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do 
 12. [Versões, modelos e parâmetros de reprodução](docs/12-reprodutibilidade.md).
 13. [Atualização 772db66 e Staff Car 18–21](docs/13-atualizacao-772db66-e-staff-car.md).
 14. [Instalador distribuível e testes de recuperação](docs/14-instalador-distribuivel.md).
+15. [Limite de 12 aldeões por mina de ouro, pedra e ferro](docs/15-limite-12-aldeoes-por-mina.md).
+16. [Rock Thrower minerador: etapa herdada](docs/16-rock-thrower-minerador.md).
+17. [Mineração animada, Advanced Mining 16 e recuperação de trabalhadores](docs/17-mineracao-animada-e-recuperacao.md).
 
 ## Arquivos de voz completos
 

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cases": 625,
+  "code_hex": "9c528b55088b521883bae40a00001072148b533883fa04720c83fa0677078d040801c0eb038d04485a9d89450c68fc376200c3",
+  "registers_and_flags_preserved": true,
+  "normal_and_food_wood_paths_unchanged": true
+}

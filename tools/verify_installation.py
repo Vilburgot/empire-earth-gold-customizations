@@ -47,7 +47,11 @@ def main():
         assert '.eevox' in info['sections'], filename
         assert data.count(signature) == 1, filename
         world = (game / 'Data/db/dbworld.dat').read_bytes()
+        assert struct.unpack_from('<i', world, 636)[0] == 12
         assert struct.unpack_from('<i', world, 2148)[0] == 1000
+        if filename == 'EE-AOC.exe':
+            civpowers = (game / 'Data/db/dbcivpowers.dat').read_bytes()
+            assert struct.unpack_from('<i', civpowers, 1492)[0] == 16
         sounds = (game / 'Data/db/dbsounds.dat').read_bytes()
         assert struct.unpack_from('<I', sounds)[0] == sound_count
         for item in json.loads((repo / 'audio/manifest.json').read_text(encoding='utf8')):

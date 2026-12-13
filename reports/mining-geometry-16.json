@@ -1,0 +1,28 @@
+{
+  "game": "AoC",
+  "field": "Square occupied",
+  "before": 1,
+  "after": 2,
+  "objects": [
+    38,
+    50,
+    135,
+    224,
+    264,
+    279,
+    280,
+    281,
+    394,
+    408,
+    517,
+    518,
+    519,
+    520,
+    521,
+    616,
+    617
+  ],
+  "reason": "Native free positions: one tile provides at most 12 weighted places; two tiles permit the 16-player cap",
+  "sha256": "77595499d04dd0e5bfaf065b698e8332253742ec40a12e61bfd48694c55d0930",
+  "status": "REVERTED: footprint enlargement broke collection; original object footprint and collider restored"
+}

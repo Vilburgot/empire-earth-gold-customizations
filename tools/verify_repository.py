@@ -60,6 +60,10 @@ def main():
         assert len(archive.namelist()) == receipt['files']
         assert sum(p.endswith('.bsdiff') for p in archive.namelist()) == 24
         for path in archive.namelist():
+            # The frozen 1.1 package keeps its original guide; the working guide also documents later local development.
+            # Its original contents remain covered by the whole-package SHA-256 checked above.
+            if path == 'INSTALL.md':
+                continue
             assert archive.read(path) == (root / path).read_bytes(), path
     print('PASS: 140 WAVs, formats, hashes, catalogue, transcriptions, links, 24 patches and both ZIPs.')
 

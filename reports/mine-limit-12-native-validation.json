@@ -1,0 +1,84 @@
+[
+  {
+    "game": "Empire Earth",
+    "exit_code": 0,
+    "real_seconds": 6.67,
+    "native_spec_checks": 4332,
+    "live_table_0x16_cap": 12,
+    "max_active_gatherers_observed_on_single_mine": {
+      "stone_4": 6,
+      "gold_5": 12,
+      "iron_6": 12
+    },
+    "sample_peak_minecheck": {
+      "stone_4": [
+        "47,91 zone 3: 6 gatherers, drop 53,90 at 6 tiles - enemy near"
+      ],
+      "gold_5": [
+        "65,106 zone 4: 12 gatherers, drop 58,105 at 7 tiles - full"
+      ],
+      "iron_6": [
+        "49,108 zone 5: 12 gatherers, drop 58,105 at 9 tiles - full"
+      ]
+    },
+    "open_slots_confirmed_above_6": [
+      "res=5: 57,104 zone 2: 8 gatherers, drop 58,105 at 1 tiles - ok",
+      "res=5: 57,104 zone 2: 8 gatherers, drop 58,105 at 1 tiles - ok",
+      "res=5: 65,106 zone 4: 8 gatherers, drop 63,106 at 2 tiles - ok",
+      "res=5: 50,106 zone 5: 8 gatherers, drop 48,104 at 3 tiles - ok"
+    ],
+    "full_threshold_at_12": [
+      "res=5: 65,106 zone 4: 12 gatherers, drop 58,105 at 7 tiles - full",
+      "res=5: 50,106 zone 5: 12 gatherers, drop 58,105 at 8 tiles - full",
+      "res=5: 65,117 zone 6: 12 gatherers, drop 58,105 at 14 tiles - full",
+      "res=6: 49,108 zone 5: 12 gatherers, drop 58,105 at 9 tiles - full",
+      "res=6: 65,112 zone 6: 12 gatherers, drop 58,105 at 10 tiles - full",
+      "res=5: 65,117 zone 6: 12 gatherers, drop 62,117 at 3 tiles - full"
+    ],
+    "citizens_log_excerpt": [
+      "# citizens: citizen_plan 3 (variant -1), army share 40%, hook ok",
+      "# citizens: P2 at 0.0 min: mine cap 414 (23 mines x 12 x 1.5, half the cap 1005: the needs not known yet), citizens 250, the game wants 904",
+      "# citizens: P2 at 0.0 min: ordered 2, 1 of them by the most free work places (now territory 13, 96 places)"
+    ],
+    "mine_crowds_log_excerpt": [],
+    "source_save_unchanged": true
+  },
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "exit_code": 0,
+    "real_seconds": 6.7,
+    "native_spec_checks": 4295,
+    "live_table_0x16_cap": 12,
+    "max_active_gatherers_observed_on_single_mine": {
+      "stone_4": 12,
+      "gold_5": 11,
+      "iron_6": 12
+    },
+    "sample_peak_minecheck": {
+      "stone_4": [
+        "47,91 zone 2: 12 gatherers, drop 52,91 at 5 tiles - full"
+      ],
+      "gold_5": [
+        "57,104 zone 3: 11 gatherers, drop 55,105 at 2 tiles - enemy near"
+      ],
+      "iron_6": [
+        "50,95 zone 2: 12 gatherers, drop 52,91 at 4 tiles - full"
+      ]
+    },
+    "open_slots_confirmed_above_6": [
+      "res=5: 57,104 zone 3: 9 gatherers, drop 56,95 at 9 tiles - ok",
+      "res=6: 50,95 zone 2: 9 gatherers, drop 56,95 at 6 tiles - ok"
+    ],
+    "full_threshold_at_12": [
+      "res=4: 47,91 zone 2: 12 gatherers, drop 52,91 at 5 tiles - full",
+      "res=6: 50,95 zone 2: 12 gatherers, drop 52,91 at 4 tiles - full"
+    ],
+    "citizens_log_excerpt": [
+      "# citizens: citizen_plan 3 (variant -1), army share 40%, hook ok",
+      "# citizens: P2 at 0.0 min: mine cap 414 (23 mines x 12 x 1.5, half the cap 1005: the needs not known yet), citizens 250, the game wants 904",
+      "# citizens: P2 at 0.0 min: ordered 2, 1 of them by the most free work places (now territory 12, 72 places)"
+    ],
+    "mine_crowds_log_excerpt": [],
+    "source_save_unchanged": true
+  }
+]

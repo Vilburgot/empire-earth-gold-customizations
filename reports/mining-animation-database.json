@@ -1,0 +1,31 @@
+{
+  "backup": "${GAME_ROOT}\\backup-mining-animation-recovery-20261213-172130",
+  "graphics": [
+    {
+      "game": "Empire Earth",
+      "graphics": 509,
+      "donor": 54,
+      "sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0",
+      "animation_slots": [
+        9,
+        10,
+        11
+      ],
+      "combat_preserved": true
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "graphics": 509,
+      "donor": 54,
+      "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae",
+      "animation_slots": [
+        9,
+        10,
+        11
+      ],
+      "combat_preserved": true
+    }
+  ],
+  "advanced_mining": 16,
+  "normal_mining": 12
+}

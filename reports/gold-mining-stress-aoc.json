@@ -1,0 +1,12 @@
+{
+  "game": "Empire Earth - The Art of Conquest",
+  "passed": true,
+  "citizens": 250,
+  "men": 125,
+  "women": 125,
+  "automatic_assignments": 99,
+  "max_native_mine_workers": 12,
+  "dll_sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
+  "exit_code": 0,
+  "save_unchanged": true
+}

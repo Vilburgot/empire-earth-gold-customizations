@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "version": "1.0.0",
-  "fixture": "${WORKSPACE}/work/addon-fixture-1797180862",
+  "version": "1.1.0",
+  "fixture": "${WORKSPACE}/work/addon-fixture-1797187078",
   "ageofai_tested_sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d",
   "normalization_of_previously_non_laa_executables": true,
   "patches_reconstructed": 24,

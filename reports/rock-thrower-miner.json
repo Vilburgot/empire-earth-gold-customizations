@@ -1,0 +1,66 @@
+[
+  {
+    "game": "Empire Earth",
+    "row": 170,
+    "changed": {
+      "Carry capacity": [
+        0.0,
+        10.0
+      ],
+      "Gold gather rate": [
+        0.0,
+        4500.0
+      ],
+      "Iron gather rate": [
+        0.0,
+        4500.0
+      ],
+      "Stone gather rate": [
+        0.0,
+        7500.0
+      ],
+      "TAI Script": [
+        "Land Patrolling",
+        "Citizen"
+      ],
+      "Unit type": [
+        5,
+        6
+      ]
+    },
+    "sha256_before": "ecd4b33c0b3044d4944d21c852924da7ff1e381fb1393a3714d4eae5fb6ce264",
+    "sha256_after": "da7f3ea342bdc3fd418c31a15b32a447f806ca2869c797d34cc0b388555f63e6"
+  },
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "row": 170,
+    "changed": {
+      "Carry capacity": [
+        0.0,
+        10.0
+      ],
+      "Gold gather rate": [
+        0.0,
+        4500.0
+      ],
+      "Iron gather rate": [
+        0.0,
+        4500.0
+      ],
+      "Stone gather rate": [
+        0.0,
+        7500.0
+      ],
+      "TAI Script": [
+        "Land Patrolling",
+        "Citizen"
+      ],
+      "Unit type": [
+        5,
+        6
+      ]
+    },
+    "sha256_before": "998f11696f9eab7b88169542d76b9fdfd72848740f9199b9de5f0ffe90b30296",
+    "sha256_after": "a739cc7a45c672432557e1cb98e2cdf345a93bad960e75c7a9ff6be45ceffd90"
+  }
+]

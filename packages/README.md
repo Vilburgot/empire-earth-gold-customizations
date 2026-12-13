@@ -1,8 +1,8 @@
 # Pacotes para download
 
-## Complemento instalável 1.0.0
+## Complemento instalável 1.1.0 (local)
 
-`empire-earth-gold-customizations-addon-1.0.0.zip` reúne instalador, 24 patches diferenciais e 140 WAVs completos. Instale primeiro o Age of AI compatível e siga o [guia de instalação](../INSTALL.md). O pacote tem backup, simulação, verificação e desinstalação.
+`empire-earth-gold-customizations-addon-1.1.0.zip` reúne instalador, 24 patches diferenciais atualizados (incluindo o limite de 12 aldeões por mina) e 140 WAVs completos. Instale primeiro o Age of AI compatível e siga o [guia de instalação](../INSTALL.md). O pacote tem backup, simulação, verificação e desinstalação. A última release publicada no GitHub permanece a `addon-v1.0.0` até nova publicação autorizada.
 
 ## Pacote anterior de novas vozes
 

@@ -11,8 +11,8 @@
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13595136,
-      "sha256": "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a"
+      "bytes": 13604352,
+      "sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb"
     },
     {
       "path": "Empire Earth/ageofai_check.exe",
@@ -32,7 +32,7 @@
     {
       "path": "Empire Earth/Data/db/dbobjects.dat",
       "bytes": 1410356,
-      "sha256": "ecd4b33c0b3044d4944d21c852924da7ff1e381fb1393a3714d4eae5fb6ce264"
+      "sha256": "da7f3ea342bdc3fd418c31a15b32a447f806ca2869c797d34cc0b388555f63e6"
     },
     {
       "path": "Empire Earth/Data/db/dbsounds.dat",
@@ -52,7 +52,7 @@
     {
       "path": "Empire Earth/Data/db/dbworld.dat",
       "bytes": 2356,
-      "sha256": "d6dfc2d76372276f1f533c3c93794cdef7c7d69b523f679decb2254caeb02977"
+      "sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434"
     },
     {
       "path": "Empire Earth/Data/Random Map Scripts/Common/Common Initial Units.rmv",
@@ -76,13 +76,13 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
-      "bytes": 123569,
-      "sha256": "9b8f57ea828b6a751eaaceb8e1eab4c1f4d9257787d6a469e273d1adbe4bac1c"
+      "bytes": 123550,
+      "sha256": "bd5d431c380b8544025e27e9121c690d3a37d7515e74ab436305558647c3c88e"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13595136,
-      "sha256": "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a"
+      "bytes": 13604352,
+      "sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
@@ -102,7 +102,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbcivpowers.dat",
       "bytes": 3652,
-      "sha256": "d00c7ca1e14c94e31aaeba138c5b8a764d495e419565a8e91a7a987e64bbcade"
+      "sha256": "f420ec97ebbd10dd74c87f2242eb151aecaffe909e0ad929b9949051202f547e"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
@@ -117,7 +117,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
       "bytes": 1664044,
-      "sha256": "998f11696f9eab7b88169542d76b9fdfd72848740f9199b9de5f0ffe90b30296"
+      "sha256": "a739cc7a45c672432557e1cb98e2cdf345a93bad960e75c7a9ff6be45ceffd90"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
@@ -137,7 +137,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbworld.dat",
       "bytes": 2664,
-      "sha256": "9c3329907fd614e9f9f32194cdc3db39cdf1b9e4bd7c9e425ad3278437e7262b"
+      "sha256": "4636a87b7f8868ce5feec345b1ec4d68139c73f330d8df2bbaa49a7fc7df37cb"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Common Initial Units.rmv",
@@ -168,6 +168,17 @@
       "path": "Empire Earth - The Art of Conquest/Language.dll",
       "bytes": 217154,
       "sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbgraphics.dat",
+      "bytes": 803457,
+      "sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
+      "bytes": 936470,
+      "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae"
     }
-  ]
+  ],
+  "local_development": "Mining animation, 12/16 mining limit, human idle/recovery routine; not published"
 }

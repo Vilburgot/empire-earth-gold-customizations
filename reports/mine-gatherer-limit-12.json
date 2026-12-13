@@ -1,0 +1,85 @@
+{
+  "feature": "12 gatherers per mine (Gold, Stone, Iron)",
+  "target_limit": 12,
+  "resources_covered": [
+    {
+      "resource_type": 4,
+      "name": "Stone",
+      "mine_object_ids": [
+        38,
+        135,
+        279,
+        280,
+        281,
+        394,
+        408
+      ]
+    },
+    {
+      "resource_type": 5,
+      "name": "Gold",
+      "mine_object_ids": [
+        50,
+        517,
+        518,
+        519,
+        520,
+        521
+      ]
+    },
+    {
+      "resource_type": 6,
+      "name": "Iron",
+      "mine_object_ids": [
+        224,
+        616,
+        617
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "game": "Empire Earth",
+      "database": "Data/db/dbworld.dat",
+      "record_index": 22,
+      "record_id": 22,
+      "sequence_number": 23,
+      "engine_label": "Mining Limit (string 29681)",
+      "byte_offset": 636,
+      "previous_value": 6,
+      "new_value": 12,
+      "bytes": 2356,
+      "sha256_before": "d6dfc2d76372276f1f533c3c93794cdef7c7d69b523f679decb2254caeb02977",
+      "sha256_after": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434"
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "database": "Data/db/dbworld.dat",
+      "record_index": 22,
+      "record_id": 22,
+      "sequence_number": 23,
+      "engine_label": "Mining Limit (string 29681)",
+      "byte_offset": 636,
+      "previous_value": 6,
+      "new_value": 12,
+      "bytes": 2664,
+      "sha256_before": "9c3329907fd614e9f9f32194cdc3db39cdf1b9e4bd7c9e425ad3278437e7262b",
+      "sha256_after": "4636a87b7f8868ce5feec345b1ec4d68139c73f330d8df2bbaa49a7fc7df37cb"
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "database": "Data/db/dbcivpowers.dat",
+      "record_index": 9,
+      "record_id": 47,
+      "record_name": "Advanced Mining",
+      "sequence_number": 11,
+      "reason": "EE-AOC.exe (0x6835F9) overwrites EEPlayer+0xAE4 with Set amount; keeping 7 would downgrade 12 to 7 when Advanced Mining is active",
+      "byte_offset": 1492,
+      "previous_value": 7,
+      "new_value": 12,
+      "bytes": 3652,
+      "sha256_before": "d00c7ca1e14c94e31aaeba138c5b8a764d495e419565a8e91a7a987e64bbcade",
+      "sha256_after": "1a90877348add5e05e11507f4438ee4fa2135b9383b189c4cf7ed65b81b0cd75"
+    }
+  ]
+}

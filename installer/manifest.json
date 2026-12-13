@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "format": "BSDIFF40",
   "supported_ageofai_sha256": {
     "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d": "Official0.2",
@@ -234,11 +234,14 @@
           "target": "Data/db/dbworld.dat",
           "source": "archive",
           "source_sha256": "1a5c16f19b01468d8a376a7eb398db2cce408442a6a9a8b6b47c661091c8fb43",
-          "target_sha256": "d6dfc2d76372276f1f533c3c93794cdef7c7d69b523f679decb2254caeb02977",
+          "target_sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434",
           "target_size": 2356,
           "patch": "installer/patches/ee-08.bsdiff",
-          "patch_sha256": "faca4722637bf2cd07d9a301a3a4b4838f0888e680ce1a959776323ce2d94804",
-          "resource": "db\\dbworld.dat"
+          "patch_sha256": "84243b1356a7b111464f520d5c0b8110f829584a13eac904101a1ee30047fa13",
+          "resource": "db\\dbworld.dat",
+          "accepted_existing_sha256": [
+            "d6dfc2d76372276f1f533c3c93794cdef7c7d69b523f679decb2254caeb02977"
+          ]
         }
       ]
     },
@@ -315,11 +318,14 @@
           "target": "Data/db/dbcivpowers.dat",
           "source": "archive",
           "source_sha256": "b7d4e0b0e4f1793680e9ce2631eb56d447486d30513304ac62473c7951581c41",
-          "target_sha256": "d00c7ca1e14c94e31aaeba138c5b8a764d495e419565a8e91a7a987e64bbcade",
+          "target_sha256": "1a90877348add5e05e11507f4438ee4fa2135b9383b189c4cf7ed65b81b0cd75",
           "target_size": 3652,
           "patch": "installer/patches/aoc-07.bsdiff",
-          "patch_sha256": "cf1da8180315bc4038f7877c82c8d529cab20faa9e5fb4b67055b1b4d1f5b0cf",
-          "resource": "db\\dbcivpowers.dat"
+          "patch_sha256": "e0cf5a5847606fc87bfb1476e36f21c28979e191cadd61f8d72e177ce2b728b6",
+          "resource": "db\\dbcivpowers.dat",
+          "accepted_existing_sha256": [
+            "d00c7ca1e14c94e31aaeba138c5b8a764d495e419565a8e91a7a987e64bbcade"
+          ]
         },
         {
           "target": "Data/db/dbeffects.dat",
@@ -388,11 +394,14 @@
           "target": "Data/db/dbworld.dat",
           "source": "archive",
           "source_sha256": "11698fd1f99b91261a29aa640d5c51919302adb0ef5117a93b8b5244b940c4da",
-          "target_sha256": "9c3329907fd614e9f9f32194cdc3db39cdf1b9e4bd7c9e425ad3278437e7262b",
+          "target_sha256": "4636a87b7f8868ce5feec345b1ec4d68139c73f330d8df2bbaa49a7fc7df37cb",
           "target_size": 2664,
           "patch": "installer/patches/aoc-14.bsdiff",
-          "patch_sha256": "e2d5ed1e508bee3040d663ab978692115a54f3fbe6c04929b32ea3e84ac7fe93",
-          "resource": "db\\dbworld.dat"
+          "patch_sha256": "c861060e04d99c8b9868d41b98594fe69d491e1d37fd70155e1f8300ed52f86c",
+          "resource": "db\\dbworld.dat",
+          "accepted_existing_sha256": [
+            "9c3329907fd614e9f9f32194cdc3db39cdf1b9e4bd7c9e425ad3278437e7262b"
+          ]
         }
       ]
     }

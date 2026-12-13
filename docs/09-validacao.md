@@ -18,6 +18,7 @@ O registro distingue confirmação do usuário, inspeção de arquivos, execuç�
 | Sorteio e carga de variantes | emulação nas duas versões, inclusive falhas | não é uma partida longa manual |
 | Mídia no motor | 140 objetos e amostras distintas carregadas em cada jogo | confirma leitura, não avaliação auditiva de todas |
 | Preservação final | 250, 1000, Cargo 12, modelo e ganchos Elite conferidos | não cobre mods externos aplicados depois |
+| 12 aldeões por mina | bancos (`offset 636` e `1492`) e partidas nativas nos dois motores com `cap=12` e `12 gatherers - full` | obstruções adjacentes à mina reduzem vagas físicas daquela mina; teto compartilhado com arbustos |
 
 ## Rotina de voz
 
@@ -30,6 +31,8 @@ O teste real abriu uma instância de cada versão e acionou seu carregador para 
 Foram testados os 60 IDs da estrutura de atributos. O ID 36 recebe tratamento visual de poder, preservando a classificação dos demais. O identificador salvo da civilização não é trocado por 61 apenas para alterar o texto.
 
 ## Relatórios
+
+**Continuação local, capítulo 17:** mineração animada e transporte do Rock Thrower, combate depois da coleta, retomada de uma ordem parada e coleta automática masculina passaram nas duas versões. A mesma DLL otimizada passou por 4.332 verificações nativas no base e 4.295 no AoC. Foram medidos 12 trabalhadores ativos sem bônus e 16 com Advanced Mining no AoC. O teste adicional com 250 cidadãos também passou. O usuário confirmou o funcionamento em 13/12/2026 e autorizou o commit local. [Condições, relatórios e limitações](17-mineracao-animada-e-recuperacao.md). Partidas prolongadas, multiplayer e campanhas completas não foram validados. Essa etapa não foi publicada.
 
 - [Validação final](../reports/Validacao-final.json).
 - [Carregamento base](../reports/Carregamento-base.json).

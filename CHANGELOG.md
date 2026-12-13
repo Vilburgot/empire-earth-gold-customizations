@@ -1,5 +1,27 @@
 # Registro resumido
 
+## 2026-12-13 — mineração animada e recuperação de trabalhadores, somente local
+
+- Leitura do handoff e preservação das alterações do Antigravity.
+- Modelos e quadros auxiliares de trabalho para o Rock Thrower, preservando ataque e movimento normais.
+- Advanced Mining em 16; rotina de contagem de vagas do AoC ajustada somente para minerais com essa cota. Minas mantêm tamanho e colisão originais; tentativas de ampliar sua área foram revertidas após falharem nos testes.
+- Recuperação de mineração sem progresso por 12 segundos; coleta automática após 30 segundos para aldeões homens, num raio de 20% do lado do mapa.
+- Backup, script de retorno, fontes C, patch sobre 772db66 e testes nativos documentados no capítulo 17.
+- Funcionamento confirmado pelo usuário; todas as mudanças locais consolidadas em commit autorizado, com as justificativas de design do soldado minerador e do abastecimento local. Sem push, release ou atualização remota.
+
+## 2026-12-13 — Rock Thrower minerador (local, aguardando teste em jogo)
+
+- Objeto 170 passa a `Unit type 6` com script `Citizen`, taxas de pedra/ouro/ferro e carga 10, nas duas versões ([capítulo 16](docs/16-rock-thrower-minerador.md)).
+- Backup `backup-rock-thrower-miner-20261213-155510` e script de restauração. Coleta ainda não verificada em partida; pacote 1.1.0 não regenerado.
+
+## 2026-12-13 — limite de 12 aldeões por mina e pacote local 1.1.0
+
+- Limite global `Mining Limit` (`dbworld.dat`, índice 22, offset 636) ampliado de 6 para 12 no jogo base e no AoC, sincronizando motor e `ageofai.dll` (`table_value(0x16)`).
+- Poder `Advanced Mining` (`dbcivpowers.dat`, índice 9, ID 47, offset 1492) alinhado de 7 para 12 no AoC para impedir redução do teto ao escolher o bônus.
+- Snapshot de backup `backup-limite-minas-12-20261213-153414` e script de restauração testável.
+- Validação nativa *headless* nas duas versões confirmando `cap=12` e 12 coletores ativos simultâneos na mesma mina.
+- Pacote instalável local e 24 patches diferenciais atualizados para `1.1.0` (sem publicação no GitHub até ordem do usuário).
+
 ## 2026-12-13 — complemento distribuível 1.0.0
 
 - Instalador Python sem dependências externas, atalhos PowerShell e guia para outros usuários.

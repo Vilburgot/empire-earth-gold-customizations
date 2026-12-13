@@ -1,14 +1,14 @@
-# Instalador distribuível do complemento 1.0.0
+# Instalador distribuível do complemento (1.0.0 publicado / 1.1.0 local)
 
 O [guia de uso](../INSTALL.md) substitui a necessidade de repetir manualmente os scripts históricos. O pacote instala as personalizações junto ao Age of AI e preserva a DLL do mod principal. Seu código está em [installer/](../installer/), com atalhos PowerShell na raiz.
 
 ## Conteúdo e reconstrução
 
-São 24 deltas BSDIFF40: nove para Empire Earth e quinze para AoC. Juntos ocupam 34.053 bytes. O manifesto descreve origem, destino, tamanho e hashes SHA-256 de cada delta e dos 140 WAVs. O instalador usa apenas a biblioteca padrão do Python 3.10+, incluindo bz2 para ler os deltas. Não depende de bsdiff4 durante a instalação.
+São 24 deltas BSDIFF40: nove para Empire Earth e quinze para AoC. Na revisão local `1.1.0` ocupam 34.065 bytes (`34.053` na release `1.0.0` publicada). O manifesto descreve origem, destino, tamanho e hashes SHA-256 de cada delta e dos 140 WAVs. O instalador usa apenas a biblioteca padrão do Python 3.10+, incluindo bz2 para ler os deltas. Não depende de bsdiff4 durante a instalação.
 
 Para executáveis, Language.dll e scripts RMV, a origem é o arquivo local com hash exato. Os bancos originais são lidos dos SSAs locais, considerando os recursos herdados do jogo base pelo AoC. Nenhum SSA é regravado. Os resultados são gravados como bancos soltos em Data/db, conforme a instalação validada. O descompactador PKWARE deriva do leitor do Age of AI, com os avisos de licença preservados.
 
-O instalador aplica os mesmos arquivos finais testados nesta máquina: menu de 250 cidadãos, scripts ampliados, 1.000 pontos, transportes, Cargo Truck para 12 pessoas, Staff Car 18–21, sede Elite Units Department exclusiva por jogador no AoC e integração das 140 vozes. A configuração obrigatória inclui os valores necessários à integração; o perfil gráfico reduzido exige uma opção explícita.
+O instalador aplica os mesmos arquivos finais testados nesta máquina: menu de 250 cidadãos, scripts ampliados, 1.000 pontos, limite de 12 aldeões por mina (e Advanced Mining alinhado a 12 no AoC), transportes, Cargo Truck para 12 pessoas, Staff Car 18–21, sede Elite Units Department exclusiva por jogador no AoC e integração das 140 vozes. A configuração obrigatória inclui os valores necessários à integração; o perfil gráfico reduzido exige uma opção explícita.
 
 ## Verificação antes da escrita
 

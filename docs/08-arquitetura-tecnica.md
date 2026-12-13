@@ -6,7 +6,7 @@ Esses endereços pertencem aos arquivos identificados no manifesto. Não são un
 
 | Banco | Papel |
 |---|---|
-| `dbworld.dat` | parâmetros globais e orçamento |
+| `dbworld.dat` | parâmetros globais, limite de coletores (`offset 636`) e orçamento (`offset 2148`) |
 | `dbobjects.dat` | objetos, sons, capacidade, aparência e listas de produção |
 | `dbtechtree.dat` | épocas, requisitos, custos, produtores, botões e eventos |
 | `dbbuttons.dat` | textura e posição dos botões |
