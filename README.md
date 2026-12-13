@@ -6,13 +6,6 @@ Registro técnico das alterações feitas para **Vilburgot**, entre **11 e 13 de
 
 Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of-AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Este repositório não é o jogo completo nem uma edição oficial do mod.
 
-## Equipe e créditos
-
-- **[Vilburgot](https://github.com/Vilburgot)** — criador e mantenedor deste projeto de personalizações; direção, definição dos recursos e testes em jogo.
-- **ChatGPT, da OpenAI, por meio do Codex** — assistente de desenvolvimento do projeto; colaboração na análise e implementação das personalizações, integração das vozes, atualização do Age of AI, criação do instalador, testes e documentação técnica.
-
-O crédito ao ChatGPT registra a assistência de IA utilizada neste projeto. A manutenção do repositório, as decisões e as publicações ficam sob responsabilidade de Vilburgot. O desenvolvimento do Age of AI original pertence a Grille e aos colaboradores do [projeto de origem](https://github.com/Grille/Empire-Earth-Age-of-AI).
-
 ## Instalar junto ao Age of AI
 
 Já existe um pacote instalável para outros usuários: **[baixar o complemento 1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**. Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
