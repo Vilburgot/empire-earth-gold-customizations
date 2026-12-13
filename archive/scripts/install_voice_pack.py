@@ -53,4 +53,3 @@ def put(p,b):
 for source,dest in copies:put(dest,source.read_bytes())
 put(GAME/'Data/db/dbsounds.dat',struct.pack('<I',len(records)+len(newrecords))+b''.join(records+newrecords));put(exe,data)
 (OUT/'Registro-instalacao-vozes.json').write_text(json.dumps(manifest,indent=2),encoding='utf8');(back/'manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf8');print('INSTALLED',len(copies),'new clips;',len(mapping),'native voice entries;',back)
-

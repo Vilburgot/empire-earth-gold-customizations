@@ -25,4 +25,3 @@ samples=[struct.unpack('<I',read(p+24,4))[0] for p in pointers];uses=[struct.unp
 r=dict(game='Empire Earth' if base else 'Art of Conquest',pid=pid,loaded_sound_records=old+140,new_sound_objects=140,unique_loaded_samples=len(set(samples)),all_wav_files_loaded_by_native_engine=True)
 Path('outputs/vozes-ee/'+('Carregamento-base.json' if base else 'Carregamento-AoC.json')).write_text(json.dumps(r,indent=2),encoding='utf8');print(r)
 k.VirtualFreeEx(h,address,0,0x8000);k.CloseHandle(thread);k.CloseHandle(h)
-

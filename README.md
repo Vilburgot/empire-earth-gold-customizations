@@ -42,7 +42,9 @@ Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of
 - [Manifesto com SHA-256, duração e formato](audio/manifest.json).
 - [Amostra: cinco frases de cidadãos e cidadãs](audio/previews/cidadaos-cinco-frases.wav).
 - [Piloto militar](audio/previews/piloto-infantaria.wav).
-- [ZIP com a estrutura Data/Sounds/eevox](packages/empire-earth-additional-voices.zip).
+- [Download direto do ZIP completo](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/snapshot-2026-12-13/empire-earth-additional-voices.zip).
+- [Release do snapshot de 13/12/2026](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/snapshot-2026-12-13).
+- [Cópia do ZIP dentro do repositório](packages/empire-earth-additional-voices.zip).
 - [Roteiro das 140 falas](catalogs/Frases-adicionais.csv).
 
 Os áudios foram gerados localmente com [Chatterbox Nano](https://github.com/resemble-ai/chatterbox), usando as gravações da instalação como referência. São reproduções sintéticas; a semelhança com cada ator pode variar. As gravações originais usadas como referência permanecem locais.

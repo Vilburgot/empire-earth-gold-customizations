@@ -23,4 +23,3 @@ for pi,p in enumerate(plan):
   wav=librosa.resample(wav,orig_sr=24000,target_sr=22050);sf.write(dest,wav,22050,subtype='PCM_U8')
   row=dict(profile=p['profile'],text=line['text'],path=str(dest),duration=len(wav)/22050,speaker_similarity=sim,seconds=time.time()-start);report.append(row);(out/'Geracao-resultados.json').write_text(json.dumps(report,indent=2),encoding='utf8');print(json.dumps(row),flush=True)
 print('BATCH COMPLETE',len(report),flush=True)
-
