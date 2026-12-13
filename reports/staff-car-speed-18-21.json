@@ -1,0 +1,34 @@
+[
+  {
+    "game": "Empire Earth",
+    "object": 397,
+    "base_display_speed": 18,
+    "display_levels": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "base_internal_speed": 0.8999999761581421,
+    "speed_step": 0.0555555559694767,
+    "max_improvements": 3,
+    "upgrade_row": 69,
+    "cost_factor": 0.6499999761581421
+  },
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "object": 397,
+    "base_display_speed": 18,
+    "display_levels": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "base_internal_speed": 0.8999999761581421,
+    "speed_step": 0.0555555559694767,
+    "max_improvements": 3,
+    "upgrade_row": 76,
+    "cost_factor": 0.6499999761581421
+  }
+]

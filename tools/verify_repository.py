@@ -45,7 +45,23 @@ def main():
         for row in manifest:
             data = package.read('Data/Sounds/eevox/' + row['file'])
             assert hashlib.sha256(data).hexdigest() == row['sha256']
-    print('PASS: 140 distinct complete WAVs, formats, hashes, 100-unit catalogue, transcriptions, links and ZIP.')
+    addon = json.loads((root / 'installer/manifest.json').read_text(encoding='utf8'))
+    patches = [p for game in addon['games'].values() for p in game['patches']]
+    assert len(patches) == 24
+    for item in patches:
+        data = (root / item['patch']).read_bytes()
+        assert data.startswith(b'BSDIFF40')
+        assert hashlib.sha256(data).hexdigest() == item['patch_sha256']
+    receipt = json.loads((root / 'reports/addon-package.json').read_text(encoding='utf8'))
+    package = root / 'packages' / receipt['file']
+    assert hashlib.sha256(package.read_bytes()).hexdigest() == receipt['sha256']
+    with zipfile.ZipFile(package) as archive:
+        assert archive.testzip() is None
+        assert len(archive.namelist()) == receipt['files']
+        assert sum(p.endswith('.bsdiff') for p in archive.namelist()) == 24
+        for path in archive.namelist():
+            assert archive.read(path) == (root / path).read_bytes(), path
+    print('PASS: 140 WAVs, formats, hashes, catalogue, transcriptions, links, 24 patches and both ZIPs.')
 
 
 if __name__ == '__main__':

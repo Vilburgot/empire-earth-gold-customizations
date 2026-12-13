@@ -2,19 +2,36 @@
 
 Registro técnico das alterações feitas para **Vilburgot**, entre **11 e 13 de dezembro de 2026**, em uma instalação GOG de Empire Earth Gold para Windows. Documenta o estado final, as tentativas corrigidas, os testes, as limitações e a recuperação dos arquivos.
 
+**Estado atual:** Age of AI **0.3-dev**, compilado localmente do commit `772db66`, com as personalizações preservadas. A release oficial consultada ainda é 0.2. O Staff Car passou a 18, com três melhorias até 21. [Detalhes e validação da atualização](docs/13-atualizacao-772db66-e-staff-car.md).
+
 Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of-AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Este repositório não é o jogo completo nem uma edição oficial do mod.
+
+## Instalar junto ao Age of AI
+
+Já existe um pacote instalável para outros usuários: **[baixar o complemento 1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**. Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
+
+Siga o **[guia de instalação passo a passo](INSTALL.md)**. Requer Windows, Python 3.10+ e os arquivos GOG ingleses compatíveis. O instalador aceita o Age of AI oficial 0.2 e a build 772db66 documentada; outras versões são recusadas até validação. Não precisa de pip nem de um modelo de IA em execução.
+
+```powershell
+py -3 installer/install.py install --root "C:\Games\GOG\Empire Earth Gold" --dry-run
+py -3 installer/install.py install --root "C:\Games\GOG\Empire Earth Gold"
+py -3 installer/install.py verify --root "C:\Games\GOG\Empire Earth Gold"
+```
+
+Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do jogo são necessários para aplicar os patches; não são distribuídos no pacote. [Funcionamento e testes do instalador](docs/14-instalador-distribuivel.md).
 
 ## Estado final
 
 | Recurso | Empire Earth | Art of Conquest |
 |---|---|---|
-| Age of AI 0.2 instalado junto ao executável | Sim | Sim |
+| Age of AI 0.3-dev, commit 772db66 | Sim | Sim |
 | Perfil de desempenho e preferência de GPU dedicada | Sim | Sim |
 | Menu de cidadãos iniciais até 250 | Sim | Sim |
 | Scripts de mapas originais com 250 posições | Sim | Sim |
 | Orçamento de civilização de 1.000 pontos | Sim | Sim |
 | Cargo Truck e Staff Car na Siege Factory desde WW1 | Sim | Sim |
 | Cargo Truck com capacidade 12 | Sim | Sim |
+| Staff Car com velocidade 18 → 19 → 20 → 21 | Sim | Sim |
 | Bônus Elite Units Department e unidades especiais | — | Sim |
 | Aparência da Tower of London e uma sede construível por jogador | — | Sim |
 | 140 falas sintéticas adicionais em 28 perfis ingleses | Sim | Sim |
@@ -35,6 +52,8 @@ Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of
 10. [Backups, restauração e atualizações futuras](docs/10-restauracao.md).
 11. [Publicação e proveniência](docs/11-publicacao.md).
 12. [Versões, modelos e parâmetros de reprodução](docs/12-reprodutibilidade.md).
+13. [Atualização 772db66 e Staff Car 18–21](docs/13-atualizacao-772db66-e-staff-car.md).
+14. [Instalador distribuível e testes de recuperação](docs/14-instalador-distribuivel.md).
 
 ## Arquivos de voz completos
 
@@ -49,7 +68,7 @@ Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of
 
 Os áudios foram gerados localmente com [Chatterbox Nano](https://github.com/resemble-ai/chatterbox), usando as gravações da instalação como referência. São reproduções sintéticas; a semelhança com cada ator pode variar. As gravações originais usadas como referência permanecem locais.
 
-**Copiar somente os WAVs para uma instalação limpa não habilita o sorteio.** A integração depende dos registros novos em `dbsounds.dat` e da alteração nativa de escolha e carregamento. EXEs e bancos completos do jogo não são distribuídos. Os scripts históricos documentam operações sobre uma instalação específica; não são um instalador universal.
+**Copiar somente os WAVs para uma instalação limpa não habilita o sorteio.** Use o [instalador do complemento](INSTALL.md), que aplica também os registros de `dbsounds.dat` e a integração nativa. EXEs e bancos completos não são distribuídos. Os scripts em `archive/` permanecem registros históricos; o código mantido para instalação está em `installer/`.
 
 ## Catálogos e evidências
 

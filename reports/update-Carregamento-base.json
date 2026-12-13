@@ -1,0 +1,21 @@
+{
+  "game": "Empire Earth",
+  "pid": 12888,
+  "loaded_sound_records": 1105,
+  "new_sound_objects": 140,
+  "unique_loaded_samples": 140,
+  "all_wav_files_loaded_by_native_engine": true,
+  "staff_car_display_speeds": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "staff_car_max_improvements": 3,
+  "staff_car_internal_speeds": [
+    0.8999999761581421,
+    0.949999988079071,
+    1.0,
+    1.0499999523162842
+  ]
+}

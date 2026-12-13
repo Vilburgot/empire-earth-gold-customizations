@@ -1,0 +1,9 @@
+{
+  "file": "empire-earth-gold-customizations-addon-1.0.0.zip",
+  "bytes": 2509516,
+  "sha256": "f7a2065a31dbe358e9f37e04d390d71640590a639522d7a159b048669ec7c807",
+  "files": 178,
+  "generated_wav_files": 140,
+  "differential_patches": 24,
+  "extracted_package_verification": true
+}

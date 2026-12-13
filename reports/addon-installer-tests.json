@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "version": "1.0.0",
+  "fixture": "${WORKSPACE}/work/addon-fixture-1797180862",
+  "ageofai_tested_sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d",
+  "normalization_of_previously_non_laa_executables": true,
+  "patches_reconstructed": 24,
+  "voice_files_per_game": 140,
+  "tests": [
+    "dry-run reconstructs every output with no mutations",
+    "unknown executable refused before writes",
+    "unknown database override refused before writes",
+    "unknown AgeofAI DLL refused before writes",
+    "corrupted delta refused before writes",
+    "clean install and idempotent repeat, both games",
+    "all24 reconstructed files equal known-good current installation byte-for-byte",
+    "uninstall protects later local edits",
+    "uninstall restores original file bytes and removes only managed new files"
+  ]
+}

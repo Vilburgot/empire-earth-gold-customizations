@@ -4,7 +4,8 @@
 
 | Componente | Identificador registrado |
 |---|---|
-| Age of AI instalado | release 0.2; DLL SHA-256 na documentação de memória |
+| Age of AI no primeiro snapshot | release 0.2; DLL SHA-256 na documentação histórica de memória |
+| Age of AI no estado atual | 0.3-dev, commit `772db66e123b97fc28ab66b9117756e6898ca398`; detalhes no capítulo 13 |
 | Checkout Age of AI consultado | `294da535444088b37c7a498ff1f6c20534f0ebc0` |
 | Código Chatterbox usado | `ab55923c27757c90cfcc407baa57dc25a7d25217` |
 | Modelo `ResembleAI/chatterbox-nano` | snapshot `71ccd1d0081b430592cea481f4307e764e07bc64` |
@@ -45,7 +46,7 @@ Os textos, a ordem dos perfis e as referências nominais estão no [plano](../ca
 
 `tools/verify_repository.py` usa apenas a biblioteca padrão do Python para verificar os WAVs já produzidos, hashes, ZIP, catálogos e links. Isso permite conferir o material publicado sem instalar PyTorch ou baixar modelos.
 
-`tools/verify_installation.py` também é de leitura: compara os 27 arquivos relevantes do snapshot com o manifesto, confere x86/LAA, a seção de voz, o padrão de 250 cidadãos, o orçamento 1000 e os 140 WAVs de cada instalação. Um hash diferente pode ser uma atualização posterior legítima; o verificador não tenta corrigi-lo automaticamente.
+`tools/verify_installation.py` também é de leitura: compara os arquivos relevantes do snapshot com o manifesto atual, confere x86/LAA, a seção de voz, o padrão de 250 cidadãos, o orçamento 1000 e os 140 WAVs de cada instalação. O manifesto passou de 27 para 33 arquivos após a atualização, incluindo as tabelas de melhorias do Staff Car e as ferramentas atuais do mod. Um hash diferente pode ser uma atualização posterior legítima; o verificador não tenta corrigi-lo automaticamente.
 
 ## Arquivos antigos não equivalem a um pipeline novo
 

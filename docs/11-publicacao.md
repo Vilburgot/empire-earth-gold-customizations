@@ -36,3 +36,7 @@ As licenças de terceiros continuam próprias de cada projeto. Não se atribui a
 Os WAVs novos são síntese condicionada por amostras da instalação; não são gravações novas feitas pelos atores originais. A documentação explicita isso e conserva roteiro e ferramenta.
 
 O ZIP permite baixar integralmente as falas sem obter pesos do sintetizador. Ele não inclui EXE nem banco do jogo e, sozinho, não habilita a alternância de uma instalação limpa.
+# Atualização: complemento instalável
+
+A release addon-v1.0.0 acrescenta o [instalador distribuível](../INSTALL.md), seus fontes, licenças e 24 patches diferenciais. Os deltas reconstroem os arquivos personalizados somente a partir de originais locais verificados; os arquivos completos do jogo continuam fora da distribuição. A DLL do Age of AI não acompanha o ZIP e deve ser instalada separadamente. As descrições do snapshot anterior abaixo correspondem à publicação inicial.
+

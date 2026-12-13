@@ -47,3 +47,7 @@ O campo `Transport capacity` do objeto 215 passou de quatro para **12**, nas dua
 ## Alcance para a IA
 
 As tecnologias estão disponíveis nos dados para todos os jogadores. Isso não demonstra que o planejador do Age of AI decidirá produzir esses veículos espontaneamente. Não foi acrescentada uma estratégia específica para treiná-los; disponibilidade e decisão estratégica são aspectos diferentes.
+
+## Atualização posterior da velocidade
+
+Em 13/12/2026, o Staff Car recebeu velocidade-base 18 e uma tabela própria com três melhorias, chegando a 19, 20 e 21. A progressão foi executada nas funções nativas das duas versões. [Parâmetros e resultados completos](13-atualizacao-772db66-e-staff-car.md).

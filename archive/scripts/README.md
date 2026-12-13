@@ -27,3 +27,7 @@ Os instaladores iniciais de voz não incluem isoladamente a correção final de 
 Parsers do Age of AI e esquemas do DB Editor vieram de checkouts locais. Eles não foram copiados para cá. Dependências devem ser obtidas dos respectivos projetos e seguir suas licenças.
 
 Para conferência sem alterações, use `tools/verify_repository.py` e `tools/verify_installation.py`.
+
+## Atualização posterior de 13/12
+
+`update_staff_car_speed.py` registra a velocidade 18 e as tabelas de três melhorias. `install_ageofai_772db66.py` documenta a migração da build compilada e dos INIs. `test_updated_game_native.py` confere WAVs e progressão pelas funções do motor. `smoke_updated_game.py` registra os testes curtos de mapa; depende de uma instalação de teste e de um save local apenas para entrar no caminho nativo de geração. Esses arquivos também são históricos, com o layout do workspace original.

@@ -1,0 +1,14 @@
+{
+  "game": "Empire Earth",
+  "exit_code": 0,
+  "real_seconds": 22.1,
+  "last_observed_game_ms": 112192,
+  "native_checks": 4332,
+  "count_reply": [
+    "P1: 32:125 41:1 480:125\n"
+  ],
+  "source_save_unchanged": true,
+  "map": "Continental",
+  "initial_citizens_requested": 250,
+  "staff_car_speed_test": "native separate test passed18-19-20-21"
+}

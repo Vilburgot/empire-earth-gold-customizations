@@ -1,0 +1,25 @@
+{
+  "changed": [
+    "ageofai/ageofai.ini"
+  ],
+  "unchanged": [
+    "ageofai/texfix.eeai",
+    "ageofai/language.eeai",
+    "ageofai/setup.eeai",
+    "ageofai/README.txt",
+    "ageofai/changelog.md",
+    "ageofai/LICENSE.txt",
+    "ageofai/personalities/README.md",
+    "ageofai/personalities/_template.eeai",
+    "ageofai/personalities/baumeister.eeai",
+    "ageofai/personalities/eroberer.eeai",
+    "ageofai/personalities/fuchs.eeai",
+    "ageofai/personalities/haendler.eeai",
+    "ageofai/personalities/hitzkopf.eeai",
+    "ageofai/personalities/ritter.eeai",
+    "ageofai/personalities/mod/computer.eeai",
+    "ageofai/personalities/mod/prompt.eeai",
+    "ageofai/personalities/mod/system.eeai",
+    "ageofai/personalities/mod/units.eeai"
+  ]
+}

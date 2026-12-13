@@ -1,16 +1,28 @@
 {
   "snapshot_date": "2026-12-13",
+  "mod_version": "0.3-dev",
+  "upstream_commit": "772db66e123b97fc28ab66b9117756e6898ca398",
   "paths_relative_to": "GAME_ROOT",
   "files": [
     {
       "path": "Empire Earth/ageofai/ageofai.ini",
-      "bytes": 124524,
-      "sha256": "f3c06f568756de8e7bd56ff7634c2a33615bb70be91d7e7df5bb082783d2775c"
+      "bytes": 123596,
+      "sha256": "91851f708de9fad774f27daa5051d894aa703b8b9fac95dfe7881b10d7a6d185"
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13415936,
-      "sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
+      "bytes": 13595136,
+      "sha256": "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a"
+    },
+    {
+      "path": "Empire Earth/ageofai_check.exe",
+      "bytes": 13694464,
+      "sha256": "c87c23e42ce9a0e0e35665962fd85d263ef0c5cf1db90075f01e223168157127"
+    },
+    {
+      "path": "Empire Earth/ageofai_config.exe",
+      "bytes": 497152,
+      "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
     },
     {
       "path": "Empire Earth/Data/db/dbbuttons.dat",
@@ -20,7 +32,7 @@
     {
       "path": "Empire Earth/Data/db/dbobjects.dat",
       "bytes": 1410356,
-      "sha256": "a41974a985cfaca9330293b68f4f980ee271011bd6edd9f67a7b5127d8eaed3f"
+      "sha256": "ecd4b33c0b3044d4944d21c852924da7ff1e381fb1393a3714d4eae5fb6ce264"
     },
     {
       "path": "Empire Earth/Data/db/dbsounds.dat",
@@ -31,6 +43,11 @@
       "path": "Empire Earth/Data/db/dbtechtree.dat",
       "bytes": 1190076,
       "sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbupgrade.dat",
+      "bytes": 16804,
+      "sha256": "cc85530b73b1979f93145722fe035cd29ec11db0732819f1b3487b5b3e3b21c8"
     },
     {
       "path": "Empire Earth/Data/db/dbworld.dat",
@@ -59,13 +76,23 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
-      "bytes": 124497,
-      "sha256": "37de3f0672bf555ee91cf40f5588e04d70690f5d36fb65f745e4953df042bdaa"
+      "bytes": 123569,
+      "sha256": "9b8f57ea828b6a751eaaceb8e1eab4c1f4d9257787d6a469e273d1adbe4bac1c"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13415936,
-      "sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
+      "bytes": 13595136,
+      "sha256": "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
+      "bytes": 13694464,
+      "sha256": "c87c23e42ce9a0e0e35665962fd85d263ef0c5cf1db90075f01e223168157127"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
+      "bytes": 497152,
+      "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbbuttons.dat",
@@ -90,7 +117,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
       "bytes": 1664044,
-      "sha256": "98db1e065e7f85ff721f889fb3d64cf09536fdc01997e2d2706087bbba30c8f9"
+      "sha256": "998f11696f9eab7b88169542d76b9fdfd72848740f9199b9de5f0ffe90b30296"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
@@ -101,6 +128,11 @@
       "path": "Empire Earth - The Art of Conquest/Data/db/dbtechtree.dat",
       "bytes": 1255084,
       "sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbupgrade.dat",
+      "bytes": 18484,
+      "sha256": "33132e877f9dc66e2ef31a507423f7ab2314062e86632089fe8187b887e50f97"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbworld.dat",
