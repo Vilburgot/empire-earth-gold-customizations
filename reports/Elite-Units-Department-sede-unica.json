@@ -1,0 +1,17 @@
+{
+  "backup": "${GAME_ROOT}\\backup-elite-single-hq-20261212-193510",
+  "per_player_limit": 1,
+  "counts_foundations": true,
+  "rebuild_after_loss": true,
+  "building_id": 753,
+  "technology_id": 6901,
+  "hook": "0xa7b200",
+  "tested_cases": [
+    "no headquarters",
+    "headquarters foundation",
+    "other buildings",
+    "headquarters among others",
+    "other technology",
+    "headquarters removed"
+  ]
+}

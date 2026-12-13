@@ -1,0 +1,212 @@
+id,unidade,Action sound 1,Action sound 2,Selection sound 1,Selection sound 2
+1,Priest,sounds\dp1grunt3.wav,sounds\dp1grunt4.wav,sounds\dp1grunt1.wav,sounds\dp1grunt2.wav
+2,Cav09 - Dragoon (gun),sounds\dv2ruetheday.wav,sounds\dv2forthecity.wav,sounds\dv2ready.wav,sounds\dv2serveyou.wav
+3,a HelicopterXprt13 Pegasus,sounds\nv3roger.wav,sounds\nv3ten4.wav,sounds\nv3sir.wav,sounds\nv3readysir.wav
+5,a Fighter11 Spitfire,sounds\jv3ten4.wav,sounds\jv3roger.wav,sounds\jv3readysir2.wav,sounds\jv3standingby.wav
+6,a Helicopter Apache Longbow 12,sounds\dv3roger.wav,sounds\dv3affirmative2.wav,sounds\dv3readysir2.wav,sounds\dv3goahead2.wav
+7,a HelicopterGunShip13 Reaper,sounds\kv3affirmative2.wav,sounds\kv3siryessir2.wav,sounds\kv3awaitingorders2.wav,sounds\kv3standingby.wav
+8,a Fighter12 F-15,sounds\dv3letsgo2.wav,sounds\dv3siryessir2.wav,sounds\dv3yescommander2.wav,sounds\dv3awaiting2.wav
+9,a Bomber 12 Stealth B-2,sounds\kv3affirmative2.wav,sounds\kv3siryessir2.wav,sounds\kv3awaitingorders2.wav,sounds\kv3yessir2.wav
+10,Arch03 - Simple Bowman,sounds\ds2sigenun.wav,sounds\ds2stoma.wav,sounds\ds2kalos.wav,sounds\ds2tauta.wav
+11,Arch06 - Cavalry Archer,sounds\dv1deathtoheathens.wav,sounds\dv1forthethrone.wav,sounds\dv1myliege.wav,sounds\dv1yesgreatone.wav
+12,Arch04 - Chariot Archer,sounds\dv1okmylord.wav,sounds\dv1outstanding.wav,sounds\Shorsewine-8.wav,sounds\horsewine3SID149.wav
+13,Cav04 - War Elephant,sounds\kv1withhonor.wav,sounds\kv1withmylife.wav,sounds\SElephantroar1-8.wav,sounds\SElephantroar1-8.wav
+14,Gun Spear04 Stone Thrower,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+15,Arch05 - Composite Bow,sounds\dv1forgod.wav,sounds\dv1archersforward.wav,sounds\dv1whereigo.wav,sounds\dv1whocankill.wav
+16,Arch05 - Cross Bow,sounds\kv1okmylord.wav,sounds\kv1forgod.wav,sounds\kv1mylord.wav,sounds\kv1yesmylord.wav
+17,Arch06 - Long Bow,sounds\kv1deathtoheathens.wav,sounds\kv1withheart.wav,sounds\kv1yourservice.wav,sounds\kv1yesmylord.wav
+18,Gun AT12 120mm At Gun,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+19,AA10 - Stinger Soldier,sounds\jv3ofcourse.wav,sounds\jv3siryessir.wav,sounds\jv3readysir.wav,sounds\jv3yescommander.wav
+20,Inf01 - Clubman,sounds\dv1grunt3.wav,sounds\dv1grunt4.wav,sounds\dv1grunt1.wav,sounds\dv1grunt5.wav
+21,Inf03 - Maceman,sounds\ds2talas.wav,sounds\ds2stoma.wav,sounds\ds2kalos.wav,sounds\ds2tauta.wav
+22,Inf04 - Short Sword,sounds\wv1attack.wav,sounds\wv1withheart.wav,sounds\wv1readylord.wav,sounds\wv1sire.wav
+23,Inf06 - LongSword,sounds\dv1forhonor.wav,sounds\dv1swordforward.wav,sounds\dv1melord.wav,sounds\dv1yeslord.wav
+24,Inf02 - Spearman,sounds\ds2sigenun.wav,sounds\ds2pos.wav,sounds\ds2nai.wav,sounds\ds2tauta.wav
+25,Inf04 - Phalanx,sounds\kv1forhonor.wav,sounds\kv1forthethrone.wav,sounds\kv1wherego.wav,sounds\kv1yourorders.wav
+26,Inf06 - Pikeman,sounds\dv1pikemenforward.wav,sounds\dv1attack.wav,sounds\dv1sire.wav,sounds\dv1yeslord.wav
+28,Inf07 - Arquebus,sounds\kv2consider.wav,sounds\kv2forthecity.wav,sounds\kv2yourcommand.wav,sounds\kv2serveyou.wav
+29,Inf08 - Musketeer,sounds\kv2headswillroll.wav,sounds\kv2willbedone.wav,sounds\kv2assist.wav,sounds\kv2serveyou.wav
+30,Inf09 - Grenadier,sounds\kv2alive.wav,sounds\kv2headswillroll.wav,sounds\kv2yourcommand.wav,sounds\kv2assist.wav
+31,Inf11 - Marine,sounds\kv3siryessir.wav,sounds\kv3yourcommand.wav,sounds\kv3awaitingorders.wav,sounds\kv3sir.wav
+32,Citizen,sounds\dv2grunt6.wav,sounds\dv2grunt3.wav,sounds\dv1gruntq2.wav,sounds\dv2grunt4.wav
+44,s08 Gunboat Cruiser,sounds\fv2readycannons.wav,sounds\fv2fullbroadside.wav,sounds\fv2orderscaptain.wav,sounds\fv2captain.wav
+51,a Helicopter Sea King II 13,sounds\dv3ten42.wav,sounds\dv3command2.wav,sounds\dv3sir2.wav,sounds\dv3readysir2.wav
+57,s08 Imperial Galleon,sounds\kv2fullbroadside.wav,sounds\kv2fireabroadside.wav,sounds\kv2orderscaptain.wav,sounds\kv2captain.wav
+70,a BomberNuc11 B-29,sounds\jv3roger.wav,sounds\jv3byyourcommand2.wav,sounds\jv3readysir2.wav,sounds\jv3yescommander2.wav
+71,a Strafe Fighter10 Fokker DR.1,sounds\kv3siryessir2.wav,sounds\kv3ten4.wav,sounds\kv3standingby.wav,sounds\kv3readysir2.wav
+72,a Fighter10 Sopwith Camel F.1,sounds\dv3ten42.wav,sounds\dv3roger.wav,sounds\dv3yescommander2.wav,sounds\dv3awaiting2.wav
+75,a Strafe Fighter11 ME109,sounds\fv3ten4.wav,sounds\fv3roger.wav,sounds\fv3goahead.wav,sounds\fv3yescommander2.wav
+77,a Fighter11 P51,sounds\dv3letsgo2.wav,sounds\dv3affirmative2.wav,sounds\dv3readysir2.wav,sounds\dv3awaiting2.wav
+79,a Bomber 11 B-17,sounds\kv3affirmative2.wav,sounds\kv3ten4.wav,sounds\kv3standingby.wav,sounds\kv3goahead.wav
+80,a CarrierFighter12 F-14,sounds\jv3roger.wav,sounds\jv3ten4.wav,sounds\jv3awaitingorders.wav,sounds\jv3yescommander2.wav
+82,a AT Fighter11 Typhoon,sounds\dv3roger.wav,sounds\dv3affirmative2.wav,sounds\dv3yessir2.wav,sounds\dv3awaiting2.wav
+85,a CarrierFighter11 Corsair1,sounds\dv3siryessir2.wav,sounds\dv3affirmative2.wav,sounds\dv3standingby2.wav,sounds\dv3sir2.wav
+86,a Strafe Fighter11 ME262,sounds\kv3yourcommand2.wav,sounds\kv3affirmative2.wav,sounds\kv3awaitingorders2.wav,sounds\kv3readysir2.wav
+87,a BomberNuc13 Titan,sounds\kv3ten4.wav,sounds\kv3siryessir2.wav,sounds\kv3sir2.wav,sounds\kv3yescommander2.wav
+88,a Strafe Fighter13 Talon,sounds\fv3ten4.wav,sounds\fv3roger.wav,sounds\fv3goahead.wav,sounds\fv3yescommander2.wav
+89,a Strafe Fighter14 Phoenix,sounds\jv3byyourcommand2.wav,sounds\kv3affirmative2.wav,sounds\jv3yescommander2.wav,sounds\jv3readysir2.wav
+90,a Balloon10 Observation Balloon,sounds\wv3youcommand.wav,sounds\wv3ten4.wav,sounds\wv3awaitingorders.wav,sounds\wv3readysir.wav
+91,Gun AT10 57mm AT Gun,sounds\dv3ten4.wav,sounds\dv3siryessir.wav,sounds\dv3sir.wav,sounds\dv3readysir.wav
+92,Inf11 - Bazooka Infantry,sounds\dv3prepare.wav,sounds\dv3siryessir.wav,sounds\dv3standingby.wav,sounds\dv3yessir.wav
+96,Inf05 - Pilum,sounds\kv1withheart.wav,sounds\kv1tovictory.wav,sounds\kv1wherego.wav,sounds\kv1readylord.wav
+97,s03 Copper Galley,sounds\ds2sigenun.wav,sounds\ds2emoige.wav,sounds\ds2stoma.wav,sounds\ds2tlemon.wav
+101,Gun Artillery13 Colossus,sounds\dv3affirmative2.wav,sounds\dv3siryessir2.wav,sounds\dv3yescommander2.wav,sounds\dv3goahead2.wav
+102,Siege04 - Ram,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+103,Siege04 - Tower,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+104,Gun Siege04 Catapult,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+105,Gun Siege06 Trebuchet,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+106,Gun Cannon07 - Culverin Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+107,Gun Siege09 Serpentine Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+108,s02 Fishing Boat Stone,sounds\ds2esto.wav,sounds\ds2talas.wav,sounds\ds2deute.wav,sounds\ds2emoige.wav
+109,s04 Fishing Boat Bronze,sounds\dv1setfullsail2.wav,sounds\dv1ayeaye2.wav,sounds\dv1ahoy.wav,sounds\dv1argh.wav
+110,s03 Copper Transport,sounds\ds2tigar.wav,sounds\ds2esto.wav,sounds\ds2emoige.wav,sounds\ds2sunte.wav
+111,s04 Bronze Transport,sounds\kv1hoistsails.wav,sounds\kv1ayeaye.wav,sounds\kv1allhands.wav,sounds\kv1ahoy.wav
+112,s08 Imperial Transport,sounds\dv2raiseachor2.wav,sounds\dv2fullbroadside2.wav,sounds\dv2lowerachor2.wav,sounds\dv2helmsmen2.wav
+113,s10 Atomic Age Transport,sounds\jv3settingcourse.wav,sounds\jv3plottingcourse.wav,sounds\jv3ourcoursesir.wav,sounds\jv3wheretosir.wav
+114,s13 Gargantua Transport,sounds\fv3settingcourse.wav,sounds\fv3plottingnew.wav,sounds\fv3bridgehere.wav,sounds\fv3wheretosir.wav
+115,s03 Copper Battleship [Galley],sounds\ds2pos.wav,sounds\ds2stoma.wav,sounds\ds2tauta.wav,sounds\ds2tlemon.wav
+116,s07 Renaissance Galleon,sounds\wv2fireabroadside.wav,sounds\wv2setthejib.wav,sounds\wv2captain.wav,sounds\wv2orderscaptain.wav
+117,s08 Imperial Battleship,sounds\dv2firebroadside2.wav,sounds\dv2readycannons2.wav,sounds\dv2orderscaptain2.wav,sounds\dv2captain.wav
+118,s09 Royal Battleship,sounds\kv2fireabroadside.wav,sounds\kv2fullbroadside.wav,sounds\kv2captain.wav,sounds\kv2orderscaptain.wav
+119,s11 Bismarck Battleship,sounds\dv3plottingnew.wav,sounds\dv3settingcourse.wav,sounds\dv3firstofficer.wav,sounds\dv3bridgehere.wav
+120,s13 Leviathon Battleship,sounds\jv3plottingcourse.wav,sounds\jv3settingcourse.wav,sounds\jv3firstofficer.wav,sounds\jv3bridgehere.wav
+121,Inf10 - Machine Gun,sounds\jv3siryessir.wav,sounds\jv3byyourcommand.wav,sounds\jv3yescommander.wav,sounds\jv3caniassist.wav
+122,s07 Renaissance Battleship [Galleon],sounds\fv2loweranchor.wav,sounds\fv2fullbroadside.wav,sounds\fv2orderscaptain.wav,sounds\fv2captain.wav
+123,s05 Byzantine Battleship [Septrireme],sounds\fv1setfullsail.wav,sounds\fv1ayeaye.wav,sounds\fv1ahoy.wav,sounds\fv1allhands.wav
+126,s11 Enterprise Aircraft Carrier,sounds\wv3settingcourse.wav,sounds\wv3plottingnew.wav,sounds\wv3bridgehere.wav,sounds\wv3wheretosir.wav
+127,s13 Nexus Carrier,sounds\dv3settingcourse.wav,sounds\dv3plottingnew.wav,sounds\dv3firstofficer.wav,sounds\dv3attentionondeck.wav
+130,a Bomber 13 B-122 Wyvern,sounds\nv3affirmative.wav,sounds\nv3roger.wav,sounds\nv3standingby.wav,sounds\nv3goahead.wav
+131,s12 Nautilus Submarine,sounds\dv3plottingnew.wav,sounds\dv3settingcourse.wav,sounds\dv3wheretosir.wav,sounds\dv3ourcourse.wav
+132,s14 Hammerhead Submarine,sounds\jv3settingcourse.wav,sounds\jv3underway.wav,sounds\jv3ourcoursesir.wav,sounds\jv3firstofficer.wav
+133,s12 Trident Submarine,sounds\kv3plottingnew.wav,sounds\kv3settingcourse.wav,sounds\kv3ourcourse.wav,sounds\kv3firstofficer.wav
+134,s14 Triton Submarine,sounds\wv3settingcourse.wav,sounds\wv3plottingnew.wav,sounds\wv3bridgehere.wav,sounds\wv3firstofficer.wav
+136,Cav03 - Horseman,sounds\ds2talas.wav,sounds\ds2sunte.wav,sounds\horsewine3SID149.wav,sounds\Shorsewine-8.wav
+137,Cav04 - Bronze Spear Cavalry,sounds\dv1forthethrone.wav,sounds\dv1fortheking.wav,sounds\Shorsewine-8.wav,sounds\horsewine3SID149.wav
+138,Cav05 - Cataphract,sounds\dv1cavalryforward.wav,sounds\dv1moveout.wav,sounds\horsewine3SID149.wav,sounds\Shorsewine-8.wav
+139,Cav06 - Knight,sounds\kv1forthethrone.wav,sounds\kv1withhonor.wav,sounds\horsewine3SID149.wav,sounds\Shorsewine-8.wav
+140,a HelicopterAT13 Spectre,sounds\wv3ten4.wav,sounds\wv3youcommand.wav,sounds\wv3readysir.wav,sounds\wv3awaitingorders.wav
+141,Gun Siege07 Basilisk Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+142,Gun Cannon09 - Bronze Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+143,Gun Artillery10 Artillery,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+144,Gun Spear06 Balistae,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+146,10 AA - Tank,sounds\dv3roger.wav,sounds\dv3ten42.wav,sounds\dv3goahead2.wav,sounds\dv3readysir2.wav
+149,Inf11 - Flame Thrower,sounds\kv3ofcourse.wav,sounds\kv3siryessir.wav,sounds\kv3yessir.wav,sounds\kv3readysir.wav
+150,Inf13 - Sentinel,sounds\dv3fallout.wav,sounds\dv3siryessir.wav,sounds\dv3sir.wav,sounds\dv3yescommander.wav
+151,Inf14 - Guardian,sounds\jv3affirmative.wav,sounds\jv3ofcourse.wav,sounds\jv3yescommander.wav,sounds\jv3readysir.wav
+152,Inf10 - Trench Mortar,sounds\jv3letsgo.wav,sounds\jv3siryessir.wav,sounds\jv3readysir.wav,sounds\jv3canihelp.wav
+153,Tank10  Mk V,sounds\dv3letsgo2.wav,sounds\dv3roger.wav,sounds\dv3sir2.wav,sounds\dv3readysir2.wav
+154,Tank11 Panzer,sounds\wv3youcommand.wav,sounds\wv3ten4.wav,sounds\wv3awaitingorders.wav,sounds\wv3readysir.wav
+155,Tank12  M1A1,sounds\dv3ten42.wav,sounds\dv3siryessir2.wav,sounds\dv3goahead2.wav,sounds\dv3readysir2.wav
+157,Tank13 Gladiator,sounds\kv3yourcommand2.wav,sounds\kv3siryessir2.wav,sounds\kv3awaitingorders2.wav,sounds\kv3standingby.wav
+161,Mech Minotaur,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+163,s10 Cruiser,sounds\jv3settingcourse.wav,sounds\jv3underway.wav,sounds\jv3bridgehere.wav,sounds\jv3attentionondeck.wav
+168,Mech Ares,sounds\mechvoice8.wav,sounds\mechvoice7.wav,sounds\mechvoice9.wav,sounds\mechvoice9.wav
+170,Inf01 - Rock Thrower,sounds\kgrunt5.wav,sounds\kgrunt4.wav,sounds\kgrunt3.wav,sounds\kgrunt1.wav
+174,Gun AT14 Hercules AT Gun,sounds\jv3roger.wav,sounds\jv3ofcourse2.wav,sounds\jv3awaitingorders.wav,sounds\jv3yescommander2.wav
+185,s06 Middle Age Galley,sounds\dv1setfullsail2.wav,sounds\dv1sink2.wav,sounds\dv1allhands2.wav,sounds\dv1ahoy.wav
+187,Gun Artillery08 Bombard,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+193,s10 Good Hope Frigate,sounds\fv3settingcourse.wav,sounds\fv3plottingnew.wav,sounds\fv3ourcourse.wav,sounds\fv3wheretosir.wav
+198,s04 Bronze Galley,sounds\wv1ayeaye.wav,sounds\wv1sink.wav,sounds\wv1allhands.wav,sounds\wv1ahoy.wav
+204,Inf10 - Doughboy,sounds\kv3siryessir.wav,sounds\kv3ofcourse.wav,sounds\kv3yescommander.wav,sounds\kv3assist.wav
+205,s07 Renaissance Frigate,sounds\kv2fireabroadside.wav,sounds\kv2fullbroadside.wav,sounds\kv2captain.wav,sounds\kv2orderscaptain.wav
+207,Arch02 - Slinger,sounds\ds2humin.wav,sounds\ds2esto.wav,sounds\ds2tigar.wav,sounds\ds2tlemon.wav
+210,a Fighter13 F-48 Jackal,sounds\wv3youcommand.wav,sounds\wv3ten4.wav,sounds\wv3awaitingorders.wav,sounds\wv3readysir.wav
+211,s11 Fishing Boat Modern,sounds\dv3settingcourse.wav,sounds\dv3plottingnew.wav,sounds\dv3ourcourse.wav,sounds\dv3wheretosir.wav
+216,Prophet,sounds\dpr1grunt2.wav,sounds\dpr1grunt3.wav,sounds\dpr1grunt1.wav,sounds\dpr1grunt1.wav
+217,a BomberNuc12 B-52,sounds\wv3youcommand.wav,sounds\wv3ten4.wav,sounds\wv3awaitingorders.wav,sounds\wv3readysir.wav
+219,Inf12 - Heavy Mortar,sounds\dv3tobattle.wav,sounds\dv3letsgo.wav,sounds\dv3awaiting.wav,sounds\dv3caniassist.wav
+227,Spear- Flaming,,,,
+230,Mech Apollo,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+234,s13 Juggernaut Frigate,sounds\kv3plottingnew.wav,sounds\kv3settingcourse.wav,sounds\kv3firstofficer.wav,sounds\kv3ourcourse.wav
+236,Cav07 - Royal Cuirassier (Sword),sounds\kv2bedone.wav,sounds\kv2willbedone.wav,sounds\kv2serveyou.wav,sounds\kv2assist.wav
+241,s05 Byzantine Galley,sounds\dv1hoistsail2.wav,sounds\dv1manoars2.wav,sounds\dv1allhands2.wav,sounds\dv1argh.wav
+242,s02 Stone Frigate [War Raft],sounds\ds2pos.wav,sounds\ds2sunte.wav,sounds\ds2stoma.wav,sounds\ds2kalos.wav
+246,s11 Warrington,sounds\fv3settingcourse.wav,sounds\fv3loadguns.wav,sounds\fv3attentionondeck.wav,sounds\fv3bridgehere.wav
+248,Gun AT13 Thor AT Gun,sounds\kv3affirmative2.wav,sounds\kv3yourcommand2.wav,sounds\kv3goahead.wav,sounds\kv3readysir2.wav
+249,s08 Imperial Frigate,sounds\wv2setthejib.wav,sounds\wv2fireabroadside.wav,sounds\wv2loweranchor.wav,sounds\wv2captain.wav
+250,s10 U Boat,sounds\kv3settingcourse.wav,sounds\kv3plottingnew.wav,sounds\kv3firstofficer.wav,sounds\kv3ourcourse.wav
+252,s04 Bronze Frigate,sounds\kv1setfullsail.wav,sounds\kv1hoistsails.wav,sounds\kv1ahoy.wav,sounds\kv1allhands.wav
+253,s03 Copper Frigate,sounds\ds2esto.wav,sounds\ds2humin.wav,sounds\ds2deute.wav,sounds\ds2kalos.wav
+254,s06 Middle Ages Battleship [Decereme],sounds\wv1sink.wav,sounds\wv1ayeaye.wav,sounds\wv1allhands.wav,sounds\wv1ahoy.wav
+255,s06 Middle Age Frigate,sounds\kv1setfullsail.wav,sounds\kv1hoistsails.wav,sounds\kv1ahoy.wav,sounds\kv1allhands.wav
+257,s04 Bronze Battleship [Pentakonter],sounds\dv1sink2.wav,sounds\dv1setfullsail2.wav,sounds\dv1allhands2.wav,sounds\dv1argh.wav
+258,s09 Royal Frigate,sounds\wv2raiseanchor.wav,sounds\wv2fireabroadside.wav,sounds\wv2orderscaptain.wav,sounds\wv2captain.wav
+259,Mech Furies,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+262,Inf02 - Sampson,sounds\ds2talas.wav,sounds\ds2emoige.wav,sounds\ds2deute.wav,sounds\ds2tauta.wav
+265,Mech Pandora,sounds\mechvoice4.wav,sounds\mechvoice6.wav,sounds\mechvoice5.wav,sounds\mechvoice5.wav
+267,Mech Tempest,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+269,Mech Hyperion,sounds\mechvoice8.wav,sounds\mechvoice7.wav,sounds\mechvoice9.wav,sounds\mechvoice9.wav
+276,Mech Zeus,sounds\mechvoice4.wav,sounds\mechvoice6.wav,sounds\mechvoice5.wav,sounds\mechvoice5.wav
+277,Arch04 - Elephant Archer,sounds\wv1fortheking.wav,sounds\wv1withheart.wav,sounds\wv1sire.wav,sounds\wv1readylord.wav
+287,Siege06 - Heavy Ram,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+290,a Helicopter Sea King 12,sounds\dv3command2.wav,sounds\dv3siryessir2.wav,sounds\dv3awaiting2.wav,sounds\dv3standingby2.wav
+296,Inf04 - Javelin,sounds\ds2sunte.wav,sounds\ds2emoige.wav,sounds\ds2pos.wav,sounds\ds2sigenun.wav
+298,Mech Poseidon,sounds\mechvoice8.wav,sounds\mechvoice7.wav,sounds\mechvoice9.wav,sounds\mechvoice9.wav
+303,Mech Hades,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+304,a AT Fighter12 A-10,sounds\jv3affirmative2.wav,sounds\jv3ofcourse2.wav,sounds\jv3yescommander2.wav,sounds\jv3standingby.wav
+305,a HelicopterGunShip12 Gun Ship,sounds\jv3ten4.wav,sounds\jv3affirmative2.wav,sounds\jv3standingby.wav,sounds\jv3yescommander2.wav
+308,Siege06 - Heavy Tower,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+309,s09 Royal Galleon,sounds\fv2setjib.wav,sounds\fv2fullbroadside.wav,sounds\fv2captain.wav,sounds\fv2orderscaptain.wav
+311,Cav07 - Carabineers (gun),sounds\dv2consider.wav,sounds\dv2thywill.wav,sounds\dv2yourcommand.wav,sounds\dv2ready.wav
+312,Cav09 - Imperial Cuirassier Sword,sounds\dv2headwillroll.wav,sounds\dv2consider.wav,sounds\dv2mayiassist.wav,sounds\dv2yourcommand.wav
+313,s02 Stone Transport,sounds\ds2talas.wav,sounds\ds2humin.wav,sounds\ds2sigenun.wav,sounds\ds2nai.wav
+324,s05 Byzantine Frigate,sounds\wv1ayeaye.wav,sounds\wv1sink.wav,sounds\wv1ahoy.wav,sounds\wv1allhands.wav
+329,a Strafe Fighter12 Stealth Fighter,sounds\nv3ten4.wav,sounds\nv3siryessir.wav,sounds\nv3yessir.wav,sounds\nv3yescommander.wav
+330,a Fighter14 F-96 Nebula,sounds\dv3ten42.wav,sounds\dv3roger.wav,sounds\dv3goahead2.wav,sounds\dv3awaiting2.wav
+332,s13 Digital Fishing Boat,sounds\wv3plottingnew.wav,sounds\wv3settingcourse.wav,sounds\wv3firstofficer.wav,sounds\wv3wheretosir.wav
+365,s08 Fishing Boat Imperial,sounds\dv2setjib2.wav,sounds\dv2raiseachor2.wav,sounds\dv2captain.wav,sounds\dv2orderscaptain2.wav
+368,Inf08 - Halberdier,sounds\wv2asyoucommand.wav,sounds\wv2belltolls.wav,sounds\wv2serveyou.wav,sounds\wv2yourcommand.wav
+376,a HelicopterXprt12 Chinook Transport 12,sounds\fv3ten4.wav,sounds\fv3roger.wav,sounds\fv3goahead.wav,sounds\fv3yescommander2.wav
+379,a Bomber 10 Gotha,sounds\dv3roger.wav,sounds\dv3affirmative2.wav,sounds\dv3goahead2.wav,sounds\dv3awaiting2.wav
+380,a Bomber 11 Heinkel 111,sounds\kv3yourcommand2.wav,sounds\kv3siryessir2.wav,sounds\kv3sir2.wav,sounds\kv3yescommander2.wav
+381,s13 Sagitarian Cruiser,sounds\dv3plottingnew.wav,sounds\dv3settingcourse.wav,sounds\dv3ourcourse.wav,sounds\dv3wheretosir.wav
+385,Tank11 Sherman,sounds\jv3roger.wav,sounds\jv3ten4.wav,sounds\jv3awaitingorders.wav,sounds\jv3standingby.wav
+386,s10 Naval Mine,,,,
+388,Tank10 A7V,sounds\fv3ten4.wav,sounds\fv3roger.wav,sounds\fv3goahead.wav,sounds\fv3yescommander2.wav
+392,Tank12 Leopard,sounds\dv3siryessir2.wav,sounds\dv3ten42.wav,sounds\dv3yessir2.wav,sounds\dv3yescommander2.wav
+399,s10 Dreadnought Battleship,sounds\wv3plottingnew.wav,sounds\wv3settingcourse.wav,sounds\wv3bridgehere.wav,sounds\wv3firstofficer.wav
+407,Field Medic 11,sounds\nm2rightthere.wav,sounds\nm2onit.wav,sounds\nm2hurt.wav,sounds\nm2need.wav
+480,Female Citizen,sounds\ngrunt1.wav,sounds\ngrunt1.wav,sounds\ngrunt2.wav,sounds\ngrunt2.wav
+511,a Balloon09 Hot Air Balloon,sounds\balloon-8.wav,sounds\balloon-8.wav,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+512,Inf09 - Elite Guard,sounds\dv2belltolls.wav,sounds\dv2thywill.wav,sounds\dv2serveyou.wav,sounds\dv2ready.wav
+513,Cav05 Persian Cavalry,sounds\kpercav3.wav,sounds\kpercav4.wav,sounds\kpercav1.wav,sounds\kpercav2.wav
+534,Mech Minotaur II,sounds\mechvoice3.wav,sounds\mechvoice2.wav,sounds\mechvoice1.wav,sounds\mechvoice1.wav
+537,Mech Hyperion II,sounds\mechvoice8.wav,sounds\mechvoice7.wav,sounds\mechvoice9.wav,sounds\mechvoice9.wav
+538,Mech Pandora II,sounds\mechvoice4.wav,sounds\mechvoice6.wav,sounds\mechvoice5.wav,sounds\mechvoice5.wav
+600,Mech Ares II,sounds\mechvoice8.wav,sounds\mechvoice7.wav,sounds\mechvoice9.wav,sounds\mechvoice9.wav
+602,Gun Siege10 Howitzer Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+603,Gun Siege13 Paladin Cannon,,,sounds\siegeselect-8.wav,sounds\siegeselect-8.wav
+615,Domestic Wolf,sounds\bark2.wav,sounds\bark2.wav,sounds\bark1.wav,sounds\bark1.wav
+626,13 AA Tank Skywatcher,sounds\kv3affirmative2.wav,sounds\kv3ten4.wav,sounds\kv3yescommander2.wav,sounds\kv3sir2.wav
+657,Inf10 - Grenade Launcher,sounds\dv3prepare.wav,sounds\dv3siryessir.wav,sounds\dv3standingby.wav,sounds\dv3yessir.wav
+663,Tank14 Centurion,sounds\nv3affirmative.wav,sounds\nv3roger.wav,sounds\nv3awaitingorders.wav,sounds\nv3standingby.wav
+665,Field Medic - Imperial,sounds\nm1coming.wav,sounds\nm1onmyway.wav,sounds\nm1assist.wav,sounds\nm1help.wav
+668,Field Medic 13,sounds\nm2rightthere.wav,sounds\nm2onit.wav,sounds\nm2hurt.wav,sounds\nm2need.wav
+673,Inf08 - Sharpshooter,sounds\dv2mypleasure.wav,sounds\dv2thywill.wav,sounds\dv2ready.wav,sounds\dv2yourcommand.wav
+674,Inf10 - Sniper,sounds\dv3siryessir.wav,sounds\dv3affirmative.wav,sounds\dv3standingby.wav,sounds\dv3yessir.wav
+676,Inf08 - Hand Cannoneer,sounds\kv2oursovereign.wav,sounds\kv2sobeit.wav,sounds\kv2ready.wav,sounds\kv2yourcommand.wav
+677,Inf05 - Viking,sounds\wv1tothedeath.wav,sounds\wv1attack.wav,sounds\wv1readylord.wav,sounds\wv1sire.wav
+678,Inf05 - Barbarian,sounds\dv1deathtoheathens.wav,sounds\dv1attack.wav,sounds\dv1whocankill.wav,sounds\dv1yesgreatone.wav
+679,Inf09 - Partisan,sounds\wv2ruetheday.wav,sounds\wv2sobeit.wav,sounds\wv2serveyou.wav,sounds\wv2yourcommand.wav
+680,a CarrierFighter13 Avenger,sounds\nv3affirmative.wav,sounds\nv3roger.wav,sounds\nv3standingby.wav,sounds\nv3yescommander.wav
+724,Emissary,sounds\dp1grunt3.wav,sounds\dp1grunt4.wav,sounds\dp1grunt1.wav,sounds\dp1grunt2.wav
+726,Arch03 - Simple Bowman(Flaming),sounds\ds2sigenun.wav,sounds\ds2stoma.wav,sounds\ds2kalos.wav,sounds\ds2tauta.wav
+729,Arch05 - Composite Bow(Flaming),sounds\dv1forgod.wav,sounds\dv1archersforward.wav,sounds\dv1whereigo.wav,sounds\dv1whocankill.wav
+730,Sp15 - Capital Ship,sounds\sv1engage.wav,sounds\sv1layinacourse.wav,sounds\sv2captaintobridge.wav,sounds\sv2generalquarters.wav
+733,Arch06 - Long Bow(Flaming),sounds\kv1deathtoheathens.wav,sounds\kv1withheart.wav,sounds\kv1yourservice.wav,sounds\kv1yesmylord.wav
+735,spc Spy Satellite,sounds\wv3youcommand.wav,sounds\wv3ten4.wav,sounds\spysatellite-8.wav,sounds\spysatellite-8.wav
+737,a Paratrooper Plane,sounds\pv1geronimo.wav,sounds\pv1heregoesnothin.wav,sounds\pv2primedandpreppedTAKE2.wav,sounds\pv2onyourword.wav
+741,14 Anti Missile Battery,sounds\kv3affirmative2.wav,sounds\kv3ten4.wav,sounds\kv3yescommander2.wav,sounds\kv3sir2.wav
+742,Inf04 - Short Sword(Crusader),sounds\wv1attack.wav,sounds\wv1withheart.wav,sounds\wv1readylord.wav,sounds\wv1sire.wav
+743,Inf06 - LongSword(Crusader),sounds\dv1forhonor.wav,sounds\dv1swordforward.wav,sounds\dv1melord.wav,sounds\dv1yeslord.wav
+744,Cav04 - Bronze Spear Cavalry(Crusader),sounds\dv1forthethrone.wav,sounds\dv1fortheking.wav,sounds\Shorsewine-8.wav,sounds\horsewine3SID149.wav
+745,Cav06 - Knight(Crusader),sounds\kv1forthethrone.wav,sounds\kv1withhonor.wav,sounds\horsewine3SID149.wav,sounds\Shorsewine-8.wav
+748,Inf15 - Cyber Ninja,sounds\cnv1elimination.wav,sounds\cnv1ghost.wav,sounds\cnv2assassination.wav,sounds\cnv2hai.wav
+750,cp ICBM,,,,
+755,Sp15 - Space Carrier,sounds\sv1ayeayesir.wav,sounds\sv1allsystemsgreen.wav,sounds\sv2readyflightdeck.wav,sounds\sv2allhands.wav
+756,Sp15 - Space Transport,sounds\sv1rogerthat.wav,sounds\sv1readytogo.wav,sounds\sv2cargolocked.wav,sounds\sv2standingby.wav
+757,Sp15 - Space Corvette,sounds\sv1firethrusters.wav,sounds\sv1scanningarea.wav,sounds\sv2fueledandready.wav,sounds\sv2intounknown.wav
+758,Sp15 - Space Fighter,sounds\sv1enginestofull.wav,sounds\sv1affirmative.wav,sounds\sv2readyweapons.wav,sounds\sv2givemetarget.wav
+771,Inf10 - SAS Explosive Expert,sounds\sasv1affirmative.wav,sounds\sasv1Imonit.wav,sounds\sasv2justgivetheword.wav,sounds\sasv2justgivetheword.wav
+788,Inf15 - Watchman,sounds\watch_siryessir.wav,sounds\watch_yourcommand.wav,sounds\watch_awaitingorders.wav,sounds\watch_sir.wav
+816,a Fighter15 Planetary Fighter,sounds\sv1enginestofull.wav,sounds\sv1affirmative.wav,sounds\sv2readyweapons.wav,sounds\sv2givemetarget.wav

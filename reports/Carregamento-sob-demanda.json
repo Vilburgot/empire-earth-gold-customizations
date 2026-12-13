@@ -1,0 +1,14 @@
+[
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "code_bytes": 178,
+    "cache_load": "0x4da7e6",
+    "hook": "0xa7c000"
+  },
+  {
+    "game": "Empire Earth",
+    "code_bytes": 178,
+    "cache_load": "0x4d49a6",
+    "hook": "0xa82000"
+  }
+]

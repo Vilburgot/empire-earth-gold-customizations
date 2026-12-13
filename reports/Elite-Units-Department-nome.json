@@ -1,0 +1,7 @@
+{
+  "backup": "${GAME_ROOT}\\backup-elite-name-spacing-20261212-202707",
+  "display_name": "Elite Units Department",
+  "render_hook": "0xa7b250",
+  "tested_ids": 60,
+  "serialization": "native"
+}

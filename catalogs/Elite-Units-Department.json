@@ -1,0 +1,1708 @@
+{
+  "units": [
+    {
+      "id": 27,
+      "name": "x10 Engineer",
+      "epoch": 9,
+      "site": 753,
+      "source": 10016,
+      "button": 751,
+      "tech": 10205,
+      "slot": 1,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 33,
+      "name": "x13 Grigor II",
+      "epoch": 12,
+      "site": 753,
+      "source": 1427,
+      "button": 982,
+      "tech": 13210,
+      "slot": 2,
+      "cost": {
+        "Food cost": 220,
+        "Wood cost": 0,
+        "Gold cost": 280,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 73,
+      "name": "x a10 Albatros D.V.",
+      "epoch": 9,
+      "site": 66,
+      "source": 10010,
+      "button": 191,
+      "tech": 10206,
+      "slot": 1,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 74,
+      "name": "x11 FW190",
+      "epoch": 10,
+      "site": 66,
+      "source": 11004,
+      "button": 194,
+      "tech": 11921,
+      "slot": 6,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 78,
+      "name": "x11 P38",
+      "epoch": 10,
+      "site": 66,
+      "source": 11009,
+      "button": 198,
+      "tech": 11922,
+      "slot": 7,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 81,
+      "name": "x11a Transport C-47",
+      "epoch": 10,
+      "site": 66,
+      "source": 10037,
+      "button": 184,
+      "tech": 11923,
+      "slot": 8,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 83,
+      "name": "x11 ME110",
+      "epoch": 10,
+      "site": 66,
+      "source": 11007,
+      "button": 196,
+      "tech": 11924,
+      "slot": 9,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 200,
+        "Iron cost": 200,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 156,
+      "name": "x14 HoverTank",
+      "epoch": 13,
+      "site": 753,
+      "source": 14214,
+      "button": 248,
+      "tech": 14301,
+      "slot": 3,
+      "cost": {
+        "Food cost": 100,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 172,
+      "name": "x Diplomat",
+      "epoch": 5,
+      "site": 753,
+      "source": 1404,
+      "button": 804,
+      "tech": 6902,
+      "slot": 4,
+      "cost": {
+        "Food cost": 250,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 190,
+      "name": "x09 British Infantry",
+      "epoch": 8,
+      "site": 753,
+      "source": 9034,
+      "button": 831,
+      "tech": 9095,
+      "slot": 5,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 194,
+      "name": "x Mech Zeus (prototype)",
+      "epoch": 13,
+      "site": 753,
+      "source": 14204,
+      "button": 234,
+      "tech": 14302,
+      "slot": 6,
+      "cost": {
+        "Food cost": 280,
+        "Wood cost": 0,
+        "Gold cost": 280,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 196,
+      "name": "x06 Court Jester",
+      "epoch": 5,
+      "site": 753,
+      "source": 1439,
+      "button": 802,
+      "tech": 6903,
+      "slot": 7,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 209,
+      "name": "x04 Trojan Horse",
+      "epoch": 5,
+      "site": 753,
+      "source": 4010,
+      "button": 830,
+      "tech": 6904,
+      "slot": 8,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 40,
+        "Gold cost": 80,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 215,
+      "name": "x10 Cargo Truck",
+      "epoch": 9,
+      "site": 753,
+      "source": 10100,
+      "button": 823,
+      "tech": 10207,
+      "slot": 9,
+      "cost": {
+        "Food cost": 100,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 221,
+      "name": "x05 Pope",
+      "epoch": 5,
+      "site": 753,
+      "source": 5100,
+      "button": 811,
+      "tech": 6905,
+      "slot": 10,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 100,
+        "Gold cost": 0,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 222,
+      "name": "x Child Citizen",
+      "epoch": 5,
+      "site": 753,
+      "source": 1419,
+      "button": 821,
+      "tech": 6906,
+      "slot": 11,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 235,
+      "name": "x06 Housecarl",
+      "epoch": 5,
+      "site": 753,
+      "source": 6900,
+      "button": 842,
+      "tech": 6907,
+      "slot": 12,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 251,
+      "name": "s04 Bronze Catapult Ship",
+      "epoch": 5,
+      "site": 36,
+      "source": 4026,
+      "button": 376,
+      "tech": 6908,
+      "slot": 1,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 250,
+        "Gold cost": 250,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 263,
+      "name": "s06 Middle Age Catapult Ship",
+      "epoch": 5,
+      "site": 36,
+      "source": 6008,
+      "button": 525,
+      "tech": 6909,
+      "slot": 6,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 250,
+        "Gold cost": 250,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 268,
+      "name": "x09 Agincourt Battleship",
+      "epoch": 9,
+      "site": 36,
+      "source": 9035,
+      "button": 386,
+      "tech": 10208,
+      "slot": 7,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 100,
+        "Gold cost": 0,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 278,
+      "name": "x11 Hauptmann Durer",
+      "epoch": 11,
+      "site": 753,
+      "source": 1425,
+      "button": 930,
+      "tech": 12113,
+      "slot": 13,
+      "cost": {
+        "Food cost": 480,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 400,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 299,
+      "name": "x13 Shock Trooper",
+      "epoch": 12,
+      "site": 753,
+      "source": 13030,
+      "button": 632,
+      "tech": 13211,
+      "slot": 14,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 150,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 331,
+      "name": "x13 Missile Trooper",
+      "epoch": 12,
+      "site": 753,
+      "source": 13008,
+      "button": 520,
+      "tech": 13212,
+      "slot": 15,
+      "cost": {
+        "Food cost": 60,
+        "Wood cost": 0,
+        "Gold cost": 50,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 369,
+      "name": "x10 German Infantry",
+      "epoch": 9,
+      "site": 753,
+      "source": 10101,
+      "button": 931,
+      "tech": 10209,
+      "slot": 16,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 382,
+      "name": "x04 Persian Infantry \"Immortal\"",
+      "epoch": 5,
+      "site": 753,
+      "source": 4055,
+      "button": 708,
+      "tech": 6910,
+      "slot": 17,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 387,
+      "name": "x05 Moorish Infantry",
+      "epoch": 5,
+      "site": 753,
+      "source": 5039,
+      "button": 753,
+      "tech": 6911,
+      "slot": 18,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 389,
+      "name": "x07 Spanish Infantry",
+      "epoch": 6,
+      "site": 753,
+      "source": 7100,
+      "button": 755,
+      "tech": 7103,
+      "slot": 19,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 390,
+      "name": "x10a Red Baron +3",
+      "epoch": 9,
+      "site": 66,
+      "source": 10200,
+      "button": 759,
+      "tech": 10210,
+      "slot": 10,
+      "cost": {
+        "Food cost": 190,
+        "Wood cost": 0,
+        "Gold cost": 235,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 397,
+      "name": "x11 German Staff Car",
+      "epoch": 10,
+      "site": 753,
+      "source": 1433,
+      "button": 790,
+      "tech": 11925,
+      "slot": 20,
+      "cost": {
+        "Food cost": 200,
+        "Wood cost": 0,
+        "Gold cost": 250,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 398,
+      "name": "x05 Moorish Cavalry",
+      "epoch": 5,
+      "site": 753,
+      "source": 5040,
+      "button": 791,
+      "tech": 6912,
+      "slot": 21,
+      "cost": {
+        "Food cost": 60,
+        "Wood cost": 0,
+        "Gold cost": 60,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 404,
+      "name": "x04 Prophet Homer +3",
+      "epoch": 13,
+      "site": 753,
+      "source": 4090,
+      "button": 812,
+      "tech": 14303,
+      "slot": 22,
+      "cost": {
+        "Food cost": 230,
+        "Wood cost": 0,
+        "Gold cost": 295,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 409,
+      "name": "x13 Grigor +4 (Morale)",
+      "epoch": 12,
+      "site": 753,
+      "source": 1426,
+      "button": 848,
+      "tech": 13213,
+      "slot": 23,
+      "cost": {
+        "Food cost": 220,
+        "Wood cost": 0,
+        "Gold cost": 280,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 422,
+      "name": "x04 Royal Guard",
+      "epoch": 5,
+      "site": 753,
+      "source": 4085,
+      "button": 861,
+      "tech": 6913,
+      "slot": 24,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 423,
+      "name": "x13 Black Robe",
+      "epoch": 12,
+      "site": 753,
+      "source": 13047,
+      "button": 862,
+      "tech": 13214,
+      "slot": 25,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 438,
+      "name": "x06 Samurai",
+      "epoch": 5,
+      "site": 753,
+      "source": 6100,
+      "button": 922,
+      "tech": 6914,
+      "slot": 26,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 475,
+      "name": "x11 Hauptmann Durer [Prophet]",
+      "epoch": 11,
+      "site": 753,
+      "source": 12057,
+      "button": 930,
+      "tech": 12114,
+      "slot": 27,
+      "cost": {
+        "Food cost": 210,
+        "Wood cost": 0,
+        "Gold cost": 265,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 478,
+      "name": "x04 Achilles (Morale)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1403,
+      "button": 981,
+      "tech": 6915,
+      "slot": 28,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 497,
+      "name": "x04 Pericles (heal)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1410,
+      "button": 906,
+      "tech": 6916,
+      "slot": 29,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 498,
+      "name": "x06 Black Prince (heal)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1440,
+      "button": 907,
+      "tech": 6917,
+      "slot": 30,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 501,
+      "name": "x04 Hierakles (heal)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1401,
+      "button": 908,
+      "tech": 6918,
+      "slot": 31,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 505,
+      "name": "x07 Spanish Cavalryman",
+      "epoch": 6,
+      "site": 753,
+      "source": 7101,
+      "button": 911,
+      "tech": 7104,
+      "slot": 32,
+      "cost": {
+        "Food cost": 70,
+        "Wood cost": 0,
+        "Gold cost": 65,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 510,
+      "name": "x09 Wellington +4 (Morale)",
+      "epoch": 8,
+      "site": 753,
+      "source": 1437,
+      "button": 912,
+      "tech": 9096,
+      "slot": 33,
+      "cost": {
+        "Food cost": 180,
+        "Wood cost": 0,
+        "Gold cost": 220,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 522,
+      "name": "x14 UFO",
+      "epoch": 13,
+      "site": 66,
+      "source": 14300,
+      "button": 963,
+      "tech": 14304,
+      "slot": 11,
+      "cost": {
+        "Food cost": 230,
+        "Wood cost": 0,
+        "Gold cost": 295,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 524,
+      "name": "x10 German Machine Gunner",
+      "epoch": 9,
+      "site": 753,
+      "source": 10102,
+      "button": 1146,
+      "tech": 10211,
+      "slot": 34,
+      "cost": {
+        "Food cost": 95,
+        "Wood cost": 0,
+        "Gold cost": 85,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 531,
+      "name": "x06 El Cid (Morale)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1438,
+      "button": 1144,
+      "tech": 6919,
+      "slot": 35,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 532,
+      "name": "x03 Incan Warrior",
+      "epoch": 5,
+      "site": 753,
+      "source": 3100,
+      "button": 1145,
+      "tech": 6920,
+      "slot": 36,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 30,
+        "Gold cost": 30,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 535,
+      "name": "x04 Chinese Pikeman",
+      "epoch": 5,
+      "site": 753,
+      "source": 4107,
+      "button": 1151,
+      "tech": 6921,
+      "slot": 37,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 601,
+      "name": "x07 Ashikagu Arquebus",
+      "epoch": 6,
+      "site": 753,
+      "source": 7102,
+      "button": 1152,
+      "tech": 7105,
+      "slot": 38,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 609,
+      "name": "x05 Tariq (Morale)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1443,
+      "button": 1164,
+      "tech": 6922,
+      "slot": 39,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 200,
+        "Gold cost": 0,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 611,
+      "name": "x07 Golden Hind",
+      "epoch": 6,
+      "site": 36,
+      "source": 1446,
+      "button": 1167,
+      "tech": 7106,
+      "slot": 8,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 300,
+        "Gold cost": 0,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 612,
+      "name": "x10a Sopwith Triplane",
+      "epoch": 9,
+      "site": 66,
+      "source": 10059,
+      "button": 1169,
+      "tech": 10212,
+      "slot": 12,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 625,
+      "name": "x10 German Officer (heal)",
+      "epoch": 9,
+      "site": 753,
+      "source": 10201,
+      "button": 1001,
+      "tech": 10213,
+      "slot": 40,
+      "cost": {
+        "Food cost": 480,
+        "Wood cost": 0,
+        "Gold cost": 400,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 629,
+      "name": "x06 Horseless William",
+      "epoch": 5,
+      "site": 753,
+      "source": 1603,
+      "button": 1288,
+      "tech": 6923,
+      "slot": 41,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 666,
+      "name": "x11a F-86 Sabre",
+      "epoch": 10,
+      "site": 66,
+      "source": 11081,
+      "button": 1174,
+      "tech": 11926,
+      "slot": 13,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 667,
+      "name": "x11a MiG-15",
+      "epoch": 10,
+      "site": 66,
+      "source": 11079,
+      "button": 1175,
+      "tech": 11927,
+      "slot": 14,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 669,
+      "name": "x11a F-80 Shooting Star",
+      "epoch": 10,
+      "site": 66,
+      "source": 11083,
+      "button": 1179,
+      "tech": 11928,
+      "slot": 15,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 675,
+      "name": "x04 Companion Cavalry",
+      "epoch": 5,
+      "site": 753,
+      "source": 4093,
+      "button": 1277,
+      "tech": 6924,
+      "slot": 42,
+      "cost": {
+        "Food cost": 60,
+        "Wood cost": 0,
+        "Gold cost": 60,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 688,
+      "name": "x10 Spy",
+      "epoch": 9,
+      "site": 753,
+      "source": 10103,
+      "button": 930,
+      "tech": 10214,
+      "slot": 43,
+      "cost": {
+        "Food cost": 250,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 689,
+      "name": "x13 Black Robe Officer (heal)",
+      "epoch": 12,
+      "site": 753,
+      "source": 13102,
+      "button": 1265,
+      "tech": 13215,
+      "slot": 44,
+      "cost": {
+        "Food cost": 540,
+        "Wood cost": 0,
+        "Gold cost": 450,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 724,
+      "name": "Emissary",
+      "epoch": 5,
+      "site": 753,
+      "source": 1040,
+      "button": 292,
+      "tech": 6925,
+      "slot": 45,
+      "cost": {
+        "Food cost": 50,
+        "Wood cost": 0,
+        "Gold cost": 125,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 726,
+      "name": "Arch03 - Simple Bowman(Flaming)",
+      "epoch": 5,
+      "site": 753,
+      "source": 3019,
+      "button": 269,
+      "tech": 6926,
+      "slot": 46,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 40,
+        "Gold cost": 30,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 729,
+      "name": "Arch05 - Composite Bow(Flaming)",
+      "epoch": 5,
+      "site": 753,
+      "source": 5032,
+      "button": 272,
+      "tech": 6927,
+      "slot": 47,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 40,
+        "Gold cost": 30,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 731,
+      "name": "a Catalina",
+      "epoch": 9,
+      "site": 66,
+      "source": 9093,
+      "button": 1320,
+      "tech": 10215,
+      "slot": 16,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 732,
+      "name": "x04 Roman Legionnaire",
+      "epoch": 5,
+      "site": 753,
+      "source": 4064,
+      "button": 1316,
+      "tech": 6928,
+      "slot": 48,
+      "cost": {
+        "Food cost": 35,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 35,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 733,
+      "name": "Arch06 - Long Bow(Flaming)",
+      "epoch": 5,
+      "site": 753,
+      "source": 6021,
+      "button": 274,
+      "tech": 6929,
+      "slot": 49,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 40,
+        "Gold cost": 30,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 734,
+      "name": "Tank15 Mining Unit",
+      "epoch": 14,
+      "site": 753,
+      "source": 15002,
+      "button": 1318,
+      "tech": 15039,
+      "slot": 50,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 737,
+      "name": "a Paratrooper Plane",
+      "epoch": 10,
+      "site": 66,
+      "source": 11095,
+      "button": 1322,
+      "tech": 11929,
+      "slot": 17,
+      "cost": {
+        "Food cost": 320,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 320,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 738,
+      "name": "Gun Spear04 Scorpion",
+      "epoch": 5,
+      "site": 753,
+      "source": 4094,
+      "button": 1323,
+      "tech": 6930,
+      "slot": 51,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 150,
+        "Gold cost": 150,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 739,
+      "name": "s11 LST Transport",
+      "epoch": 10,
+      "site": 36,
+      "source": 11913,
+      "button": 1324,
+      "tech": 11930,
+      "slot": 9,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 100,
+        "Gold cost": 50,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 742,
+      "name": "Inf04 - Short Sword(Crusader)",
+      "epoch": 5,
+      "site": 753,
+      "source": 4030,
+      "button": 253,
+      "tech": 6931,
+      "slot": 52,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 743,
+      "name": "Inf06 - LongSword(Crusader)",
+      "epoch": 5,
+      "site": 753,
+      "source": 6017,
+      "button": 521,
+      "tech": 6932,
+      "slot": 53,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 744,
+      "name": "Cav04 - Bronze Spear Cavalry(Crusader)",
+      "epoch": 5,
+      "site": 753,
+      "source": 4037,
+      "button": 287,
+      "tech": 6933,
+      "slot": 54,
+      "cost": {
+        "Food cost": 60,
+        "Wood cost": 0,
+        "Gold cost": 60,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 746,
+      "name": "x Egyptian Warrior",
+      "epoch": 5,
+      "site": 753,
+      "source": 3106,
+      "button": 250,
+      "tech": 6934,
+      "slot": 55,
+      "cost": {
+        "Food cost": 30,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 30,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 747,
+      "name": "x Celtic Warrior",
+      "epoch": 5,
+      "site": 753,
+      "source": 3105,
+      "button": 1225,
+      "tech": 6935,
+      "slot": 56,
+      "cost": {
+        "Food cost": 35,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 35,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 748,
+      "name": "Inf15 - Cyber Ninja",
+      "epoch": 14,
+      "site": 753,
+      "source": 15004,
+      "button": 1326,
+      "tech": 15040,
+      "slot": 57,
+      "cost": {
+        "Food cost": 50,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 751,
+      "name": "Inf10 - Radio Man",
+      "epoch": 9,
+      "site": 753,
+      "source": 10104,
+      "button": 1328,
+      "tech": 10216,
+      "slot": 58,
+      "cost": {
+        "Food cost": 40,
+        "Wood cost": 0,
+        "Gold cost": 40,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 754,
+      "name": "x Riot Police",
+      "epoch": 12,
+      "site": 753,
+      "source": 13206,
+      "button": 1336,
+      "tech": 13216,
+      "slot": 59,
+      "cost": {
+        "Food cost": 50,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 50,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 761,
+      "name": "x Senator",
+      "epoch": 5,
+      "site": 753,
+      "source": 1405,
+      "button": 1341,
+      "tech": 6936,
+      "slot": 60,
+      "cost": {
+        "Food cost": 250,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 762,
+      "name": "h Marius (heal, conscript)",
+      "epoch": 5,
+      "site": 753,
+      "source": 1411,
+      "button": 1537,
+      "tech": 6937,
+      "slot": 61,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 769,
+      "name": "x Gallic Warrior",
+      "epoch": 5,
+      "site": 753,
+      "source": 3107,
+      "button": 250,
+      "tech": 6938,
+      "slot": 62,
+      "cost": {
+        "Food cost": 35,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 35,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 771,
+      "name": "Inf10 - SAS Explosive Expert",
+      "epoch": 9,
+      "site": 753,
+      "source": 10105,
+      "button": 1342,
+      "tech": 10217,
+      "slot": 63,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 40,
+        "Iron cost": 40,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 772,
+      "name": "h2-5 Julius Caesar (Morale, Conscript)",
+      "epoch": 5,
+      "site": 753,
+      "source": 5033,
+      "button": 323,
+      "tech": 6939,
+      "slot": 64,
+      "cost": {
+        "Food cost": 530,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 450,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 776,
+      "name": "Tank11 Sherman - Flamethrower",
+      "epoch": 10,
+      "site": 753,
+      "source": 11914,
+      "button": 748,
+      "tech": 11931,
+      "slot": 65,
+      "cost": {
+        "Food cost": 100,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 780,
+      "name": "a Carrier Fighter11 Dauntless",
+      "epoch": 10,
+      "site": 66,
+      "source": 11916,
+      "button": 1347,
+      "tech": 11932,
+      "slot": 18,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 60,
+        "Iron cost": 60,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 781,
+      "name": "a Carrier Fighter11 Zero",
+      "epoch": 10,
+      "site": 66,
+      "source": 11917,
+      "button": 1349,
+      "tech": 11933,
+      "slot": 19,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 60,
+        "Iron cost": 60,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 782,
+      "name": "a Strafe Fighter11 Zero",
+      "epoch": 10,
+      "site": 66,
+      "source": 11915,
+      "button": 1349,
+      "tech": 11934,
+      "slot": 20,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 783,
+      "name": "Tank15 Dune Patrol",
+      "epoch": 14,
+      "site": 753,
+      "source": 15021,
+      "button": 1350,
+      "tech": 15041,
+      "slot": 66,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 50,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 784,
+      "name": "s11 Japanese Flattop Carrier",
+      "epoch": 10,
+      "site": 36,
+      "source": 11918,
+      "button": 1355,
+      "tech": 11935,
+      "slot": 10,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 300,
+        "Gold cost": 300,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 795,
+      "name": "h Lt. Stock",
+      "epoch": 9,
+      "site": 753,
+      "source": 10032,
+      "button": 981,
+      "tech": 10218,
+      "slot": 67,
+      "cost": {
+        "Food cost": 190,
+        "Wood cost": 0,
+        "Gold cost": 235,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 796,
+      "name": "h Greek Captain",
+      "epoch": 5,
+      "site": 753,
+      "source": 1402,
+      "button": 981,
+      "tech": 6940,
+      "slot": 68,
+      "cost": {
+        "Food cost": 150,
+        "Wood cost": 0,
+        "Gold cost": 175,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 798,
+      "name": "x BIG Mining Unit",
+      "epoch": 14,
+      "site": 753,
+      "source": 15003,
+      "button": 1318,
+      "tech": 15042,
+      "slot": 69,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 100,
+        "Iron cost": 100,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 800,
+      "name": "x Standard Bearer",
+      "epoch": 5,
+      "site": 753,
+      "source": 3001,
+      "button": 1360,
+      "tech": 6941,
+      "slot": 70,
+      "cost": {
+        "Food cost": 50,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 50,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 815,
+      "name": "x Roman Centurion",
+      "epoch": 5,
+      "site": 753,
+      "source": 3108,
+      "button": 1519,
+      "tech": 6942,
+      "slot": 71,
+      "cost": {
+        "Food cost": 70,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 70,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 828,
+      "name": "x Capital Ship Yamato",
+      "epoch": 14,
+      "site": 728,
+      "source": 15038,
+      "button": 1314,
+      "tech": 15043,
+      "slot": 1,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 500,
+        "Iron cost": 500,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 829,
+      "name": "Field Medic WWII",
+      "epoch": 10,
+      "site": 753,
+      "source": 11919,
+      "button": 1532,
+      "tech": 11936,
+      "slot": 72,
+      "cost": {
+        "Food cost": 75,
+        "Wood cost": 0,
+        "Gold cost": 50,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 841,
+      "name": "x Sulla",
+      "epoch": 5,
+      "site": 753,
+      "source": 1922,
+      "button": 1535,
+      "tech": 6943,
+      "slot": 73,
+      "cost": {
+        "Food cost": 530,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 450,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 842,
+      "name": "x Titus Labenius",
+      "epoch": 5,
+      "site": 753,
+      "source": 1923,
+      "button": 1536,
+      "tech": 6944,
+      "slot": 74,
+      "cost": {
+        "Food cost": 530,
+        "Wood cost": 0,
+        "Gold cost": 0,
+        "Iron cost": 450,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 843,
+      "name": "x Roman Senator",
+      "epoch": 5,
+      "site": 753,
+      "source": 1924,
+      "button": 1341,
+      "tech": 6945,
+      "slot": 75,
+      "cost": {
+        "Food cost": 100,
+        "Wood cost": 0,
+        "Gold cost": 150,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 844,
+      "name": "Hero Bulldog Ramsey (Morale)",
+      "epoch": 10,
+      "site": 753,
+      "source": 11920,
+      "button": 353,
+      "tech": 11937,
+      "slot": 76,
+      "cost": {
+        "Food cost": 480,
+        "Wood cost": 0,
+        "Gold cost": 400,
+        "Iron cost": 0,
+        "Stone cost": 0
+      }
+    },
+    {
+      "id": 847,
+      "name": "x Colony Ship",
+      "epoch": 14,
+      "site": 728,
+      "source": 14219,
+      "button": 185,
+      "tech": 15044,
+      "slot": 6,
+      "cost": {
+        "Food cost": 0,
+        "Wood cost": 0,
+        "Gold cost": 10,
+        "Iron cost": 10,
+        "Stone cost": 0
+      }
+    }
+  ],
+  "excluded": [],
+  "bonus": 36,
+  "building": 753,
+  "unlock": 1929
+}

@@ -1,0 +1,1265 @@
+[
+  {
+    "profile": "dc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "Ready for the next task.",
+    "match": 1.0,
+    "duration": 1.4880272108843537,
+    "passed": true
+  },
+  {
+    "profile": "dc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.2960090702947846,
+    "passed": true
+  },
+  {
+    "profile": "dc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "dc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.2960090702947846,
+    "passed": true
+  },
+  {
+    "profile": "dc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "dc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "Ready for the next task.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "dc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "dc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "dc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.1040362811791382,
+    "passed": true
+  },
+  {
+    "profile": "dc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help.",
+    "match": 1.0,
+    "duration": 1.1680272108843537,
+    "passed": true
+  },
+  {
+    "profile": "dc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "ready for the next task",
+    "match": 1.0,
+    "duration": 1.36,
+    "passed": true
+  },
+  {
+    "profile": "dc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.0826757369614513,
+    "passed": true
+  },
+  {
+    "profile": "dc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.0186848072562358,
+    "passed": true
+  },
+  {
+    "profile": "dc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "dc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help!",
+    "match": 1.0,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "nc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "ready for the next task.",
+    "match": 1.0,
+    "duration": 1.4453514739229025,
+    "passed": true
+  },
+  {
+    "profile": "nc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.6373696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.2320181405895692,
+    "passed": true
+  },
+  {
+    "profile": "nc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "nc1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help!",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "Ready for the next task.",
+    "match": 1.0,
+    "duration": 1.4666666666666666,
+    "passed": true
+  },
+  {
+    "profile": "nc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.4240362811791383,
+    "passed": true
+  },
+  {
+    "profile": "nc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.0826757369614513,
+    "passed": true
+  },
+  {
+    "profile": "nc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "nc2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help.",
+    "match": 1.0,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "nc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-1.wav",
+    "expected": "Ready for the next task.",
+    "recognized": "Ready for the next task.",
+    "match": 1.0,
+    "duration": 1.4880272108843537,
+    "passed": true
+  },
+  {
+    "profile": "nc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-2.wav",
+    "expected": "There is work to be done.",
+    "recognized": "There is work to be done.",
+    "match": 1.0,
+    "duration": 1.36,
+    "passed": true
+  },
+  {
+    "profile": "nc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-3.wav",
+    "expected": "I will do my part.",
+    "recognized": "I will do my part.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "nc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-4.wav",
+    "expected": "You can count on me.",
+    "recognized": "You can count on me.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nc3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-5.wav",
+    "expected": "Always glad to help.",
+    "recognized": "Always glad to help!",
+    "match": 1.0,
+    "duration": 1.189342403628118,
+    "passed": true
+  },
+  {
+    "profile": "dv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "dv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "dv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "dv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "dv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "dv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "dv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "dv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through!",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "dv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.36,
+    "passed": true
+  },
+  {
+    "profile": "dv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2960090702947846,
+    "passed": true
+  },
+  {
+    "profile": "dv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 0.9333333333333333,
+    "passed": true
+  },
+  {
+    "profile": "dv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 0.9760090702947846,
+    "passed": true
+  },
+  {
+    "profile": "dv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.1680272108843537,
+    "passed": true
+  },
+  {
+    "profile": "dv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "dv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "kv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.04,
+    "passed": true
+  },
+  {
+    "profile": "kv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1040362811791382,
+    "passed": true
+  },
+  {
+    "profile": "kv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see you through.",
+    "match": 0.8888888888888888,
+    "duration": 1.189342403628118,
+    "passed": true
+  },
+  {
+    "profile": "kv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "kv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "kv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.04,
+    "passed": true
+  },
+  {
+    "profile": "kv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "kv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see you through.",
+    "match": 0.8888888888888888,
+    "duration": 0.9973696145124716,
+    "passed": true
+  },
+  {
+    "profile": "kv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.2320181405895692,
+    "passed": true
+  },
+  {
+    "profile": "kv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "kv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.2773696145124716,
+    "passed": true
+  },
+  {
+    "profile": "kv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1040362811791382,
+    "passed": true
+  },
+  {
+    "profile": "kv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "kv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.4026757369614513,
+    "passed": true
+  },
+  {
+    "profile": "kv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2960090702947846,
+    "passed": true
+  },
+  {
+    "profile": "wv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready!",
+    "match": 1.0,
+    "duration": 1.1040362811791382,
+    "passed": true
+  },
+  {
+    "profile": "wv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "wv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "wv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.381360544217687,
+    "passed": true
+  },
+  {
+    "profile": "wv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.4026757369614513,
+    "passed": true
+  },
+  {
+    "profile": "wv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 0.9973696145124716,
+    "passed": true
+  },
+  {
+    "profile": "wv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "wv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.189342403628118,
+    "passed": true
+  },
+  {
+    "profile": "wv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "wv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "wv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We're standing ready.",
+    "match": 0.8235294117647058,
+    "duration": 0.9546938775510204,
+    "passed": true
+  },
+  {
+    "profile": "wv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.0826757369614513,
+    "passed": true
+  },
+  {
+    "profile": "wv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "wv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.1680272108843537,
+    "passed": true
+  },
+  {
+    "profile": "wv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "fv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 0.9120181405895692,
+    "passed": true
+  },
+  {
+    "profile": "fv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 0.9546938775510204,
+    "passed": true
+  },
+  {
+    "profile": "fv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see you through.",
+    "match": 0.8888888888888888,
+    "duration": 1.0186848072562358,
+    "passed": true
+  },
+  {
+    "profile": "fv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "fv1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "fv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 0.9333333333333333,
+    "passed": true
+  },
+  {
+    "profile": "fv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.0826757369614513,
+    "passed": true
+  },
+  {
+    "profile": "fv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see you through.",
+    "match": 0.8888888888888888,
+    "duration": 1.061360544217687,
+    "passed": true
+  },
+  {
+    "profile": "fv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.381360544217687,
+    "passed": true
+  },
+  {
+    "profile": "fv2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.1680272108843537,
+    "passed": true
+  },
+  {
+    "profile": "fv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 0.9333333333333333,
+    "passed": true
+  },
+  {
+    "profile": "fv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.04,
+    "passed": true
+  },
+  {
+    "profile": "fv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "fv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "fv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.381360544217687,
+    "passed": true
+  },
+  {
+    "profile": "jv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.04,
+    "passed": true
+  },
+  {
+    "profile": "jv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 1.1253514739229025,
+    "passed": true
+  },
+  {
+    "profile": "jv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.1466666666666667,
+    "passed": true
+  },
+  {
+    "profile": "jv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "jv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.36,
+    "passed": true
+  },
+  {
+    "profile": "nv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-1.wav",
+    "expected": "We stand ready.",
+    "recognized": "We stand ready.",
+    "match": 1.0,
+    "duration": 1.0186848072562358,
+    "passed": true
+  },
+  {
+    "profile": "nv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-2.wav",
+    "expected": "At your command.",
+    "recognized": "at your command.",
+    "match": 1.0,
+    "duration": 0.9546938775510204,
+    "passed": true
+  },
+  {
+    "profile": "nv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-3.wav",
+    "expected": "We will see it through.",
+    "recognized": "We will see it through.",
+    "match": 1.0,
+    "duration": 1.0826757369614513,
+    "passed": true
+  },
+  {
+    "profile": "nv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-4.wav",
+    "expected": "Our duty is clear.",
+    "recognized": "Our duty is clear.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nv3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-5.wav",
+    "expected": "You can rely on us.",
+    "recognized": "You can rely on us.",
+    "match": 1.0,
+    "duration": 1.2746938775510204,
+    "passed": true
+  },
+  {
+    "profile": "dp1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-1.wav",
+    "expected": "May our faith guide us.",
+    "recognized": "May our faith guide us.",
+    "match": 1.0,
+    "duration": 1.4666666666666666,
+    "passed": true
+  },
+  {
+    "profile": "dp1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-2.wav",
+    "expected": "I bring words of peace.",
+    "recognized": "I bring words a piece.",
+    "match": 0.8837209302325582,
+    "duration": 1.4240362811791383,
+    "passed": true
+  },
+  {
+    "profile": "dp1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-3.wav",
+    "expected": "There is hope for us all.",
+    "recognized": "There is hope for us all.",
+    "match": 1.0,
+    "duration": 1.4666666666666666,
+    "passed": true
+  },
+  {
+    "profile": "dp1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-4.wav",
+    "expected": "My faith will not waver.",
+    "recognized": "My faith will not waver.",
+    "match": 1.0,
+    "duration": 1.7226757369614512,
+    "passed": true
+  },
+  {
+    "profile": "dp1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-5.wav",
+    "expected": "Let wisdom lead the way.",
+    "recognized": "Let wisdom lead the way.",
+    "match": 1.0,
+    "duration": 1.5520181405895692,
+    "passed": true
+  },
+  {
+    "profile": "dp2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-1.wav",
+    "expected": "May our faith guide us.",
+    "recognized": "May our faith guide us.",
+    "match": 1.0,
+    "duration": 1.4666666666666666,
+    "passed": true
+  },
+  {
+    "profile": "dp2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-2.wav",
+    "expected": "I bring words of peace.",
+    "recognized": "I bring words of peace.",
+    "match": 1.0,
+    "duration": 1.5946938775510204,
+    "passed": true
+  },
+  {
+    "profile": "dp2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-3.wav",
+    "expected": "There is hope for us all.",
+    "recognized": "There is hope for us all.",
+    "match": 1.0,
+    "duration": 1.5520181405895692,
+    "passed": true
+  },
+  {
+    "profile": "dp2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-4.wav",
+    "expected": "My faith will not waver.",
+    "recognized": "My faith will not waver.",
+    "match": 1.0,
+    "duration": 1.5733333333333333,
+    "passed": true
+  },
+  {
+    "profile": "dp2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-5.wav",
+    "expected": "Let wisdom lead the way.",
+    "recognized": "Let wisdom lead away.",
+    "match": 0.8837209302325582,
+    "duration": 1.5733333333333333,
+    "passed": true
+  },
+  {
+    "profile": "dp3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-1.wav",
+    "expected": "May our faith guide us.",
+    "recognized": "May our faith guide us.",
+    "match": 1.0,
+    "duration": 1.4880272108843537,
+    "passed": true
+  },
+  {
+    "profile": "dp3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-2.wav",
+    "expected": "I bring words of peace.",
+    "recognized": "I bring words of peace.",
+    "match": 1.0,
+    "duration": 1.509342403628118,
+    "passed": true
+  },
+  {
+    "profile": "dp3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-3.wav",
+    "expected": "There is hope for us all.",
+    "recognized": "There is hope for us all.",
+    "match": 1.0,
+    "duration": 1.4240362811791383,
+    "passed": true
+  },
+  {
+    "profile": "dp3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-4.wav",
+    "expected": "My faith will not waver.",
+    "recognized": "My faith will not waver.",
+    "match": 1.0,
+    "duration": 1.8080272108843538,
+    "passed": true
+  },
+  {
+    "profile": "dp3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-5.wav",
+    "expected": "Let wisdom lead the way.",
+    "recognized": "Let wisdom lead the way.",
+    "match": 1.0,
+    "duration": 1.5733333333333333,
+    "passed": true
+  },
+  {
+    "profile": "dpr1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-1.wav",
+    "expected": "The signs are clear.",
+    "recognized": "The signs are clear.",
+    "match": 1.0,
+    "duration": 1.6160090702947847,
+    "passed": true
+  },
+  {
+    "profile": "dpr1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-2.wav",
+    "expected": "I have seen what is to come.",
+    "recognized": "I have seen what is to come.",
+    "match": 1.0,
+    "duration": 1.5520181405895692,
+    "passed": true
+  },
+  {
+    "profile": "dpr1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-3.wav",
+    "expected": "Our destiny awaits.",
+    "recognized": "Our destiny awaits.",
+    "match": 1.0,
+    "duration": 1.658684807256236,
+    "passed": true
+  },
+  {
+    "profile": "dpr1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-4.wav",
+    "expected": "Heed the wisdom of the ages.",
+    "recognized": "Heat the wisdom of the ages.",
+    "match": 0.9259259259259259,
+    "duration": 1.9360090702947845,
+    "passed": true
+  },
+  {
+    "profile": "dpr1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-5.wav",
+    "expected": "The future is in our hands.",
+    "recognized": "The future is in our hands.",
+    "match": 1.0,
+    "duration": 1.9360090702947845,
+    "passed": true
+  },
+  {
+    "profile": "dpr2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-1.wav",
+    "expected": "The signs are clear.",
+    "recognized": "The signs are clear.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "dpr2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-2.wav",
+    "expected": "I have seen what is to come.",
+    "recognized": "I have seen what is to come.",
+    "match": 1.0,
+    "duration": 1.7013605442176871,
+    "passed": true
+  },
+  {
+    "profile": "dpr2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-3.wav",
+    "expected": "Our destiny awaits.",
+    "recognized": "I'll adjust in your weights.",
+    "match": 0.35555555555555557,
+    "duration": 1.5520181405895692,
+    "passed": true,
+    "second_model": "faster-whisper base.en",
+    "second_recognized": "Our destiny awaits.",
+    "second_match": 1.0
+  },
+  {
+    "profile": "dpr2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-4.wav",
+    "expected": "Heed the wisdom of the ages.",
+    "recognized": "He'd the wisdom of the ages.",
+    "match": 0.9629629629629629,
+    "duration": 2.1066666666666665,
+    "passed": true
+  },
+  {
+    "profile": "dpr2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-5.wav",
+    "expected": "The future is in our hands.",
+    "recognized": "The future is in our hands.",
+    "match": 1.0,
+    "duration": 1.8080272108843538,
+    "passed": true
+  },
+  {
+    "profile": "dpr3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-1.wav",
+    "expected": "The signs are clear.",
+    "recognized": "The signs are clear.",
+    "match": 1.0,
+    "duration": 1.381360544217687,
+    "passed": true
+  },
+  {
+    "profile": "dpr3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-2.wav",
+    "expected": "I have seen what is to come.",
+    "recognized": "I have seen what is to come.",
+    "match": 1.0,
+    "duration": 1.7653514739229026,
+    "passed": true
+  },
+  {
+    "profile": "dpr3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-3.wav",
+    "expected": "Our destiny awaits.",
+    "recognized": "Our destiny awaits.",
+    "match": 1.0,
+    "duration": 1.6160090702947847,
+    "passed": true
+  },
+  {
+    "profile": "dpr3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-4.wav",
+    "expected": "Heed the wisdom of the ages.",
+    "recognized": "He'd the wisdom of the ages.",
+    "match": 0.9629629629629629,
+    "duration": 1.850702947845805,
+    "passed": true
+  },
+  {
+    "profile": "dpr3",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-5.wav",
+    "expected": "The future is in our hands.",
+    "recognized": "The future is in our hands.",
+    "match": 1.0,
+    "duration": 1.9786848072562357,
+    "passed": true
+  },
+  {
+    "profile": "nm1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-1.wav",
+    "expected": "Help is close at hand.",
+    "recognized": "Help is close at hand.",
+    "match": 1.0,
+    "duration": 1.4240362811791383,
+    "passed": true
+  },
+  {
+    "profile": "nm1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-2.wav",
+    "expected": "Every life matters.",
+    "recognized": "Every Life Matters.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nm1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-3.wav",
+    "expected": "I am ready to assist.",
+    "recognized": "I am ready to assist.",
+    "match": 1.0,
+    "duration": 1.3173696145124716,
+    "passed": true
+  },
+  {
+    "profile": "nm1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-4.wav",
+    "expected": "We will get through this.",
+    "recognized": "We will get through this.",
+    "match": 1.0,
+    "duration": 1.210702947845805,
+    "passed": true
+  },
+  {
+    "profile": "nm1",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-5.wav",
+    "expected": "Care and courage go together.",
+    "recognized": "Carrying courage go together.",
+    "match": 0.8571428571428571,
+    "duration": 1.509342403628118,
+    "passed": true
+  },
+  {
+    "profile": "nm2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-1.wav",
+    "expected": "Help is close at hand.",
+    "recognized": "Help us close at hand.",
+    "match": 0.9523809523809523,
+    "duration": 1.4240362811791383,
+    "passed": true
+  },
+  {
+    "profile": "nm2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-2.wav",
+    "expected": "Every life matters.",
+    "recognized": "Every life matters.",
+    "match": 1.0,
+    "duration": 1.3386848072562358,
+    "passed": true
+  },
+  {
+    "profile": "nm2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-3.wav",
+    "expected": "I am ready to assist.",
+    "recognized": "I am ready to assist.",
+    "match": 1.0,
+    "duration": 1.4666666666666666,
+    "passed": true
+  },
+  {
+    "profile": "nm2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-4.wav",
+    "expected": "We will get through this.",
+    "recognized": "We will get through this.",
+    "match": 1.0,
+    "duration": 1.2533333333333334,
+    "passed": true
+  },
+  {
+    "profile": "nm2",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-5.wav",
+    "expected": "Care and courage go together.",
+    "recognized": "Care and courage go together.",
+    "match": 1.0,
+    "duration": 1.658684807256236,
+    "passed": true
+  }
+]

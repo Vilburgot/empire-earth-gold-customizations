@@ -1,0 +1,141 @@
+{
+  "snapshot_date": "2026-12-13",
+  "paths_relative_to": "GAME_ROOT",
+  "files": [
+    {
+      "path": "Empire Earth/ageofai/ageofai.ini",
+      "bytes": 124524,
+      "sha256": "f3c06f568756de8e7bd56ff7634c2a33615bb70be91d7e7df5bb082783d2775c"
+    },
+    {
+      "path": "Empire Earth/ageofai.dll",
+      "bytes": 13415936,
+      "sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbbuttons.dat",
+      "bytes": 293220,
+      "sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbobjects.dat",
+      "bytes": 1410356,
+      "sha256": "a41974a985cfaca9330293b68f4f980ee271011bd6edd9f67a7b5127d8eaed3f"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbsounds.dat",
+      "bytes": 169353,
+      "sha256": "6a25802080af7271fc6a386063a4373a806ca1e98e50bdf95992c7a0d6c8b5a3"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbtechtree.dat",
+      "bytes": 1190076,
+      "sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbworld.dat",
+      "bytes": 2356,
+      "sha256": "d6dfc2d76372276f1f533c3c93794cdef7c7d69b523f679decb2254caeb02977"
+    },
+    {
+      "path": "Empire Earth/Data/Random Map Scripts/Common/Common Initial Units.rmv",
+      "bytes": 15730,
+      "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
+    },
+    {
+      "path": "Empire Earth/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+      "bytes": 15795,
+      "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
+    },
+    {
+      "path": "Empire Earth/Empire Earth.exe",
+      "bytes": 6326272,
+      "sha256": "cf86c65acff8af343b384c50cadad8bf68e50872bc749bf2a2f996420add2242"
+    },
+    {
+      "path": "Empire Earth/Language.dll",
+      "bytes": 200783,
+      "sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
+      "bytes": 124497,
+      "sha256": "37de3f0672bf555ee91cf40f5588e04d70690f5d36fb65f745e4953df042bdaa"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai.dll",
+      "bytes": 13415936,
+      "sha256": "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbbuttons.dat",
+      "bytes": 369604,
+      "sha256": "0f16b28d194f1d09191e0cd52a3ce2944280892c13b75689c4b8f0dbc83a6812"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbcivpowers.dat",
+      "bytes": 3652,
+      "sha256": "d00c7ca1e14c94e31aaeba138c5b8a764d495e419565a8e91a7a987e64bbcade"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
+      "bytes": 176000,
+      "sha256": "0c0835aaea8621618e7b7bc8d282c528a8416946d028e3748419eeb93e991844"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbevents.dat",
+      "bytes": 167084,
+      "sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
+      "bytes": 1664044,
+      "sha256": "98db1e065e7f85ff721f889fb3d64cf09536fdc01997e2d2706087bbba30c8f9"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
+      "bytes": 188869,
+      "sha256": "51df44d735d45be047708a3335ebb5c9a9f32beb14a8c087155239f259453e75"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbtechtree.dat",
+      "bytes": 1255084,
+      "sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbworld.dat",
+      "bytes": 2664,
+      "sha256": "9c3329907fd614e9f9f32194cdc3db39cdf1b9e4bd7c9e425ad3278437e7262b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Common Initial Units.rmv",
+      "bytes": 15730,
+      "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Planet Initial Units.rmv",
+      "bytes": 10636,
+      "sha256": "f8d7f18e4776f787233fad1ffb356204e3306e52496aacfeb3aefeb9f8276001"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+      "bytes": 15795,
+      "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Mars.rmv",
+      "bytes": 16577,
+      "sha256": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
+      "bytes": 6279168,
+      "sha256": "1a8ac33eb40a196e66ea529f0bcdb3bf6bffb37a87b6124d9cfd09ea6b67dc50"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Language.dll",
+      "bytes": 217154,
+      "sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d"
+    }
+  ]
+}

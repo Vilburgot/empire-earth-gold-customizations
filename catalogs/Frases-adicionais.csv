@@ -1,0 +1,141 @@
+Perfil de voz,Grupo,Idioma,Frase,Arquivo
+dc1,worker,en,Ready for the next task.,dc1-1.wav
+dc1,worker,en,There is work to be done.,dc1-2.wav
+dc1,worker,en,I will do my part.,dc1-3.wav
+dc1,worker,en,You can count on me.,dc1-4.wav
+dc1,worker,en,Always glad to help.,dc1-5.wav
+dc2,worker,en,Ready for the next task.,dc2-1.wav
+dc2,worker,en,There is work to be done.,dc2-2.wav
+dc2,worker,en,I will do my part.,dc2-3.wav
+dc2,worker,en,You can count on me.,dc2-4.wav
+dc2,worker,en,Always glad to help.,dc2-5.wav
+dc3,worker,en,Ready for the next task.,dc3-1.wav
+dc3,worker,en,There is work to be done.,dc3-2.wav
+dc3,worker,en,I will do my part.,dc3-3.wav
+dc3,worker,en,You can count on me.,dc3-4.wav
+dc3,worker,en,Always glad to help.,dc3-5.wav
+nc1,worker,en,Ready for the next task.,nc1-1.wav
+nc1,worker,en,There is work to be done.,nc1-2.wav
+nc1,worker,en,I will do my part.,nc1-3.wav
+nc1,worker,en,You can count on me.,nc1-4.wav
+nc1,worker,en,Always glad to help.,nc1-5.wav
+nc2,worker,en,Ready for the next task.,nc2-1.wav
+nc2,worker,en,There is work to be done.,nc2-2.wav
+nc2,worker,en,I will do my part.,nc2-3.wav
+nc2,worker,en,You can count on me.,nc2-4.wav
+nc2,worker,en,Always glad to help.,nc2-5.wav
+nc3,worker,en,Ready for the next task.,nc3-1.wav
+nc3,worker,en,There is work to be done.,nc3-2.wav
+nc3,worker,en,I will do my part.,nc3-3.wav
+nc3,worker,en,You can count on me.,nc3-4.wav
+nc3,worker,en,Always glad to help.,nc3-5.wav
+dv1,military,en,We stand ready.,dv1-1.wav
+dv1,military,en,At your command.,dv1-2.wav
+dv1,military,en,We will see it through.,dv1-3.wav
+dv1,military,en,Our duty is clear.,dv1-4.wav
+dv1,military,en,You can rely on us.,dv1-5.wav
+dv2,military,en,We stand ready.,dv2-1.wav
+dv2,military,en,At your command.,dv2-2.wav
+dv2,military,en,We will see it through.,dv2-3.wav
+dv2,military,en,Our duty is clear.,dv2-4.wav
+dv2,military,en,You can rely on us.,dv2-5.wav
+dv3,military,en,We stand ready.,dv3-1.wav
+dv3,military,en,At your command.,dv3-2.wav
+dv3,military,en,We will see it through.,dv3-3.wav
+dv3,military,en,Our duty is clear.,dv3-4.wav
+dv3,military,en,You can rely on us.,dv3-5.wav
+kv1,military,en,We stand ready.,kv1-1.wav
+kv1,military,en,At your command.,kv1-2.wav
+kv1,military,en,We will see it through.,kv1-3.wav
+kv1,military,en,Our duty is clear.,kv1-4.wav
+kv1,military,en,You can rely on us.,kv1-5.wav
+kv2,military,en,We stand ready.,kv2-1.wav
+kv2,military,en,At your command.,kv2-2.wav
+kv2,military,en,We will see it through.,kv2-3.wav
+kv2,military,en,Our duty is clear.,kv2-4.wav
+kv2,military,en,You can rely on us.,kv2-5.wav
+kv3,military,en,We stand ready.,kv3-1.wav
+kv3,military,en,At your command.,kv3-2.wav
+kv3,military,en,We will see it through.,kv3-3.wav
+kv3,military,en,Our duty is clear.,kv3-4.wav
+kv3,military,en,You can rely on us.,kv3-5.wav
+wv1,military,en,We stand ready.,wv1-1.wav
+wv1,military,en,At your command.,wv1-2.wav
+wv1,military,en,We will see it through.,wv1-3.wav
+wv1,military,en,Our duty is clear.,wv1-4.wav
+wv1,military,en,You can rely on us.,wv1-5.wav
+wv2,military,en,We stand ready.,wv2-1.wav
+wv2,military,en,At your command.,wv2-2.wav
+wv2,military,en,We will see it through.,wv2-3.wav
+wv2,military,en,Our duty is clear.,wv2-4.wav
+wv2,military,en,You can rely on us.,wv2-5.wav
+wv3,military,en,We stand ready.,wv3-1.wav
+wv3,military,en,At your command.,wv3-2.wav
+wv3,military,en,We will see it through.,wv3-3.wav
+wv3,military,en,Our duty is clear.,wv3-4.wav
+wv3,military,en,You can rely on us.,wv3-5.wav
+fv1,military,en,We stand ready.,fv1-1.wav
+fv1,military,en,At your command.,fv1-2.wav
+fv1,military,en,We will see it through.,fv1-3.wav
+fv1,military,en,Our duty is clear.,fv1-4.wav
+fv1,military,en,You can rely on us.,fv1-5.wav
+fv2,military,en,We stand ready.,fv2-1.wav
+fv2,military,en,At your command.,fv2-2.wav
+fv2,military,en,We will see it through.,fv2-3.wav
+fv2,military,en,Our duty is clear.,fv2-4.wav
+fv2,military,en,You can rely on us.,fv2-5.wav
+fv3,military,en,We stand ready.,fv3-1.wav
+fv3,military,en,At your command.,fv3-2.wav
+fv3,military,en,We will see it through.,fv3-3.wav
+fv3,military,en,Our duty is clear.,fv3-4.wav
+fv3,military,en,You can rely on us.,fv3-5.wav
+jv3,military,en,We stand ready.,jv3-1.wav
+jv3,military,en,At your command.,jv3-2.wav
+jv3,military,en,We will see it through.,jv3-3.wav
+jv3,military,en,Our duty is clear.,jv3-4.wav
+jv3,military,en,You can rely on us.,jv3-5.wav
+nv3,military,en,We stand ready.,nv3-1.wav
+nv3,military,en,At your command.,nv3-2.wav
+nv3,military,en,We will see it through.,nv3-3.wav
+nv3,military,en,Our duty is clear.,nv3-4.wav
+nv3,military,en,You can rely on us.,nv3-5.wav
+dp1,priest,en,May our faith guide us.,dp1-1.wav
+dp1,priest,en,I bring words of peace.,dp1-2.wav
+dp1,priest,en,There is hope for us all.,dp1-3.wav
+dp1,priest,en,My faith will not waver.,dp1-4.wav
+dp1,priest,en,Let wisdom lead the way.,dp1-5.wav
+dp2,priest,en,May our faith guide us.,dp2-1.wav
+dp2,priest,en,I bring words of peace.,dp2-2.wav
+dp2,priest,en,There is hope for us all.,dp2-3.wav
+dp2,priest,en,My faith will not waver.,dp2-4.wav
+dp2,priest,en,Let wisdom lead the way.,dp2-5.wav
+dp3,priest,en,May our faith guide us.,dp3-1.wav
+dp3,priest,en,I bring words of peace.,dp3-2.wav
+dp3,priest,en,There is hope for us all.,dp3-3.wav
+dp3,priest,en,My faith will not waver.,dp3-4.wav
+dp3,priest,en,Let wisdom lead the way.,dp3-5.wav
+dpr1,prophet,en,The signs are clear.,dpr1-1.wav
+dpr1,prophet,en,I have seen what is to come.,dpr1-2.wav
+dpr1,prophet,en,Our destiny awaits.,dpr1-3.wav
+dpr1,prophet,en,Heed the wisdom of the ages.,dpr1-4.wav
+dpr1,prophet,en,The future is in our hands.,dpr1-5.wav
+dpr2,prophet,en,The signs are clear.,dpr2-1.wav
+dpr2,prophet,en,I have seen what is to come.,dpr2-2.wav
+dpr2,prophet,en,Our destiny awaits.,dpr2-3.wav
+dpr2,prophet,en,Heed the wisdom of the ages.,dpr2-4.wav
+dpr2,prophet,en,The future is in our hands.,dpr2-5.wav
+dpr3,prophet,en,The signs are clear.,dpr3-1.wav
+dpr3,prophet,en,I have seen what is to come.,dpr3-2.wav
+dpr3,prophet,en,Our destiny awaits.,dpr3-3.wav
+dpr3,prophet,en,Heed the wisdom of the ages.,dpr3-4.wav
+dpr3,prophet,en,The future is in our hands.,dpr3-5.wav
+nm1,medic,en,Help is close at hand.,nm1-1.wav
+nm1,medic,en,Every life matters.,nm1-2.wav
+nm1,medic,en,I am ready to assist.,nm1-3.wav
+nm1,medic,en,We will get through this.,nm1-4.wav
+nm1,medic,en,Care and courage go together.,nm1-5.wav
+nm2,medic,en,Help is close at hand.,nm2-1.wav
+nm2,medic,en,Every life matters.,nm2-2.wav
+nm2,medic,en,I am ready to assist.,nm2-3.wav
+nm2,medic,en,We will get through this.,nm2-4.wav
+nm2,medic,en,Care and courage go together.,nm2-5.wav

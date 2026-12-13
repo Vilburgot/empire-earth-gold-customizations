@@ -1,0 +1,42 @@
+[
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbobjects.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\Data\\db\\dbobjects.dat",
+    "existed": true
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbbuttons.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\Data\\db\\dbbuttons.dat",
+    "existed": true
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbcivpowers.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\Data\\db\\dbcivpowers.dat",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbtechtree.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\Data\\db\\dbtechtree.dat",
+    "existed": true
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\EE-AOC.exe",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\EE-AOC.exe",
+    "existed": true
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Language.dll",
+    "backup": "${GAME_ROOT}\\backup-elite-department-20261212-123303\\Empire Earth - The Art of Conquest\\Language.dll",
+    "existed": true
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbeffects.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-activation-20261212-124926\\Empire Earth - The Art of Conquest\\Data\\db\\dbeffects.dat",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\db\\dbevents.dat",
+    "backup": "${GAME_ROOT}\\backup-elite-activation-20261212-124926\\Empire Earth - The Art of Conquest\\Data\\db\\dbevents.dat",
+    "existed": false
+  }
+]

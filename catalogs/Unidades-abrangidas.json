@@ -1,0 +1,570 @@
+[
+  {
+    "id": 2,
+    "name": "Cav09 - Dragoon (gun)"
+  },
+  {
+    "id": 3,
+    "name": "a HelicopterXprt13 Pegasus"
+  },
+  {
+    "id": 5,
+    "name": "a Fighter11 Spitfire"
+  },
+  {
+    "id": 6,
+    "name": "a Helicopter Apache Longbow 12"
+  },
+  {
+    "id": 7,
+    "name": "a HelicopterGunShip13 Reaper"
+  },
+  {
+    "id": 8,
+    "name": "a Fighter12 F-15"
+  },
+  {
+    "id": 9,
+    "name": "a Bomber 12 Stealth B-2"
+  },
+  {
+    "id": 11,
+    "name": "Arch06 - Cavalry Archer"
+  },
+  {
+    "id": 12,
+    "name": "Arch04 - Chariot Archer"
+  },
+  {
+    "id": 13,
+    "name": "Cav04 - War Elephant"
+  },
+  {
+    "id": 15,
+    "name": "Arch05 - Composite Bow"
+  },
+  {
+    "id": 16,
+    "name": "Arch05 - Cross Bow"
+  },
+  {
+    "id": 17,
+    "name": "Arch06 - Long Bow"
+  },
+  {
+    "id": 19,
+    "name": "AA10 - Stinger Soldier"
+  },
+  {
+    "id": 22,
+    "name": "Inf04 - Short Sword"
+  },
+  {
+    "id": 23,
+    "name": "Inf06 - LongSword"
+  },
+  {
+    "id": 25,
+    "name": "Inf04 - Phalanx"
+  },
+  {
+    "id": 26,
+    "name": "Inf06 - Pikeman"
+  },
+  {
+    "id": 28,
+    "name": "Inf07 - Arquebus"
+  },
+  {
+    "id": 29,
+    "name": "Inf08 - Musketeer"
+  },
+  {
+    "id": 30,
+    "name": "Inf09 - Grenadier"
+  },
+  {
+    "id": 31,
+    "name": "Inf11 - Marine"
+  },
+  {
+    "id": 44,
+    "name": "s08 Gunboat Cruiser"
+  },
+  {
+    "id": 51,
+    "name": "a Helicopter Sea King II 13"
+  },
+  {
+    "id": 57,
+    "name": "s08 Imperial Galleon"
+  },
+  {
+    "id": 70,
+    "name": "a BomberNuc11 B-29"
+  },
+  {
+    "id": 71,
+    "name": "a Strafe Fighter10 Fokker DR.1"
+  },
+  {
+    "id": 72,
+    "name": "a Fighter10 Sopwith Camel F.1"
+  },
+  {
+    "id": 75,
+    "name": "a Strafe Fighter11 ME109"
+  },
+  {
+    "id": 77,
+    "name": "a Fighter11 P51"
+  },
+  {
+    "id": 79,
+    "name": "a Bomber 11 B-17"
+  },
+  {
+    "id": 80,
+    "name": "a CarrierFighter12 F-14"
+  },
+  {
+    "id": 82,
+    "name": "a AT Fighter11 Typhoon"
+  },
+  {
+    "id": 85,
+    "name": "a CarrierFighter11 Corsair1"
+  },
+  {
+    "id": 86,
+    "name": "a Strafe Fighter11 ME262"
+  },
+  {
+    "id": 87,
+    "name": "a BomberNuc13 Titan"
+  },
+  {
+    "id": 88,
+    "name": "a Strafe Fighter13 Talon"
+  },
+  {
+    "id": 89,
+    "name": "a Strafe Fighter14 Phoenix"
+  },
+  {
+    "id": 90,
+    "name": "a Balloon10 Observation Balloon"
+  },
+  {
+    "id": 91,
+    "name": "Gun AT10 57mm AT Gun"
+  },
+  {
+    "id": 92,
+    "name": "Inf11 - Bazooka Infantry"
+  },
+  {
+    "id": 96,
+    "name": "Inf05 - Pilum"
+  },
+  {
+    "id": 101,
+    "name": "Gun Artillery13 Colossus"
+  },
+  {
+    "id": 109,
+    "name": "s04 Fishing Boat Bronze"
+  },
+  {
+    "id": 111,
+    "name": "s04 Bronze Transport"
+  },
+  {
+    "id": 112,
+    "name": "s08 Imperial Transport"
+  },
+  {
+    "id": 113,
+    "name": "s10 Atomic Age Transport"
+  },
+  {
+    "id": 114,
+    "name": "s13 Gargantua Transport"
+  },
+  {
+    "id": 116,
+    "name": "s07 Renaissance Galleon"
+  },
+  {
+    "id": 117,
+    "name": "s08 Imperial Battleship"
+  },
+  {
+    "id": 118,
+    "name": "s09 Royal Battleship"
+  },
+  {
+    "id": 119,
+    "name": "s11 Bismarck Battleship"
+  },
+  {
+    "id": 120,
+    "name": "s13 Leviathon Battleship"
+  },
+  {
+    "id": 121,
+    "name": "Inf10 - Machine Gun"
+  },
+  {
+    "id": 122,
+    "name": "s07 Renaissance Battleship [Galleon]"
+  },
+  {
+    "id": 123,
+    "name": "s05 Byzantine Battleship [Septrireme]"
+  },
+  {
+    "id": 126,
+    "name": "s11 Enterprise Aircraft Carrier"
+  },
+  {
+    "id": 127,
+    "name": "s13 Nexus Carrier"
+  },
+  {
+    "id": 130,
+    "name": "a Bomber 13 B-122 Wyvern"
+  },
+  {
+    "id": 131,
+    "name": "s12 Nautilus Submarine"
+  },
+  {
+    "id": 132,
+    "name": "s14 Hammerhead Submarine"
+  },
+  {
+    "id": 133,
+    "name": "s12 Trident Submarine"
+  },
+  {
+    "id": 134,
+    "name": "s14 Triton Submarine"
+  },
+  {
+    "id": 137,
+    "name": "Cav04 - Bronze Spear Cavalry"
+  },
+  {
+    "id": 138,
+    "name": "Cav05 - Cataphract"
+  },
+  {
+    "id": 139,
+    "name": "Cav06 - Knight"
+  },
+  {
+    "id": 140,
+    "name": "a HelicopterAT13 Spectre"
+  },
+  {
+    "id": 146,
+    "name": "10 AA - Tank"
+  },
+  {
+    "id": 149,
+    "name": "Inf11 - Flame Thrower"
+  },
+  {
+    "id": 150,
+    "name": "Inf13 - Sentinel"
+  },
+  {
+    "id": 151,
+    "name": "Inf14 - Guardian"
+  },
+  {
+    "id": 152,
+    "name": "Inf10 - Trench Mortar"
+  },
+  {
+    "id": 153,
+    "name": "Tank10  Mk V"
+  },
+  {
+    "id": 154,
+    "name": "Tank11 Panzer"
+  },
+  {
+    "id": 155,
+    "name": "Tank12  M1A1"
+  },
+  {
+    "id": 157,
+    "name": "Tank13 Gladiator"
+  },
+  {
+    "id": 163,
+    "name": "s10 Cruiser"
+  },
+  {
+    "id": 174,
+    "name": "Gun AT14 Hercules AT Gun"
+  },
+  {
+    "id": 185,
+    "name": "s06 Middle Age Galley"
+  },
+  {
+    "id": 193,
+    "name": "s10 Good Hope Frigate"
+  },
+  {
+    "id": 198,
+    "name": "s04 Bronze Galley"
+  },
+  {
+    "id": 204,
+    "name": "Inf10 - Doughboy"
+  },
+  {
+    "id": 205,
+    "name": "s07 Renaissance Frigate"
+  },
+  {
+    "id": 210,
+    "name": "a Fighter13 F-48 Jackal"
+  },
+  {
+    "id": 211,
+    "name": "s11 Fishing Boat Modern"
+  },
+  {
+    "id": 217,
+    "name": "a BomberNuc12 B-52"
+  },
+  {
+    "id": 219,
+    "name": "Inf12 - Heavy Mortar"
+  },
+  {
+    "id": 234,
+    "name": "s13 Juggernaut Frigate"
+  },
+  {
+    "id": 236,
+    "name": "Cav07 - Royal Cuirassier (Sword)"
+  },
+  {
+    "id": 241,
+    "name": "s05 Byzantine Galley"
+  },
+  {
+    "id": 246,
+    "name": "s11 Warrington"
+  },
+  {
+    "id": 248,
+    "name": "Gun AT13 Thor AT Gun"
+  },
+  {
+    "id": 249,
+    "name": "s08 Imperial Frigate"
+  },
+  {
+    "id": 250,
+    "name": "s10 U Boat"
+  },
+  {
+    "id": 252,
+    "name": "s04 Bronze Frigate"
+  },
+  {
+    "id": 254,
+    "name": "s06 Middle Ages Battleship [Decereme]"
+  },
+  {
+    "id": 255,
+    "name": "s06 Middle Age Frigate"
+  },
+  {
+    "id": 257,
+    "name": "s04 Bronze Battleship [Pentakonter]"
+  },
+  {
+    "id": 258,
+    "name": "s09 Royal Frigate"
+  },
+  {
+    "id": 277,
+    "name": "Arch04 - Elephant Archer"
+  },
+  {
+    "id": 290,
+    "name": "a Helicopter Sea King 12"
+  },
+  {
+    "id": 304,
+    "name": "a AT Fighter12 A-10"
+  },
+  {
+    "id": 305,
+    "name": "a HelicopterGunShip12 Gun Ship"
+  },
+  {
+    "id": 309,
+    "name": "s09 Royal Galleon"
+  },
+  {
+    "id": 311,
+    "name": "Cav07 - Carabineers (gun)"
+  },
+  {
+    "id": 312,
+    "name": "Cav09 - Imperial Cuirassier Sword"
+  },
+  {
+    "id": 324,
+    "name": "s05 Byzantine Frigate"
+  },
+  {
+    "id": 329,
+    "name": "a Strafe Fighter12 Stealth Fighter"
+  },
+  {
+    "id": 330,
+    "name": "a Fighter14 F-96 Nebula"
+  },
+  {
+    "id": 332,
+    "name": "s13 Digital Fishing Boat"
+  },
+  {
+    "id": 365,
+    "name": "s08 Fishing Boat Imperial"
+  },
+  {
+    "id": 368,
+    "name": "Inf08 - Halberdier"
+  },
+  {
+    "id": 376,
+    "name": "a HelicopterXprt12 Chinook Transport 12"
+  },
+  {
+    "id": 379,
+    "name": "a Bomber 10 Gotha"
+  },
+  {
+    "id": 380,
+    "name": "a Bomber 11 Heinkel 111"
+  },
+  {
+    "id": 381,
+    "name": "s13 Sagitarian Cruiser"
+  },
+  {
+    "id": 385,
+    "name": "Tank11 Sherman"
+  },
+  {
+    "id": 388,
+    "name": "Tank10 A7V"
+  },
+  {
+    "id": 392,
+    "name": "Tank12 Leopard"
+  },
+  {
+    "id": 399,
+    "name": "s10 Dreadnought Battleship"
+  },
+  {
+    "id": 407,
+    "name": "Field Medic 11"
+  },
+  {
+    "id": 512,
+    "name": "Inf09 - Elite Guard"
+  },
+  {
+    "id": 626,
+    "name": "13 AA Tank Skywatcher"
+  },
+  {
+    "id": 657,
+    "name": "Inf10 - Grenade Launcher"
+  },
+  {
+    "id": 663,
+    "name": "Tank14 Centurion"
+  },
+  {
+    "id": 665,
+    "name": "Field Medic - Imperial"
+  },
+  {
+    "id": 668,
+    "name": "Field Medic 13"
+  },
+  {
+    "id": 673,
+    "name": "Inf08 - Sharpshooter"
+  },
+  {
+    "id": 674,
+    "name": "Inf10 - Sniper"
+  },
+  {
+    "id": 676,
+    "name": "Inf08 - Hand Cannoneer"
+  },
+  {
+    "id": 677,
+    "name": "Inf05 - Viking"
+  },
+  {
+    "id": 678,
+    "name": "Inf05 - Barbarian"
+  },
+  {
+    "id": 679,
+    "name": "Inf09 - Partisan"
+  },
+  {
+    "id": 680,
+    "name": "a CarrierFighter13 Avenger"
+  },
+  {
+    "id": 729,
+    "name": "Arch05 - Composite Bow(Flaming)"
+  },
+  {
+    "id": 733,
+    "name": "Arch06 - Long Bow(Flaming)"
+  },
+  {
+    "id": 735,
+    "name": "spc Spy Satellite"
+  },
+  {
+    "id": 741,
+    "name": "14 Anti Missile Battery"
+  },
+  {
+    "id": 742,
+    "name": "Inf04 - Short Sword(Crusader)"
+  },
+  {
+    "id": 743,
+    "name": "Inf06 - LongSword(Crusader)"
+  },
+  {
+    "id": 744,
+    "name": "Cav04 - Bronze Spear Cavalry(Crusader)"
+  },
+  {
+    "id": 745,
+    "name": "Cav06 - Knight(Crusader)"
+  }
+]

@@ -1,0 +1,38 @@
+# Publicação, proveniência e dados locais
+
+## Conteúdo publicado
+
+- Documentação das decisões, correções, arquivos, endereços e limites.
+- Catálogo de 100 unidades especiais e inventário de 211 unidades com seus sons.
+- Roteiro, relatórios de geração e transcrição das 140 falas.
+- **140 WAVs sintéticos completos**, com manifesto SHA-256.
+- Duas amostras apenas de áudio novo, sem trechos de gravações originais.
+- ZIP com os arquivos de mídia e sua estrutura de pastas.
+- Scripts históricos selecionados e referências de recuperação.
+- Verificadores de integridade sem escrita na instalação.
+
+## Conteúdo local não publicado
+
+EXEs, DLLs, SSAs, bancos DAT completos, SSTs, modelos gráficos, saves, gravações extraídas, pesos de IA e checkouts integrais de terceiros permanecem locais. O usuário acrescentou expressamente os novos arquivos de voz ao escopo público.
+
+Nos relatórios, a raiz da instalação foi substituída por `${GAME_ROOT}`, o workspace por `${WORKSPACE}` e o perfil pessoal por `${USERPROFILE}`. Tokens, credenciais, arquivos de ambiente e inventário de contas não são incluídos.
+
+## Proveniência
+
+| Componente | Origem |
+|---|---|
+| Jogo e recursos originais | instalação GOG local, não redistribuída |
+| Age of AI | [Grille](https://github.com/Grille/Empire-Earth-Age-of-AI), release 0.2 verificada |
+| Esquemas de bancos | [EE-modders/Empire-Earth---DB-Editor](https://github.com/EE-modders/Empire-Earth---DB-Editor) |
+| Síntese | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox), Nano local |
+| Transcrição | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper), tiny.en e uma revisão base.en |
+| Inspeção e testes | pefile, Capstone, Keystone e Unicorn |
+| Documentos, roteiros e scripts de personalização | produzidos durante esta colaboração |
+
+As licenças de terceiros continuam próprias de cada projeto. Não se atribui aqui licença sobre o jogo, atores, personagens, recursos ou código de terceiros. A publicação não representa endosso dos desenvolvedores ou intérpretes.
+
+## Origem sintética dos áudios
+
+Os WAVs novos são síntese condicionada por amostras da instalação; não são gravações novas feitas pelos atores originais. A documentação explicita isso e conserva roteiro e ferramenta.
+
+O ZIP permite baixar integralmente as falas sem obter pesos do sintetizador. Ele não inclui EXE nem banco do jogo e, sozinho, não habilita a alternância de uma instalação limpa.

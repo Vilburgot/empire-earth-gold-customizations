@@ -1,0 +1,47 @@
+{
+  "new_clips": 140,
+  "voice_profiles": 28,
+  "original_voice_entries_extended": 309,
+  "normal_unit_records_covered_in_aoc": 142,
+  "transcription_checks_passed": 140,
+  "secondary_transcription_checks": 1,
+  "wav_total_bytes": 4034834,
+  "wav_format": "PCM_U8 mono 22050 Hz",
+  "games": [
+    {
+      "game": "Empire Earth",
+      "sha256": "cf86c65acff8af343b384c50cadad8bf68e50872bc749bf2a2f996420add2242",
+      "large_address_aware": true,
+      "initial_citizens_250_preserved": true,
+      "civ_points_1000_preserved": true
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "sha256": "1a8ac33eb40a196e66ea529f0bcdb3bf6bffb37a87b6124d9cfd09ea6b67dc50",
+      "large_address_aware": true,
+      "initial_citizens_250_preserved": true,
+      "civ_points_1000_preserved": true
+    }
+  ],
+  "native_load_tests": [
+    {
+      "game": "Empire Earth",
+      "pid": 10492,
+      "loaded_sound_records": 1105,
+      "new_sound_objects": 140,
+      "unique_loaded_samples": 140,
+      "all_wav_files_loaded_by_native_engine": true
+    },
+    {
+      "game": "Art of Conquest",
+      "pid": 11172,
+      "loaded_sound_records": 1227,
+      "new_sound_objects": 140,
+      "unique_loaded_samples": 140,
+      "all_wav_files_loaded_by_native_engine": true
+    }
+  ],
+  "elite_building_and_unique_headquarters_preserved": true,
+  "cargo_12_preserved": true,
+  "greek_and_nonverbal_originals_unchanged": true
+}

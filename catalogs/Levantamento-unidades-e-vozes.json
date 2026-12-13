@@ -1,0 +1,1690 @@
+[
+  {
+    "id": 1,
+    "unidade": "Priest",
+    "Action sound 1": "sounds\\dp1grunt3.wav",
+    "Action sound 2": "sounds\\dp1grunt4.wav",
+    "Selection sound 1": "sounds\\dp1grunt1.wav",
+    "Selection sound 2": "sounds\\dp1grunt2.wav"
+  },
+  {
+    "id": 2,
+    "unidade": "Cav09 - Dragoon (gun)",
+    "Action sound 1": "sounds\\dv2ruetheday.wav",
+    "Action sound 2": "sounds\\dv2forthecity.wav",
+    "Selection sound 1": "sounds\\dv2ready.wav",
+    "Selection sound 2": "sounds\\dv2serveyou.wav"
+  },
+  {
+    "id": 3,
+    "unidade": "a HelicopterXprt13 Pegasus",
+    "Action sound 1": "sounds\\nv3roger.wav",
+    "Action sound 2": "sounds\\nv3ten4.wav",
+    "Selection sound 1": "sounds\\nv3sir.wav",
+    "Selection sound 2": "sounds\\nv3readysir.wav"
+  },
+  {
+    "id": 5,
+    "unidade": "a Fighter11 Spitfire",
+    "Action sound 1": "sounds\\jv3ten4.wav",
+    "Action sound 2": "sounds\\jv3roger.wav",
+    "Selection sound 1": "sounds\\jv3readysir2.wav",
+    "Selection sound 2": "sounds\\jv3standingby.wav"
+  },
+  {
+    "id": 6,
+    "unidade": "a Helicopter Apache Longbow 12",
+    "Action sound 1": "sounds\\dv3roger.wav",
+    "Action sound 2": "sounds\\dv3affirmative2.wav",
+    "Selection sound 1": "sounds\\dv3readysir2.wav",
+    "Selection sound 2": "sounds\\dv3goahead2.wav"
+  },
+  {
+    "id": 7,
+    "unidade": "a HelicopterGunShip13 Reaper",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3siryessir2.wav",
+    "Selection sound 1": "sounds\\kv3awaitingorders2.wav",
+    "Selection sound 2": "sounds\\kv3standingby.wav"
+  },
+  {
+    "id": 8,
+    "unidade": "a Fighter12 F-15",
+    "Action sound 1": "sounds\\dv3letsgo2.wav",
+    "Action sound 2": "sounds\\dv3siryessir2.wav",
+    "Selection sound 1": "sounds\\dv3yescommander2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 9,
+    "unidade": "a Bomber 12 Stealth B-2",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3siryessir2.wav",
+    "Selection sound 1": "sounds\\kv3awaitingorders2.wav",
+    "Selection sound 2": "sounds\\kv3yessir2.wav"
+  },
+  {
+    "id": 10,
+    "unidade": "Arch03 - Simple Bowman",
+    "Action sound 1": "sounds\\ds2sigenun.wav",
+    "Action sound 2": "sounds\\ds2stoma.wav",
+    "Selection sound 1": "sounds\\ds2kalos.wav",
+    "Selection sound 2": "sounds\\ds2tauta.wav"
+  },
+  {
+    "id": 11,
+    "unidade": "Arch06 - Cavalry Archer",
+    "Action sound 1": "sounds\\dv1deathtoheathens.wav",
+    "Action sound 2": "sounds\\dv1forthethrone.wav",
+    "Selection sound 1": "sounds\\dv1myliege.wav",
+    "Selection sound 2": "sounds\\dv1yesgreatone.wav"
+  },
+  {
+    "id": 12,
+    "unidade": "Arch04 - Chariot Archer",
+    "Action sound 1": "sounds\\dv1okmylord.wav",
+    "Action sound 2": "sounds\\dv1outstanding.wav",
+    "Selection sound 1": "sounds\\Shorsewine-8.wav",
+    "Selection sound 2": "sounds\\horsewine3SID149.wav"
+  },
+  {
+    "id": 13,
+    "unidade": "Cav04 - War Elephant",
+    "Action sound 1": "sounds\\kv1withhonor.wav",
+    "Action sound 2": "sounds\\kv1withmylife.wav",
+    "Selection sound 1": "sounds\\SElephantroar1-8.wav",
+    "Selection sound 2": "sounds\\SElephantroar1-8.wav"
+  },
+  {
+    "id": 14,
+    "unidade": "Gun Spear04 Stone Thrower",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 15,
+    "unidade": "Arch05 - Composite Bow",
+    "Action sound 1": "sounds\\dv1forgod.wav",
+    "Action sound 2": "sounds\\dv1archersforward.wav",
+    "Selection sound 1": "sounds\\dv1whereigo.wav",
+    "Selection sound 2": "sounds\\dv1whocankill.wav"
+  },
+  {
+    "id": 16,
+    "unidade": "Arch05 - Cross Bow",
+    "Action sound 1": "sounds\\kv1okmylord.wav",
+    "Action sound 2": "sounds\\kv1forgod.wav",
+    "Selection sound 1": "sounds\\kv1mylord.wav",
+    "Selection sound 2": "sounds\\kv1yesmylord.wav"
+  },
+  {
+    "id": 17,
+    "unidade": "Arch06 - Long Bow",
+    "Action sound 1": "sounds\\kv1deathtoheathens.wav",
+    "Action sound 2": "sounds\\kv1withheart.wav",
+    "Selection sound 1": "sounds\\kv1yourservice.wav",
+    "Selection sound 2": "sounds\\kv1yesmylord.wav"
+  },
+  {
+    "id": 18,
+    "unidade": "Gun AT12 120mm At Gun",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 19,
+    "unidade": "AA10 - Stinger Soldier",
+    "Action sound 1": "sounds\\jv3ofcourse.wav",
+    "Action sound 2": "sounds\\jv3siryessir.wav",
+    "Selection sound 1": "sounds\\jv3readysir.wav",
+    "Selection sound 2": "sounds\\jv3yescommander.wav"
+  },
+  {
+    "id": 20,
+    "unidade": "Inf01 - Clubman",
+    "Action sound 1": "sounds\\dv1grunt3.wav",
+    "Action sound 2": "sounds\\dv1grunt4.wav",
+    "Selection sound 1": "sounds\\dv1grunt1.wav",
+    "Selection sound 2": "sounds\\dv1grunt5.wav"
+  },
+  {
+    "id": 21,
+    "unidade": "Inf03 - Maceman",
+    "Action sound 1": "sounds\\ds2talas.wav",
+    "Action sound 2": "sounds\\ds2stoma.wav",
+    "Selection sound 1": "sounds\\ds2kalos.wav",
+    "Selection sound 2": "sounds\\ds2tauta.wav"
+  },
+  {
+    "id": 22,
+    "unidade": "Inf04 - Short Sword",
+    "Action sound 1": "sounds\\wv1attack.wav",
+    "Action sound 2": "sounds\\wv1withheart.wav",
+    "Selection sound 1": "sounds\\wv1readylord.wav",
+    "Selection sound 2": "sounds\\wv1sire.wav"
+  },
+  {
+    "id": 23,
+    "unidade": "Inf06 - LongSword",
+    "Action sound 1": "sounds\\dv1forhonor.wav",
+    "Action sound 2": "sounds\\dv1swordforward.wav",
+    "Selection sound 1": "sounds\\dv1melord.wav",
+    "Selection sound 2": "sounds\\dv1yeslord.wav"
+  },
+  {
+    "id": 24,
+    "unidade": "Inf02 - Spearman",
+    "Action sound 1": "sounds\\ds2sigenun.wav",
+    "Action sound 2": "sounds\\ds2pos.wav",
+    "Selection sound 1": "sounds\\ds2nai.wav",
+    "Selection sound 2": "sounds\\ds2tauta.wav"
+  },
+  {
+    "id": 25,
+    "unidade": "Inf04 - Phalanx",
+    "Action sound 1": "sounds\\kv1forhonor.wav",
+    "Action sound 2": "sounds\\kv1forthethrone.wav",
+    "Selection sound 1": "sounds\\kv1wherego.wav",
+    "Selection sound 2": "sounds\\kv1yourorders.wav"
+  },
+  {
+    "id": 26,
+    "unidade": "Inf06 - Pikeman",
+    "Action sound 1": "sounds\\dv1pikemenforward.wav",
+    "Action sound 2": "sounds\\dv1attack.wav",
+    "Selection sound 1": "sounds\\dv1sire.wav",
+    "Selection sound 2": "sounds\\dv1yeslord.wav"
+  },
+  {
+    "id": 28,
+    "unidade": "Inf07 - Arquebus",
+    "Action sound 1": "sounds\\kv2consider.wav",
+    "Action sound 2": "sounds\\kv2forthecity.wav",
+    "Selection sound 1": "sounds\\kv2yourcommand.wav",
+    "Selection sound 2": "sounds\\kv2serveyou.wav"
+  },
+  {
+    "id": 29,
+    "unidade": "Inf08 - Musketeer",
+    "Action sound 1": "sounds\\kv2headswillroll.wav",
+    "Action sound 2": "sounds\\kv2willbedone.wav",
+    "Selection sound 1": "sounds\\kv2assist.wav",
+    "Selection sound 2": "sounds\\kv2serveyou.wav"
+  },
+  {
+    "id": 30,
+    "unidade": "Inf09 - Grenadier",
+    "Action sound 1": "sounds\\kv2alive.wav",
+    "Action sound 2": "sounds\\kv2headswillroll.wav",
+    "Selection sound 1": "sounds\\kv2yourcommand.wav",
+    "Selection sound 2": "sounds\\kv2assist.wav"
+  },
+  {
+    "id": 31,
+    "unidade": "Inf11 - Marine",
+    "Action sound 1": "sounds\\kv3siryessir.wav",
+    "Action sound 2": "sounds\\kv3yourcommand.wav",
+    "Selection sound 1": "sounds\\kv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\kv3sir.wav"
+  },
+  {
+    "id": 32,
+    "unidade": "Citizen",
+    "Action sound 1": "sounds\\dv2grunt6.wav",
+    "Action sound 2": "sounds\\dv2grunt3.wav",
+    "Selection sound 1": "sounds\\dv1gruntq2.wav",
+    "Selection sound 2": "sounds\\dv2grunt4.wav"
+  },
+  {
+    "id": 44,
+    "unidade": "s08 Gunboat Cruiser",
+    "Action sound 1": "sounds\\fv2readycannons.wav",
+    "Action sound 2": "sounds\\fv2fullbroadside.wav",
+    "Selection sound 1": "sounds\\fv2orderscaptain.wav",
+    "Selection sound 2": "sounds\\fv2captain.wav"
+  },
+  {
+    "id": 51,
+    "unidade": "a Helicopter Sea King II 13",
+    "Action sound 1": "sounds\\dv3ten42.wav",
+    "Action sound 2": "sounds\\dv3command2.wav",
+    "Selection sound 1": "sounds\\dv3sir2.wav",
+    "Selection sound 2": "sounds\\dv3readysir2.wav"
+  },
+  {
+    "id": 57,
+    "unidade": "s08 Imperial Galleon",
+    "Action sound 1": "sounds\\kv2fullbroadside.wav",
+    "Action sound 2": "sounds\\kv2fireabroadside.wav",
+    "Selection sound 1": "sounds\\kv2orderscaptain.wav",
+    "Selection sound 2": "sounds\\kv2captain.wav"
+  },
+  {
+    "id": 70,
+    "unidade": "a BomberNuc11 B-29",
+    "Action sound 1": "sounds\\jv3roger.wav",
+    "Action sound 2": "sounds\\jv3byyourcommand2.wav",
+    "Selection sound 1": "sounds\\jv3readysir2.wav",
+    "Selection sound 2": "sounds\\jv3yescommander2.wav"
+  },
+  {
+    "id": 71,
+    "unidade": "a Strafe Fighter10 Fokker DR.1",
+    "Action sound 1": "sounds\\kv3siryessir2.wav",
+    "Action sound 2": "sounds\\kv3ten4.wav",
+    "Selection sound 1": "sounds\\kv3standingby.wav",
+    "Selection sound 2": "sounds\\kv3readysir2.wav"
+  },
+  {
+    "id": 72,
+    "unidade": "a Fighter10 Sopwith Camel F.1",
+    "Action sound 1": "sounds\\dv3ten42.wav",
+    "Action sound 2": "sounds\\dv3roger.wav",
+    "Selection sound 1": "sounds\\dv3yescommander2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 75,
+    "unidade": "a Strafe Fighter11 ME109",
+    "Action sound 1": "sounds\\fv3ten4.wav",
+    "Action sound 2": "sounds\\fv3roger.wav",
+    "Selection sound 1": "sounds\\fv3goahead.wav",
+    "Selection sound 2": "sounds\\fv3yescommander2.wav"
+  },
+  {
+    "id": 77,
+    "unidade": "a Fighter11 P51",
+    "Action sound 1": "sounds\\dv3letsgo2.wav",
+    "Action sound 2": "sounds\\dv3affirmative2.wav",
+    "Selection sound 1": "sounds\\dv3readysir2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 79,
+    "unidade": "a Bomber 11 B-17",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3ten4.wav",
+    "Selection sound 1": "sounds\\kv3standingby.wav",
+    "Selection sound 2": "sounds\\kv3goahead.wav"
+  },
+  {
+    "id": 80,
+    "unidade": "a CarrierFighter12 F-14",
+    "Action sound 1": "sounds\\jv3roger.wav",
+    "Action sound 2": "sounds\\jv3ten4.wav",
+    "Selection sound 1": "sounds\\jv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\jv3yescommander2.wav"
+  },
+  {
+    "id": 82,
+    "unidade": "a AT Fighter11 Typhoon",
+    "Action sound 1": "sounds\\dv3roger.wav",
+    "Action sound 2": "sounds\\dv3affirmative2.wav",
+    "Selection sound 1": "sounds\\dv3yessir2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 85,
+    "unidade": "a CarrierFighter11 Corsair1",
+    "Action sound 1": "sounds\\dv3siryessir2.wav",
+    "Action sound 2": "sounds\\dv3affirmative2.wav",
+    "Selection sound 1": "sounds\\dv3standingby2.wav",
+    "Selection sound 2": "sounds\\dv3sir2.wav"
+  },
+  {
+    "id": 86,
+    "unidade": "a Strafe Fighter11 ME262",
+    "Action sound 1": "sounds\\kv3yourcommand2.wav",
+    "Action sound 2": "sounds\\kv3affirmative2.wav",
+    "Selection sound 1": "sounds\\kv3awaitingorders2.wav",
+    "Selection sound 2": "sounds\\kv3readysir2.wav"
+  },
+  {
+    "id": 87,
+    "unidade": "a BomberNuc13 Titan",
+    "Action sound 1": "sounds\\kv3ten4.wav",
+    "Action sound 2": "sounds\\kv3siryessir2.wav",
+    "Selection sound 1": "sounds\\kv3sir2.wav",
+    "Selection sound 2": "sounds\\kv3yescommander2.wav"
+  },
+  {
+    "id": 88,
+    "unidade": "a Strafe Fighter13 Talon",
+    "Action sound 1": "sounds\\fv3ten4.wav",
+    "Action sound 2": "sounds\\fv3roger.wav",
+    "Selection sound 1": "sounds\\fv3goahead.wav",
+    "Selection sound 2": "sounds\\fv3yescommander2.wav"
+  },
+  {
+    "id": 89,
+    "unidade": "a Strafe Fighter14 Phoenix",
+    "Action sound 1": "sounds\\jv3byyourcommand2.wav",
+    "Action sound 2": "sounds\\kv3affirmative2.wav",
+    "Selection sound 1": "sounds\\jv3yescommander2.wav",
+    "Selection sound 2": "sounds\\jv3readysir2.wav"
+  },
+  {
+    "id": 90,
+    "unidade": "a Balloon10 Observation Balloon",
+    "Action sound 1": "sounds\\wv3youcommand.wav",
+    "Action sound 2": "sounds\\wv3ten4.wav",
+    "Selection sound 1": "sounds\\wv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\wv3readysir.wav"
+  },
+  {
+    "id": 91,
+    "unidade": "Gun AT10 57mm AT Gun",
+    "Action sound 1": "sounds\\dv3ten4.wav",
+    "Action sound 2": "sounds\\dv3siryessir.wav",
+    "Selection sound 1": "sounds\\dv3sir.wav",
+    "Selection sound 2": "sounds\\dv3readysir.wav"
+  },
+  {
+    "id": 92,
+    "unidade": "Inf11 - Bazooka Infantry",
+    "Action sound 1": "sounds\\dv3prepare.wav",
+    "Action sound 2": "sounds\\dv3siryessir.wav",
+    "Selection sound 1": "sounds\\dv3standingby.wav",
+    "Selection sound 2": "sounds\\dv3yessir.wav"
+  },
+  {
+    "id": 96,
+    "unidade": "Inf05 - Pilum",
+    "Action sound 1": "sounds\\kv1withheart.wav",
+    "Action sound 2": "sounds\\kv1tovictory.wav",
+    "Selection sound 1": "sounds\\kv1wherego.wav",
+    "Selection sound 2": "sounds\\kv1readylord.wav"
+  },
+  {
+    "id": 97,
+    "unidade": "s03 Copper Galley",
+    "Action sound 1": "sounds\\ds2sigenun.wav",
+    "Action sound 2": "sounds\\ds2emoige.wav",
+    "Selection sound 1": "sounds\\ds2stoma.wav",
+    "Selection sound 2": "sounds\\ds2tlemon.wav"
+  },
+  {
+    "id": 101,
+    "unidade": "Gun Artillery13 Colossus",
+    "Action sound 1": "sounds\\dv3affirmative2.wav",
+    "Action sound 2": "sounds\\dv3siryessir2.wav",
+    "Selection sound 1": "sounds\\dv3yescommander2.wav",
+    "Selection sound 2": "sounds\\dv3goahead2.wav"
+  },
+  {
+    "id": 102,
+    "unidade": "Siege04 - Ram",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 103,
+    "unidade": "Siege04 - Tower",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 104,
+    "unidade": "Gun Siege04 Catapult",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 105,
+    "unidade": "Gun Siege06 Trebuchet",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 106,
+    "unidade": "Gun Cannon07 - Culverin Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 107,
+    "unidade": "Gun Siege09 Serpentine Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 108,
+    "unidade": "s02 Fishing Boat Stone",
+    "Action sound 1": "sounds\\ds2esto.wav",
+    "Action sound 2": "sounds\\ds2talas.wav",
+    "Selection sound 1": "sounds\\ds2deute.wav",
+    "Selection sound 2": "sounds\\ds2emoige.wav"
+  },
+  {
+    "id": 109,
+    "unidade": "s04 Fishing Boat Bronze",
+    "Action sound 1": "sounds\\dv1setfullsail2.wav",
+    "Action sound 2": "sounds\\dv1ayeaye2.wav",
+    "Selection sound 1": "sounds\\dv1ahoy.wav",
+    "Selection sound 2": "sounds\\dv1argh.wav"
+  },
+  {
+    "id": 110,
+    "unidade": "s03 Copper Transport",
+    "Action sound 1": "sounds\\ds2tigar.wav",
+    "Action sound 2": "sounds\\ds2esto.wav",
+    "Selection sound 1": "sounds\\ds2emoige.wav",
+    "Selection sound 2": "sounds\\ds2sunte.wav"
+  },
+  {
+    "id": 111,
+    "unidade": "s04 Bronze Transport",
+    "Action sound 1": "sounds\\kv1hoistsails.wav",
+    "Action sound 2": "sounds\\kv1ayeaye.wav",
+    "Selection sound 1": "sounds\\kv1allhands.wav",
+    "Selection sound 2": "sounds\\kv1ahoy.wav"
+  },
+  {
+    "id": 112,
+    "unidade": "s08 Imperial Transport",
+    "Action sound 1": "sounds\\dv2raiseachor2.wav",
+    "Action sound 2": "sounds\\dv2fullbroadside2.wav",
+    "Selection sound 1": "sounds\\dv2lowerachor2.wav",
+    "Selection sound 2": "sounds\\dv2helmsmen2.wav"
+  },
+  {
+    "id": 113,
+    "unidade": "s10 Atomic Age Transport",
+    "Action sound 1": "sounds\\jv3settingcourse.wav",
+    "Action sound 2": "sounds\\jv3plottingcourse.wav",
+    "Selection sound 1": "sounds\\jv3ourcoursesir.wav",
+    "Selection sound 2": "sounds\\jv3wheretosir.wav"
+  },
+  {
+    "id": 114,
+    "unidade": "s13 Gargantua Transport",
+    "Action sound 1": "sounds\\fv3settingcourse.wav",
+    "Action sound 2": "sounds\\fv3plottingnew.wav",
+    "Selection sound 1": "sounds\\fv3bridgehere.wav",
+    "Selection sound 2": "sounds\\fv3wheretosir.wav"
+  },
+  {
+    "id": 115,
+    "unidade": "s03 Copper Battleship [Galley]",
+    "Action sound 1": "sounds\\ds2pos.wav",
+    "Action sound 2": "sounds\\ds2stoma.wav",
+    "Selection sound 1": "sounds\\ds2tauta.wav",
+    "Selection sound 2": "sounds\\ds2tlemon.wav"
+  },
+  {
+    "id": 116,
+    "unidade": "s07 Renaissance Galleon",
+    "Action sound 1": "sounds\\wv2fireabroadside.wav",
+    "Action sound 2": "sounds\\wv2setthejib.wav",
+    "Selection sound 1": "sounds\\wv2captain.wav",
+    "Selection sound 2": "sounds\\wv2orderscaptain.wav"
+  },
+  {
+    "id": 117,
+    "unidade": "s08 Imperial Battleship",
+    "Action sound 1": "sounds\\dv2firebroadside2.wav",
+    "Action sound 2": "sounds\\dv2readycannons2.wav",
+    "Selection sound 1": "sounds\\dv2orderscaptain2.wav",
+    "Selection sound 2": "sounds\\dv2captain.wav"
+  },
+  {
+    "id": 118,
+    "unidade": "s09 Royal Battleship",
+    "Action sound 1": "sounds\\kv2fireabroadside.wav",
+    "Action sound 2": "sounds\\kv2fullbroadside.wav",
+    "Selection sound 1": "sounds\\kv2captain.wav",
+    "Selection sound 2": "sounds\\kv2orderscaptain.wav"
+  },
+  {
+    "id": 119,
+    "unidade": "s11 Bismarck Battleship",
+    "Action sound 1": "sounds\\dv3plottingnew.wav",
+    "Action sound 2": "sounds\\dv3settingcourse.wav",
+    "Selection sound 1": "sounds\\dv3firstofficer.wav",
+    "Selection sound 2": "sounds\\dv3bridgehere.wav"
+  },
+  {
+    "id": 120,
+    "unidade": "s13 Leviathon Battleship",
+    "Action sound 1": "sounds\\jv3plottingcourse.wav",
+    "Action sound 2": "sounds\\jv3settingcourse.wav",
+    "Selection sound 1": "sounds\\jv3firstofficer.wav",
+    "Selection sound 2": "sounds\\jv3bridgehere.wav"
+  },
+  {
+    "id": 121,
+    "unidade": "Inf10 - Machine Gun",
+    "Action sound 1": "sounds\\jv3siryessir.wav",
+    "Action sound 2": "sounds\\jv3byyourcommand.wav",
+    "Selection sound 1": "sounds\\jv3yescommander.wav",
+    "Selection sound 2": "sounds\\jv3caniassist.wav"
+  },
+  {
+    "id": 122,
+    "unidade": "s07 Renaissance Battleship [Galleon]",
+    "Action sound 1": "sounds\\fv2loweranchor.wav",
+    "Action sound 2": "sounds\\fv2fullbroadside.wav",
+    "Selection sound 1": "sounds\\fv2orderscaptain.wav",
+    "Selection sound 2": "sounds\\fv2captain.wav"
+  },
+  {
+    "id": 123,
+    "unidade": "s05 Byzantine Battleship [Septrireme]",
+    "Action sound 1": "sounds\\fv1setfullsail.wav",
+    "Action sound 2": "sounds\\fv1ayeaye.wav",
+    "Selection sound 1": "sounds\\fv1ahoy.wav",
+    "Selection sound 2": "sounds\\fv1allhands.wav"
+  },
+  {
+    "id": 126,
+    "unidade": "s11 Enterprise Aircraft Carrier",
+    "Action sound 1": "sounds\\wv3settingcourse.wav",
+    "Action sound 2": "sounds\\wv3plottingnew.wav",
+    "Selection sound 1": "sounds\\wv3bridgehere.wav",
+    "Selection sound 2": "sounds\\wv3wheretosir.wav"
+  },
+  {
+    "id": 127,
+    "unidade": "s13 Nexus Carrier",
+    "Action sound 1": "sounds\\dv3settingcourse.wav",
+    "Action sound 2": "sounds\\dv3plottingnew.wav",
+    "Selection sound 1": "sounds\\dv3firstofficer.wav",
+    "Selection sound 2": "sounds\\dv3attentionondeck.wav"
+  },
+  {
+    "id": 130,
+    "unidade": "a Bomber 13 B-122 Wyvern",
+    "Action sound 1": "sounds\\nv3affirmative.wav",
+    "Action sound 2": "sounds\\nv3roger.wav",
+    "Selection sound 1": "sounds\\nv3standingby.wav",
+    "Selection sound 2": "sounds\\nv3goahead.wav"
+  },
+  {
+    "id": 131,
+    "unidade": "s12 Nautilus Submarine",
+    "Action sound 1": "sounds\\dv3plottingnew.wav",
+    "Action sound 2": "sounds\\dv3settingcourse.wav",
+    "Selection sound 1": "sounds\\dv3wheretosir.wav",
+    "Selection sound 2": "sounds\\dv3ourcourse.wav"
+  },
+  {
+    "id": 132,
+    "unidade": "s14 Hammerhead Submarine",
+    "Action sound 1": "sounds\\jv3settingcourse.wav",
+    "Action sound 2": "sounds\\jv3underway.wav",
+    "Selection sound 1": "sounds\\jv3ourcoursesir.wav",
+    "Selection sound 2": "sounds\\jv3firstofficer.wav"
+  },
+  {
+    "id": 133,
+    "unidade": "s12 Trident Submarine",
+    "Action sound 1": "sounds\\kv3plottingnew.wav",
+    "Action sound 2": "sounds\\kv3settingcourse.wav",
+    "Selection sound 1": "sounds\\kv3ourcourse.wav",
+    "Selection sound 2": "sounds\\kv3firstofficer.wav"
+  },
+  {
+    "id": 134,
+    "unidade": "s14 Triton Submarine",
+    "Action sound 1": "sounds\\wv3settingcourse.wav",
+    "Action sound 2": "sounds\\wv3plottingnew.wav",
+    "Selection sound 1": "sounds\\wv3bridgehere.wav",
+    "Selection sound 2": "sounds\\wv3firstofficer.wav"
+  },
+  {
+    "id": 136,
+    "unidade": "Cav03 - Horseman",
+    "Action sound 1": "sounds\\ds2talas.wav",
+    "Action sound 2": "sounds\\ds2sunte.wav",
+    "Selection sound 1": "sounds\\horsewine3SID149.wav",
+    "Selection sound 2": "sounds\\Shorsewine-8.wav"
+  },
+  {
+    "id": 137,
+    "unidade": "Cav04 - Bronze Spear Cavalry",
+    "Action sound 1": "sounds\\dv1forthethrone.wav",
+    "Action sound 2": "sounds\\dv1fortheking.wav",
+    "Selection sound 1": "sounds\\Shorsewine-8.wav",
+    "Selection sound 2": "sounds\\horsewine3SID149.wav"
+  },
+  {
+    "id": 138,
+    "unidade": "Cav05 - Cataphract",
+    "Action sound 1": "sounds\\dv1cavalryforward.wav",
+    "Action sound 2": "sounds\\dv1moveout.wav",
+    "Selection sound 1": "sounds\\horsewine3SID149.wav",
+    "Selection sound 2": "sounds\\Shorsewine-8.wav"
+  },
+  {
+    "id": 139,
+    "unidade": "Cav06 - Knight",
+    "Action sound 1": "sounds\\kv1forthethrone.wav",
+    "Action sound 2": "sounds\\kv1withhonor.wav",
+    "Selection sound 1": "sounds\\horsewine3SID149.wav",
+    "Selection sound 2": "sounds\\Shorsewine-8.wav"
+  },
+  {
+    "id": 140,
+    "unidade": "a HelicopterAT13 Spectre",
+    "Action sound 1": "sounds\\wv3ten4.wav",
+    "Action sound 2": "sounds\\wv3youcommand.wav",
+    "Selection sound 1": "sounds\\wv3readysir.wav",
+    "Selection sound 2": "sounds\\wv3awaitingorders.wav"
+  },
+  {
+    "id": 141,
+    "unidade": "Gun Siege07 Basilisk Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 142,
+    "unidade": "Gun Cannon09 - Bronze Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 143,
+    "unidade": "Gun Artillery10 Artillery",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 144,
+    "unidade": "Gun Spear06 Balistae",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 146,
+    "unidade": "10 AA - Tank",
+    "Action sound 1": "sounds\\dv3roger.wav",
+    "Action sound 2": "sounds\\dv3ten42.wav",
+    "Selection sound 1": "sounds\\dv3goahead2.wav",
+    "Selection sound 2": "sounds\\dv3readysir2.wav"
+  },
+  {
+    "id": 149,
+    "unidade": "Inf11 - Flame Thrower",
+    "Action sound 1": "sounds\\kv3ofcourse.wav",
+    "Action sound 2": "sounds\\kv3siryessir.wav",
+    "Selection sound 1": "sounds\\kv3yessir.wav",
+    "Selection sound 2": "sounds\\kv3readysir.wav"
+  },
+  {
+    "id": 150,
+    "unidade": "Inf13 - Sentinel",
+    "Action sound 1": "sounds\\dv3fallout.wav",
+    "Action sound 2": "sounds\\dv3siryessir.wav",
+    "Selection sound 1": "sounds\\dv3sir.wav",
+    "Selection sound 2": "sounds\\dv3yescommander.wav"
+  },
+  {
+    "id": 151,
+    "unidade": "Inf14 - Guardian",
+    "Action sound 1": "sounds\\jv3affirmative.wav",
+    "Action sound 2": "sounds\\jv3ofcourse.wav",
+    "Selection sound 1": "sounds\\jv3yescommander.wav",
+    "Selection sound 2": "sounds\\jv3readysir.wav"
+  },
+  {
+    "id": 152,
+    "unidade": "Inf10 - Trench Mortar",
+    "Action sound 1": "sounds\\jv3letsgo.wav",
+    "Action sound 2": "sounds\\jv3siryessir.wav",
+    "Selection sound 1": "sounds\\jv3readysir.wav",
+    "Selection sound 2": "sounds\\jv3canihelp.wav"
+  },
+  {
+    "id": 153,
+    "unidade": "Tank10  Mk V",
+    "Action sound 1": "sounds\\dv3letsgo2.wav",
+    "Action sound 2": "sounds\\dv3roger.wav",
+    "Selection sound 1": "sounds\\dv3sir2.wav",
+    "Selection sound 2": "sounds\\dv3readysir2.wav"
+  },
+  {
+    "id": 154,
+    "unidade": "Tank11 Panzer",
+    "Action sound 1": "sounds\\wv3youcommand.wav",
+    "Action sound 2": "sounds\\wv3ten4.wav",
+    "Selection sound 1": "sounds\\wv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\wv3readysir.wav"
+  },
+  {
+    "id": 155,
+    "unidade": "Tank12  M1A1",
+    "Action sound 1": "sounds\\dv3ten42.wav",
+    "Action sound 2": "sounds\\dv3siryessir2.wav",
+    "Selection sound 1": "sounds\\dv3goahead2.wav",
+    "Selection sound 2": "sounds\\dv3readysir2.wav"
+  },
+  {
+    "id": 157,
+    "unidade": "Tank13 Gladiator",
+    "Action sound 1": "sounds\\kv3yourcommand2.wav",
+    "Action sound 2": "sounds\\kv3siryessir2.wav",
+    "Selection sound 1": "sounds\\kv3awaitingorders2.wav",
+    "Selection sound 2": "sounds\\kv3standingby.wav"
+  },
+  {
+    "id": 161,
+    "unidade": "Mech Minotaur",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 163,
+    "unidade": "s10 Cruiser",
+    "Action sound 1": "sounds\\jv3settingcourse.wav",
+    "Action sound 2": "sounds\\jv3underway.wav",
+    "Selection sound 1": "sounds\\jv3bridgehere.wav",
+    "Selection sound 2": "sounds\\jv3attentionondeck.wav"
+  },
+  {
+    "id": 168,
+    "unidade": "Mech Ares",
+    "Action sound 1": "sounds\\mechvoice8.wav",
+    "Action sound 2": "sounds\\mechvoice7.wav",
+    "Selection sound 1": "sounds\\mechvoice9.wav",
+    "Selection sound 2": "sounds\\mechvoice9.wav"
+  },
+  {
+    "id": 170,
+    "unidade": "Inf01 - Rock Thrower",
+    "Action sound 1": "sounds\\kgrunt5.wav",
+    "Action sound 2": "sounds\\kgrunt4.wav",
+    "Selection sound 1": "sounds\\kgrunt3.wav",
+    "Selection sound 2": "sounds\\kgrunt1.wav"
+  },
+  {
+    "id": 174,
+    "unidade": "Gun AT14 Hercules AT Gun",
+    "Action sound 1": "sounds\\jv3roger.wav",
+    "Action sound 2": "sounds\\jv3ofcourse2.wav",
+    "Selection sound 1": "sounds\\jv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\jv3yescommander2.wav"
+  },
+  {
+    "id": 185,
+    "unidade": "s06 Middle Age Galley",
+    "Action sound 1": "sounds\\dv1setfullsail2.wav",
+    "Action sound 2": "sounds\\dv1sink2.wav",
+    "Selection sound 1": "sounds\\dv1allhands2.wav",
+    "Selection sound 2": "sounds\\dv1ahoy.wav"
+  },
+  {
+    "id": 187,
+    "unidade": "Gun Artillery08 Bombard",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 193,
+    "unidade": "s10 Good Hope Frigate",
+    "Action sound 1": "sounds\\fv3settingcourse.wav",
+    "Action sound 2": "sounds\\fv3plottingnew.wav",
+    "Selection sound 1": "sounds\\fv3ourcourse.wav",
+    "Selection sound 2": "sounds\\fv3wheretosir.wav"
+  },
+  {
+    "id": 198,
+    "unidade": "s04 Bronze Galley",
+    "Action sound 1": "sounds\\wv1ayeaye.wav",
+    "Action sound 2": "sounds\\wv1sink.wav",
+    "Selection sound 1": "sounds\\wv1allhands.wav",
+    "Selection sound 2": "sounds\\wv1ahoy.wav"
+  },
+  {
+    "id": 204,
+    "unidade": "Inf10 - Doughboy",
+    "Action sound 1": "sounds\\kv3siryessir.wav",
+    "Action sound 2": "sounds\\kv3ofcourse.wav",
+    "Selection sound 1": "sounds\\kv3yescommander.wav",
+    "Selection sound 2": "sounds\\kv3assist.wav"
+  },
+  {
+    "id": 205,
+    "unidade": "s07 Renaissance Frigate",
+    "Action sound 1": "sounds\\kv2fireabroadside.wav",
+    "Action sound 2": "sounds\\kv2fullbroadside.wav",
+    "Selection sound 1": "sounds\\kv2captain.wav",
+    "Selection sound 2": "sounds\\kv2orderscaptain.wav"
+  },
+  {
+    "id": 207,
+    "unidade": "Arch02 - Slinger",
+    "Action sound 1": "sounds\\ds2humin.wav",
+    "Action sound 2": "sounds\\ds2esto.wav",
+    "Selection sound 1": "sounds\\ds2tigar.wav",
+    "Selection sound 2": "sounds\\ds2tlemon.wav"
+  },
+  {
+    "id": 210,
+    "unidade": "a Fighter13 F-48 Jackal",
+    "Action sound 1": "sounds\\wv3youcommand.wav",
+    "Action sound 2": "sounds\\wv3ten4.wav",
+    "Selection sound 1": "sounds\\wv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\wv3readysir.wav"
+  },
+  {
+    "id": 211,
+    "unidade": "s11 Fishing Boat Modern",
+    "Action sound 1": "sounds\\dv3settingcourse.wav",
+    "Action sound 2": "sounds\\dv3plottingnew.wav",
+    "Selection sound 1": "sounds\\dv3ourcourse.wav",
+    "Selection sound 2": "sounds\\dv3wheretosir.wav"
+  },
+  {
+    "id": 216,
+    "unidade": "Prophet",
+    "Action sound 1": "sounds\\dpr1grunt2.wav",
+    "Action sound 2": "sounds\\dpr1grunt3.wav",
+    "Selection sound 1": "sounds\\dpr1grunt1.wav",
+    "Selection sound 2": "sounds\\dpr1grunt1.wav"
+  },
+  {
+    "id": 217,
+    "unidade": "a BomberNuc12 B-52",
+    "Action sound 1": "sounds\\wv3youcommand.wav",
+    "Action sound 2": "sounds\\wv3ten4.wav",
+    "Selection sound 1": "sounds\\wv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\wv3readysir.wav"
+  },
+  {
+    "id": 219,
+    "unidade": "Inf12 - Heavy Mortar",
+    "Action sound 1": "sounds\\dv3tobattle.wav",
+    "Action sound 2": "sounds\\dv3letsgo.wav",
+    "Selection sound 1": "sounds\\dv3awaiting.wav",
+    "Selection sound 2": "sounds\\dv3caniassist.wav"
+  },
+  {
+    "id": 227,
+    "unidade": "Spear- Flaming",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "",
+    "Selection sound 2": ""
+  },
+  {
+    "id": 230,
+    "unidade": "Mech Apollo",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 234,
+    "unidade": "s13 Juggernaut Frigate",
+    "Action sound 1": "sounds\\kv3plottingnew.wav",
+    "Action sound 2": "sounds\\kv3settingcourse.wav",
+    "Selection sound 1": "sounds\\kv3firstofficer.wav",
+    "Selection sound 2": "sounds\\kv3ourcourse.wav"
+  },
+  {
+    "id": 236,
+    "unidade": "Cav07 - Royal Cuirassier (Sword)",
+    "Action sound 1": "sounds\\kv2bedone.wav",
+    "Action sound 2": "sounds\\kv2willbedone.wav",
+    "Selection sound 1": "sounds\\kv2serveyou.wav",
+    "Selection sound 2": "sounds\\kv2assist.wav"
+  },
+  {
+    "id": 241,
+    "unidade": "s05 Byzantine Galley",
+    "Action sound 1": "sounds\\dv1hoistsail2.wav",
+    "Action sound 2": "sounds\\dv1manoars2.wav",
+    "Selection sound 1": "sounds\\dv1allhands2.wav",
+    "Selection sound 2": "sounds\\dv1argh.wav"
+  },
+  {
+    "id": 242,
+    "unidade": "s02 Stone Frigate [War Raft]",
+    "Action sound 1": "sounds\\ds2pos.wav",
+    "Action sound 2": "sounds\\ds2sunte.wav",
+    "Selection sound 1": "sounds\\ds2stoma.wav",
+    "Selection sound 2": "sounds\\ds2kalos.wav"
+  },
+  {
+    "id": 246,
+    "unidade": "s11 Warrington",
+    "Action sound 1": "sounds\\fv3settingcourse.wav",
+    "Action sound 2": "sounds\\fv3loadguns.wav",
+    "Selection sound 1": "sounds\\fv3attentionondeck.wav",
+    "Selection sound 2": "sounds\\fv3bridgehere.wav"
+  },
+  {
+    "id": 248,
+    "unidade": "Gun AT13 Thor AT Gun",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3yourcommand2.wav",
+    "Selection sound 1": "sounds\\kv3goahead.wav",
+    "Selection sound 2": "sounds\\kv3readysir2.wav"
+  },
+  {
+    "id": 249,
+    "unidade": "s08 Imperial Frigate",
+    "Action sound 1": "sounds\\wv2setthejib.wav",
+    "Action sound 2": "sounds\\wv2fireabroadside.wav",
+    "Selection sound 1": "sounds\\wv2loweranchor.wav",
+    "Selection sound 2": "sounds\\wv2captain.wav"
+  },
+  {
+    "id": 250,
+    "unidade": "s10 U Boat",
+    "Action sound 1": "sounds\\kv3settingcourse.wav",
+    "Action sound 2": "sounds\\kv3plottingnew.wav",
+    "Selection sound 1": "sounds\\kv3firstofficer.wav",
+    "Selection sound 2": "sounds\\kv3ourcourse.wav"
+  },
+  {
+    "id": 252,
+    "unidade": "s04 Bronze Frigate",
+    "Action sound 1": "sounds\\kv1setfullsail.wav",
+    "Action sound 2": "sounds\\kv1hoistsails.wav",
+    "Selection sound 1": "sounds\\kv1ahoy.wav",
+    "Selection sound 2": "sounds\\kv1allhands.wav"
+  },
+  {
+    "id": 253,
+    "unidade": "s03 Copper Frigate",
+    "Action sound 1": "sounds\\ds2esto.wav",
+    "Action sound 2": "sounds\\ds2humin.wav",
+    "Selection sound 1": "sounds\\ds2deute.wav",
+    "Selection sound 2": "sounds\\ds2kalos.wav"
+  },
+  {
+    "id": 254,
+    "unidade": "s06 Middle Ages Battleship [Decereme]",
+    "Action sound 1": "sounds\\wv1sink.wav",
+    "Action sound 2": "sounds\\wv1ayeaye.wav",
+    "Selection sound 1": "sounds\\wv1allhands.wav",
+    "Selection sound 2": "sounds\\wv1ahoy.wav"
+  },
+  {
+    "id": 255,
+    "unidade": "s06 Middle Age Frigate",
+    "Action sound 1": "sounds\\kv1setfullsail.wav",
+    "Action sound 2": "sounds\\kv1hoistsails.wav",
+    "Selection sound 1": "sounds\\kv1ahoy.wav",
+    "Selection sound 2": "sounds\\kv1allhands.wav"
+  },
+  {
+    "id": 257,
+    "unidade": "s04 Bronze Battleship [Pentakonter]",
+    "Action sound 1": "sounds\\dv1sink2.wav",
+    "Action sound 2": "sounds\\dv1setfullsail2.wav",
+    "Selection sound 1": "sounds\\dv1allhands2.wav",
+    "Selection sound 2": "sounds\\dv1argh.wav"
+  },
+  {
+    "id": 258,
+    "unidade": "s09 Royal Frigate",
+    "Action sound 1": "sounds\\wv2raiseanchor.wav",
+    "Action sound 2": "sounds\\wv2fireabroadside.wav",
+    "Selection sound 1": "sounds\\wv2orderscaptain.wav",
+    "Selection sound 2": "sounds\\wv2captain.wav"
+  },
+  {
+    "id": 259,
+    "unidade": "Mech Furies",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 262,
+    "unidade": "Inf02 - Sampson",
+    "Action sound 1": "sounds\\ds2talas.wav",
+    "Action sound 2": "sounds\\ds2emoige.wav",
+    "Selection sound 1": "sounds\\ds2deute.wav",
+    "Selection sound 2": "sounds\\ds2tauta.wav"
+  },
+  {
+    "id": 265,
+    "unidade": "Mech Pandora",
+    "Action sound 1": "sounds\\mechvoice4.wav",
+    "Action sound 2": "sounds\\mechvoice6.wav",
+    "Selection sound 1": "sounds\\mechvoice5.wav",
+    "Selection sound 2": "sounds\\mechvoice5.wav"
+  },
+  {
+    "id": 267,
+    "unidade": "Mech Tempest",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 269,
+    "unidade": "Mech Hyperion",
+    "Action sound 1": "sounds\\mechvoice8.wav",
+    "Action sound 2": "sounds\\mechvoice7.wav",
+    "Selection sound 1": "sounds\\mechvoice9.wav",
+    "Selection sound 2": "sounds\\mechvoice9.wav"
+  },
+  {
+    "id": 276,
+    "unidade": "Mech Zeus",
+    "Action sound 1": "sounds\\mechvoice4.wav",
+    "Action sound 2": "sounds\\mechvoice6.wav",
+    "Selection sound 1": "sounds\\mechvoice5.wav",
+    "Selection sound 2": "sounds\\mechvoice5.wav"
+  },
+  {
+    "id": 277,
+    "unidade": "Arch04 - Elephant Archer",
+    "Action sound 1": "sounds\\wv1fortheking.wav",
+    "Action sound 2": "sounds\\wv1withheart.wav",
+    "Selection sound 1": "sounds\\wv1sire.wav",
+    "Selection sound 2": "sounds\\wv1readylord.wav"
+  },
+  {
+    "id": 287,
+    "unidade": "Siege06 - Heavy Ram",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 290,
+    "unidade": "a Helicopter Sea King 12",
+    "Action sound 1": "sounds\\dv3command2.wav",
+    "Action sound 2": "sounds\\dv3siryessir2.wav",
+    "Selection sound 1": "sounds\\dv3awaiting2.wav",
+    "Selection sound 2": "sounds\\dv3standingby2.wav"
+  },
+  {
+    "id": 296,
+    "unidade": "Inf04 - Javelin",
+    "Action sound 1": "sounds\\ds2sunte.wav",
+    "Action sound 2": "sounds\\ds2emoige.wav",
+    "Selection sound 1": "sounds\\ds2pos.wav",
+    "Selection sound 2": "sounds\\ds2sigenun.wav"
+  },
+  {
+    "id": 298,
+    "unidade": "Mech Poseidon",
+    "Action sound 1": "sounds\\mechvoice8.wav",
+    "Action sound 2": "sounds\\mechvoice7.wav",
+    "Selection sound 1": "sounds\\mechvoice9.wav",
+    "Selection sound 2": "sounds\\mechvoice9.wav"
+  },
+  {
+    "id": 303,
+    "unidade": "Mech Hades",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 304,
+    "unidade": "a AT Fighter12 A-10",
+    "Action sound 1": "sounds\\jv3affirmative2.wav",
+    "Action sound 2": "sounds\\jv3ofcourse2.wav",
+    "Selection sound 1": "sounds\\jv3yescommander2.wav",
+    "Selection sound 2": "sounds\\jv3standingby.wav"
+  },
+  {
+    "id": 305,
+    "unidade": "a HelicopterGunShip12 Gun Ship",
+    "Action sound 1": "sounds\\jv3ten4.wav",
+    "Action sound 2": "sounds\\jv3affirmative2.wav",
+    "Selection sound 1": "sounds\\jv3standingby.wav",
+    "Selection sound 2": "sounds\\jv3yescommander2.wav"
+  },
+  {
+    "id": 308,
+    "unidade": "Siege06 - Heavy Tower",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 309,
+    "unidade": "s09 Royal Galleon",
+    "Action sound 1": "sounds\\fv2setjib.wav",
+    "Action sound 2": "sounds\\fv2fullbroadside.wav",
+    "Selection sound 1": "sounds\\fv2captain.wav",
+    "Selection sound 2": "sounds\\fv2orderscaptain.wav"
+  },
+  {
+    "id": 311,
+    "unidade": "Cav07 - Carabineers (gun)",
+    "Action sound 1": "sounds\\dv2consider.wav",
+    "Action sound 2": "sounds\\dv2thywill.wav",
+    "Selection sound 1": "sounds\\dv2yourcommand.wav",
+    "Selection sound 2": "sounds\\dv2ready.wav"
+  },
+  {
+    "id": 312,
+    "unidade": "Cav09 - Imperial Cuirassier Sword",
+    "Action sound 1": "sounds\\dv2headwillroll.wav",
+    "Action sound 2": "sounds\\dv2consider.wav",
+    "Selection sound 1": "sounds\\dv2mayiassist.wav",
+    "Selection sound 2": "sounds\\dv2yourcommand.wav"
+  },
+  {
+    "id": 313,
+    "unidade": "s02 Stone Transport",
+    "Action sound 1": "sounds\\ds2talas.wav",
+    "Action sound 2": "sounds\\ds2humin.wav",
+    "Selection sound 1": "sounds\\ds2sigenun.wav",
+    "Selection sound 2": "sounds\\ds2nai.wav"
+  },
+  {
+    "id": 324,
+    "unidade": "s05 Byzantine Frigate",
+    "Action sound 1": "sounds\\wv1ayeaye.wav",
+    "Action sound 2": "sounds\\wv1sink.wav",
+    "Selection sound 1": "sounds\\wv1ahoy.wav",
+    "Selection sound 2": "sounds\\wv1allhands.wav"
+  },
+  {
+    "id": 329,
+    "unidade": "a Strafe Fighter12 Stealth Fighter",
+    "Action sound 1": "sounds\\nv3ten4.wav",
+    "Action sound 2": "sounds\\nv3siryessir.wav",
+    "Selection sound 1": "sounds\\nv3yessir.wav",
+    "Selection sound 2": "sounds\\nv3yescommander.wav"
+  },
+  {
+    "id": 330,
+    "unidade": "a Fighter14 F-96 Nebula",
+    "Action sound 1": "sounds\\dv3ten42.wav",
+    "Action sound 2": "sounds\\dv3roger.wav",
+    "Selection sound 1": "sounds\\dv3goahead2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 332,
+    "unidade": "s13 Digital Fishing Boat",
+    "Action sound 1": "sounds\\wv3plottingnew.wav",
+    "Action sound 2": "sounds\\wv3settingcourse.wav",
+    "Selection sound 1": "sounds\\wv3firstofficer.wav",
+    "Selection sound 2": "sounds\\wv3wheretosir.wav"
+  },
+  {
+    "id": 365,
+    "unidade": "s08 Fishing Boat Imperial",
+    "Action sound 1": "sounds\\dv2setjib2.wav",
+    "Action sound 2": "sounds\\dv2raiseachor2.wav",
+    "Selection sound 1": "sounds\\dv2captain.wav",
+    "Selection sound 2": "sounds\\dv2orderscaptain2.wav"
+  },
+  {
+    "id": 368,
+    "unidade": "Inf08 - Halberdier",
+    "Action sound 1": "sounds\\wv2asyoucommand.wav",
+    "Action sound 2": "sounds\\wv2belltolls.wav",
+    "Selection sound 1": "sounds\\wv2serveyou.wav",
+    "Selection sound 2": "sounds\\wv2yourcommand.wav"
+  },
+  {
+    "id": 376,
+    "unidade": "a HelicopterXprt12 Chinook Transport 12",
+    "Action sound 1": "sounds\\fv3ten4.wav",
+    "Action sound 2": "sounds\\fv3roger.wav",
+    "Selection sound 1": "sounds\\fv3goahead.wav",
+    "Selection sound 2": "sounds\\fv3yescommander2.wav"
+  },
+  {
+    "id": 379,
+    "unidade": "a Bomber 10 Gotha",
+    "Action sound 1": "sounds\\dv3roger.wav",
+    "Action sound 2": "sounds\\dv3affirmative2.wav",
+    "Selection sound 1": "sounds\\dv3goahead2.wav",
+    "Selection sound 2": "sounds\\dv3awaiting2.wav"
+  },
+  {
+    "id": 380,
+    "unidade": "a Bomber 11 Heinkel 111",
+    "Action sound 1": "sounds\\kv3yourcommand2.wav",
+    "Action sound 2": "sounds\\kv3siryessir2.wav",
+    "Selection sound 1": "sounds\\kv3sir2.wav",
+    "Selection sound 2": "sounds\\kv3yescommander2.wav"
+  },
+  {
+    "id": 381,
+    "unidade": "s13 Sagitarian Cruiser",
+    "Action sound 1": "sounds\\dv3plottingnew.wav",
+    "Action sound 2": "sounds\\dv3settingcourse.wav",
+    "Selection sound 1": "sounds\\dv3ourcourse.wav",
+    "Selection sound 2": "sounds\\dv3wheretosir.wav"
+  },
+  {
+    "id": 385,
+    "unidade": "Tank11 Sherman",
+    "Action sound 1": "sounds\\jv3roger.wav",
+    "Action sound 2": "sounds\\jv3ten4.wav",
+    "Selection sound 1": "sounds\\jv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\jv3standingby.wav"
+  },
+  {
+    "id": 386,
+    "unidade": "s10 Naval Mine",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "",
+    "Selection sound 2": ""
+  },
+  {
+    "id": 388,
+    "unidade": "Tank10 A7V",
+    "Action sound 1": "sounds\\fv3ten4.wav",
+    "Action sound 2": "sounds\\fv3roger.wav",
+    "Selection sound 1": "sounds\\fv3goahead.wav",
+    "Selection sound 2": "sounds\\fv3yescommander2.wav"
+  },
+  {
+    "id": 392,
+    "unidade": "Tank12 Leopard",
+    "Action sound 1": "sounds\\dv3siryessir2.wav",
+    "Action sound 2": "sounds\\dv3ten42.wav",
+    "Selection sound 1": "sounds\\dv3yessir2.wav",
+    "Selection sound 2": "sounds\\dv3yescommander2.wav"
+  },
+  {
+    "id": 399,
+    "unidade": "s10 Dreadnought Battleship",
+    "Action sound 1": "sounds\\wv3plottingnew.wav",
+    "Action sound 2": "sounds\\wv3settingcourse.wav",
+    "Selection sound 1": "sounds\\wv3bridgehere.wav",
+    "Selection sound 2": "sounds\\wv3firstofficer.wav"
+  },
+  {
+    "id": 407,
+    "unidade": "Field Medic 11",
+    "Action sound 1": "sounds\\nm2rightthere.wav",
+    "Action sound 2": "sounds\\nm2onit.wav",
+    "Selection sound 1": "sounds\\nm2hurt.wav",
+    "Selection sound 2": "sounds\\nm2need.wav"
+  },
+  {
+    "id": 480,
+    "unidade": "Female Citizen",
+    "Action sound 1": "sounds\\ngrunt1.wav",
+    "Action sound 2": "sounds\\ngrunt1.wav",
+    "Selection sound 1": "sounds\\ngrunt2.wav",
+    "Selection sound 2": "sounds\\ngrunt2.wav"
+  },
+  {
+    "id": 511,
+    "unidade": "a Balloon09 Hot Air Balloon",
+    "Action sound 1": "sounds\\balloon-8.wav",
+    "Action sound 2": "sounds\\balloon-8.wav",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 512,
+    "unidade": "Inf09 - Elite Guard",
+    "Action sound 1": "sounds\\dv2belltolls.wav",
+    "Action sound 2": "sounds\\dv2thywill.wav",
+    "Selection sound 1": "sounds\\dv2serveyou.wav",
+    "Selection sound 2": "sounds\\dv2ready.wav"
+  },
+  {
+    "id": 513,
+    "unidade": "Cav05 Persian Cavalry",
+    "Action sound 1": "sounds\\kpercav3.wav",
+    "Action sound 2": "sounds\\kpercav4.wav",
+    "Selection sound 1": "sounds\\kpercav1.wav",
+    "Selection sound 2": "sounds\\kpercav2.wav"
+  },
+  {
+    "id": 534,
+    "unidade": "Mech Minotaur II",
+    "Action sound 1": "sounds\\mechvoice3.wav",
+    "Action sound 2": "sounds\\mechvoice2.wav",
+    "Selection sound 1": "sounds\\mechvoice1.wav",
+    "Selection sound 2": "sounds\\mechvoice1.wav"
+  },
+  {
+    "id": 537,
+    "unidade": "Mech Hyperion II",
+    "Action sound 1": "sounds\\mechvoice8.wav",
+    "Action sound 2": "sounds\\mechvoice7.wav",
+    "Selection sound 1": "sounds\\mechvoice9.wav",
+    "Selection sound 2": "sounds\\mechvoice9.wav"
+  },
+  {
+    "id": 538,
+    "unidade": "Mech Pandora II",
+    "Action sound 1": "sounds\\mechvoice4.wav",
+    "Action sound 2": "sounds\\mechvoice6.wav",
+    "Selection sound 1": "sounds\\mechvoice5.wav",
+    "Selection sound 2": "sounds\\mechvoice5.wav"
+  },
+  {
+    "id": 600,
+    "unidade": "Mech Ares II",
+    "Action sound 1": "sounds\\mechvoice8.wav",
+    "Action sound 2": "sounds\\mechvoice7.wav",
+    "Selection sound 1": "sounds\\mechvoice9.wav",
+    "Selection sound 2": "sounds\\mechvoice9.wav"
+  },
+  {
+    "id": 602,
+    "unidade": "Gun Siege10 Howitzer Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 603,
+    "unidade": "Gun Siege13 Paladin Cannon",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "sounds\\siegeselect-8.wav",
+    "Selection sound 2": "sounds\\siegeselect-8.wav"
+  },
+  {
+    "id": 615,
+    "unidade": "Domestic Wolf",
+    "Action sound 1": "sounds\\bark2.wav",
+    "Action sound 2": "sounds\\bark2.wav",
+    "Selection sound 1": "sounds\\bark1.wav",
+    "Selection sound 2": "sounds\\bark1.wav"
+  },
+  {
+    "id": 626,
+    "unidade": "13 AA Tank Skywatcher",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3ten4.wav",
+    "Selection sound 1": "sounds\\kv3yescommander2.wav",
+    "Selection sound 2": "sounds\\kv3sir2.wav"
+  },
+  {
+    "id": 657,
+    "unidade": "Inf10 - Grenade Launcher",
+    "Action sound 1": "sounds\\dv3prepare.wav",
+    "Action sound 2": "sounds\\dv3siryessir.wav",
+    "Selection sound 1": "sounds\\dv3standingby.wav",
+    "Selection sound 2": "sounds\\dv3yessir.wav"
+  },
+  {
+    "id": 663,
+    "unidade": "Tank14 Centurion",
+    "Action sound 1": "sounds\\nv3affirmative.wav",
+    "Action sound 2": "sounds\\nv3roger.wav",
+    "Selection sound 1": "sounds\\nv3awaitingorders.wav",
+    "Selection sound 2": "sounds\\nv3standingby.wav"
+  },
+  {
+    "id": 665,
+    "unidade": "Field Medic - Imperial",
+    "Action sound 1": "sounds\\nm1coming.wav",
+    "Action sound 2": "sounds\\nm1onmyway.wav",
+    "Selection sound 1": "sounds\\nm1assist.wav",
+    "Selection sound 2": "sounds\\nm1help.wav"
+  },
+  {
+    "id": 668,
+    "unidade": "Field Medic 13",
+    "Action sound 1": "sounds\\nm2rightthere.wav",
+    "Action sound 2": "sounds\\nm2onit.wav",
+    "Selection sound 1": "sounds\\nm2hurt.wav",
+    "Selection sound 2": "sounds\\nm2need.wav"
+  },
+  {
+    "id": 673,
+    "unidade": "Inf08 - Sharpshooter",
+    "Action sound 1": "sounds\\dv2mypleasure.wav",
+    "Action sound 2": "sounds\\dv2thywill.wav",
+    "Selection sound 1": "sounds\\dv2ready.wav",
+    "Selection sound 2": "sounds\\dv2yourcommand.wav"
+  },
+  {
+    "id": 674,
+    "unidade": "Inf10 - Sniper",
+    "Action sound 1": "sounds\\dv3siryessir.wav",
+    "Action sound 2": "sounds\\dv3affirmative.wav",
+    "Selection sound 1": "sounds\\dv3standingby.wav",
+    "Selection sound 2": "sounds\\dv3yessir.wav"
+  },
+  {
+    "id": 676,
+    "unidade": "Inf08 - Hand Cannoneer",
+    "Action sound 1": "sounds\\kv2oursovereign.wav",
+    "Action sound 2": "sounds\\kv2sobeit.wav",
+    "Selection sound 1": "sounds\\kv2ready.wav",
+    "Selection sound 2": "sounds\\kv2yourcommand.wav"
+  },
+  {
+    "id": 677,
+    "unidade": "Inf05 - Viking",
+    "Action sound 1": "sounds\\wv1tothedeath.wav",
+    "Action sound 2": "sounds\\wv1attack.wav",
+    "Selection sound 1": "sounds\\wv1readylord.wav",
+    "Selection sound 2": "sounds\\wv1sire.wav"
+  },
+  {
+    "id": 678,
+    "unidade": "Inf05 - Barbarian",
+    "Action sound 1": "sounds\\dv1deathtoheathens.wav",
+    "Action sound 2": "sounds\\dv1attack.wav",
+    "Selection sound 1": "sounds\\dv1whocankill.wav",
+    "Selection sound 2": "sounds\\dv1yesgreatone.wav"
+  },
+  {
+    "id": 679,
+    "unidade": "Inf09 - Partisan",
+    "Action sound 1": "sounds\\wv2ruetheday.wav",
+    "Action sound 2": "sounds\\wv2sobeit.wav",
+    "Selection sound 1": "sounds\\wv2serveyou.wav",
+    "Selection sound 2": "sounds\\wv2yourcommand.wav"
+  },
+  {
+    "id": 680,
+    "unidade": "a CarrierFighter13 Avenger",
+    "Action sound 1": "sounds\\nv3affirmative.wav",
+    "Action sound 2": "sounds\\nv3roger.wav",
+    "Selection sound 1": "sounds\\nv3standingby.wav",
+    "Selection sound 2": "sounds\\nv3yescommander.wav"
+  },
+  {
+    "id": 724,
+    "unidade": "Emissary",
+    "Action sound 1": "sounds\\dp1grunt3.wav",
+    "Action sound 2": "sounds\\dp1grunt4.wav",
+    "Selection sound 1": "sounds\\dp1grunt1.wav",
+    "Selection sound 2": "sounds\\dp1grunt2.wav"
+  },
+  {
+    "id": 726,
+    "unidade": "Arch03 - Simple Bowman(Flaming)",
+    "Action sound 1": "sounds\\ds2sigenun.wav",
+    "Action sound 2": "sounds\\ds2stoma.wav",
+    "Selection sound 1": "sounds\\ds2kalos.wav",
+    "Selection sound 2": "sounds\\ds2tauta.wav"
+  },
+  {
+    "id": 729,
+    "unidade": "Arch05 - Composite Bow(Flaming)",
+    "Action sound 1": "sounds\\dv1forgod.wav",
+    "Action sound 2": "sounds\\dv1archersforward.wav",
+    "Selection sound 1": "sounds\\dv1whereigo.wav",
+    "Selection sound 2": "sounds\\dv1whocankill.wav"
+  },
+  {
+    "id": 730,
+    "unidade": "Sp15 - Capital Ship",
+    "Action sound 1": "sounds\\sv1engage.wav",
+    "Action sound 2": "sounds\\sv1layinacourse.wav",
+    "Selection sound 1": "sounds\\sv2captaintobridge.wav",
+    "Selection sound 2": "sounds\\sv2generalquarters.wav"
+  },
+  {
+    "id": 733,
+    "unidade": "Arch06 - Long Bow(Flaming)",
+    "Action sound 1": "sounds\\kv1deathtoheathens.wav",
+    "Action sound 2": "sounds\\kv1withheart.wav",
+    "Selection sound 1": "sounds\\kv1yourservice.wav",
+    "Selection sound 2": "sounds\\kv1yesmylord.wav"
+  },
+  {
+    "id": 735,
+    "unidade": "spc Spy Satellite",
+    "Action sound 1": "sounds\\wv3youcommand.wav",
+    "Action sound 2": "sounds\\wv3ten4.wav",
+    "Selection sound 1": "sounds\\spysatellite-8.wav",
+    "Selection sound 2": "sounds\\spysatellite-8.wav"
+  },
+  {
+    "id": 737,
+    "unidade": "a Paratrooper Plane",
+    "Action sound 1": "sounds\\pv1geronimo.wav",
+    "Action sound 2": "sounds\\pv1heregoesnothin.wav",
+    "Selection sound 1": "sounds\\pv2primedandpreppedTAKE2.wav",
+    "Selection sound 2": "sounds\\pv2onyourword.wav"
+  },
+  {
+    "id": 741,
+    "unidade": "14 Anti Missile Battery",
+    "Action sound 1": "sounds\\kv3affirmative2.wav",
+    "Action sound 2": "sounds\\kv3ten4.wav",
+    "Selection sound 1": "sounds\\kv3yescommander2.wav",
+    "Selection sound 2": "sounds\\kv3sir2.wav"
+  },
+  {
+    "id": 742,
+    "unidade": "Inf04 - Short Sword(Crusader)",
+    "Action sound 1": "sounds\\wv1attack.wav",
+    "Action sound 2": "sounds\\wv1withheart.wav",
+    "Selection sound 1": "sounds\\wv1readylord.wav",
+    "Selection sound 2": "sounds\\wv1sire.wav"
+  },
+  {
+    "id": 743,
+    "unidade": "Inf06 - LongSword(Crusader)",
+    "Action sound 1": "sounds\\dv1forhonor.wav",
+    "Action sound 2": "sounds\\dv1swordforward.wav",
+    "Selection sound 1": "sounds\\dv1melord.wav",
+    "Selection sound 2": "sounds\\dv1yeslord.wav"
+  },
+  {
+    "id": 744,
+    "unidade": "Cav04 - Bronze Spear Cavalry(Crusader)",
+    "Action sound 1": "sounds\\dv1forthethrone.wav",
+    "Action sound 2": "sounds\\dv1fortheking.wav",
+    "Selection sound 1": "sounds\\Shorsewine-8.wav",
+    "Selection sound 2": "sounds\\horsewine3SID149.wav"
+  },
+  {
+    "id": 745,
+    "unidade": "Cav06 - Knight(Crusader)",
+    "Action sound 1": "sounds\\kv1forthethrone.wav",
+    "Action sound 2": "sounds\\kv1withhonor.wav",
+    "Selection sound 1": "sounds\\horsewine3SID149.wav",
+    "Selection sound 2": "sounds\\Shorsewine-8.wav"
+  },
+  {
+    "id": 748,
+    "unidade": "Inf15 - Cyber Ninja",
+    "Action sound 1": "sounds\\cnv1elimination.wav",
+    "Action sound 2": "sounds\\cnv1ghost.wav",
+    "Selection sound 1": "sounds\\cnv2assassination.wav",
+    "Selection sound 2": "sounds\\cnv2hai.wav"
+  },
+  {
+    "id": 750,
+    "unidade": "cp ICBM",
+    "Action sound 1": "",
+    "Action sound 2": "",
+    "Selection sound 1": "",
+    "Selection sound 2": ""
+  },
+  {
+    "id": 755,
+    "unidade": "Sp15 - Space Carrier",
+    "Action sound 1": "sounds\\sv1ayeayesir.wav",
+    "Action sound 2": "sounds\\sv1allsystemsgreen.wav",
+    "Selection sound 1": "sounds\\sv2readyflightdeck.wav",
+    "Selection sound 2": "sounds\\sv2allhands.wav"
+  },
+  {
+    "id": 756,
+    "unidade": "Sp15 - Space Transport",
+    "Action sound 1": "sounds\\sv1rogerthat.wav",
+    "Action sound 2": "sounds\\sv1readytogo.wav",
+    "Selection sound 1": "sounds\\sv2cargolocked.wav",
+    "Selection sound 2": "sounds\\sv2standingby.wav"
+  },
+  {
+    "id": 757,
+    "unidade": "Sp15 - Space Corvette",
+    "Action sound 1": "sounds\\sv1firethrusters.wav",
+    "Action sound 2": "sounds\\sv1scanningarea.wav",
+    "Selection sound 1": "sounds\\sv2fueledandready.wav",
+    "Selection sound 2": "sounds\\sv2intounknown.wav"
+  },
+  {
+    "id": 758,
+    "unidade": "Sp15 - Space Fighter",
+    "Action sound 1": "sounds\\sv1enginestofull.wav",
+    "Action sound 2": "sounds\\sv1affirmative.wav",
+    "Selection sound 1": "sounds\\sv2readyweapons.wav",
+    "Selection sound 2": "sounds\\sv2givemetarget.wav"
+  },
+  {
+    "id": 771,
+    "unidade": "Inf10 - SAS Explosive Expert",
+    "Action sound 1": "sounds\\sasv1affirmative.wav",
+    "Action sound 2": "sounds\\sasv1Imonit.wav",
+    "Selection sound 1": "sounds\\sasv2justgivetheword.wav",
+    "Selection sound 2": "sounds\\sasv2justgivetheword.wav"
+  },
+  {
+    "id": 788,
+    "unidade": "Inf15 - Watchman",
+    "Action sound 1": "sounds\\watch_siryessir.wav",
+    "Action sound 2": "sounds\\watch_yourcommand.wav",
+    "Selection sound 1": "sounds\\watch_awaitingorders.wav",
+    "Selection sound 2": "sounds\\watch_sir.wav"
+  },
+  {
+    "id": 816,
+    "unidade": "a Fighter15 Planetary Fighter",
+    "Action sound 1": "sounds\\sv1enginestofull.wav",
+    "Action sound 2": "sounds\\sv1affirmative.wav",
+    "Selection sound 1": "sounds\\sv2readyweapons.wav",
+    "Selection sound 2": "sounds\\sv2givemetarget.wav"
+  }
+]

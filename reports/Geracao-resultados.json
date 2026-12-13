@@ -1,0 +1,1122 @@
+[
+  {
+    "profile": "dc1",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-1.wav",
+    "duration": 1.4880272108843537,
+    "speaker_similarity": 0.77296382188797,
+    "seconds": 4.935853481292725
+  },
+  {
+    "profile": "dc1",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-2.wav",
+    "duration": 1.2960090702947846,
+    "speaker_similarity": 0.771240234375,
+    "seconds": 3.9314863681793213
+  },
+  {
+    "profile": "dc1",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-3.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.8127914071083069,
+    "seconds": 4.097019910812378
+  },
+  {
+    "profile": "dc1",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-4.wav",
+    "duration": 1.2960090702947846,
+    "speaker_similarity": 0.7807688117027283,
+    "seconds": 3.2937586307525635
+  },
+  {
+    "profile": "dc1",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-5.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.8121800422668457,
+    "seconds": 3.9442474842071533
+  },
+  {
+    "profile": "dc2",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-1.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.8213257193565369,
+    "seconds": 4.687535047531128
+  },
+  {
+    "profile": "dc2",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-2.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.7715185284614563,
+    "seconds": 4.879474401473999
+  },
+  {
+    "profile": "dc2",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-3.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.7372584939002991,
+    "seconds": 4.026304721832275
+  },
+  {
+    "profile": "dc2",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-4.wav",
+    "duration": 1.1040362811791382,
+    "speaker_similarity": 0.7877587676048279,
+    "seconds": 4.414290189743042
+  },
+  {
+    "profile": "dc2",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-5.wav",
+    "duration": 1.1680272108843537,
+    "speaker_similarity": 0.7999619245529175,
+    "seconds": 4.6506571769714355
+  },
+  {
+    "profile": "dc3",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-1.wav",
+    "duration": 1.36,
+    "speaker_similarity": 0.758568286895752,
+    "seconds": 4.68786096572876
+  },
+  {
+    "profile": "dc3",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-2.wav",
+    "duration": 1.0826757369614513,
+    "speaker_similarity": 0.7760912179946899,
+    "seconds": 3.9166126251220703
+  },
+  {
+    "profile": "dc3",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-3.wav",
+    "duration": 1.0186848072562358,
+    "speaker_similarity": 0.7453223466873169,
+    "seconds": 4.357314109802246
+  },
+  {
+    "profile": "dc3",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-4.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.6936485171318054,
+    "seconds": 3.8947343826293945
+  },
+  {
+    "profile": "dc3",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-5.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.8166907429695129,
+    "seconds": 3.7200868129730225
+  },
+  {
+    "profile": "nc1",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-1.wav",
+    "duration": 1.4453514739229025,
+    "speaker_similarity": 0.8029300570487976,
+    "seconds": 4.200419664382935
+  },
+  {
+    "profile": "nc1",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-2.wav",
+    "duration": 1.6373696145124716,
+    "speaker_similarity": 0.816669225692749,
+    "seconds": 4.777350902557373
+  },
+  {
+    "profile": "nc1",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-3.wav",
+    "duration": 1.2320181405895692,
+    "speaker_similarity": 0.7005941271781921,
+    "seconds": 3.953213691711426
+  },
+  {
+    "profile": "nc1",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-4.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.814744770526886,
+    "seconds": 3.2659261226654053
+  },
+  {
+    "profile": "nc1",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-5.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.7842456102371216,
+    "seconds": 4.252178907394409
+  },
+  {
+    "profile": "nc2",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-1.wav",
+    "duration": 1.4666666666666666,
+    "speaker_similarity": 0.7754206657409668,
+    "seconds": 5.529787063598633
+  },
+  {
+    "profile": "nc2",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-2.wav",
+    "duration": 1.4240362811791383,
+    "speaker_similarity": 0.7319669127464294,
+    "seconds": 6.51333475112915
+  },
+  {
+    "profile": "nc2",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-3.wav",
+    "duration": 1.0826757369614513,
+    "speaker_similarity": 0.808993399143219,
+    "seconds": 5.431750297546387
+  },
+  {
+    "profile": "nc2",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-4.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.7685743570327759,
+    "seconds": 4.5032148361206055
+  },
+  {
+    "profile": "nc2",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-5.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.7718973159790039,
+    "seconds": 4.7004554271698
+  },
+  {
+    "profile": "nc3",
+    "text": "Ready for the next task.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-1.wav",
+    "duration": 1.4880272108843537,
+    "speaker_similarity": 0.8373913764953613,
+    "seconds": 4.687211275100708
+  },
+  {
+    "profile": "nc3",
+    "text": "There is work to be done.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-2.wav",
+    "duration": 1.36,
+    "speaker_similarity": 0.8851436376571655,
+    "seconds": 4.618567943572998
+  },
+  {
+    "profile": "nc3",
+    "text": "I will do my part.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-3.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.8006274700164795,
+    "seconds": 4.632988929748535
+  },
+  {
+    "profile": "nc3",
+    "text": "You can count on me.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-4.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.8674103021621704,
+    "seconds": 5.546993017196655
+  },
+  {
+    "profile": "nc3",
+    "text": "Always glad to help.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-5.wav",
+    "duration": 1.189342403628118,
+    "speaker_similarity": 0.8073733448982239,
+    "seconds": 4.418815612792969
+  },
+  {
+    "profile": "dv1",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-1.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.7561416625976562,
+    "seconds": 5.1197874546051025
+  },
+  {
+    "profile": "dv1",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-2.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.7391833662986755,
+    "seconds": 5.468888282775879
+  },
+  {
+    "profile": "dv1",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-3.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.723639965057373,
+    "seconds": 4.854743957519531
+  },
+  {
+    "profile": "dv1",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-4.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.8219602108001709,
+    "seconds": 5.073831081390381
+  },
+  {
+    "profile": "dv1",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-5.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.6771048903465271,
+    "seconds": 4.751471042633057
+  },
+  {
+    "profile": "dv2",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-1.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.7552571892738342,
+    "seconds": 4.6025474071502686
+  },
+  {
+    "profile": "dv2",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-2.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.7819391489028931,
+    "seconds": 5.458568572998047
+  },
+  {
+    "profile": "dv2",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-3.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.7296805381774902,
+    "seconds": 4.746403932571411
+  },
+  {
+    "profile": "dv2",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-4.wav",
+    "duration": 1.36,
+    "speaker_similarity": 0.773414134979248,
+    "seconds": 4.691441535949707
+  },
+  {
+    "profile": "dv2",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-5.wav",
+    "duration": 1.2960090702947846,
+    "speaker_similarity": 0.7840030789375305,
+    "seconds": 4.580834865570068
+  },
+  {
+    "profile": "dv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-1.wav",
+    "duration": 0.9333333333333333,
+    "speaker_similarity": 0.8101202249526978,
+    "seconds": 5.054725170135498
+  },
+  {
+    "profile": "dv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-2.wav",
+    "duration": 0.9760090702947846,
+    "speaker_similarity": 0.806226909160614,
+    "seconds": 4.2518980503082275
+  },
+  {
+    "profile": "dv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-3.wav",
+    "duration": 1.1680272108843537,
+    "speaker_similarity": 0.7816790342330933,
+    "seconds": 4.608168363571167
+  },
+  {
+    "profile": "dv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-4.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.7945013642311096,
+    "seconds": 4.816915988922119
+  },
+  {
+    "profile": "dv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-5.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.8069963455200195,
+    "seconds": 4.538866281509399
+  },
+  {
+    "profile": "kv1",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-1.wav",
+    "duration": 1.04,
+    "speaker_similarity": 0.7182688117027283,
+    "seconds": 4.324251174926758
+  },
+  {
+    "profile": "kv1",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-2.wav",
+    "duration": 1.1040362811791382,
+    "speaker_similarity": 0.7533377408981323,
+    "seconds": 4.008597135543823
+  },
+  {
+    "profile": "kv1",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-3.wav",
+    "duration": 1.189342403628118,
+    "speaker_similarity": 0.8025383353233337,
+    "seconds": 4.573153972625732
+  },
+  {
+    "profile": "kv1",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-4.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.7850013971328735,
+    "seconds": 4.816370010375977
+  },
+  {
+    "profile": "kv1",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-5.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.7930018901824951,
+    "seconds": 4.870147466659546
+  },
+  {
+    "profile": "kv2",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-1.wav",
+    "duration": 1.04,
+    "speaker_similarity": 0.7734466791152954,
+    "seconds": 4.25818395614624
+  },
+  {
+    "profile": "kv2",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-2.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.727696418762207,
+    "seconds": 4.1817567348480225
+  },
+  {
+    "profile": "kv2",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-3.wav",
+    "duration": 0.9973696145124716,
+    "speaker_similarity": 0.7816702723503113,
+    "seconds": 4.097384214401245
+  },
+  {
+    "profile": "kv2",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-4.wav",
+    "duration": 1.2320181405895692,
+    "speaker_similarity": 0.754047691822052,
+    "seconds": 4.467274188995361
+  },
+  {
+    "profile": "kv2",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-5.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.7524564266204834,
+    "seconds": 4.677419424057007
+  },
+  {
+    "profile": "kv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-1.wav",
+    "duration": 1.2773696145124716,
+    "speaker_similarity": 0.8156241178512573,
+    "seconds": 4.267484426498413
+  },
+  {
+    "profile": "kv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-2.wav",
+    "duration": 1.1040362811791382,
+    "speaker_similarity": 0.7904159426689148,
+    "seconds": 4.172146797180176
+  },
+  {
+    "profile": "kv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-3.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.7886587381362915,
+    "seconds": 4.421118974685669
+  },
+  {
+    "profile": "kv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-4.wav",
+    "duration": 1.4026757369614513,
+    "speaker_similarity": 0.8070381283760071,
+    "seconds": 4.579030752182007
+  },
+  {
+    "profile": "kv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-5.wav",
+    "duration": 1.2960090702947846,
+    "speaker_similarity": 0.8197489976882935,
+    "seconds": 4.685103416442871
+  },
+  {
+    "profile": "wv1",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-1.wav",
+    "duration": 1.1040362811791382,
+    "speaker_similarity": 0.8250241875648499,
+    "seconds": 4.577838897705078
+  },
+  {
+    "profile": "wv1",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-2.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.7697804570198059,
+    "seconds": 4.331164598464966
+  },
+  {
+    "profile": "wv1",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-3.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.7449396848678589,
+    "seconds": 4.362122297286987
+  },
+  {
+    "profile": "wv1",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-4.wav",
+    "duration": 1.381360544217687,
+    "speaker_similarity": 0.8341028690338135,
+    "seconds": 5.163362741470337
+  },
+  {
+    "profile": "wv1",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-5.wav",
+    "duration": 1.4026757369614513,
+    "speaker_similarity": 0.8013834953308105,
+    "seconds": 4.624171257019043
+  },
+  {
+    "profile": "wv2",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-1.wav",
+    "duration": 0.9973696145124716,
+    "speaker_similarity": 0.7407761216163635,
+    "seconds": 4.399400472640991
+  },
+  {
+    "profile": "wv2",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-2.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.8162842988967896,
+    "seconds": 4.249253034591675
+  },
+  {
+    "profile": "wv2",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-3.wav",
+    "duration": 1.189342403628118,
+    "speaker_similarity": 0.8374258279800415,
+    "seconds": 4.102505207061768
+  },
+  {
+    "profile": "wv2",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-4.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.8338484764099121,
+    "seconds": 5.354370594024658
+  },
+  {
+    "profile": "wv2",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-5.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.8803455829620361,
+    "seconds": 4.632210731506348
+  },
+  {
+    "profile": "wv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-1.wav",
+    "duration": 0.9546938775510204,
+    "speaker_similarity": 0.7754205465316772,
+    "seconds": 4.2150633335113525
+  },
+  {
+    "profile": "wv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-2.wav",
+    "duration": 1.0826757369614513,
+    "speaker_similarity": 0.7783333659172058,
+    "seconds": 3.807673215866089
+  },
+  {
+    "profile": "wv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-3.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.7891603708267212,
+    "seconds": 3.6369216442108154
+  },
+  {
+    "profile": "wv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-4.wav",
+    "duration": 1.1680272108843537,
+    "speaker_similarity": 0.8550113439559937,
+    "seconds": 3.4719533920288086
+  },
+  {
+    "profile": "wv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-5.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.8580601811408997,
+    "seconds": 4.590877532958984
+  },
+  {
+    "profile": "fv1",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-1.wav",
+    "duration": 0.9120181405895692,
+    "speaker_similarity": 0.7406084537506104,
+    "seconds": 4.215964317321777
+  },
+  {
+    "profile": "fv1",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-2.wav",
+    "duration": 0.9546938775510204,
+    "speaker_similarity": 0.7923786044120789,
+    "seconds": 3.1122734546661377
+  },
+  {
+    "profile": "fv1",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-3.wav",
+    "duration": 1.0186848072562358,
+    "speaker_similarity": 0.7925109267234802,
+    "seconds": 3.7638912200927734
+  },
+  {
+    "profile": "fv1",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-4.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.812342643737793,
+    "seconds": 5.00136399269104
+  },
+  {
+    "profile": "fv1",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-5.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.7327269315719604,
+    "seconds": 3.641850471496582
+  },
+  {
+    "profile": "fv2",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-1.wav",
+    "duration": 0.9333333333333333,
+    "speaker_similarity": 0.7473702430725098,
+    "seconds": 3.480123996734619
+  },
+  {
+    "profile": "fv2",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-2.wav",
+    "duration": 1.0826757369614513,
+    "speaker_similarity": 0.7677323818206787,
+    "seconds": 3.3317484855651855
+  },
+  {
+    "profile": "fv2",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-3.wav",
+    "duration": 1.061360544217687,
+    "speaker_similarity": 0.8183796405792236,
+    "seconds": 4.1377363204956055
+  },
+  {
+    "profile": "fv2",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-4.wav",
+    "duration": 1.381360544217687,
+    "speaker_similarity": 0.8306035995483398,
+    "seconds": 3.5082907676696777
+  },
+  {
+    "profile": "fv2",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-5.wav",
+    "duration": 1.1680272108843537,
+    "speaker_similarity": 0.7706046104431152,
+    "seconds": 3.685176372528076
+  },
+  {
+    "profile": "fv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-1.wav",
+    "duration": 0.9333333333333333,
+    "speaker_similarity": 0.7519741058349609,
+    "seconds": 4.0132057666778564
+  },
+  {
+    "profile": "fv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-2.wav",
+    "duration": 1.04,
+    "speaker_similarity": 0.7780830264091492,
+    "seconds": 4.317629814147949
+  },
+  {
+    "profile": "fv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-3.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.8464887142181396,
+    "seconds": 4.559001922607422
+  },
+  {
+    "profile": "fv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-4.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.8381880521774292,
+    "seconds": 4.502575874328613
+  },
+  {
+    "profile": "fv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-5.wav",
+    "duration": 1.381360544217687,
+    "speaker_similarity": 0.7910823822021484,
+    "seconds": 4.858485698699951
+  },
+  {
+    "profile": "jv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-1.wav",
+    "duration": 1.04,
+    "speaker_similarity": 0.7547024488449097,
+    "seconds": 4.23627233505249
+  },
+  {
+    "profile": "jv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-2.wav",
+    "duration": 1.1253514739229025,
+    "speaker_similarity": 0.8330093622207642,
+    "seconds": 4.516767740249634
+  },
+  {
+    "profile": "jv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-3.wav",
+    "duration": 1.1466666666666667,
+    "speaker_similarity": 0.7952829599380493,
+    "seconds": 4.814439296722412
+  },
+  {
+    "profile": "jv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-4.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.8063744306564331,
+    "seconds": 4.6979591846466064
+  },
+  {
+    "profile": "jv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-5.wav",
+    "duration": 1.36,
+    "speaker_similarity": 0.810502290725708,
+    "seconds": 4.886512756347656
+  },
+  {
+    "profile": "nv3",
+    "text": "We stand ready.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-1.wav",
+    "duration": 1.0186848072562358,
+    "speaker_similarity": 0.8035035133361816,
+    "seconds": 4.866854667663574
+  },
+  {
+    "profile": "nv3",
+    "text": "At your command.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-2.wav",
+    "duration": 0.9546938775510204,
+    "speaker_similarity": 0.7583529949188232,
+    "seconds": 4.200587272644043
+  },
+  {
+    "profile": "nv3",
+    "text": "We will see it through.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-3.wav",
+    "duration": 1.0826757369614513,
+    "speaker_similarity": 0.8007205724716187,
+    "seconds": 4.298011541366577
+  },
+  {
+    "profile": "nv3",
+    "text": "Our duty is clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-4.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.7741997241973877,
+    "seconds": 4.540807247161865
+  },
+  {
+    "profile": "nv3",
+    "text": "You can rely on us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-5.wav",
+    "duration": 1.2746938775510204,
+    "speaker_similarity": 0.8006049990653992,
+    "seconds": 4.831455945968628
+  },
+  {
+    "profile": "dp1",
+    "text": "May our faith guide us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-1.wav",
+    "duration": 1.4666666666666666,
+    "speaker_similarity": 0.7735179662704468,
+    "seconds": 4.88530707359314
+  },
+  {
+    "profile": "dp1",
+    "text": "I bring words of peace.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-2.wav",
+    "duration": 1.4240362811791383,
+    "speaker_similarity": 0.7775588035583496,
+    "seconds": 5.096914291381836
+  },
+  {
+    "profile": "dp1",
+    "text": "There is hope for us all.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-3.wav",
+    "duration": 1.4666666666666666,
+    "speaker_similarity": 0.815172016620636,
+    "seconds": 4.6555140018463135
+  },
+  {
+    "profile": "dp1",
+    "text": "My faith will not waver.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-4.wav",
+    "duration": 1.7226757369614512,
+    "speaker_similarity": 0.7225695848464966,
+    "seconds": 5.015747308731079
+  },
+  {
+    "profile": "dp1",
+    "text": "Let wisdom lead the way.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-5.wav",
+    "duration": 1.5520181405895692,
+    "speaker_similarity": 0.8070797920227051,
+    "seconds": 4.711751461029053
+  },
+  {
+    "profile": "dp2",
+    "text": "May our faith guide us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-1.wav",
+    "duration": 1.4666666666666666,
+    "speaker_similarity": 0.8112625479698181,
+    "seconds": 4.5297722816467285
+  },
+  {
+    "profile": "dp2",
+    "text": "I bring words of peace.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-2.wav",
+    "duration": 1.5946938775510204,
+    "speaker_similarity": 0.7874667644500732,
+    "seconds": 4.308981657028198
+  },
+  {
+    "profile": "dp2",
+    "text": "There is hope for us all.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-3.wav",
+    "duration": 1.5520181405895692,
+    "speaker_similarity": 0.8006846904754639,
+    "seconds": 4.941353797912598
+  },
+  {
+    "profile": "dp2",
+    "text": "My faith will not waver.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-4.wav",
+    "duration": 1.5733333333333333,
+    "speaker_similarity": 0.7161300182342529,
+    "seconds": 3.949977159500122
+  },
+  {
+    "profile": "dp2",
+    "text": "Let wisdom lead the way.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-5.wav",
+    "duration": 1.5733333333333333,
+    "speaker_similarity": 0.797455906867981,
+    "seconds": 4.748330354690552
+  },
+  {
+    "profile": "dp3",
+    "text": "May our faith guide us.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-1.wav",
+    "duration": 1.4880272108843537,
+    "speaker_similarity": 0.8337347507476807,
+    "seconds": 3.8155972957611084
+  },
+  {
+    "profile": "dp3",
+    "text": "I bring words of peace.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-2.wav",
+    "duration": 1.509342403628118,
+    "speaker_similarity": 0.8248945474624634,
+    "seconds": 3.9548206329345703
+  },
+  {
+    "profile": "dp3",
+    "text": "There is hope for us all.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-3.wav",
+    "duration": 1.4240362811791383,
+    "speaker_similarity": 0.7981546521186829,
+    "seconds": 3.8590455055236816
+  },
+  {
+    "profile": "dp3",
+    "text": "My faith will not waver.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-4.wav",
+    "duration": 1.8080272108843538,
+    "speaker_similarity": 0.8360539078712463,
+    "seconds": 5.30970025062561
+  },
+  {
+    "profile": "dp3",
+    "text": "Let wisdom lead the way.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-5.wav",
+    "duration": 1.5733333333333333,
+    "speaker_similarity": 0.8322594165802002,
+    "seconds": 4.0814292430877686
+  },
+  {
+    "profile": "dpr1",
+    "text": "The signs are clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-1.wav",
+    "duration": 1.6160090702947847,
+    "speaker_similarity": 0.7567118406295776,
+    "seconds": 5.4876484870910645
+  },
+  {
+    "profile": "dpr1",
+    "text": "I have seen what is to come.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-2.wav",
+    "duration": 1.5520181405895692,
+    "speaker_similarity": 0.771894097328186,
+    "seconds": 4.668504476547241
+  },
+  {
+    "profile": "dpr1",
+    "text": "Our destiny awaits.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-3.wav",
+    "duration": 1.658684807256236,
+    "speaker_similarity": 0.7920796871185303,
+    "seconds": 5.6693665981292725
+  },
+  {
+    "profile": "dpr1",
+    "text": "Heed the wisdom of the ages.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-4.wav",
+    "duration": 1.9360090702947845,
+    "speaker_similarity": 0.7779615521430969,
+    "seconds": 5.9414472579956055
+  },
+  {
+    "profile": "dpr1",
+    "text": "The future is in our hands.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-5.wav",
+    "duration": 1.9360090702947845,
+    "speaker_similarity": 0.8107510209083557,
+    "seconds": 5.125641345977783
+  },
+  {
+    "profile": "dpr2",
+    "text": "The signs are clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-1.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.702356219291687,
+    "seconds": 3.6229445934295654
+  },
+  {
+    "profile": "dpr2",
+    "text": "I have seen what is to come.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-2.wav",
+    "duration": 1.7013605442176871,
+    "speaker_similarity": 0.8023943305015564,
+    "seconds": 4.967118263244629
+  },
+  {
+    "profile": "dpr2",
+    "text": "Our destiny awaits.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-3.wav",
+    "duration": 1.5520181405895692,
+    "speaker_similarity": 0.8180434703826904,
+    "seconds": 4.755443334579468
+  },
+  {
+    "profile": "dpr2",
+    "text": "Heed the wisdom of the ages.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-4.wav",
+    "duration": 2.1066666666666665,
+    "speaker_similarity": 0.8143465518951416,
+    "seconds": 5.751640796661377
+  },
+  {
+    "profile": "dpr2",
+    "text": "The future is in our hands.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-5.wav",
+    "duration": 1.8080272108843538,
+    "speaker_similarity": 0.7574214935302734,
+    "seconds": 4.605047225952148
+  },
+  {
+    "profile": "dpr3",
+    "text": "The signs are clear.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-1.wav",
+    "duration": 1.381360544217687,
+    "speaker_similarity": 0.8144335150718689,
+    "seconds": 4.042935609817505
+  },
+  {
+    "profile": "dpr3",
+    "text": "I have seen what is to come.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-2.wav",
+    "duration": 1.7653514739229026,
+    "speaker_similarity": 0.8280181884765625,
+    "seconds": 5.805351734161377
+  },
+  {
+    "profile": "dpr3",
+    "text": "Our destiny awaits.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-3.wav",
+    "duration": 1.6160090702947847,
+    "speaker_similarity": 0.8027514219284058,
+    "seconds": 5.235665559768677
+  },
+  {
+    "profile": "dpr3",
+    "text": "Heed the wisdom of the ages.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-4.wav",
+    "duration": 1.850702947845805,
+    "speaker_similarity": 0.8493262529373169,
+    "seconds": 6.444679021835327
+  },
+  {
+    "profile": "dpr3",
+    "text": "The future is in our hands.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-5.wav",
+    "duration": 1.9786848072562357,
+    "speaker_similarity": 0.8157455921173096,
+    "seconds": 6.458183526992798
+  },
+  {
+    "profile": "nm1",
+    "text": "Help is close at hand.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-1.wav",
+    "duration": 1.4240362811791383,
+    "speaker_similarity": 0.8459075689315796,
+    "seconds": 4.079937219619751
+  },
+  {
+    "profile": "nm1",
+    "text": "Every life matters.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-2.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.7786473035812378,
+    "seconds": 4.679466247558594
+  },
+  {
+    "profile": "nm1",
+    "text": "I am ready to assist.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-3.wav",
+    "duration": 1.3173696145124716,
+    "speaker_similarity": 0.7763717174530029,
+    "seconds": 3.717501640319824
+  },
+  {
+    "profile": "nm1",
+    "text": "We will get through this.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-4.wav",
+    "duration": 1.210702947845805,
+    "speaker_similarity": 0.7694852352142334,
+    "seconds": 4.064021587371826
+  },
+  {
+    "profile": "nm1",
+    "text": "Care and courage go together.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-5.wav",
+    "duration": 1.509342403628118,
+    "speaker_similarity": 0.8681620359420776,
+    "seconds": 4.974029064178467
+  },
+  {
+    "profile": "nm2",
+    "text": "Help is close at hand.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-1.wav",
+    "duration": 1.4240362811791383,
+    "speaker_similarity": 0.8554778695106506,
+    "seconds": 5.007430553436279
+  },
+  {
+    "profile": "nm2",
+    "text": "Every life matters.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-2.wav",
+    "duration": 1.3386848072562358,
+    "speaker_similarity": 0.7972445487976074,
+    "seconds": 4.346662998199463
+  },
+  {
+    "profile": "nm2",
+    "text": "I am ready to assist.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-3.wav",
+    "duration": 1.4666666666666666,
+    "speaker_similarity": 0.8055808544158936,
+    "seconds": 4.42683482170105
+  },
+  {
+    "profile": "nm2",
+    "text": "We will get through this.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-4.wav",
+    "duration": 1.2533333333333334,
+    "speaker_similarity": 0.8133079409599304,
+    "seconds": 3.6059982776641846
+  },
+  {
+    "profile": "nm2",
+    "text": "Care and courage go together.",
+    "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-5.wav",
+    "duration": 1.658684807256236,
+    "speaker_similarity": 0.8589684963226318,
+    "seconds": 4.648159742355347
+  }
+]

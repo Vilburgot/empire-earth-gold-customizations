@@ -1,0 +1,2399 @@
+[
+  {
+    "profile": "dc1",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1asyouwish.wav",
+        "duration": 1.0681179138321995
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1certainly.wav",
+        "duration": 0.7724716553287981
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1yes.wav",
+        "duration": 0.44081632653061226
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1yesmelord.wav",
+        "duration": 0.8484807256235828
+      }
+    ],
+    "original_sound_ids": [
+      262,
+      289,
+      306,
+      553
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dc2",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2ok.wav",
+        "duration": 0.47514739229024944
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2rightaway.wav",
+        "duration": 0.6152380952380953
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2yeah.wav",
+        "duration": 0.5224036281179139
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2yes.wav",
+        "duration": 0.3538775510204082
+      }
+    ],
+    "original_sound_ids": [
+      323,
+      333,
+      554,
+      555
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dc3",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3canihelp.wav",
+        "duration": 0.6053514739229024
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ok.wav",
+        "duration": 0.4442630385487528
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ready.wav",
+        "duration": 0.37723356009070297
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3rightaway.wav",
+        "duration": 0.5321088435374149
+      }
+    ],
+    "original_sound_ids": [
+      341,
+      350,
+      352,
+      556
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dc3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nc1",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1asyouwish.wav",
+        "duration": 0.7945124716553288
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1certainly.wav",
+        "duration": 0.6878004535147392
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1yes.wav",
+        "duration": 0.5803628117913833
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1yesmelord.wav",
+        "duration": 0.8081179138321996
+      }
+    ],
+    "original_sound_ids": [
+      722,
+      723,
+      724,
+      725
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nc2",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2ok.wav",
+        "duration": 0.5258503401360545
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2rightaway.wav",
+        "duration": 0.8138321995464852
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2yeah.wav",
+        "duration": 0.43179138321995464
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2yes.wav",
+        "duration": 0.5107936507936508
+      }
+    ],
+    "original_sound_ids": [
+      726,
+      727,
+      728,
+      729
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nc3",
+    "role": "worker",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3canihelp.wav",
+        "duration": 0.8967800453514739
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ok.wav",
+        "duration": 0.5421768707482993
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ready.wav",
+        "duration": 0.3815873015873016
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3rightaway.wav",
+        "duration": 0.6479818594104308
+      }
+    ],
+    "original_sound_ids": [
+      730,
+      731,
+      732,
+      733
+    ],
+    "lines": [
+      {
+        "text": "Ready for the next task.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-1.wav"
+      },
+      {
+        "text": "There is work to be done.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-2.wav"
+      },
+      {
+        "text": "I will do my part.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-3.wav"
+      },
+      {
+        "text": "You can count on me.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-4.wav"
+      },
+      {
+        "text": "Always glad to help.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nc3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dv1",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1ahoy.wav",
+        "duration": 0.97859410430839
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1allhands2.wav",
+        "duration": 1.8467573696145125
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1archersforward.wav",
+        "duration": 1.2379591836734694
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1argh.wav",
+        "duration": 1.0156009070294785
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1attack.wav",
+        "duration": 2.0197278911564625
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1atyourservice.wav",
+        "duration": 1.3217687074829931
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1ayeaye2.wav",
+        "duration": 1.4105215419501134
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1cavalryforward.wav",
+        "duration": 1.5554195011337868
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1deathtoheathens.wav",
+        "duration": 1.1569614512471655
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1forgod.wav",
+        "duration": 1.390249433106576
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1forhonor.wav",
+        "duration": 1.3956009070294784
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1fortheking.wav",
+        "duration": 1.009342403628118
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1forthethrone.wav",
+        "duration": 1.1290249433106576
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1hoistsail2.wav",
+        "duration": 1.0671655328798186
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1manoars2.wav",
+        "duration": 1.5770975056689343
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1melord.wav",
+        "duration": 0.6676190476190477
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1moveout.wav",
+        "duration": 0.9282993197278911
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1myliege.wav",
+        "duration": 0.7686167800453515
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1okmylord.wav",
+        "duration": 0.9703854875283446
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1outstanding.wav",
+        "duration": 0.9430839002267574
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1pikemenforward.wav",
+        "duration": 1.5263492063492063
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1setfullsail2.wav",
+        "duration": 1.7045804988662132
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1sink2.wav",
+        "duration": 2.279455782312925
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1sire.wav",
+        "duration": 0.5416780045351474
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1swordforward.wav",
+        "duration": 1.3175510204081633
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1tovictory.wav",
+        "duration": 1.0154648526077097
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1whereigo.wav",
+        "duration": 1.1161451247165532
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1whocankill.wav",
+        "duration": 0.9086167800453515
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1yesgreatone.wav",
+        "duration": 1.123219954648526
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1yeslord.wav",
+        "duration": 0.7515646258503401
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1yesmaster.wav",
+        "duration": 0.6617233560090703
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv1yourorders.wav",
+        "duration": 1.0644444444444445
+      }
+    ],
+    "original_sound_ids": [
+      261,
+      263,
+      264,
+      266,
+      267,
+      268,
+      274,
+      275,
+      278,
+      279,
+      281,
+      284,
+      290,
+      291,
+      293,
+      398,
+      399,
+      402,
+      404,
+      405,
+      414,
+      415,
+      666,
+      667,
+      668,
+      669,
+      670,
+      671,
+      672,
+      673,
+      674,
+      675
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dv2",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2asyouwish.wav",
+        "duration": 1.4601360544217687
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2belltolls.wav",
+        "duration": 1.786984126984127
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2captain.wav",
+        "duration": 0.418140589569161
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2consider.wav",
+        "duration": 1.0822222222222222
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2firebroadside2.wav",
+        "duration": 2.083809523809524
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2forthecity.wav",
+        "duration": 1.0378684807256235
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2fullbroadside2.wav",
+        "duration": 1.9230385487528345
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2headwillroll.wav",
+        "duration": 1.1808163265306122
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2helmsmen2.wav",
+        "duration": 0.700952380952381
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2leavenoone.wav",
+        "duration": 1.2649433106575965
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2lowerachor2.wav",
+        "duration": 1.4394104308390023
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2mayiassist.wav",
+        "duration": 0.9256689342403628
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2mypleasure.wav",
+        "duration": 1.085124716553288
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2orderscaptain2.wav",
+        "duration": 1.1173242630385487
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2raiseachor2.wav",
+        "duration": 1.352471655328798
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2ready.wav",
+        "duration": 0.599092970521542
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2readycannons2.wav",
+        "duration": 1.3280272108843538
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2ruetheday.wav",
+        "duration": 1.3518367346938776
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2serveyou.wav",
+        "duration": 1.189251700680272
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2setjib2.wav",
+        "duration": 1.2919274376417234
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2surely.wav",
+        "duration": 0.5397278911564626
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2thywill.wav",
+        "duration": 1.154829931972789
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv2yourcommand.wav",
+        "duration": 0.8736054421768708
+      }
+    ],
+    "original_sound_ids": [
+      303,
+      304,
+      308,
+      311,
+      316,
+      320,
+      324,
+      406,
+      407,
+      408,
+      676,
+      677,
+      679,
+      688,
+      689,
+      691,
+      692,
+      693,
+      695,
+      697,
+      699,
+      700,
+      701
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3affirmative.wav",
+        "duration": 0.5791836734693877
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3affirmative2.wav",
+        "duration": 0.5791836734693877
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3attentionondeck.wav",
+        "duration": 0.7948299319727891
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3awaiting.wav",
+        "duration": 0.7831292517006803
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3awaiting2.wav",
+        "duration": 0.7831292517006803
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3bridgehere.wav",
+        "duration": 1.106938775510204
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3caniassist.wav",
+        "duration": 0.7968253968253968
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3command.wav",
+        "duration": 1.006485260770975
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3command2.wav",
+        "duration": 1.006485260770975
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3done.wav",
+        "duration": 0.5039002267573696
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3fallout.wav",
+        "duration": 0.5885260770975057
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3firstofficer.wav",
+        "duration": 1.0373242630385489
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3goahead2.wav",
+        "duration": 0.48131519274376416
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3letsgo.wav",
+        "duration": 0.5281179138321995
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3letsgo2.wav",
+        "duration": 0.5281179138321995
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3ofcoursesir.wav",
+        "duration": 0.8271201814058957
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3ourcourse.wav",
+        "duration": 0.9620408163265306
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3plottingnew.wav",
+        "duration": 1.3262131519274376
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3prepare.wav",
+        "duration": 1.336281179138322
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3readysir.wav",
+        "duration": 0.7482993197278912
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3readysir2.wav",
+        "duration": 0.7482993197278912
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3roger.wav",
+        "duration": 0.4292063492063492
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3settingcourse.wav",
+        "duration": 0.8226757369614512
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3sir.wav",
+        "duration": 0.3107482993197279
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3sir2.wav",
+        "duration": 0.3107482993197279
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3siryessir.wav",
+        "duration": 0.9547845804988662
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3siryessir2.wav",
+        "duration": 0.9547845804988662
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3standingby.wav",
+        "duration": 0.8022222222222222
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3standingby2.wav",
+        "duration": 0.8022222222222222
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3ten4.wav",
+        "duration": 0.6293424036281179
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3ten42.wav",
+        "duration": 0.6293424036281179
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3tobattle.wav",
+        "duration": 0.7226303854875283
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3wheretosir.wav",
+        "duration": 0.6542403628117914
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3yescommander.wav",
+        "duration": 0.707936507936508
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3yescommander2.wav",
+        "duration": 0.707936507936508
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3yessir.wav",
+        "duration": 0.5790022675736961
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3yessir2.wav",
+        "duration": 0.5790022675736961
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dv3yougotit.wav",
+        "duration": 0.6201360544217687
+      }
+    ],
+    "original_sound_ids": [
+      335,
+      338,
+      339,
+      340,
+      343,
+      348,
+      353,
+      354,
+      355,
+      363,
+      364,
+      366,
+      367,
+      381,
+      382,
+      383,
+      384,
+      412,
+      460,
+      462,
+      463,
+      464,
+      466,
+      467,
+      468,
+      475,
+      477,
+      478,
+      479,
+      702,
+      704,
+      705,
+      706,
+      708,
+      709,
+      710,
+      712,
+      713
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "kv1",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1ahoy.wav",
+        "duration": 0.7807256235827664
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1allhands.wav",
+        "duration": 1.7298412698412697
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1ayeaye.wav",
+        "duration": 0.9489795918367347
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1deathtoheathens.wav",
+        "duration": 1.53015873015873
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1forgod.wav",
+        "duration": 1.524625850340136
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1forhonor.wav",
+        "duration": 1.6052154195011339
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1forthethrone.wav",
+        "duration": 0.9773242630385488
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1hoistsails.wav",
+        "duration": 1.4103401360544219
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1mylord.wav",
+        "duration": 0.6122902494331066
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1okmylord.wav",
+        "duration": 1.2040816326530612
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1readylord.wav",
+        "duration": 1.1289795918367347
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1setfullsail.wav",
+        "duration": 1.4941043083900227
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1tovictory.wav",
+        "duration": 1.0965532879818594
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1wherego.wav",
+        "duration": 1.039092970521542
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1withheart.wav",
+        "duration": 1.4221315192743764
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1withhonor.wav",
+        "duration": 1.0970521541950113
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1withmylife.wav",
+        "duration": 1.1522902494331067
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1yesmylord.wav",
+        "duration": 0.974421768707483
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1yourorders.wav",
+        "duration": 1.0765532879818593
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv1yourservice.wav",
+        "duration": 1.163764172335601
+      }
+    ],
+    "original_sound_ids": [
+      282,
+      768,
+      783,
+      784,
+      785,
+      812,
+      813,
+      814,
+      815,
+      817,
+      820,
+      821,
+      823,
+      826,
+      827,
+      830,
+      831,
+      832,
+      834,
+      835,
+      1073,
+      1074
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "kv2",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2alive.wav",
+        "duration": 1.9226303854875284
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2assist.wav",
+        "duration": 1.0530612244897959
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2bedone.wav",
+        "duration": 1.4308390022675737
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2captain.wav",
+        "duration": 0.6321088435374149
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2consider.wav",
+        "duration": 1.137641723356009
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2fireabroadside.wav",
+        "duration": 1.5093877551020407
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2forthecity.wav",
+        "duration": 0.9777777777777777
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2fullbroadside.wav",
+        "duration": 1.5382766439909297
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2headswillroll.wav",
+        "duration": 1.4676190476190476
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2orderscaptain.wav",
+        "duration": 0.8129705215419502
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2oursovereign.wav",
+        "duration": 1.1514285714285715
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2ready.wav",
+        "duration": 0.4615873015873016
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2serveyou.wav",
+        "duration": 1.46562358276644
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2sobeit.wav",
+        "duration": 1.0041269841269842
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2willbedone.wav",
+        "duration": 1.4272108843537414
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv2yourcommand.wav",
+        "duration": 0.9830839002267574
+      }
+    ],
+    "original_sound_ids": [
+      326,
+      772,
+      786,
+      787,
+      840,
+      841,
+      842,
+      844,
+      845,
+      846,
+      847,
+      848,
+      850,
+      852,
+      853,
+      855,
+      1075,
+      1076
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "kv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3affirmative2.wav",
+        "duration": 0.8706575963718821
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3assist.wav",
+        "duration": 0.8800453514739229
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3awaitingorders.wav",
+        "duration": 0.9715646258503401
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3awaitingorders2.wav",
+        "duration": 0.9715646258503401
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3firstofficer.wav",
+        "duration": 1.4510204081632654
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3goahead.wav",
+        "duration": 0.4610884353741497
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3ofcourse.wav",
+        "duration": 1.0126984126984127
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3ourcourse.wav",
+        "duration": 0.974421768707483
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3plottingnew.wav",
+        "duration": 1.2014965986394557
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3readysir.wav",
+        "duration": 0.9287074829931973
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3readysir2.wav",
+        "duration": 0.9287074829931973
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3settingcourse.wav",
+        "duration": 1.0852607709750568
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3sir.wav",
+        "duration": 0.47873015873015873
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3sir2.wav",
+        "duration": 0.47873015873015873
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3siryessir.wav",
+        "duration": 1.0069387755102042
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3siryessir2.wav",
+        "duration": 1.0069387755102042
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3standingby.wav",
+        "duration": 0.8416326530612245
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3ten4.wav",
+        "duration": 0.7720181405895692
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yescommander.wav",
+        "duration": 0.8909297052154195
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yescommander2.wav",
+        "duration": 0.8909297052154195
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yessir.wav",
+        "duration": 0.5804988662131519
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yessir2.wav",
+        "duration": 0.5804988662131519
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yourcommand.wav",
+        "duration": 1.0387301587301587
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\kv3yourcommand2.wav",
+        "duration": 1.0387301587301587
+      }
+    ],
+    "original_sound_ids": [
+      401,
+      779,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      858,
+      859,
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\kv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "wv1",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1ahoy.wav",
+        "duration": 0.707437641723356
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1allhands.wav",
+        "duration": 1.5439002267573696
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1attack.wav",
+        "duration": 2.4917460317460316
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1ayeaye.wav",
+        "duration": 0.9526984126984127
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1fortheking.wav",
+        "duration": 1.0097959183673468
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1readylord.wav",
+        "duration": 1.1783219954648525
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1sink.wav",
+        "duration": 1.6224489795918366
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1sire.wav",
+        "duration": 0.7168707482993197
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1tothedeath.wav",
+        "duration": 1.3698866213151928
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv1withheart.wav",
+        "duration": 1.8449886621315192
+      }
+    ],
+    "original_sound_ids": [
+      280,
+      286,
+      403,
+      764,
+      765,
+      766,
+      769,
+      816,
+      822,
+      824
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "wv2",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2asyoucommand.wav",
+        "duration": 1.306077097505669
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2belltolls.wav",
+        "duration": 1.8493424036281179
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2captain.wav",
+        "duration": 0.6276190476190476
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2fireabroadside.wav",
+        "duration": 1.7210430839002269
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2loweranchor.wav",
+        "duration": 1.2102947845804988
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2orderscaptain.wav",
+        "duration": 0.7992290249433106
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2raiseanchor.wav",
+        "duration": 1.3496145124716554
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2ruetheday.wav",
+        "duration": 1.4306575963718822
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2serveyou.wav",
+        "duration": 1.322312925170068
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2setthejib.wav",
+        "duration": 1.1961904761904762
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2sobeit.wav",
+        "duration": 0.8034920634920635
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv2yourcommand.wav",
+        "duration": 1.0320634920634921
+      }
+    ],
+    "original_sound_ids": [
+      334,
+      696,
+      770,
+      771,
+      773,
+      774,
+      775,
+      776,
+      843,
+      851,
+      856,
+      857
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "wv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3awaitingorders.wav",
+        "duration": 0.9517460317460318
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3bridgehere.wav",
+        "duration": 0.7333333333333333
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3firstofficer.wav",
+        "duration": 1.0968707482993196
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3plottingnew.wav",
+        "duration": 1.0388662131519275
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3readysir.wav",
+        "duration": 0.815374149659864
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3settingcourse.wav",
+        "duration": 1.0535600907029479
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3ten4.wav",
+        "duration": 0.5048072562358277
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3wheretosir.wav",
+        "duration": 0.9635827664399093
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\wv3youcommand.wav",
+        "duration": 0.7589115646258503
+      }
+    ],
+    "original_sound_ids": [
+      777,
+      778,
+      780,
+      781,
+      782,
+      801,
+      802,
+      803,
+      804
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\wv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "fv1",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv1ahoy.wav",
+        "duration": 0.6111111111111112
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv1allhands.wav",
+        "duration": 1.6834013605442177
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv1ayeaye.wav",
+        "duration": 0.8380045351473923
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv1setfullsail.wav",
+        "duration": 1.7118820861678004
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv1sink.wav",
+        "duration": 1.6775056689342405
+      }
+    ],
+    "original_sound_ids": [
+      269,
+      270,
+      273,
+      307,
+      310
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "fv2",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2captain.wav",
+        "duration": 0.4542857142857143
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2fullbroadside.wav",
+        "duration": 1.5043990929705215
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2loweranchor.wav",
+        "duration": 1.4740136054421769
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2orderscaptain.wav",
+        "duration": 0.6742403628117913
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2readycannons.wav",
+        "duration": 1.5063038548752834
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv2setjib.wav",
+        "duration": 1.0621315192743763
+      }
+    ],
+    "original_sound_ids": [
+      322,
+      331,
+      337,
+      342,
+      344,
+      347
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "fv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3attentionondeck.wav",
+        "duration": 1.3956916099773242
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3bridgehere.wav",
+        "duration": 0.5272108843537415
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3goahead.wav",
+        "duration": 0.6368707482993198
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3loadguns.wav",
+        "duration": 0.8880725623582767
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3ourcourse.wav",
+        "duration": 0.913968253968254
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3plottingnew.wav",
+        "duration": 1.108390022675737
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3roger.wav",
+        "duration": 0.5600453514739229
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3settingcourse.wav",
+        "duration": 1.1496598639455782
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3ten4.wav",
+        "duration": 0.7457596371882086
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3wheretosir.wav",
+        "duration": 0.7560544217687075
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\fv3yescommander2.wav",
+        "duration": 0.7210430839002268
+      }
+    ],
+    "original_sound_ids": [
+      400,
+      409,
+      410,
+      411,
+      413,
+      416,
+      461,
+      805,
+      806,
+      807,
+      808
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\fv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "jv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3affirmative.wav",
+        "duration": 0.7749206349206349
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3affirmative2.wav",
+        "duration": 0.7749206349206349
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3attentionondeck.wav",
+        "duration": 1.027437641723356
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3awaitingorders.wav",
+        "duration": 0.9926077097505669
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3bridgehere.wav",
+        "duration": 0.7110657596371882
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3byyourcommand.wav",
+        "duration": 1.1174149659863946
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3byyourcommand2.wav",
+        "duration": 1.1174149659863946
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3caniassist.wav",
+        "duration": 0.9171428571428571
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3canihelp.wav",
+        "duration": 0.8445804988662131
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3firstofficer.wav",
+        "duration": 1.189795918367347
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3letsgo.wav",
+        "duration": 0.725578231292517
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3ofcourse.wav",
+        "duration": 0.9461678004535148
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3ofcourse2.wav",
+        "duration": 0.9461678004535148
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3ourcoursesir.wav",
+        "duration": 1.0216326530612245
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3plottingcourse.wav",
+        "duration": 1.1522448979591837
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3readysir.wav",
+        "duration": 0.7807256235827664
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3readysir2.wav",
+        "duration": 0.7807256235827664
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3roger.wav",
+        "duration": 0.6297959183673469
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3settingcourse.wav",
+        "duration": 0.9693877551020408
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3siryessir.wav",
+        "duration": 1.2131972789115646
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3standingby.wav",
+        "duration": 0.882312925170068
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3ten4.wav",
+        "duration": 0.6385034013605442
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3underway.wav",
+        "duration": 0.7952380952380952
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3wheretosir.wav",
+        "duration": 0.9751927437641723
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3yescommander.wav",
+        "duration": 0.786530612244898
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\jv3yescommander2.wav",
+        "duration": 0.786530612244898
+      }
+    ],
+    "original_sound_ids": [
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\jv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nv3",
+    "role": "military",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3affirmative.wav",
+        "duration": 0.6528344671201814
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3affirmative2.wav",
+        "duration": 0.7400907029478458
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3awaitingorders.wav",
+        "duration": 1.0966893424036281
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3goahead.wav",
+        "duration": 0.5325170068027211
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3readysir.wav",
+        "duration": 0.6050340136054422
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3readysir2.wav",
+        "duration": 0.6370521541950114
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3roger.wav",
+        "duration": 0.4197732426303855
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3sir.wav",
+        "duration": 0.49464852607709753
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3siryessir.wav",
+        "duration": 1.0505668934240362
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3siryessir2.wav",
+        "duration": 1.0796825396825396
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3standingby.wav",
+        "duration": 1.0034920634920634
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3ten4.wav",
+        "duration": 0.7487981859410431
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3yescommander.wav",
+        "duration": 0.8586394557823129
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3yescommander2.wav",
+        "duration": 0.8416780045351474
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nv3yessir.wav",
+        "duration": 0.6932879818594104
+      }
+    ],
+    "original_sound_ids": [
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759,
+      760,
+      761,
+      762,
+      910,
+      911,
+      912,
+      913
+    ],
+    "lines": [
+      {
+        "text": "We stand ready.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-1.wav"
+      },
+      {
+        "text": "At your command.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-2.wav"
+      },
+      {
+        "text": "We will see it through.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-3.wav"
+      },
+      {
+        "text": "Our duty is clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-4.wav"
+      },
+      {
+        "text": "You can rely on us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nv3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dp1",
+    "role": "priest",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp1bythegods.wav",
+        "duration": 2.040453514739229
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp1hallelujah.wav",
+        "duration": 1.6071655328798187
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp1helpyou.wav",
+        "duration": 1.297278911564626
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp1yesmyliege.wav",
+        "duration": 1.6397732426303855
+      }
+    ],
+    "original_sound_ids": [
+      265,
+      271,
+      617,
+      618
+    ],
+    "lines": [
+      {
+        "text": "May our faith guide us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-1.wav"
+      },
+      {
+        "text": "I bring words of peace.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-2.wav"
+      },
+      {
+        "text": "There is hope for us all.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-3.wav"
+      },
+      {
+        "text": "My faith will not waver.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-4.wav"
+      },
+      {
+        "text": "Let wisdom lead the way.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dp2",
+    "role": "priest",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp2blessyou.wav",
+        "duration": 1.425986394557823
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp2mayihelp.wav",
+        "duration": 1.3212698412698414
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp2mychild.wav",
+        "duration": 1.0243083900226757
+      }
+    ],
+    "original_sound_ids": [
+      305,
+      318,
+      619
+    ],
+    "lines": [
+      {
+        "text": "May our faith guide us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-1.wav"
+      },
+      {
+        "text": "I bring words of peace.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-2.wav"
+      },
+      {
+        "text": "There is hope for us all.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-3.wav"
+      },
+      {
+        "text": "My faith will not waver.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-4.wav"
+      },
+      {
+        "text": "Let wisdom lead the way.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dp3",
+    "role": "priest",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp3amen.wav",
+        "duration": 0.7011791383219954
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp3glory.wav",
+        "duration": 0.8531065759637189
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp3serveyou.wav",
+        "duration": 1.3345578231292516
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dp3yes.wav",
+        "duration": 0.54281179138322
+      }
+    ],
+    "original_sound_ids": [
+      325,
+      336,
+      345,
+      620
+    ],
+    "lines": [
+      {
+        "text": "May our faith guide us.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-1.wav"
+      },
+      {
+        "text": "I bring words of peace.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-2.wav"
+      },
+      {
+        "text": "There is hope for us all.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-3.wav"
+      },
+      {
+        "text": "My faith will not waver.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-4.wav"
+      },
+      {
+        "text": "Let wisdom lead the way.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dp3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dpr1",
+    "role": "prophet",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr1deuswalt2.wav",
+        "duration": 2.780498866213152
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr1forsee.wav",
+        "duration": 2.275192743764172
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr1theend.wav",
+        "duration": 1.6918367346938776
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr1yes.wav",
+        "duration": 1.0799092970521542
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr1yessire.wav",
+        "duration": 2.0038548752834466
+      }
+    ],
+    "original_sound_ids": [
+      633,
+      634,
+      635,
+      636,
+      637
+    ],
+    "lines": [
+      {
+        "text": "The signs are clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-1.wav"
+      },
+      {
+        "text": "I have seen what is to come.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-2.wav"
+      },
+      {
+        "text": "Our destiny awaits.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-3.wav"
+      },
+      {
+        "text": "Heed the wisdom of the ages.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-4.wav"
+      },
+      {
+        "text": "The future is in our hands.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dpr2",
+    "role": "prophet",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr2bedone.wav",
+        "duration": 1.223310657596372
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr2deus2.wav",
+        "duration": 3.1346938775510202
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr2ofcourse.wav",
+        "duration": 1.141950113378685
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr2yes.wav",
+        "duration": 0.6194557823129252
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr2yourbidding.wav",
+        "duration": 1.627392290249433
+      }
+    ],
+    "original_sound_ids": [
+      638,
+      639,
+      640,
+      641,
+      642
+    ],
+    "lines": [
+      {
+        "text": "The signs are clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-1.wav"
+      },
+      {
+        "text": "I have seen what is to come.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-2.wav"
+      },
+      {
+        "text": "Our destiny awaits.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-3.wav"
+      },
+      {
+        "text": "Heed the wisdom of the ages.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-4.wav"
+      },
+      {
+        "text": "The future is in our hands.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr2-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "dpr3",
+    "role": "prophet",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr3canihelp.wav",
+        "duration": 1.2375963718820862
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr3deus2.wav",
+        "duration": 2.936371882086168
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr3require.wav",
+        "duration": 1.4390022675736962
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr3shallbedone.wav",
+        "duration": 1.2448072562358277
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dpr3verygood.wav",
+        "duration": 1.2648526077097506
+      }
+    ],
+    "original_sound_ids": [
+      643,
+      644,
+      645,
+      646,
+      647
+    ],
+    "lines": [
+      {
+        "text": "The signs are clear.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-1.wav"
+      },
+      {
+        "text": "I have seen what is to come.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-2.wav"
+      },
+      {
+        "text": "Our destiny awaits.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-3.wav"
+      },
+      {
+        "text": "Heed the wisdom of the ages.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-4.wav"
+      },
+      {
+        "text": "The future is in our hands.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\dpr3-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nm1",
+    "role": "medic",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm1assist.wav",
+        "duration": 0.8228117913832199
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm1coming.wav",
+        "duration": 0.6644897959183673
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm1help.wav",
+        "duration": 0.8044897959183673
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm1onmyway.wav",
+        "duration": 0.7447619047619047
+      }
+    ],
+    "original_sound_ids": [
+      744,
+      745,
+      746,
+      747
+    ],
+    "lines": [
+      {
+        "text": "Help is close at hand.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-1.wav"
+      },
+      {
+        "text": "Every life matters.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-2.wav"
+      },
+      {
+        "text": "I am ready to assist.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-3.wav"
+      },
+      {
+        "text": "We will get through this.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-4.wav"
+      },
+      {
+        "text": "Care and courage go together.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm1-5.wav"
+      }
+    ]
+  },
+  {
+    "profile": "nm2",
+    "role": "medic",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm2hurt.wav",
+        "duration": 0.7211337868480726
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm2need.wav",
+        "duration": 0.971609977324263
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm2onit.wav",
+        "duration": 0.6840362811791383
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nm2rightthere.wav",
+        "duration": 0.8424036281179138
+      }
+    ],
+    "original_sound_ids": [
+      748,
+      749,
+      750,
+      751
+    ],
+    "lines": [
+      {
+        "text": "Help is close at hand.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-1.wav"
+      },
+      {
+        "text": "Every life matters.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-2.wav"
+      },
+      {
+        "text": "I am ready to assist.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-3.wav"
+      },
+      {
+        "text": "We will get through this.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-4.wav"
+      },
+      {
+        "text": "Care and courage go together.",
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\novas-falas\\nm2-5.wav"
+      }
+    ]
+  }
+]

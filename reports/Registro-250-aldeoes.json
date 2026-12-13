@@ -1,0 +1,50 @@
+[
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Empire Earth.exe",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth\\Empire Earth.exe",
+    "sha256_before": "fa48edaed7658a715071aea7ffe1fbb1318c1e7490491585a473d58fd3278855",
+    "sha256_after": "512bd44a6e02ac941077eb2409e3c5fae481e450d341ec596fb4a902fc234bf5"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\Random Map Scripts\\Common\\Common Initial Units.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth\\Data\\Random Map Scripts\\Common\\Common Initial Units.rmv",
+    "sha256_before": "00ed0aed7f5f40d55b34e5fbd39eebd00e430496b0facf3413dbe918e82bd309",
+    "sha256_after": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\Random Map Scripts\\Common\\Tourney Common Initial Units.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth\\Data\\Random Map Scripts\\Common\\Tourney Common Initial Units.rmv",
+    "sha256_before": "699041955b60768b2f644fe07913994f2f4df2e15b3af306ec1872a68d1a74ca",
+    "sha256_after": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\EE-AOC.exe",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth - The Art of Conquest\\EE-AOC.exe",
+    "sha256_before": "832f74353fc9e518c9e25e99b60a72a7b3c6b9bfcaff7a8491f1b03d3f4ef8a6",
+    "sha256_after": "547f65a3d1fa27ae63762069af57c55aaf13df8cce4a85e820eea801bafac014"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Mars.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Mars.rmv",
+    "sha256_before": "7de2a76e6414aa2b9c013f2655ab843855e9a3fecd1af698a7b7ab349b239cc0",
+    "sha256_after": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Common Initial Units.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Common Initial Units.rmv",
+    "sha256_before": "00ed0aed7f5f40d55b34e5fbd39eebd00e430496b0facf3413dbe918e82bd309",
+    "sha256_after": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Planet Initial Units.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Planet Initial Units.rmv",
+    "sha256_before": "458816c0d1506f575145f7eb526aa4b2b60fd9cbea5f7a7484bf5a26fae3cfb3",
+    "sha256_after": "f8d7f18e4776f787233fad1ffb356204e3306e52496aacfeb3aefeb9f8276001"
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Tourney Common Initial Units.rmv",
+    "backup": "${GAME_ROOT}\\backup-aldeoes-250-20261212-113804\\Empire Earth - The Art of Conquest\\Data\\Random Map Scripts\\Common\\Tourney Common Initial Units.rmv",
+    "sha256_before": "699041955b60768b2f644fe07913994f2f4df2e15b3af306ec1872a68d1a74ca",
+    "sha256_after": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
+  }
+]

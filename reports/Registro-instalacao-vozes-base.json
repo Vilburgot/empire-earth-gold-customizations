@@ -1,0 +1,712 @@
+[
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dc3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dc3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nc3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nc3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\kv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\kv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\wv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\wv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\fv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\fv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\jv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\jv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\jv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\jv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\jv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\jv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\jv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\jv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\jv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\jv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nv3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nv3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nv3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nv3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nv3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nv3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nv3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nv3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nv3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nv3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dp3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dp3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr3-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr3-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr3-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr3-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr3-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr3-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr3-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr3-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\dpr3-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\dpr3-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm1-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm1-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm1-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm1-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm1-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm1-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm1-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm1-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm1-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm1-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm2-1.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm2-1.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm2-2.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm2-2.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm2-3.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm2-3.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm2-4.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm2-4.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\sounds\\eevox\\nm2-5.wav",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\sounds\\eevox\\nm2-5.wav",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Data\\db\\dbsounds.dat",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Data\\db\\dbsounds.dat",
+    "existed": false
+  },
+  {
+    "path": "${GAME_ROOT}\\Empire Earth\\Empire Earth.exe",
+    "backup": "${GAME_ROOT}\\backup-ee-voice-pack-20261213-123243\\Empire Earth\\Empire Earth.exe",
+    "existed": true
+  }
+]

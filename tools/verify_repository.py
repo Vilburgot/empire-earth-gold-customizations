@@ -1,0 +1,52 @@
+"""Validate the published documentation and complete generated audio. Read-only."""
+from pathlib import Path
+import hashlib
+import json
+import re
+import wave
+import zipfile
+
+
+def main():
+    root = Path(__file__).resolve().parents[1]
+    manifest = json.loads((root / 'audio/manifest.json').read_text(encoding='utf8'))
+    assert len(manifest) == 140
+    hashes = set()
+    for row in manifest:
+        path = root / 'audio/generated' / row['file']
+        data = path.read_bytes()
+        digest = hashlib.sha256(data).hexdigest()
+        assert digest == row['sha256'], path
+        assert len(data) == row['bytes'], path
+        hashes.add(digest)
+        with wave.open(str(path)) as sound:
+            assert (sound.getnchannels(), sound.getsampwidth(), sound.getframerate()) == (1, 1, 22050), path
+            assert sound.getnframes() == row['frames'], path
+    assert len(hashes) == 140
+    assert len(list((root / 'audio/generated').glob('*.wav'))) == 140
+
+    catalog = json.loads((root / 'catalogs/Elite-Units-Department.json').read_text(encoding='utf8'))
+    assert len(catalog['units']) == 100
+    assert catalog['bonus'] == 36 and catalog['building'] == 753
+    checks = json.loads((root / 'reports/Verificacao-falas.json').read_text(encoding='utf8'))
+    assert len(checks) == 140 and all(row['passed'] for row in checks)
+    for document in root.rglob('*.md'):
+        for target in re.findall(r'\]\(([^)]+)\)', document.read_text(encoding='utf8')):
+            if target.startswith(('https://', 'http://', '#', 'mailto:')):
+                continue
+            target = target.split('#', 1)[0].strip('<>')
+            assert (document.parent / target).exists(), (document.relative_to(root), target)
+
+    archive = root / 'packages/empire-earth-additional-voices.zip'
+    with zipfile.ZipFile(archive) as package:
+        names = package.namelist()
+        assert sum(name.endswith('.wav') for name in names) == 140
+        assert package.testzip() is None
+        for row in manifest:
+            data = package.read('Data/Sounds/eevox/' + row['file'])
+            assert hashlib.sha256(data).hexdigest() == row['sha256']
+    print('PASS: 140 distinct complete WAVs, formats, hashes, 100-unit catalogue, transcriptions, links and ZIP.')
+
+
+if __name__ == '__main__':
+    main()
