@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-14",
   "mod_version": "0.3-dev",
   "upstream_commit": "772db66e123b97fc28ab66b9117756e6898ca398",
   "paths_relative_to": "GAME_ROOT",
@@ -11,13 +11,13 @@
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13604352,
-      "sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb"
+      "bytes": 13612544,
+      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f"
     },
     {
       "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 13694464,
-      "sha256": "c87c23e42ce9a0e0e35665962fd85d263ef0c5cf1db90075f01e223168157127"
+      "bytes": 13711872,
+      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
     },
     {
       "path": "Empire Earth/ageofai_config.exe",
@@ -81,13 +81,13 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13604352,
-      "sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb"
+      "bytes": 13612544,
+      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 13694464,
-      "sha256": "c87c23e42ce9a0e0e35665962fd85d263ef0c5cf1db90075f01e223168157127"
+      "bytes": 13711872,
+      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
@@ -185,5 +185,5 @@
       "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
     }
   ],
-  "local_development": "Mining animation, 12/16 mining limit, human idle/recovery routine; not published"
+  "customization_version": "2.2.0"
 }

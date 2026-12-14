@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "file": "EmpireEarthGoldCustomizations-Setup-2.1.0.exe",
-  "bytes": 30689475,
-  "sha256": "4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a",
+  "version": "2.2.0",
+  "file": "EmpireEarthGoldCustomizations-Setup-2.2.0.exe",
+  "bytes": 30749402,
+  "sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
   "patches": 27,
   "voices": 220,
   "runtime_files": 34,

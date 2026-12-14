@@ -1,5 +1,12 @@
 # Registro resumido
 
+## 2026-12-14 —2.2.0: Initiative e Search Range
+
+- Dois botões nativos no painel dos cidadãos homens: Initiative ON/OFF, padrão ON, e Search Range10/15/20/30/40%, padrão20%.
+- Preferências individuais, seleção múltipla e persistência no estado do mod. Mulheres e outros tipos de unidade não são alterados.
+- Desligar iniciativa preserva ordens atuais e recuperação de mineração manual. Cotas12/16 e demais personalizações mantidas.
+- Cliques, busca real, fronteira de raio, ociosidade, ordens manuais, save/reload e todas as épocas testados nos dois jogos. [Detalhes](docs/21-initiative-search-range.md).
+
 ## 2026-12-13 — 2.1.0: updates manuais e colaboração aberta
 
 - Instalação e atualização no mesmo EXE, sem busca de versões ou downloads em segundo plano; migração de2.0.0 sem desinstalar.

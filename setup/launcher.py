@@ -1,4 +1,4 @@
-"""Windows wizard and automation entry point for Gold Customizations 2.1.0."""
+"""Windows wizard and automation entry point for Gold Customizations."""
 from pathlib import Path
 import argparse
 import contextlib
@@ -97,13 +97,13 @@ def wizard(self_test=False):
     frame = ttk.Frame(app, padding=24)
     frame.pack(fill='both', expand=True)
     ttk.Label(frame, text='Uma nova vida para Empire Earth', font=('Segoe UI', 21, 'bold')).pack(anchor='w')
-    ttk.Label(frame, text='Gold Customizations 2.1.0 · Age of AI 0.3-dev com extensão do projeto',
+    ttk.Label(frame, text='Gold Customizations ' + VERSION + ' · Age of AI 0.3-dev com extensão do projeto',
               font=('Segoe UI', 10)).pack(anchor='w', pady=(6, 16))
     ttk.Label(frame, text='Instala tudo sobre uma cópia inglesa GOG compatível do jogo.\n'
               'Updates manuais: baixe o próximo EXE no GitHub e abra sobre esta instalação.', wraplength=740).pack(anchor='w')
     features = ('250 cidadãos iniciais · 1.000 pontos de civilização · 220 falas adicionais\n'
                 'Transportes na Siege Factory · Elite Units Department no AoC\n'
-                'Rock Thrower minerador animado · mineração 12/16 · recuperação de trabalhadores')
+                'Rock Thrower minerador animado · mineração 12/16 · Initiative e Search Range')
     ttk.Label(frame, text=features, wraplength=740).pack(anchor='w', pady=14)
     ttk.Label(frame, text='Pasta da coleção Gold ou de um dos jogos:').pack(anchor='w')
     installed_label = tk.StringVar(value='')

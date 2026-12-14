@@ -50,7 +50,7 @@ def main():
     setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
     setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
-    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.1.0'
+    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.2.0'
     assert setup_manifest['update_policy'] == 'manual-github-download'
     assert setup_tests['previous_release_upgrade_tested']
     assert len(setup_manifest['audio']) == 220
@@ -66,6 +66,13 @@ def main():
     assert all(phrase not in introduction.lower() for phrase in ['o usuário pediu', 'o usuário solicitou', 'por autorização do usuário'])
     assert introduction.rsplit('\n## ', 1)[1].startswith('Licença')
     assert (root / 'LICENSE').is_file() and (root / 'CONTRIBUTING.md').is_file()
+    initiative = json.loads((root / 'reports/initiative-installation.json').read_text())
+    for game in ['ee', 'aoc']:
+        control = json.loads((root / f'reports/initiative-native-{game}.json').read_text())
+        assert control['passed'] and len(control['checks']) >= 11
+        assert control['dll_sha256'] == initiative['dll_sha256']
+        assert {r['range'] for r in control['range_cycle']} == {10, 15, 20, 30, 40}
+        assert all(r['radius'] == r['map'] * r['range'] // 100 for r in control['range_cycle'])
     for game in ['ee', 'aoc']:
         report = json.loads((root / f'reports/windows-setup-native-{game}.json').read_text())
         assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == 220

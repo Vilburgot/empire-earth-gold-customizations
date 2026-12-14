@@ -1,3 +1,11 @@
+# HANDOFF atual —2.2.0, Initiative e Search Range
+
+DLL final2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Botões por cidadão homem no painel, padrãoON/20%, faixas10/15/20/30/40. Seleção múltipla, persistência g_gold_policy e escala nativa da interface. Relatórios initiative-native-ee/aoc aprovados, incluindo save/reload e14/15épocas. Bancos e EXEs do jogo mantidos. Fontes em archive/source/gold-initiative; capítulo21. Aplicação local com backup registrado em reports/initiative-installation.json.
+
+As seções abaixo são históricas.
+
+---
+
 # HANDOFF atual —2.1.0, atualização manual
 
 Release publicada: setup-v2.1.0, código dbe33c7. EXE30.689.475bytes, SHA-2564046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a. Os quatro assets foram baixados e comparados aos locais. GitHub reconhece GPL-3.0; forks/issues habilitados. Comprovante em reports/windows-setup-release.json.

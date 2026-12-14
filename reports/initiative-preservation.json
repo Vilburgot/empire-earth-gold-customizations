@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "changed_snapshot_files": [
+    "Empire Earth/ageofai.dll",
+    "Empire Earth/ageofai_check.exe",
+    "Empire Earth - The Art of Conquest/ageofai.dll",
+    "Empire Earth - The Art of Conquest/ageofai_check.exe"
+  ],
+  "game_executables_and_databases_unchanged": true,
+  "original_mining_capacity_api_unchanged": true,
+  "voices_preserved": 220,
+  "version": "2.2.0"
+}

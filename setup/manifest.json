@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "state_format": 2,
   "update_policy": "manual-github-download",
   "format": "BSDIFF40",
@@ -146,7 +146,8 @@
   "supported_ageofai_sha256": {
     "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d": "Official0.2",
     "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a": "Source0.3-dev772db66",
-    "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "772db66 + Gold mining extension"
+    "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f": "772db66 + Gold mining extension",
+    "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "Gold Customizations 2.1.0"
   },
   "games": {
     "ee": {
@@ -429,9 +430,10 @@
     {
       "target": "ageofai.dll",
       "file": "runtime/ageofai.dll",
-      "sha256": "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
-      "bytes": 13604352,
+      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
+      "bytes": 13612544,
       "accepted_existing_sha256": [
+        "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
         "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
         "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a",
         "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
@@ -509,14 +511,18 @@
       "file": "runtime/ageofai/licenses/Gold-Customizations-LICENSE.txt",
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "bytes": 35149,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      ]
     },
     {
       "target": "ageofai/licenses/Gold-Customizations-NOTICE.md",
       "file": "runtime/ageofai/licenses/Gold-Customizations-NOTICE.md",
       "sha256": "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c",
       "bytes": 1927,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c"
+      ]
     },
     {
       "target": "ageofai/licenses/PyInstaller-COPYING.txt",
@@ -705,19 +711,21 @@
     {
       "target": "ageofai/source/ageofai-corresponding-source.zip",
       "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
-      "sha256": "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a",
-      "bytes": 6490514,
+      "sha256": "f1c4956317ca84f902deb1066f589ca1d3d7a717d64672f179a8b6a32e739668",
+      "bytes": 6493374,
       "accepted_existing_sha256": [
-        "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96"
+        "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
+        "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a"
       ]
     },
     {
       "target": "ageofai/source/customizations-installer-source.zip",
       "file": "runtime/ageofai/source/customizations-installer-source.zip",
-      "sha256": "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4",
-      "bytes": 165136,
+      "sha256": "4e40544899f464ea8e5ebc99ab5cebf69421ad4801bb94d33bea1c474ccc37d6",
+      "bytes": 192569,
       "accepted_existing_sha256": [
-        "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c"
+        "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
+        "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4"
       ]
     },
     {
@@ -732,8 +740,8 @@
     {
       "target": "ageofai_check.exe",
       "file": "runtime/ageofai_check.exe",
-      "sha256": "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b",
-      "bytes": 13704192,
+      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c",
+      "bytes": 13711872,
       "accepted_existing_sha256": [
         "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b"
       ]

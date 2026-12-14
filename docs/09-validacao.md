@@ -59,3 +59,8 @@ Os 80 arquivos passaram pelo controle técnico; 64 falas inglesas passaram pelo 
 O EXE2.0.0 publicado foi instalado em uma fixture separada, atualizado pelo novo EXE, restaurado por rollback e atualizado novamente antes da desinstalação. Preferências do INI e originais foram conferidos. O novo EXE também desfez uma interrupção simulada registrada pelo motor-fonte, depois de recusar outra instalação enquanto havia operação pendente.
 
 [Integração dos EXEs](../reports/windows-setup-tests.json), [recuperação explícita](../reports/windows-setup-recovery-tests.json) e [oito regressões com deltas reais](../reports/manual-update-regressions.json). Os testes nativos dos dois motores e a conferência das220amostras permanecem aprovados.
+
+
+## Initiative e Search Range —2.2.0
+
+Dois botões por cidadão homem, padrõesON/20% e faixas10/15/20/30/40 foram testados nos dois jogos. Os eventos nativos cobriram seleção individual/múltipla, exclusão de mulheres, busca em fronteira real de raio, ociosidadeOFF versus coletaON, coleta manual comOFF, save/reload e todas as épocas. [Relatório base](../reports/initiative-native-ee.json), [AoC](../reports/initiative-native-aoc.json) e [preservação dos componentes](../reports/initiative-preservation.json).

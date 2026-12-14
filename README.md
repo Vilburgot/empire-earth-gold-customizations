@@ -6,11 +6,11 @@ As personalizações combinam alterações nos bancos do jogo, patches diferenci
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.1.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.1.0)** · **[Guia de instalação e updates](INSTALL.md)**
+**[Baixar o instalador Windows 2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0)** · **[Guia de instalação e updates](INSTALL.md)**
 
 O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 
-As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. A versão 2.1.0 reconhece a instalação feita pela 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
+As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 
 ## Recursos
 
@@ -23,6 +23,7 @@ As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a
 | Advanced Mining com até 16 coletores | — | Sim |
 | Rock Thrower como combatente e minerador, com animações de trabalho | Sim | Sim |
 | Recuperação de mineração parada e busca de minérios por homens ociosos | Sim | Sim |
+| Initiative ON/OFF e Search Range por cidadão: 10%, 15%, 20%, 30%, 40% | Sim | Sim |
 | Cargo Truck e Staff Car na Siege Factory desde WW1 | Sim | Sim |
 | Cargo Truck com 12 passageiros; Staff Car com velocidade 18–21 | Sim | Sim |
 | Elite Units Department, unidades especiais e uma sede por jogador | — | Sim |
@@ -32,6 +33,8 @@ As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a
 O Rock Thrower mantém o papel militar e aproveita sua força física e suas habilidades de caça em tarefas de mineração, prolongando sua utilidade na economia. A iniciativa dos aldeões homens ociosos de buscar minérios representa a subsistência da localidade, respeitando ordens, distância e vagas nas minas.
 
 As vozes acrescentam respostas aos perfis mais comuns e oito novas alternativas por perfil masculino e feminino de cidadãos. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
+
+**Controles de iniciativa:** os homens começam com Initiative ON e Search Range 20%. Os dois botões no painel permitem desligar a busca automática por minérios ou escolher um raio menor/maior. As escolhas são individuais e acompanham o save do mod. [Funcionamento e testes](docs/21-initiative-search-range.md).
 
 ## Compatibilidade e limites
 

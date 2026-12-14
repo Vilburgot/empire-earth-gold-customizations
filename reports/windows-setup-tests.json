@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "version": "2.1.0",
-  "exe_sha256": "4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a",
-  "isolated_fixture": "${TEMP}/eegc-setup-f0t_06y0",
+  "version": "2.2.0",
+  "exe_sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
+  "isolated_fixture": "${TEMP}/eegc-setup-ee7gn973",
   "cases": [
     "Frozen GUI constructed; button bindings and busy states checked",
     "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
@@ -14,7 +14,7 @@
     "Individual EE/AoC selection and optional performance profile install/restore correctly",
     "Injected mid-install write failure restores originals and leaves no active installation",
     "Known Age of AI 0.2 upgraded and restored with original DLL/INI intact",
-    "Actual published 2.0.0 EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+    "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
   ],
   "actual_game_written": false,
   "patched_files": 27,

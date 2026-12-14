@@ -1,0 +1,188 @@
+diff --git a/dll/ai/sites.c b/dll/ai/sites.c
+index d3ea488..f77c041 100644
+--- a/dll/ai/sites.c
++++ b/dll/ai/sites.c
+@@ -171,7 +171,7 @@ internal void cmd_minecheck(char *out, const char *args) {
+     drops_cached(pl);
+     int nd = g_drops[p].n;
+     const struct drop *d = g_drops[p].d;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     ee_zone **zb = player_get_zones_begin(pl); ee_zone **ze = player_get_zones_end(pl);
+     REPLY("P%d type %d, %d drop sites:", p, type, nd);
+     for (int i = 0; i < nd; i++) REPLY(" %d,%d%s", d[i].p.x, d[i].p.y, d[i].food ? "g" : "");
+@@ -202,7 +202,7 @@ internal ee_unit *select_mine_near_drop(ee_resource_mgr *rm, int type, ee_unit *
+     drops_cached(pl);
+     aim_count(pl, pi);
+     const struct drop *d = g_drops[pi].d;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     short ref_region = unit ? (short)map_area(unit_get_tile(unit), 2) : 0;
+     ee_unit *best = NULL;
+     int best_d = 0x7FFFFFFF;
+@@ -251,6 +251,7 @@ internal void mine_crowds(ee_resource_mgr *rm) {
+         int over[2] = { 0 }, sites[2] = { 0 }, most[2] = { 0 };   // [0] mines, [1] bushes
+         for (int k = 0; k < g_aim[pi].n; k++) {
+             int b = unit_get_resource(g_aim[pi].s[k]) == 2;
++            cap = b ? table_value(0x16) : gold_mining_cap(pl);
+             if (g_aim[pi].c[k] > cap) { over[b] += (int)(g_aim[pi].c[k] - cap); sites[b]++; if ((int)g_aim[pi].c[k] > most[b]) most[b] = g_aim[pi].c[k]; }
+         }
+         fprintf(g_log, "# mine crowds: P%u at %.1f min: %d citizens beyond the cap at %d mines (at most %d at one), %d at %d bushes (at most %d at one)\n", pi, now / 60000.0,
+@@ -263,6 +264,7 @@ internal void mine_crowds(ee_resource_mgr *rm) {
+     unsigned cap = table_value(0x16);
+     int moved = 0;
+     for (int k = 0; k < g_aim[pi].n && moved < 20; k++) {
++        cap = unit_get_resource(g_aim[pi].s[k]) == 2 ? table_value(0x16) : gold_mining_cap(pl);
+         if (g_aim[pi].c[k] <= cap) continue;
+         ee_unit *s = g_aim[pi].s[k];
+         int type = unit_get_resource(s), over = (int)g_aim[pi].c[k] - (int)cap;
+diff --git a/dll/ai/work.c b/dll/ai/work.c
+index 5b00af1..ab1da25 100644
+--- a/dll/ai/work.c
++++ b/dll/ai/work.c
+@@ -879,7 +879,7 @@ internal void work_tick(ee_player *pl, ee_resource_mgr *rm, uint32_t now) {
+     if (!size) return;
+     memset(w->have, 0, sizeof w->have); memset(w->places, 0, sizeof w->places);
+     w->idle = w->busy = 0;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     if (cap < 1 || cap > 32) cap = 6;
+     g_wks.cap = cap;
+     for (int k = 0; k < g_ter.nsite; k++) {   // what the worked territories offer: the mines and the bushes of the map's sites
+diff --git a/dll/eeaimod.c b/dll/eeaimod.c
+index 81213b5..a9fa4ac 100644
+--- a/dll/eeaimod.c
++++ b/dll/eeaimod.c
+@@ -48,6 +48,7 @@ struct ustring;
+ 
+ 
+ internal void autotest_tick(uint32_t now);
++internal void gold_mining_reset(void);
+ internal volatile int g_rm_seen;   // an AI resource manager has ticked (else the sim loop drives autotest_tick)
+ internal void execute(const char *cmd, char *out);
+ internal char g_setup_path[MAX_PATH];
+@@ -513,6 +514,7 @@ internal char __thiscall hook_game_start(ee_game_state *state, ee_setup *setup,
+     teleporter_new_game();
+     early_new_game();
+     site_forts_new_game();
++    gold_mining_reset();
+     food_new_game();
+     mines_new_game();
+     cz_new_game();
+@@ -573,8 +575,11 @@ internal char __thiscall hook_game_start(ee_game_state *state, ee_setup *setup,
+ 
+ #include "game/unitnames.c"
+ #include "game/roles.c"
++internal void gold_mining_tick(void);
++internal void cmd_goldmine(char *out, const char *args);
+ #include "test/control.c"
+ #include "game/grid.c"
++#include "engine/gold_mining.c"
+ #include "game/reachmap.c"   // the terrain as a coarse graph: who can walk from where to where (fronts)
+ #include "game/packing.c"    // the rules a packed building keeps, over a view of the ground (the AI's, the town start's)
+ #include "game/territory.c"  // the map split into territories: the ground an AI reasons on (read only so far)
+@@ -685,6 +690,7 @@ internal char __thiscall hook_game_start(ee_game_state *state, ee_setup *setup,
+ #include "engine/music_guard.c"   // the music thread's segment lookup checked: a freed segment state is left alone
+ #include "engine/stat_graphs.c"
+ #include "engine/select.c"
++#include "engine/gold_initiative_ui.c"
+ #include "engine/cards.c"
+ #include "engine/shiproute.c"
+ #include "engine/turns.c"
+@@ -1148,6 +1154,7 @@ internal void install(HMODULE self) {
+     if (!g_set.vanilla_compatible) neutral_install(g_log);
+     diplomacy_screen_install();
+     map_sizes_install();
++    if (!g_set.vanilla_compatible) gold_mining_install();
+     llm_install();
+     ctl_start(g_autotest || g_set.control_pipe);
+     g_chat_console = chat_console;   // '>' lines of the chat: the pipe's commands (diplo.c -> test/control.c)
+diff --git a/dll/engine/cards.c b/dll/engine/cards.c
+index b4c7475..bd8684f 100644
+--- a/dll/engine/cards.c
++++ b/dll/engine/cards.c
+@@ -45,6 +45,7 @@ internal int cards_find(int k, int kind) {
+ 
+ internal void __thiscall cards_refresh(ee_icon_bar *bar) {
+     g_cards.refresh(bar);
++    gold_ui_refresh(bar);
+     g_cards.n = 0;
+     if (!g_set.selection_cards_by_kind || icon_bar_get_inside(bar)) return;
+     void *grp = cards_group();
+diff --git a/dll/game/api/api.c b/dll/game/api/api.c
+index 31db91a..851c4f5 100644
+--- a/dll/game/api/api.c
++++ b/dll/game/api/api.c
+@@ -62,6 +62,7 @@
+ #include "game/api/engine_display.c"
+ #include "game/api/engine_sound.c"
+ #include "game/api/graph.c"
++#include "game/api/gold_mining.c"
+ #include "game/api/hooks.c"        // the game's code patched where no object is concerned
+ #include "game/api/files.c"        // the data files' search (Low-Level Engine.dll's FSPath)
+ #endif
+diff --git a/dll/persist.c b/dll/persist.c
+index 73927fa..90f479e 100644
+--- a/dll/persist.c
++++ b/dll/persist.c
+@@ -45,6 +45,7 @@ internal const struct { const char *tag; void *p; size_t n; } k_blocks[] = {
+     B(g_gate_lock),   // ai/gatelock.c: the gates the AIs locked (the lock itself is in the game's save)
+     B(g_found), B(g_found_town), B(g_found_ntown),   // ai/founding.c: the search for the first town, its parties and what it gave up - pointers found again by id
+     B(g_neutral),   // game/neutral.c: the neutral stances (the game's array holds 0 for them)
++    B(g_gold_policy),   // male citizens' Initiative and Search Range; serials and flags only, no pointers
+     B(g_tr_pay), B(g_tr_pend),   // ai/treaty.c: the tributes each minute still to pay, the proposals waiting for a human
+ #undef B
+ };
+diff --git a/dll/persist_layout.h b/dll/persist_layout.h
+index a618961..8c218c8 100644
+--- a/dll/persist_layout.h
++++ b/dll/persist_layout.h
+@@ -53,6 +53,7 @@ internal const struct { const char *tag; uint32_t hash; } k_layout[] = {
+     { "g_found_town", 0xEF66FC5BU },
+     { "g_found_ntown", 0x92E3413DU },
+     { "g_neutral", 0x59E284A9U },
++    { "g_gold_policy", 0x0EB72062U },
+     { "g_tr_pay", 0xCAAB3D32U },
+     { "g_tr_pend", 0x57C1C3B5U },
+ };
+diff --git a/dll/test/cmd_verbs.h b/dll/test/cmd_verbs.h
+index eab3b4e..b164901 100644
+--- a/dll/test/cmd_verbs.h
++++ b/dll/test/cmd_verbs.h
+@@ -5,11 +5,11 @@ internal const char *const k_cmd_verbs[] = {
+     "behind", "board", "bqadd", "bqueue", "build", "bunker", "calloff", "camera", "camtrace", "canbuild", "cast",
+     "charge", "chat", "chatme", "continent", "controls", "costs", "count", "daynight", "ddinfo", "ddpoke",
+     "defence", "diplo", "drawcount", "drops", "dscreen", "edmap", "enqueue", "epochup", "explored", "firerate",
+-    "fmove", "fogwatch", "foodcheck", "form", "found", "gate", "give", "godmode", "godview", "gridcheck",
+-    "handover", "herds", "huntcheck", "hurt", "intel", "landing", "lands", "lineup", "llm", "lob", "mapkeep",
+-    "mapoptions", "minecheck", "modmsg", "move", "mptake", "navy", "neutral", "nullmember", "objs", "offmap",
+-    "overlay", "palette", "pause", "persona", "picture", "ping", "placemap", "plan", "playas", "quit", "record",
+-    "resume", "ringmap", "rlist", "rprobe", "save", "say", "scentarget", "script", "scrolltest", "seaop",
++    "fmove", "fogwatch", "foodcheck", "form", "found", "gate", "give", "godmode", "godview", "goldmine",
++    "gridcheck", "handover", "herds", "huntcheck", "hurt", "intel", "landing", "lands", "lineup", "llm", "lob",
++    "mapkeep", "mapoptions", "minecheck", "modmsg", "move", "mptake", "navy", "neutral", "nullmember", "objs",
++    "offmap", "overlay", "palette", "pause", "persona", "picture", "ping", "placemap", "plan", "playas", "quit",
++    "record", "resume", "ringmap", "rlist", "rprobe", "save", "say", "scentarget", "script", "scrolltest", "seaop",
+     "selected", "seltest", "shadows", "sightcount", "sitecheck", "sites", "sndchan", "sndstate", "spawn",
+     "spawnline", "speed", "stats", "status", "stepload", "targets", "tech", "techs", "teleporter", "terrain",
+     "territories", "textlog", "texts", "textstate", "threat", "tinfo", "topbar", "train", "transports", "treaty",
+diff --git a/dll/test/control.c b/dll/test/control.c
+index 5ad8f5a..2df6721 100644
+--- a/dll/test/control.c
++++ b/dll/test/control.c
+@@ -522,6 +522,7 @@ internal void execute(const char *cmd, char *out) {
+     else if (!strcmp(verb, "palette")) cmd_palette(out, args);
+     else if (!strcmp(verb, "record")) cmd_record(out, args);
+     else if (!strcmp(verb, "sites")) cmd_sites(out, args);
++    else if (!strcmp(verb, "goldmine")) cmd_goldmine(out, args);
+     else if (!strcmp(verb, "minecheck")) cmd_minecheck(out, args);
+     else if (!strcmp(verb, "texts")) cmd_texts(out, args);
+     else if (!strcmp(verb, "units")) cmd_units(out, args);
+@@ -800,6 +801,7 @@ internal int sim_started(void);
+ internal void god_orders_step(void);   // engine/editor_orders.c
+ internal void safe_point(void) {
+     if (sim_started()) {
++        gold_mining_tick();
+         neutral_safe_point();   // the simulation's thread noted: the neutral stance's flips (game/neutral.c)
+         god_orders_step();   // IN GODVIEW TOO: the one selected unit's orders drawn - paused too
+         diplo_safe_point();

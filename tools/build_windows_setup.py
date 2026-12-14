@@ -59,7 +59,8 @@ def main():
                     audio=json.loads((r / 'audio/manifest.json').read_text()) +
                           json.loads((r / 'audio/citizens-expansion-manifest.json').read_text()))
     dll = (source / 'dll/ageofai.dll').read_bytes()
-    assert sha(dll) == '68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb'
+    installed_dlls = {row['sha256'] for row in snapshot['files'] if row['path'].endswith('/ageofai.dll')}
+    assert len(installed_dlls) == 1 and sha(dll) in installed_dlls, 'Source DLL differs from the validated installation snapshot'
     manifest['supported_ageofai_sha256'][sha(dll)] = '772db66 + Gold mining extension'
     menus = {Path(x['path']).name: Path(x['backup']) for x in json.loads((w / 'work/menu-patch-manifest.json').read_text())}
     starts = {Path(x['path']): Path(x['backup']) for x in json.loads((w / 'work/start-units-manifest.json').read_text()) if x['path'].endswith('.rmv')}
@@ -150,7 +151,8 @@ def main():
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
-                         'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md']:
+                         'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md',
+                         'docs/21-initiative-search-range.md']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
     with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as v02:
@@ -160,6 +162,8 @@ def main():
         put('compatibility/' + compatibility.name, compatibility.read_bytes())
         for row in json.loads(compatibility.read_text(encoding='utf8'))['runtime']:
             previous_runtime.setdefault(row['target'], set()).add(row['sha256'])
+            if row['target'] == 'ageofai.dll':
+                manifest['supported_ageofai_sha256'][row['sha256']] = 'Gold Customizations ' + compatibility.stem
     for target, data in sorted(runtime.items()):
         name = 'runtime/' + target
         put(name, data)

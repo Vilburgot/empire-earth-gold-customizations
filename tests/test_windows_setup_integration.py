@@ -21,7 +21,7 @@ def main():
     parser.add_argument('--game-root', type=Path, required=True)
     parser.add_argument('--exe', type=Path, required=True)
     parser.add_argument('--native', action='store_true', help='Also run the native all-epochs/media probe on the isolated installation')
-    parser.add_argument('--previous-exe', type=Path, help='Published 2.0.0 EXE for a real upgrade/rollback round trip')
+    parser.add_argument('--previous-exe', type=Path, help='Previous published EXE for a real upgrade/rollback round trip')
     args = parser.parse_args()
     w = args.workspace.resolve()
     g = args.game_root.resolve()
@@ -166,7 +166,7 @@ def main():
     for info in manifest['games'].values():
         for item in info['patches']:
             assert (root / info['folder'] / item['target']).read_bytes() == (g / info['folder'] / item['target']).read_bytes()
-        assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == '68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb'
+        assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == next(row['sha256'] for row in manifest['runtime'] if row['target'] == 'ageofai.dll')
     run('install')
     assert snap() == installed
     events.append('Vanilla install and idempotent repeat: all 27 patch outputs equal tested game byte-for-byte')
@@ -253,7 +253,7 @@ def main():
         run('update')
         run('uninstall')
         assert snap() == initial
-        events.append('Actual published 2.0.0 EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed')
+        events.append('Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed')
     report = dict(passed=True, version=manifest['version'], exe_sha256=sha(exe.read_bytes()),
                   isolated_fixture='${TEMP}/' + root.name, cases=events,
                   actual_game_written=False, patched_files=27, voices_per_game=220,
