@@ -43,3 +43,19 @@ Os testes de regressão usam deltas BSDIFF40 reais e verificam mudanças de EXE,
 A integração executa o EXE 2.0.0 publicado, aplica o novo EXE sobre ele, confere preferências, retorna à versão antiga, verifica a instalação restaurada e atualiza novamente antes de desinstalar ao estado original. O teste nativo separado abre os dois motores instalados pelo novo pacote e confere as 220 amostras e todas as épocas.
 
 Fontes: `setup/maintenance.py`, `setup/engine.py`, `setup/launcher.py`. O pacote usa a versão de `setup/version.py`; a ferramenta de build gera o nome do EXE e os manifestos a partir desse valor. Manifestos anteriores permanecem em `setup/compatibility`. As fontes correspondentes e licenças acompanham cada release.
+
+
+## Releases completas e cumulativas
+
+Cada release publicada deve conter todos os componentes do mod e permitir instalação limpa sobre o jogo vanilla compatível. Uma atualização usa os originais preservados e o estado instalado para aplicar o conteúdo completo da release de destino; não depende de executar instaladores intermediários nem de baixar o Age of AI ou áudios separadamente.
+
+A 2.2.0 atende instalação limpa, atualização direta da 2.0.0 e atualização da 2.1.0. O teste de salto usa os dois EXEs publicados: instala a 2.0.0 em uma cópia isolada, aplica diretamente a 2.2.0, confere preferências, faz rollback exato, atualiza novamente e desinstala até os arquivos originais. Resultado em [relatório do salto direto](../reports/windows-setup-skip-2.0-to-2.2-tests.json). O [teste principal](../reports/windows-setup-tests.json) cobre instalação limpa e atualização da 2.1.0, além da validação nativa.
+
+Antes de publicar versões futuras:
+
+1. Gerar o pacote completo, mantendo os manifestos anteriores em `setup/compatibility` e os originais necessários à reconstrução dos patches.
+2. Executar o EXE novo sobre uma instalação vanilla isolada.
+3. Executar `tests/test_windows_setup_integration.py --previous-exe <EXE anterior> --report-json <relatório do caminho>` para cada versão gerenciada suportada, incluindo a mais antiga; guardar cada relatório antes do próximo teste.
+4. Confirmar atualização direta, preferências preservadas, rollback e desinstalação aos originais. Publicar o pacote somente com os caminhos suportados aprovados.
+
+Os ZIPs legados 1.0/1.1 usam outro modelo de gestão e precisam ser desinstalados com seu instalador original. Depois disso, basta instalar o EXE atual; nenhum instalador intermediário é necessário. Builds desconhecidos e modificações externas continuam protegidos pelas verificações de compatibilidade.

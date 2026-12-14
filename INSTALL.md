@@ -36,6 +36,10 @@ Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of
 
 ## Atualizar manualmente
 
+**Use somente o EXE mais recente. Cada versão reúne todo o conteúdo necessário:** Age of AI, extensão Gold, patches, áudios, ferramentas e licenças. Não é preciso baixar instaladores anteriores, pacotes de voz separados ou aplicar updates em sequência. A mesma release serve para a primeira instalação e para atualizar versões gerenciadas compatíveis.
+
+Na 2.2.0, os caminhos são **vanilla → 2.2.0**, **2.0.0 → 2.2.0** e **2.1.0 → 2.2.0**. O salto da 2.0.0 não passa pela 2.1.0.
+
 Baixe o novo EXE nas releases do GitHub, feche os jogos e selecione a **mesma pasta da instalação anterior**. Clique em **Conferir compatibilidade** e **Instalar / atualizar**. A janela mostra a versão encontrada e a versão do pacote.
 
 A migração a partir dos instaladores 2.0.0 e 2.1.0 não exige desinstalação. As preferências do INI são preservadas; as opções necessárias à nova versão são ajustadas. Os backups originais da primeira instalação permanecem intactos e uma cópia da versão anterior é guardada antes do update. Todos os jogos já gerenciados devem ser atualizados juntos.

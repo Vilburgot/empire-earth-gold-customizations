@@ -22,6 +22,7 @@ def main():
     parser.add_argument('--exe', type=Path, required=True)
     parser.add_argument('--native', action='store_true', help='Also run the native all-epochs/media probe on the isolated installation')
     parser.add_argument('--previous-exe', type=Path, help='Previous published EXE for a real upgrade/rollback round trip')
+    parser.add_argument('--report-json', type=Path, help='Separate result file for each direct upgrade path')
     args = parser.parse_args()
     w = args.workspace.resolve()
     g = args.game_root.resolve()
@@ -258,8 +259,12 @@ def main():
                   isolated_fixture='${TEMP}/' + root.name, cases=events,
                   actual_game_written=False, patched_files=27, voices_per_game=220,
                   gui_visual_review=False, native_fixture_tested=args.native, target_has_python_requirement=False,
-                  previous_release_upgrade_tested=bool(args.previous_exe))
-    (r / 'reports/windows-setup-tests.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')
+                  previous_release_upgrade_tested=bool(args.previous_exe),
+                  previous_exe_sha256=sha(args.previous_exe.read_bytes()) if args.previous_exe else None,
+                  previous_exe_name=args.previous_exe.name if args.previous_exe else None)
+    result_path = args.report_json or (r / 'reports/windows-setup-tests.json')
+    result_path.parent.mkdir(parents=True, exist_ok=True)
+    result_path.write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')
     print(json.dumps(report), flush=True)
 
 

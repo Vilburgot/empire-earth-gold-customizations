@@ -10,6 +10,8 @@ As personalizações combinam alterações nos bancos do jogo, patches diferenci
 
 O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 
+**Cada release é um instalador completo e cumulativo.** Basta baixar a versão mais recente: ela instala sobre o jogo vanilla compatível ou atualiza diretamente uma versão gerenciada anterior, sem instalar releases intermediárias. Por exemplo, a 2.2.0 aceita instalação limpa e o salto direto da 2.0.0, além da atualização da 2.1.0.
+
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 
 ## Recursos

@@ -67,6 +67,11 @@ def main():
     assert introduction.rsplit('\n## ', 1)[1].startswith('Licença')
     assert (root / 'LICENSE').is_file() and (root / 'CONTRIBUTING.md').is_file()
     initiative = json.loads((root / 'reports/initiative-installation.json').read_text())
+    direct = json.loads((root / 'reports/windows-setup-skip-2.0-to-2.2-tests.json').read_text())
+    build = json.loads((root / 'reports/windows-setup-build.json').read_text())
+    assert direct['passed'] and direct['previous_version'] == '2.0.0'
+    assert direct['version'] == build['version'] and direct['exe_sha256'] == build['sha256']
+    assert direct['previous_release_upgrade_tested'] and not direct['intermediate_installer_used']
     for game in ['ee', 'aoc']:
         control = json.loads((root / f'reports/initiative-native-{game}.json').read_text())
         assert control['passed'] and len(control['checks']) >= 11
