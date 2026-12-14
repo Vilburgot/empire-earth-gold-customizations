@@ -1,6 +1,10 @@
-# Empire Earth Gold Customizations
+# Empire Earth: New Horizons
 
-Gold Customizations é um mod para **Empire Earth e The Art of Conquest** que funciona junto ao [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Ele libera unidades e edifícios de cenário para partidas normais, permite começar com mais cidadãos e acrescenta opções de mineração e novas falas, mantendo o visual e os sons no estilo do jogo.
+Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest** que funciona junto ao [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Ele libera unidades e edifícios de cenário para partidas normais, permite começar com mais cidadãos e acrescenta opções de mineração e novas falas, mantendo o visual e os sons no estilo do jogo.
+
+O projeto se chamava Empire Earth Gold Customizations. Releases antigas, nomes de arquivos, o endereço do repositório e a pasta de manutenção `.ee-gold-customizations` preservam essa identificação para manter links, instalações e backups compatíveis.
+
+A atualização em desenvolvimento integra o Age of AI `7e6164b` às funções do New Horizons. Ela está descrita em [mudanças de IA, compatibilidade e validação](docs/24-new-horizons-e-atualizacao-ageofai.md). O instalador público 2.3.0 abaixo corresponde à base anterior, `772db66`.
 
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 

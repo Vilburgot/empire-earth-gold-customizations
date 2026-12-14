@@ -1,3 +1,17 @@
+# Estado atual: Empire Earth: New Horizons, integração local 7e6164b
+
+Em 14/12/2026, o nome público passou a ser **Empire Earth: New Horizons**. A instalação local foi atualizada para Age of AI `7e6164b6742c54399492eba0bfa12d35f53ae24a` com todas as extensões existentes. DLL SHA-256 `ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e`, nas três pastas da coleção. Backup `backup-new-horizons-20261214-171333`. Animais adicionais são pesquisa para o futuro e não entram nesta etapa.
+
+Build completo, interface circular, 12 quadros seguidos, políticas, 14/15 épocas, saves anteriores e mineração/entrega/combate/cotas passaram nos dois jogos. São 4.344/4.306 verificações nativas. A instalação real tem zero divergências no snapshot e zero erros de configuração; executáveis, bancos, mapas e 220 áudios por jogo foram preservados. Os novos blocos de diplomacia e g_gold_policy coexistem; não reintroduzir g_tr_pay, removido pelo upstream.
+
+Leia [o capítulo 24](docs/24-new-horizons-e-atualizacao-ageofai.md), [o relatório final](reports/new-horizons-7e6164b/completion.json) e [as fontes/patch](archive/source/new-horizons-7e6164b/README.md). A árvore operacional é `work/ageofai-update-7e6164b`; a anterior 772db66 continua preservada. Scripts operacionais ficam em work e cópias documentais em archive/scripts/new-horizons-7e6164b. Ao reproduzi-los, usar cópias isoladas legítimas e os caminhos de fixture documentados; não apontar testes destrutivos para a instalação em uso.
+
+A próxima versão do instalador está reservada como **2.4.0**, com nome New Horizons na interface. O builder já aponta à nova árvore e inclui suas fontes, mas **nenhum EXE 2.4.0 foi gerado ou publicado**. Os manifests e relatórios windows-setup atuais ainda identificam o EXE público 2.3.0. Não reaplicar esse EXE sobre o desenvolvimento local. Uma nova release precisa de pacote completo e da matriz de instalação limpa e saltos diretos 2.0/2.1/2.2/2.3, retorno, recuperação e desinstalação. Preservar os registros da 2.3 antes de substituí-los pelos novos.
+
+O endereço do repositório, os nomes de assets antigos e `.ee-gold-customizations` continuam estáveis para compatibilidade. Textos novos usam New Horizons e humanizer; sempre atualizar o guia de funções, justificando finalidade, uso e efeito na jogabilidade. Os registros abaixo são históricos.
+
+---
+
 # Versão 2.3.0: publicada
 
 A publicação dos controles circulares foi autorizada em 14/12/2026. A DLL permanece 9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938. O instalador inclui os 27 SSTs, 61 arquivos de runtime, 27 patches e 220 falas. Os geradores dos ícones acompanham as fontes correspondentes.

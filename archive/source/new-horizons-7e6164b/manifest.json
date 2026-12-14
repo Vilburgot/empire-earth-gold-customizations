@@ -1,0 +1,60 @@
+{
+  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "patch_applies_to_clean_upstream": true,
+  "all_modified_sources_match_after_line_ending_normalization": true,
+  "patch_sha256": "0930e7d5d62d6fa842c179a5bcca080cd25b17b95e108eda640ff743e03ecdda",
+  "files": [
+    {
+      "path": "dll/ai/sites.c",
+      "sha256": "ebb6292ae89f0e6d72c5f02b18ec325c089471314a7699ba5cb06cb0d3dda3b9"
+    },
+    {
+      "path": "dll/ai/work.c",
+      "sha256": "327e7fa2562dc87b6dbca77bd4645cfcfeaadc005f2c2fe851e5aeb4670400ac"
+    },
+    {
+      "path": "dll/eeaimod.c",
+      "sha256": "e31b4ee1b6bfe213e1f79316aa795f7ea296a1cf7d01f1286a792d66fdeab9eb"
+    },
+    {
+      "path": "dll/engine/cards.c",
+      "sha256": "91c12ea981be68df08685f860075de13bdd9afe2ea5be9ab09bda2c75a5de8c7"
+    },
+    {
+      "path": "dll/engine/gold_initiative_ui.c",
+      "sha256": "928b34239e4431ece5e84d235106de0905536f4466f3c5c9849b0aeef33d8f1b"
+    },
+    {
+      "path": "dll/engine/gold_mining.c",
+      "sha256": "0a91f16db2edab3d1ccafabaa5521fe786eb7d543e1eea7c9d8a0859a1f32476"
+    },
+    {
+      "path": "dll/game/api/api.c",
+      "sha256": "ef71855d85b00c5162f1d34cdc88dfbd36b55c3d890c7dde34a0135000838026"
+    },
+    {
+      "path": "dll/game/api/gold_mining.c",
+      "sha256": "31cd0eeb04f7c370d103aa8c2bbd1d5bb5a8fb9616923b45c1db920f40c5b109"
+    },
+    {
+      "path": "dll/game/api/ui.c",
+      "sha256": "cca7f155cc0b2e79ef210f99d657ab8f486d07372f5e3198f57a1d7198bc3099"
+    },
+    {
+      "path": "dll/persist.c",
+      "sha256": "e8c98d15d434a4b82842ec7d927a1073b0e9786930b08661edc7dfb3e42068da"
+    },
+    {
+      "path": "dll/persist_layout.h",
+      "sha256": "7c46fbfef2a238891f0cf67ca9548b403ecb9755c49ced4dd5b9b880cc901865"
+    },
+    {
+      "path": "dll/test/cmd_verbs.h",
+      "sha256": "b20d377d069ca8792a1d8b76c018da7aa7d033143005036264d81346b6d5c6a2"
+    },
+    {
+      "path": "dll/test/control.c",
+      "sha256": "587e7dc19ea3c4c8f9c9e774f1d5a2292c15af68058aab7f5cf5b42169b6ddeb"
+    }
+  ]
+}

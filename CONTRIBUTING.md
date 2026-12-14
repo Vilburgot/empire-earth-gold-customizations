@@ -1,4 +1,4 @@
-# Contribuir com Gold Customizations
+# Contribuir com Empire Earth: New Horizons
 
 Você pode contribuir com correções, unidades, balanceamento, falas, traduções, documentação ou melhorias no instalador. Também pode criar um fork e modificar o código conforme a [GPL-3.0](LICENSE), mantendo as licenças e os créditos dos componentes usados.
 

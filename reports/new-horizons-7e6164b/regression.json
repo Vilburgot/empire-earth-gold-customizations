@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "dll_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+  "suites": [
+    "validate_circle_ui",
+    "validate_initiative",
+    "audit_circle_persistence",
+    "test_gold_mining_native"
+  ],
+  "actual_game_written": false
+}

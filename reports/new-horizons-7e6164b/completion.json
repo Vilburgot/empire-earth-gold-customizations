@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "date": "2026-12-14",
+  "project_name": "Empire Earth: New Horizons",
+  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "dll_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+  "build_exit_code": 0,
+  "native_checks": {
+    "ee": 4344,
+    "aoc": 4306
+  },
+  "installed_snapshot_mismatches": 0,
+  "installed_configuration_mistakes": {
+    "ee": 0,
+    "aoc": 0
+  },
+  "voices_verified_per_game": 220,
+  "old_save_policies_restored": true,
+  "executables_databases_maps_preserved": true,
+  "package_2_4_built": false,
+  "release_published": false,
+  "animals_added": false
+}

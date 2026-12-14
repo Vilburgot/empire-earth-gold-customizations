@@ -36,7 +36,9 @@ def main():
             if not compatibility.exists():
                 compatibility.write_bytes(previous_path.read_bytes())
     g = args.game_root.resolve()
-    source = w / 'work/ageofai-update-772db66'
+    source = w / 'work/ageofai-update-7e6164b'
+    upstream_commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=source, text=True).strip()
+    assert upstream_commit == '7e6164b6742c54399492eba0bfa12d35f53ae24a', 'Unvalidated upstream revision'
     stage = w / 'work/setup-build'
     payload = stage / 'payload'
     payload.mkdir(parents=True, exist_ok=True)
@@ -53,7 +55,7 @@ def main():
     snapshot = json.loads((r / 'reports/installation-manifest.json').read_text())
     for row in snapshot['files']:
         assert sha((g / row['path']).read_bytes()) == row['sha256'], row['path']
-    manifest = dict(version=package_version, state_format=2, update_policy='manual-github-download', format='BSDIFF40', upstream_commit='772db66e123b97fc28ab66b9117756e6898ca398',
+    manifest = dict(version=package_version, state_format=2, update_policy='manual-github-download', format='BSDIFF40', upstream_commit=upstream_commit,
                     required_ini=old['required_ini'], performance_ini=old['performance_ini'],
                     supported_ageofai_sha256=dict(old['supported_ageofai_sha256']), games={}, runtime=[],
                     audio=json.loads((r / 'audio/manifest.json').read_text()) +
@@ -61,7 +63,7 @@ def main():
     dll = (source / 'dll/ageofai.dll').read_bytes()
     installed_dlls = {row['sha256'] for row in snapshot['files'] if row['path'].endswith('/ageofai.dll')}
     assert len(installed_dlls) == 1 and sha(dll) in installed_dlls, 'Source DLL differs from the validated installation snapshot'
-    manifest['supported_ageofai_sha256'][sha(dll)] = '772db66 + Gold mining extension'
+    manifest['supported_ageofai_sha256'][sha(dll)] = '7e6164b + New Horizons extension'
     menus = {Path(x['path']).name: Path(x['backup']) for x in json.loads((w / 'work/menu-patch-manifest.json').read_text())}
     starts = {Path(x['path']): Path(x['backup']) for x in json.loads((w / 'work/start-units-manifest.json').read_text()) if x['path'].endswith('.rmv')}
     for key, folder, exe in [('ee', 'Empire Earth', 'Empire Earth.exe'),
@@ -145,7 +147,7 @@ def main():
             assert not relative.startswith('local/')
             z.write(path, 'ageofai-source/' + relative)
         z.writestr('BUILD-CUSTOMIZATIONS.txt',
-                   'Upstream 772db66e123b97fc28ab66b9117756e6898ca398 plus the Gold mining extension.\n'
+                   'Upstream ' + upstream_commit + ' plus the Empire Earth: New Horizons extension.\n'
                    'This archive contains the exact modified sources, generated headers, config and tests.\n'
                    'Build with llvm-mingw 20261202, i686-w64-mingw32-clang and Python:\n'
                    'CC=/path/to/i686-w64-mingw32-clang PY=/path/to/python sh build.sh\n'
@@ -153,13 +155,14 @@ def main():
     runtime['ageofai/source/ageofai-corresponding-source.zip'] = source_zip.read_bytes()
     custom_zip = stage / 'customizations-installer-source.zip'
     with zipfile.ZipFile(custom_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'assets/ui/citizen-initiative']:
+        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'assets/ui/citizen-initiative']:
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
                          'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md',
                          'docs/21-initiative-search-range.md', 'docs/22-controles-circulares-locais.md',
+                         'docs/23-guia-de-funcoes-e-jogabilidade.md', 'docs/24-new-horizons-e-atualizacao-ageofai.md',
                          'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()

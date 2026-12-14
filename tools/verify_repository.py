@@ -47,6 +47,27 @@ def main():
         assert sum(p.endswith('.wav') for p in package_new.namelist()) == 80
         for row in expansion:
             assert hashlib.sha256(package_new.read('Data/Sounds/eevox/' + row['file'])).hexdigest() == row['sha256']
+    new_horizons = json.loads((root / 'reports/new-horizons-7e6164b/completion.json').read_text())
+    assert new_horizons['passed'] and new_horizons['installed_snapshot_mismatches'] == 0
+    assert new_horizons['project_name'] == 'Empire Earth: New Horizons'
+    assert not new_horizons['animals_added'] and not new_horizons['release_published']
+    source_root = root / 'archive/source/new-horizons-7e6164b'
+    source_manifest = json.loads((source_root / 'manifest.json').read_text())
+    assert source_manifest['upstream_commit'] == new_horizons['upstream_commit']
+    assert source_manifest['patch_applies_to_clean_upstream'] and len(source_manifest['files']) == 13
+    assert hashlib.sha256((source_root / 'new-horizons.patch').read_bytes()).hexdigest() == source_manifest['patch_sha256']
+    for row in source_manifest['files']:
+        assert hashlib.sha256((source_root / row['path']).read_bytes()).hexdigest() == row['sha256']
+    for game in ['ee', 'aoc']:
+        policy = json.loads((root / f'reports/new-horizons-7e6164b/policy-{game}.json').read_text())
+        mining = json.loads((root / f'reports/new-horizons-7e6164b/mining-{game}.json').read_text())
+        assert policy['passed'] and policy['dll_sha256'] == new_horizons['dll_sha256']
+        assert mining['exit_code'] == 0 and mining['dll_sha256'] == new_horizons['dll_sha256']
+        assert mining['quota']['12']['max_workers'] == 12
+        if game == 'aoc':
+            assert mining['quota']['16']['max_workers'] == 16
+    migration = json.loads((root / 'reports/new-horizons-7e6164b/old-saves.json').read_text())
+    assert len(migration) == 2 and all(r['passed'] and r['previous_save_unchanged'] for r in migration)
     setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
     setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())

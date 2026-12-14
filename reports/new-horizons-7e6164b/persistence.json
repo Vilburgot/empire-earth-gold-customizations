@@ -1,0 +1,72 @@
+[
+  {
+    "game": "ee",
+    "passed": true,
+    "dll_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+    "consecutive_frames": 12,
+    "all_frames_have_both_icons": true,
+    "loaded_citizen": {
+      "unit": 16777217,
+      "type": 32,
+      "hp": "65.0",
+      "x": 69,
+      "y": 37,
+      "load": 1,
+      "state": 4004,
+      "goal": "EEUGGather@@",
+      "site": 162,
+      "anim": 9,
+      "frame": 19,
+      "model": 1,
+      "mine_model": 1,
+      "initiative": 0,
+      "range": 20
+    },
+    "loaded_screenshot": "AuditCircleLoadedEE.bmp",
+    "points": [
+      [
+        160,
+        462
+      ],
+      [
+        192,
+        494
+      ]
+    ]
+  },
+  {
+    "game": "aoc",
+    "passed": true,
+    "dll_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+    "consecutive_frames": 12,
+    "all_frames_have_both_icons": true,
+    "loaded_citizen": {
+      "unit": 16777217,
+      "type": 32,
+      "hp": "65.0",
+      "x": 76,
+      "y": 39,
+      "load": 1,
+      "state": 4004,
+      "goal": "EEUGGather@@",
+      "site": 208,
+      "anim": 9,
+      "frame": 29,
+      "model": 1,
+      "mine_model": 1,
+      "initiative": 0,
+      "range": 20
+    },
+    "loaded_screenshot": "AuditCircleLoadedAoC.bmp",
+    "points": [
+      [
+        385,
+        832
+      ],
+      [
+        461,
+        889
+      ]
+    ]
+  }
+]

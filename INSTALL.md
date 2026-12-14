@@ -1,4 +1,6 @@
-# Instalar Gold Customizations no Windows
+# Instalar Empire Earth: New Horizons no Windows
+
+Empire Earth: New Horizons é o novo nome do Gold Customizations. O instalador público 2.3.0 ainda usa o nome anterior; os links, a pasta de manutenção e os backups continuam válidos.
 
 O instalador **2.3.0** reúne o Age of AI, a extensão Gold e todas as personalizações atuais em um único EXE. Ele funciona offline sobre uma cópia inglesa GOG compatível de Empire Earth Gold. **Não é preciso instalar Python nem o Age of AI separadamente**.
 

@@ -1,6 +1,6 @@
 # Licença e componentes
 
-Copyright © 2026 Vilburgot e colaboradores do Empire Earth Gold Customizations, respeitadas as autorias dos componentes incorporados.
+Copyright © 2026 Vilburgot e colaboradores do Empire Earth: New Horizons, anteriormente Empire Earth Gold Customizations, respeitadas as autorias dos componentes incorporados.
 
 O código original deste projeto é disponibilizado sob **GNU General Public License, versão 3 (GPL-3.0-only)**. É permitido usar, estudar, copiar, modificar, incrementar e redistribuir o código, inclusive em forks. Ao distribuir versões modificadas do código coberto, preserve os avisos e forneça as fontes correspondentes sob a mesma licença. O texto completo está em [LICENSE](LICENSE).
 

@@ -1,4 +1,4 @@
-"""Windows wizard and automation entry point for Gold Customizations."""
+"""Windows wizard and automation entry point for Empire Earth: New Horizons."""
 from pathlib import Path
 import argparse
 import contextlib
@@ -87,7 +87,7 @@ def wizard(self_test=False):
     import tkinter as tk
     from tkinter import ttk, filedialog, messagebox
     app = tk.Tk()
-    app.title('Empire Earth Gold Customizations — instalação ' + VERSION)
+    app.title('Empire Earth: New Horizons — instalação ' + VERSION)
     app.geometry('850x760')
     app.minsize(800, 720)
     app.configure(bg='#f3f1ea')
@@ -97,7 +97,7 @@ def wizard(self_test=False):
     frame = ttk.Frame(app, padding=24)
     frame.pack(fill='both', expand=True)
     ttk.Label(frame, text='Uma nova vida para Empire Earth', font=('Segoe UI', 21, 'bold')).pack(anchor='w')
-    ttk.Label(frame, text='Gold Customizations ' + VERSION + ' · Age of AI 0.3-dev com extensão do projeto',
+    ttk.Label(frame, text='Empire Earth: New Horizons ' + VERSION + ' · Age of AI 0.3-dev com extensão do projeto',
               font=('Segoe UI', 10)).pack(anchor='w', pady=(6, 16))
     ttk.Label(frame, text='Instala tudo sobre uma cópia inglesa GOG compatível do jogo.\n'
               'Updates manuais: baixe o próximo EXE no GitHub e abra sobre esta instalação.', wraplength=740).pack(anchor='w')

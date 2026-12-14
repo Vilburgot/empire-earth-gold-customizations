@@ -1,98 +1,163 @@
 {
   "snapshot_date": "2026-12-14",
   "mod_version": "0.3-dev",
-  "upstream_commit": "772db66e123b97fc28ab66b9117756e6898ca398",
+  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
   "paths_relative_to": "GAME_ROOT",
   "files": [
     {
-      "path": "Empire Earth/ageofai/ageofai.ini",
-      "bytes": 123596,
-      "sha256": "91851f708de9fad774f27daa5051d894aa703b8b9fac95dfe7881b10d7a6d185"
-    },
-    {
-      "path": "Empire Earth/ageofai.dll",
-      "bytes": 13616128,
-      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938"
-    },
-    {
-      "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 13715456,
-      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57"
-    },
-    {
-      "path": "Empire Earth/ageofai_config.exe",
-      "bytes": 497152,
-      "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbbuttons.dat",
-      "bytes": 293220,
-      "sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbobjects.dat",
-      "bytes": 1410356,
-      "sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbsounds.dat",
-      "bytes": 182017,
-      "sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbtechtree.dat",
-      "bytes": 1190076,
-      "sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbupgrade.dat",
-      "bytes": 16804,
-      "sha256": "cc85530b73b1979f93145722fe035cd29ec11db0732819f1b3487b5b3e3b21c8"
-    },
-    {
-      "path": "Empire Earth/Data/db/dbworld.dat",
-      "bytes": 2356,
-      "sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434"
-    },
-    {
-      "path": "Empire Earth/Data/Random Map Scripts/Common/Common Initial Units.rmv",
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Common Initial Units.rmv",
       "bytes": 15730,
       "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
     },
     {
-      "path": "Empire Earth/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Planet Initial Units.rmv",
+      "bytes": 10636,
+      "sha256": "f8d7f18e4776f787233fad1ffb356204e3306e52496aacfeb3aefeb9f8276001"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
       "bytes": 15795,
       "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
     },
     {
-      "path": "Empire Earth/Empire Earth.exe",
-      "bytes": 6328832,
-      "sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a"
+      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Mars.rmv",
+      "bytes": 16577,
+      "sha256": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633"
     },
     {
-      "path": "Empire Earth/Language.dll",
-      "bytes": 200783,
-      "sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456"
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
-      "bytes": 123550,
-      "sha256": "bd5d431c380b8544025e27e9121c690d3a37d7515e74ab436305558647c3c88e"
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13616128,
-      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938"
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 13715456,
-      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57"
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-hover.sst",
+      "bytes": 65569,
+      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
-      "bytes": 497152,
-      "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-normal.sst",
+      "bytes": 65569,
+      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-pressed.sst",
+      "bytes": 65569,
+      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-hover.sst",
+      "bytes": 65569,
+      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-normal.sst",
+      "bytes": 65569,
+      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-pressed.sst",
+      "bytes": 65569,
+      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-hover.sst",
+      "bytes": 65569,
+      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-normal.sst",
+      "bytes": 65569,
+      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-pressed.sst",
+      "bytes": 65569,
+      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-hover.sst",
+      "bytes": 65569,
+      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-normal.sst",
+      "bytes": 65569,
+      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-pressed.sst",
+      "bytes": 65569,
+      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-hover.sst",
+      "bytes": 65569,
+      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-normal.sst",
+      "bytes": 65569,
+      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-pressed.sst",
+      "bytes": 65569,
+      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-hover.sst",
+      "bytes": 65569,
+      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-normal.sst",
+      "bytes": 65569,
+      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-pressed.sst",
+      "bytes": 65569,
+      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-hover.sst",
+      "bytes": 65569,
+      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-normal.sst",
+      "bytes": 65569,
+      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-pressed.sst",
+      "bytes": 65569,
+      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbbuttons.dat",
@@ -113,6 +178,11 @@
       "path": "Empire Earth - The Art of Conquest/Data/db/dbevents.dat",
       "bytes": 167084,
       "sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
+      "bytes": 936470,
+      "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
@@ -140,26 +210,6 @@
       "sha256": "4636a87b7f8868ce5feec345b1ec4d68139c73f330d8df2bbaa49a7fc7df37cb"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Common Initial Units.rmv",
-      "bytes": 15730,
-      "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Planet Initial Units.rmv",
-      "bytes": 10636,
-      "sha256": "f8d7f18e4776f787233fad1ffb356204e3306e52496aacfeb3aefeb9f8276001"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
-      "bytes": 15795,
-      "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Mars.rmv",
-      "bytes": 16577,
-      "sha256": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633"
-    },
-    {
       "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
       "bytes": 6279168,
       "sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
@@ -170,19 +220,79 @@
       "sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d"
     },
     {
-      "path": "Empire Earth/Data/db/dbgraphics.dat",
-      "bytes": 803457,
-      "sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0"
+      "path": "Empire Earth - The Art of Conquest/ageofai.dll",
+      "bytes": 13809664,
+      "sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
-      "bytes": 936470,
-      "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae"
+      "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
+      "bytes": 123772,
+      "sha256": "b7b867805d883108ce09eb42e74c8e537609a68d583b5539f71001fa389f94a8"
     },
     {
-      "path": "Empire Earth/Data/db/dbeffects.dat",
-      "bytes": 136000,
-      "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
+      "path": "Empire Earth - The Art of Conquest/ageofai/changelog.md",
+      "bytes": 45878,
+      "sha256": "c47103a4ad7d396ac2550ca964a90692a0761aa3846bceb63a03b35f87c2a1a0"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/language.eeai",
+      "bytes": 86609,
+      "sha256": "9e4f8ef816e9d63cde6ad0b93cfc9143891cfa5f857d7dff769022ac1250ad13"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/README.md",
+      "bytes": 82064,
+      "sha256": "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/_template.eeai",
+      "bytes": 15406,
+      "sha256": "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/eroberer.eeai",
+      "bytes": 15504,
+      "sha256": "79b1ca7c25b211618e6a3764463531a428a398ceafabad3c98222ea50a206d09"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/fuchs.eeai",
+      "bytes": 23863,
+      "sha256": "b806f31aabb428fbcc7ee4e528bbb541fcbeb685aa6c26765c36332e879f7b73"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/computer.eeai",
+      "bytes": 18639,
+      "sha256": "978394a3c77bc635c79d5ee5accbb3e30e85ebe225bd9541622497ecd36f9fe4"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/prompt.eeai",
+      "bytes": 30984,
+      "sha256": "9f6b85027f84d343c30059fa6ada855cb286128e06a33523820e8dc297ff12b8"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/system.eeai",
+      "bytes": 6279,
+      "sha256": "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
+      "bytes": 13910016,
+      "sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
+      "bytes": 497152,
+      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "Empire Earth/Data/Random Map Scripts/Common/Common Initial Units.rmv",
+      "bytes": 15730,
+      "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
+    },
+    {
+      "path": "Empire Earth/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+      "bytes": 15795,
+      "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
     },
     {
       "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-hover.sst",
@@ -320,146 +430,122 @@
       "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-hover.sst",
-      "bytes": 65569,
-      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
+      "path": "Empire Earth/Data/db/dbbuttons.dat",
+      "bytes": 293220,
+      "sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-normal.sst",
-      "bytes": 65569,
-      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3"
+      "path": "Empire Earth/Data/db/dbeffects.dat",
+      "bytes": 136000,
+      "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-pressed.sst",
-      "bytes": 65569,
-      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3"
+      "path": "Empire Earth/Data/db/dbgraphics.dat",
+      "bytes": 803457,
+      "sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-hover.sst",
-      "bytes": 65569,
-      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f"
+      "path": "Empire Earth/Data/db/dbobjects.dat",
+      "bytes": 1410356,
+      "sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-normal.sst",
-      "bytes": 65569,
-      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe"
+      "path": "Empire Earth/Data/db/dbsounds.dat",
+      "bytes": 182017,
+      "sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-pressed.sst",
-      "bytes": 65569,
-      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6"
+      "path": "Empire Earth/Data/db/dbtechtree.dat",
+      "bytes": 1190076,
+      "sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-hover.sst",
-      "bytes": 65569,
-      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f"
+      "path": "Empire Earth/Data/db/dbupgrade.dat",
+      "bytes": 16804,
+      "sha256": "cc85530b73b1979f93145722fe035cd29ec11db0732819f1b3487b5b3e3b21c8"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-normal.sst",
-      "bytes": 65569,
-      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9"
+      "path": "Empire Earth/Data/db/dbworld.dat",
+      "bytes": 2356,
+      "sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-pressed.sst",
-      "bytes": 65569,
-      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f"
+      "path": "Empire Earth/Empire Earth.exe",
+      "bytes": 6328832,
+      "sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-hover.sst",
-      "bytes": 65569,
-      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308"
+      "path": "Empire Earth/Language.dll",
+      "bytes": 200783,
+      "sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-normal.sst",
-      "bytes": 65569,
-      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d"
+      "path": "Empire Earth/ageofai.dll",
+      "bytes": 13809664,
+      "sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-pressed.sst",
-      "bytes": 65569,
-      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa"
+      "path": "Empire Earth/ageofai/ageofai.ini",
+      "bytes": 123818,
+      "sha256": "b7666b6e9712ab5d2eaf52670e26e81f462857fca2974fd33ad5374a36085a00"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-hover.sst",
-      "bytes": 65569,
-      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72"
+      "path": "Empire Earth/ageofai/changelog.md",
+      "bytes": 45878,
+      "sha256": "c47103a4ad7d396ac2550ca964a90692a0761aa3846bceb63a03b35f87c2a1a0"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-normal.sst",
-      "bytes": 65569,
-      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd"
+      "path": "Empire Earth/ageofai/language.eeai",
+      "bytes": 86609,
+      "sha256": "9e4f8ef816e9d63cde6ad0b93cfc9143891cfa5f857d7dff769022ac1250ad13"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-pressed.sst",
-      "bytes": 65569,
-      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b"
+      "path": "Empire Earth/ageofai/personalities/README.md",
+      "bytes": 82064,
+      "sha256": "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-hover.sst",
-      "bytes": 65569,
-      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299"
+      "path": "Empire Earth/ageofai/personalities/_template.eeai",
+      "bytes": 15406,
+      "sha256": "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-normal.sst",
-      "bytes": 65569,
-      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd"
+      "path": "Empire Earth/ageofai/personalities/eroberer.eeai",
+      "bytes": 15504,
+      "sha256": "79b1ca7c25b211618e6a3764463531a428a398ceafabad3c98222ea50a206d09"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-pressed.sst",
-      "bytes": 65569,
-      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4"
+      "path": "Empire Earth/ageofai/personalities/fuchs.eeai",
+      "bytes": 23863,
+      "sha256": "b806f31aabb428fbcc7ee4e528bbb541fcbeb685aa6c26765c36332e879f7b73"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-hover.sst",
-      "bytes": 65569,
-      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6"
+      "path": "Empire Earth/ageofai/personalities/mod/computer.eeai",
+      "bytes": 18639,
+      "sha256": "978394a3c77bc635c79d5ee5accbb3e30e85ebe225bd9541622497ecd36f9fe4"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-normal.sst",
-      "bytes": 65569,
-      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b"
+      "path": "Empire Earth/ageofai/personalities/mod/prompt.eeai",
+      "bytes": 30984,
+      "sha256": "9f6b85027f84d343c30059fa6ada855cb286128e06a33523820e8dc297ff12b8"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-pressed.sst",
-      "bytes": 65569,
-      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051"
+      "path": "Empire Earth/ageofai/personalities/mod/system.eeai",
+      "bytes": 6279,
+      "sha256": "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-hover.sst",
-      "bytes": 65569,
-      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619"
+      "path": "Empire Earth/ageofai_check.exe",
+      "bytes": 13910016,
+      "sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a"
     },
     {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-normal.sst",
-      "bytes": 65569,
-      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-pressed.sst",
-      "bytes": 65569,
-      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-hover.sst",
-      "bytes": 65569,
-      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-normal.sst",
-      "bytes": 65569,
-      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356"
-    },
-    {
-      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-pressed.sst",
-      "bytes": 65569,
-      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
+      "path": "Empire Earth/ageofai_config.exe",
+      "bytes": 497152,
+      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
     }
   ],
-  "customization_version": "2.2.0",
-  "local_development": {
-    "feature": "circular Initiative and Search Range controls",
-    "published": false,
-    "base_release": "2.2.0",
-    "report": "reports/local-circular-initiative/installation.json"
-  }
+  "customization_version": "2.4.0-dev",
+  "local_development": "new-horizons-upstream-integration",
+  "project_name": "Empire Earth: New Horizons"
 }

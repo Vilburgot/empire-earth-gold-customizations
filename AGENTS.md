@@ -1,5 +1,11 @@
 # Regras permanentes de manutenção
 
+## Identidade do projeto
+
+- O nome público é **Empire Earth: New Horizons**, escolhido em 14/12/2026. Usá-lo nos novos textos e interfaces.
+- Empire Earth Gold Customizations é o nome anterior. Preservar nomes históricos, links publicados, identificadores de instalação, a pasta `.ee-gold-customizations` e formatos de save para manter compatibilidade. Uma mudança de nome não deve criar uma segunda instalação nem perder backups.
+- Animais adicionais estão reservados para uma etapa futura. O levantamento do Extra Animals é pesquisa; não incorporar esses recursos nesta atualização.
+
 ## Publicação de versões
 
 - Toda release futura deve ser um pacote completo, cumulativo e offline. O mesmo EXE deve detectar a instalação e instalar sobre o jogo vanilla compatível ou atualizar diretamente versões gerenciadas anteriores suportadas.
