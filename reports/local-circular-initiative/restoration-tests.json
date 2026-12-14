@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "script_sha256": "5fbfb38493d1624fa3590bbc98ac69985d0882346ab1cbfdba5e07cd51350ff9",
+  "isolated_fixture": "${TEMP}/ee-circle-restore-audit-ykn6hnam",
+  "actual_game_written": false,
+  "target_files": 60,
+  "checks": [
+    "External edit refused before any restoration",
+    "Damaged original backup refused before any restoration",
+    "Escaping target path rejected before writes",
+    "Damaged snapshot backup refused before writes",
+    "Original files and snapshot restored, only 54 new textures removed, second run idempotent"
+  ]
+}

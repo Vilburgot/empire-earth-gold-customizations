@@ -1,0 +1,98 @@
+[
+  {
+    "game": "ee",
+    "passed": true,
+    "dll_sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+    "controls": "form 11 EEUIFMainGame@@: 302 controls, 11 groups\n300 UIButton@@                145    447    176    478 mode 1 id 47000 group 1  select -  click the mod's own\n301 UIButton@@                177    479    208    510 mode 1 id 47001 group 1  select -  click the mod's own\n",
+    "points": [
+      [
+        160,
+        462
+      ],
+      [
+        192,
+        494
+      ]
+    ],
+    "checks": [
+      "Native help strings report current ON and 20% states",
+      "Both medallions remain visually rendered across continuous idle frames",
+      "Mouse click on the Initiative medallion changes the selected citizen policy",
+      "Five range icons and dynamic descriptions follow all choices",
+      "Both medallions remain in command slots during a real native BuildRepair order",
+      "Mixed selection has an explicit icon and description",
+      "Women still hide both controls"
+    ],
+    "build_goal": "EEUGBuildRepair",
+    "foundation": [
+      74,
+      42
+    ],
+    "working_citizen": {
+      "unit": 16777217,
+      "type": 32,
+      "hp": "65.0",
+      "x": 73,
+      "y": 42,
+      "load": 0,
+      "state": 10003,
+      "goal": "EEUGBuildRepair@@",
+      "site": 0,
+      "anim": 13,
+      "frame": 6,
+      "model": 1,
+      "mine_model": 1,
+      "initiative": 1,
+      "range": 20
+    },
+    "building_progress": "P1 type 41: [69,43 hp 5000/5000 none] [74,42 hp 113/5000 none]\n"
+  },
+  {
+    "game": "aoc",
+    "passed": true,
+    "dll_sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+    "controls": "form 11 EEUIFMainGame@@: 302 controls, 11 groups\n300 UIButton@@                347    804    423    860 mode 1 id 47000 group 1  select -  click the mod's own\n301 UIButton@@                424    861    499    918 mode 1 id 47001 group 1  select -  click the mod's own\n",
+    "points": [
+      [
+        385,
+        832
+      ],
+      [
+        461,
+        889
+      ]
+    ],
+    "checks": [
+      "Native help strings report current ON and 20% states",
+      "Both medallions remain visually rendered across continuous idle frames",
+      "Mouse click on the Initiative medallion changes the selected citizen policy",
+      "Five range icons and dynamic descriptions follow all choices",
+      "Both medallions remain in command slots during a real native BuildRepair order",
+      "Mixed selection has an explicit icon and description",
+      "Women still hide both controls"
+    ],
+    "build_goal": "EEUGBuildRepair",
+    "foundation": [
+      74,
+      42
+    ],
+    "working_citizen": {
+      "unit": 16777217,
+      "type": 32,
+      "hp": "65.0",
+      "x": 73,
+      "y": 42,
+      "load": 0,
+      "state": 10003,
+      "goal": "EEUGBuildRepair@@",
+      "site": 0,
+      "anim": 13,
+      "frame": 13,
+      "model": 1,
+      "mine_model": 1,
+      "initiative": 1,
+      "range": 20
+    },
+    "building_progress": "P1 type 41: [69,43 hp 5000/5000 none] [74,42 hp 113/5000 none]\n"
+  }
+]

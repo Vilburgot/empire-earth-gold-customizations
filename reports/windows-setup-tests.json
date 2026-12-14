@@ -1,12 +1,13 @@
 {
   "passed": true,
-  "version": "2.2.0",
-  "exe_sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
-  "isolated_fixture": "${TEMP}/eegc-setup-ee7gn973",
+  "version": "2.3.0",
+  "exe_sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
+  "isolated_fixture": "${TEMP}/eegc-setup-3h9d3_i2",
   "cases": [
     "Frozen GUI constructed; button bindings and busy states checked",
     "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
     "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games",
     "Freshly installed fixture launched in both engines: 220 media samples and all 14/15 epochs passed",
     "Vanilla install and idempotent repeat: all 27 patch outputs equal tested game byte-for-byte",
     "220 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
@@ -22,5 +23,7 @@
   "gui_visual_review": false,
   "native_fixture_tested": true,
   "target_has_python_requirement": false,
-  "previous_release_upgrade_tested": true
+  "previous_release_upgrade_tested": true,
+  "previous_exe_sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
+  "previous_exe_name": "EmpireEarthGoldCustomizations-Setup-2.2.0.exe"
 }

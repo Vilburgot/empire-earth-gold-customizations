@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "state_format": 2,
   "update_policy": "manual-github-download",
   "format": "BSDIFF40",
@@ -146,8 +146,9 @@
   "supported_ageofai_sha256": {
     "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d": "Official0.2",
     "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a": "Source0.3-dev772db66",
-    "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f": "772db66 + Gold mining extension",
-    "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "Gold Customizations 2.1.0"
+    "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938": "772db66 + Gold mining extension",
+    "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "Gold Customizations 2.1.0",
+    "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f": "Gold Customizations 2.2.0"
   },
   "games": {
     "ee": {
@@ -428,14 +429,204 @@
   },
   "runtime": [
     {
+      "target": "Data/Textures/eegc/initiative-mixed-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-hover.sst",
+      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-mixed-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-normal.sst",
+      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-hover.sst",
+      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-normal.sst",
+      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-pressed.sst",
+      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-hover.sst",
+      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-normal.sst",
+      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-pressed.sst",
+      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-hover.sst",
+      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-normal.sst",
+      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-pressed.sst",
+      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-hover.sst",
+      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-normal.sst",
+      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-pressed.sst",
+      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-hover.sst",
+      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-normal.sst",
+      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-pressed.sst",
+      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-hover.sst",
+      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-normal.sst",
+      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-pressed.sst",
+      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-hover.sst",
+      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-normal.sst",
+      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-pressed.sst",
+      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-hover.sst",
+      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-normal.sst",
+      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-pressed.sst",
+      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
       "target": "ageofai.dll",
       "file": "runtime/ageofai.dll",
-      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
-      "bytes": 13612544,
+      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+      "bytes": 13616128,
       "accepted_existing_sha256": [
         "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
         "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
         "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a",
+        "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
         "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
       ]
     },
@@ -711,20 +902,22 @@
     {
       "target": "ageofai/source/ageofai-corresponding-source.zip",
       "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
-      "sha256": "f1c4956317ca84f902deb1066f589ca1d3d7a717d64672f179a8b6a32e739668",
-      "bytes": 6493374,
+      "sha256": "325f5c00ac008744ec178b870c98cc0f7b410d24385f949b88d38eb38a29cbf4",
+      "bytes": 6495509,
       "accepted_existing_sha256": [
         "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
-        "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a"
+        "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a",
+        "f1c4956317ca84f902deb1066f589ca1d3d7a717d64672f179a8b6a32e739668"
       ]
     },
     {
       "target": "ageofai/source/customizations-installer-source.zip",
       "file": "runtime/ageofai/source/customizations-installer-source.zip",
-      "sha256": "4e40544899f464ea8e5ebc99ab5cebf69421ad4801bb94d33bea1c474ccc37d6",
-      "bytes": 192569,
+      "sha256": "7934c7b48672d7940ba3a16e8bf9faa7cf8d4a1680d5d6a9541bd0e694e4a108",
+      "bytes": 1045206,
       "accepted_existing_sha256": [
         "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
+        "4e40544899f464ea8e5ebc99ab5cebf69421ad4801bb94d33bea1c474ccc37d6",
         "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4"
       ]
     },
@@ -740,10 +933,11 @@
     {
       "target": "ageofai_check.exe",
       "file": "runtime/ageofai_check.exe",
-      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c",
-      "bytes": 13711872,
+      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57",
+      "bytes": 13715456,
       "accepted_existing_sha256": [
-        "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b"
+        "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b",
+        "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
       ]
     },
     {

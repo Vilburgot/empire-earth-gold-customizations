@@ -1,0 +1,240 @@
+--- a/dll/engine/gold_initiative_ui.c
++++ b/dll/engine/gold_initiative_ui.c
+@@ -3,7 +3,9 @@
+ internal struct {
+     ee_ui_form *form;
+     ee_ui_control *bar, *button[2];
+-    void *vt[2][UI_EVENT_SLOTS];
++    void *vt[2][UI_EVENT_SLOTS], *control_vt[2][UI_VT_ROOM];
++    ee_bitmap *pictures[9][3];
++    ui_control_draw_text_fn original_draw_text;
+     int enabled, range;
+ } g_gold_ui;
+ 
+@@ -42,20 +44,87 @@
+     }
+     return found == 2;
+ }
+-internal void gold_ui_label(int which, int value) {
+-    char text[80];
+-    if (!which) snprintf(text, sizeof text, "Initiative: %s", value == -2 ? "Mixed" : value ? "ON" : "OFF");
+-    else if (value < 0) snprintf(text, sizeof text, "Search Range: Mixed");
+-    else snprintf(text, sizeof text, "Search Range: %u%%", g_gold_ranges[value]);
+-    __attribute__((aligned(8))) uint8_t w[GAME_STRING_ROOM];
+-    wstring_init_text(w, text);
+-    button_set_text(g_gold_ui.button[which], w, ui_get_font_label());
+-    wstring_free(w);
+-    ee_ui_label_text *t = ui_button_get_text((ee_ui_button *)g_gold_ui.button[which]);
+-    if (t) {
+-        ui_label_text_set_r(t, 0.99f); ui_label_text_set_g(t, !which && !value ? 0.55f : 0.96f); ui_label_text_set_b(t, 0.12f);
+-        ui_label_text_set_transparent(t, 1);
++// Original medallions are loaded by the game's texture manager. The cache owns the constructor's
++// reference; UIButton's native setters retain their own references and release replaced pictures.
++internal ee_bitmap *gold_ui_picture(int state, int appearance, ee_ui_control *control) {
++    static const char *names[] = { "initiative-on", "initiative-off", "initiative-mixed", "range-10", "range-15", "range-20", "range-30", "range-40", "range-mixed" };
++    static const char *looks[] = { "normal", "hover", "pressed" };
++    ee_bitmap *pic = g_gold_ui.pictures[state][appearance];
++    uint32_t screen = ui_control_get_screen_index(control);
++    if (!pic) {
++        ee_ui_form *form = ui_control_get_form(control);
++        struct { uint32_t kind, zero, value, zero2; uint8_t flag[4]; } desc = { 1, 0, uim_get_texture_desc_value(ui_form_get_manager(form)), 0, { 0, 0, 1, 1 } };
++        char path[120];
++        snprintf(path, sizeof path, "textures\\eegc\\%s-%s", names[state], looks[appearance]);
++        __attribute__((aligned(8))) uint8_t name[GAME_STRING_ROOM];
++        ustring_init(name); ustring_set(name, path);
++        ee_texture_mgr *manager = rasterizer_get_texture_manager(ui_control_get_rasterizer(control), screen);
++        ee_texture *texture = manager ? texture_mgr_load_texture(manager, name, &desc) : NULL;
++        ustring_free(name);
++        if (!texture) return NULL;
++        ui_texture_for_button(texture);
++        pic = game_new(0x30);
++        if (!pic) return NULL;
++        bitmap_init(pic); bitmap_set_texture(pic, texture, screen);
++        g_gold_ui.pictures[state][appearance] = pic;
+     }
++    float rect[4] = { ui_control_get_bottom(control), ui_control_get_left(control), ui_control_get_right(control), ui_control_get_top(control) };
++    float part[4] = { 127, 0, 127, 0 };
++    bitmap_compute_stretched_coords_and_scale(pic, rect, rect, part, screen);
++    ui_bitmap_location(pic, rect[1], rect[3]);
++    return pic;
++}
++internal int gold_ui_label(int which, int value) {
++    static void (__thiscall *set[3])(void *, void *);
++    if (!set[0]) {
++        HMODULE dll = GetModuleHandleA("Low-Level Engine.dll");
++        set[0] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetNormalBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++        set[1] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetFocusedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++        set[2] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetPressedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++    }
++    int state = which ? (value < 0 ? 8 : 3 + value) : (value == -2 ? 2 : value ? 0 : 1), ok = 0;
++    for (int i = 0; i < 3; i++) {
++        ee_bitmap *pic = gold_ui_picture(state, i, g_gold_ui.button[which]);
++        if (set[i] && pic) { set[i](g_gold_ui.button[which], pic); ok++; }
++    }
++    return ok == 3;
++}
++internal uint8_t __thiscall gold_ui_help(ee_ui_control *control, void *text) {
++    char tip[512];
++    if (control == g_gold_ui.button[0]) {
++        const char *state = g_gold_ui.enabled == -2 ? "Mixed" : g_gold_ui.enabled ? "ON" : "OFF";
++        snprintf(tip, sizeof tip, "Initiative %s: after 30 idle seconds, seek known stone/gold/iron mines. Click ON/OFF; orders stay.", state);
++    } else {
++        char range[32];
++        if (g_gold_ui.range < 0) snprintf(range, sizeof range, "Mixed");
++        else snprintf(range, sizeof range, "%u%%", g_gold_ranges[g_gold_ui.range]);
++        snprintf(tip, sizeof tip, "Search Range %s of map side. Click: 10%%, 15%%, 20%% (default), 30%%, 40%%. Next search only.", range);
++    }
++    wstring_set(text, tip);
++    return 1;
++}
++// MainGame paints parts of its own command background and 3D world viewport every frame. Keep these shown
++// medallions always-dirty and draw them in the overlay/text pass so no native panel or terrain pass erases them.
++internal int __thiscall gold_ui_draw(ee_ui_control *control) {
++    int result = g_gold_ui.original_draw_text ? g_gold_ui.original_draw_text(control) : 0;
++    ee_bitmap *pic = ui_button_picture_now(control);
++    if (pic) {
++        uint32_t screen = ui_control_get_screen_index(control);
++        float rect[4] = { ui_control_get_bottom(control), ui_control_get_left(control), ui_control_get_right(control), ui_control_get_top(control) };
++        float part[4] = { 127, 0, 127, 0 };
++        bitmap_compute_stretched_coords_and_scale(pic, rect, rect, part, screen);
++        ui_bitmap_location(pic, rect[1], rect[3]);
++        rasterizer_draw_bitmap(ui_control_get_rasterizer(control), pic, screen);
++    }
++    return result;
++}
++internal ee_ui_control *gold_ui_anchor(ee_ui_form *form, int which) {
++    unsigned id = which ? 325 : 327;
++    for (unsigned j = 0, n = ui_form_control_count(form); j < n; j++) {
++        ee_ui_control *c = ui_form_control_at(form, j);
++        if (c && ui_control_get_id(c) == id) return c;
++    }
++    return NULL;
+ }
+ internal uint32_t __thiscall gold_ui_click(void *ev, ee_ui_form *form, uint32_t arg) {
+     (void)arg;
+@@ -73,8 +142,8 @@
+     }
+     if (n) {
+         gold_ui_selection(ids, 4096, &enabled, &range);
+-        gold_ui_label(0, enabled); gold_ui_label(1, range);
+-        g_gold_ui.enabled = enabled; g_gold_ui.range = range;
++        if (gold_ui_label(0, enabled)) g_gold_ui.enabled = enabled;
++        if (gold_ui_label(1, range)) g_gold_ui.range = range;
+     }
+     return 0;
+ }
+@@ -83,38 +152,44 @@
+     ee_ui_form *form = ui_control_get_form(anchor);
+     if (!ui_form_is_game(form)) return;
+     if (!gold_ui_still(form)) {
+-        int group = ui_form_group_of(form, anchor);
++        ee_ui_control *slot = gold_ui_anchor(form, 0);
++        int group = slot ? ui_form_group_of(form, slot) : -1;
+         if (group < 0) return;
+         g_gold_ui.form = form; g_gold_ui.bar = anchor;
+         for (int i = 0; i < 2; i++) {
+-            float sx = 1.0f, sy = (ui_control_get_bottom(anchor) - ui_control_get_top(anchor)) / 30.0f;
+-            for (unsigned j = 0, n = ui_form_control_count(form); j < n; j++) {
+-                ee_ui_control *c = ui_form_control_at(form, j);
+-                if (c && ui_control_get_id(c) == 272) { sx = ui_control_get_right(c) / 127.0f; break; }
+-            }
+-            if (sy <= 0) sy = 1.0f;
+-            float top = ui_control_get_top(anchor) - (36.0f - i * 18.0f) * sy;
+-            float rect[4] = { top + 16.0f * sy, 5.0f * sx, 127.0f * sx, top };
+-            ee_ui_control *b = button_new(ui_control_get_id(anchor), NULL, NULL, NULL, rect, form, ui_form_control_count(form), 2);
++            slot = gold_ui_anchor(form, i);
++            if (!slot) return;
++            float rect[4] = { ui_control_get_bottom(slot), ui_control_get_left(slot), ui_control_get_right(slot), ui_control_get_top(slot) };
++            ee_ui_control *b = button_new(47000u + (unsigned)i, NULL, NULL, NULL, rect, form, ui_form_control_count(form), 0);
+             void *ev = b ? ui_event_own(g_gold_ui.vt[i], (void *)gold_ui_click) : NULL;
+             if (!b || !ev || ui_form_grow(form, b) < 0) return;
+-            float color[3] = { 0.08f, 0.08f, 0.06f };
+-            ui_control_set_bg_color(b, color); ui_control_set_bg_opacity(b, 0.9f);
++            ui_control_vtable_copy(g_gold_ui.control_vt[i], b);
++            *ui_vt_help_string(g_gold_ui.control_vt[i]) = (void *)gold_ui_help;
++            g_gold_ui.original_draw_text = (ui_control_draw_text_fn)*ui_vt_draw_text(g_gold_ui.control_vt[i]);
++            *ui_vt_draw_text(g_gold_ui.control_vt[i]) = (void *)gold_ui_draw;
++            *(void ***)b = g_gold_ui.control_vt[i] + 1;
++            ui_control_set_bg_opacity(b, 0.0f);
++            ui_control_set_always_dirty(b, 1);
+             ui_button_on_click(b, ev); action_release(ev);
+             ui_form_add_control(form, b, (unsigned long)group);
+             g_gold_ui.button[i] = b;
+         }
+         g_gold_ui.enabled = g_gold_ui.range = -99;
+-        log_line("# gold initiative: native buttons created\n");
++        log_line("# gold initiative: circular command buttons created\n");
+     }
+     unsigned ids[4096]; int enabled, range;
+     int n = gold_ui_selection(ids, 4096, &enabled, &range);
+     for (int i = 0; i < 2; i++) {
+-        ui_control_set_display_mode(g_gold_ui.button[i], n ? 1 : 0);
+-        ui_control_set_dirty(g_gold_ui.button[i], 1);
++        ee_ui_control *slot = gold_ui_anchor(form, i), *b = g_gold_ui.button[i];
++        if (slot && (ui_control_get_left(b) != ui_control_get_left(slot) || ui_control_get_top(b) != ui_control_get_top(slot) ||
++                     ui_control_get_right(b) != ui_control_get_right(slot) || ui_control_get_bottom(b) != ui_control_get_bottom(slot))) {
++            float rect[4] = { ui_control_get_bottom(slot), ui_control_get_left(slot), ui_control_get_right(slot), ui_control_get_top(slot) };
++            ui_control_set_rectangle(b, rect);
++        }
++        ui_control_set_display_mode(b, n ? 1 : 0);
++        ui_control_set_dirty(b, 1);
+     }
+     if (!n) return;
+-    if (enabled != g_gold_ui.enabled) gold_ui_label(0, enabled);
+-    if (range != g_gold_ui.range) gold_ui_label(1, range);
+-    g_gold_ui.enabled = enabled; g_gold_ui.range = range;
++    if (enabled != g_gold_ui.enabled && gold_ui_label(0, enabled)) g_gold_ui.enabled = enabled;
++    if (range != g_gold_ui.range && gold_ui_label(1, range)) g_gold_ui.range = range;
+ }
+--- a/dll/game/api/ui.c
++++ b/dll/game/api/ui.c
+@@ -463,6 +463,29 @@
+ internal inline void ui_control_vtable_copy(void **vt, const ee_ui_control *c) { memcpy(vt, *(void ***)c - 1, UI_VT_ROOM * sizeof *vt); }
+ internal inline void **ui_vt_draw_polygons(void **vt) { return &vt[1 + slot_ui_control_draw_polygons]; }
+ internal inline void **ui_vt_draw_text(void **vt) { return &vt[1 + slot_ui_control_draw_text]; }
++internal inline void **ui_vt_help_string(void **vt) { return &vt[1 + slot_ui_control_get_help_string]; }
++// A GEBitmap given to a button after construction needs its drawing origin as well as its UV/scale.
++internal inline void ui_bitmap_location(ee_bitmap *b, float x, float y) {
++    static void (__thiscall *set)(void *, const float *);
++    if (!set) set = (void (__thiscall *)(void *, const float *))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), "?SetLocation@GEBitmap@@QAEXABVGE2DPoint@@@Z");
++    float at[2] = { x, y };
++    if (set) set(b, at);
++}
++
++// Match UIControlsTable::CreateBitmap's texture setup for runtime-created command pictures.
++internal inline void ui_texture_for_button(ee_texture *texture) {
++    static void (__thiscall *set[5])(void *, uint32_t, uint32_t);
++    static const char *names[] = { "?SetStageAlphaMode@GETexture@@QAEXKK@Z", "?SetStageColorMode@GETexture@@QAEXKK@Z", "?SetStageMagFilterMode@GETexture@@QAEXKK@Z", "?SetStageMinFilterMode@GETexture@@QAEXKK@Z", "?SetStageMipFilterMode@GETexture@@QAEXKK@Z" };
++    for (int i = 0; i < 5; i++) {
++        if (!set[i]) set[i] = (void (__thiscall *)(void *, uint32_t, uint32_t))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), names[i]);
++        if (set[i]) set[i](texture, i < 2 ? 2 : 1, UINT32_MAX);
++    }
++}
++internal inline ee_bitmap *ui_button_picture_now(ee_ui_control *button) {
++    static ee_bitmap *(__thiscall *get)(void *);
++    if (!get) get = (ee_bitmap *(__thiscall *)(void *))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), "?GetCurrentBitmap@UIButton@@QBEPAVGEBitmap@@XZ");
++    return get ? get(button) : NULL;
++}
+ // THE SCENARIO EDITOR'S UNDO (engine/editor_undo.c): a unit taken off as the editor's Delete takes one (the action's vf1, of an
+ // action on the stack: not queued, nothing but the id read), made as EESEAPlaceUnit makes one; the ground's corner colour by its slot
+ #define UI_DELETE_ROOM 0x20      // for an EESEADeleteUnit
+--- a/dll/test/control.c
++++ b/dll/test/control.c
+@@ -1269,6 +1269,17 @@
+     void *uim = ui_manager();
+     ee_ui_form *form = uim ? ui_current_form(uim) : NULL;
+     if (!form) { REPLY("form 0 none\n"); return; }
++
++    if (!strncmp(args, "help ", 5)) {
++        unsigned i = (unsigned)atoi(args + 5);
++        ee_ui_control *c = i < ui_form_control_count(form) ? ui_form_control_at(form, i) : NULL;
++        __attribute__((aligned(8))) uint8_t text[GAME_STRING_ROOM];
++        wstring_init(text);
++        int ok = c ? ui_control_get_help_string(c, text) : 0;
++        REPLY("help=%d text=%s\n", ok, ok ? wstring_text(text) : "");
++        wstring_free(text);
++        return;
++    }
+     unsigned n = ui_form_control_count(form), from = (unsigned)atoi(args);
+     REPLY("form %d %s: %u controls, %u groups\n", (int)ui_form_get_id(form), rtti_name(form), n, ui_form_get_groups_n(form));
+     for (unsigned i = from; i < n && strlen(out) < REPLY_CAP - 200; i++) {

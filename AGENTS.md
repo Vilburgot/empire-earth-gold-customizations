@@ -16,3 +16,7 @@
 - Escrever em português brasileiro natural e direto, mantendo a precisão técnica. Explicar o que mudou, por que mudou e como foi testado, sem depender do histórico da conversa.
 - Preservar comandos, código, caminhos, links, nomes, IDs, números, hashes, atribuições, citações e limites dos testes. Não reescrever textos oficiais de licença nem alterar dados gerados para ajustar o estilo.
 - Fazer a revisão antes de publicar e conferir se a edição manteve o sentido e os detalhes necessários para instalar, usar ou modificar o projeto.
+
+## Controles circulares
+
+A versão 2.3.0 reúne os controles circulares de Initiative/Search Range, os 27 SSTs e as demais personalizações. A autorização para publicar foi dada após a conferência final. O capítulo 22 e os relatórios registram os testes; preservar também o histórico do desenvolvimento local.

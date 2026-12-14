@@ -50,7 +50,7 @@ def main():
     setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
     setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
-    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.2.0'
+    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.3.0'
     assert setup_manifest['update_policy'] == 'manual-github-download'
     assert setup_tests['previous_release_upgrade_tested']
     assert len(setup_manifest['audio']) == 220
@@ -70,8 +70,25 @@ def main():
     direct = json.loads((root / 'reports/windows-setup-skip-2.0-to-2.2-tests.json').read_text())
     build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     assert direct['passed'] and direct['previous_version'] == '2.0.0'
-    assert direct['version'] == build['version'] and direct['exe_sha256'] == build['sha256']
+    historical_build = json.loads((root / 'reports/windows-setup-2.2.0-build.json').read_text())
+    assert direct['version'] == historical_build['version'] and direct['exe_sha256'] == historical_build['sha256']
     assert direct['previous_release_upgrade_tested'] and not direct['intermediate_installer_used']
+    icons = json.loads((root / 'assets/ui/citizen-initiative/manifest.json').read_text())
+    runtime_icons = {row['target']: row for row in setup_manifest['runtime'] if row['target'].startswith('Data/Textures/eegc/')}
+    assert len(icons) == len(runtime_icons) == 27
+    for icon in icons:
+        assert hashlib.sha256((root / 'assets/ui/citizen-initiative' / icon['file']).read_bytes()).hexdigest() == icon['sha256']
+        assert runtime_icons['Data/Textures/eegc/' + icon['file']]['sha256'] == icon['sha256']
+    for previous in ['2.0.0', '2.1.0', '2.2.0']:
+        path_test = json.loads((root / f'reports/windows-setup-upgrade-{previous}-to-2.3.0.json').read_text())
+        assert path_test['passed'] and path_test['previous_release_upgrade_tested']
+        assert path_test['exe_sha256'] == build['sha256'] and path_test['version'] == build['version']
+        assert path_test['previous_exe_name'] == f'EmpireEarthGoldCustomizations-Setup-{previous}.exe'
+    for game in ['ee', 'aoc']:
+        installed_ui = json.loads((root / f'reports/windows-setup-circular-ui-{game}.json').read_text())
+        assert installed_ui['passed'] and installed_ui['installed_by_frozen_exe']
+        assert not installed_ui['mod_files_copied_after_install'] and installed_ui['consecutive_frames'] == 12
+        assert installed_ui['dll_sha256'] == next(row['sha256'] for row in setup_manifest['runtime'] if row['target'] == 'ageofai.dll')
     for game in ['ee', 'aoc']:
         control = json.loads((root / f'reports/initiative-native-{game}.json').read_text())
         assert control['passed'] and len(control['checks']) >= 11

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "passed": true,
+  "dll_sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+  "external_ai_changes_effective": [
+    "continuous redraw via native SetAlwaysDirty",
+    "bitmap coordinates refreshed in overlay pass",
+    "visual pixel checks added"
+  ],
+  "source_patch_reconstruction_passed": true,
+  "installed_files_and_backups_verified": 60,
+  "installation_snapshot_files_verified": 90,
+  "voices_verified_per_game": 220,
+  "ui_tests_passed": true,
+  "consecutive_frames_verified_per_game": 12,
+  "mining_with_visible_cargo_passed": true,
+  "policy_regressions_passed": true,
+  "restoration_tests_passed": true,
+  "restoration_fix": "Use .NET SHA256 instead of unavailable Get-FileHash; verify snapshot backup before restoring",
+  "game_binary_changed_in_this_audit": false,
+  "github_published": false,
+  "git_commit_created": false,
+  "head": "9078117"
+}

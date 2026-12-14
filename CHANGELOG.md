@@ -2,6 +2,14 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2026-12-14 — 2.3.0: controles circulares
+
+- Initiative acima de Stop e Search Range à direita, com ícones próprios e descrições na barra de ajuda.
+- Estados ON/OFF/MIX e cinco alcances visíveis no botão, sem ocupar o painel de atributos ou sobrepor a carga do cidadão.
+- Redesenho contínuo para impedir que o terreno apague os medalhões depois de alguns quadros.
+- Instalador completo com os 27 SSTs, fontes e geradores da arte; atualização direta das versões gerenciadas anteriores.
+- Interface, construção, mineração com carga, 12 quadros consecutivos por jogo, salvamento e todas as épocas conferidos. [Detalhes](docs/22-controles-circulares-locais.md).
+
 ## 2026-12-14 — 2.2.0: Initiative e Search Range
 
 - Dois botões nativos no painel dos cidadãos homens: Initiative ON/OFF, padrão ON, e Search Range 10/15/20/30/40%, padrão 20%.

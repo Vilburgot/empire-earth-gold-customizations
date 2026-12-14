@@ -105,6 +105,13 @@ def main():
     for path in (source / 'config').rglob('*'):
         if path.is_file() and path.name != 'ageofai.ini':
             runtime['ageofai/' + path.relative_to(source / 'config').as_posix()] = path.read_bytes()
+    # Original circular command icons are required by the modified DLL in each selected game.
+    icons = json.loads((r / 'assets/ui/citizen-initiative/manifest.json').read_text())
+    assert len(icons) == 27
+    for icon in icons:
+        data = (r / 'assets/ui/citizen-initiative' / icon['file']).read_bytes()
+        assert sha(data) == icon['sha256'] and len(data) == icon['bytes']
+        runtime['Data/Textures/eegc/' + icon['file']] = data
     runtime['ageofai/changelog.md'] = (source / 'docs/changelog.md').read_bytes()
     runtime['ageofai/LICENSE.txt'] = (source / 'LICENSE').read_bytes()
     runtime['ageofai/LICENSE-EXCEPTION.txt'] = (source / 'LICENSE-EXCEPTION').read_bytes()
@@ -146,13 +153,14 @@ def main():
     runtime['ageofai/source/ageofai-corresponding-source.zip'] = source_zip.read_bytes()
     custom_zip = stage / 'customizations-installer-source.zip'
     with zipfile.ZipFile(custom_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining']:
+        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'assets/ui/citizen-initiative']:
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
                          'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md',
-                         'docs/21-initiative-search-range.md']:
+                         'docs/21-initiative-search-range.md', 'docs/22-controles-circulares-locais.md',
+                         'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
     with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as v02:
@@ -196,7 +204,7 @@ def main():
                     str(r / 'setup/launcher.py')], check=True)
     exe = w / ('outputs/windows-setup/EmpireEarthGoldCustomizations-Setup-' + package_version + '.exe')
     report = dict(version=package_version, file=exe.name, bytes=exe.stat().st_size, sha256=sha(exe.read_bytes()),
-                  patches=count, voices=220, runtime_files=len(runtime), offline=True, python_required_on_target=False,
+                  patches=count, voices=220, circular_icon_files=len(icons), runtime_files=len(runtime), offline=True, python_required_on_target=False,
                   corresponding_source_embedded=True, unsigned=True, supports_manual_updates=True, state_format=2,
                   network_update_checks=False)
     (r / 'reports/windows-setup-build.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')

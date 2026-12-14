@@ -6,11 +6,11 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0)** · **[Guia de instalação e updates](INSTALL.md)**
+**[Baixar o instalador Windows 2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0)** · **[Guia de instalação e updates](INSTALL.md)**
 
 O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 
-**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.2.0 instala do zero ou atualiza diretamente da 2.0.0 e da 2.1.0, sem passar por versões intermediárias.
+**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.3.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0 e da 2.2.0, sem passar por versões intermediárias.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 
@@ -36,7 +36,7 @@ O Rock Thrower continua sendo um soldado, mas também pode minerar. A ideia é a
 
 As vozes acrescentam respostas aos perfis mais comuns e oito novas alternativas por perfil masculino e feminino de cidadãos. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
 
-Os aldeões homens começam com **Initiative ON** e **Search Range 20%**. Os botões no painel permitem desligar a procura automática por minérios ou mudar o raio de busca. Cada aldeão guarda sua escolha, que é salva com o estado do mod. [Funcionamento e testes](docs/21-initiative-search-range.md).
+Os aldeões homens começam com **Initiative ON** e **Search Range 20%**. Os botões circulares, acima e à direita de Stop, permitem desligar a procura automática por minérios ou mudar o raio de busca. Cada aldeão guarda sua escolha, que é salva com o estado do mod. [Regras de iniciativa](docs/21-initiative-search-range.md) e [interface circular e testes](docs/22-controles-circulares-locais.md).
 
 ## Compatibilidade e limites
 

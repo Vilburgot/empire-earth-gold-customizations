@@ -152,6 +152,9 @@ def main():
         probe.run(False)
         for key in ['ee', 'aoc']:
             (r / 'reports' / ('windows-setup-native-' + key + '.json')).write_bytes((native_reports / ('native-' + key + '.json')).read_bytes())
+        import probe_installed_circular_ui
+        assert all(row['passed'] for row in probe_installed_circular_ui.run(w, root))
+        events.append('Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games')
         # Remove only prerequisites created by this test, retaining setup-managed files.
         managed = {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in info['patches']}
         managed |= {info['folder'] + '/' + item['target'] for info in manifest['games'].values() for item in manifest['runtime']}

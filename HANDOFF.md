@@ -1,3 +1,31 @@
+# Versão 2.3.0: validada para publicação
+
+A publicação dos controles circulares foi autorizada em 14/12/2026. A DLL permanece 9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938. O instalador inclui os 27 SSTs, 61 arquivos de runtime, 27 patches e 220 falas. Os geradores dos ícones acompanham as fontes correspondentes.
+
+O EXE 2.3.0 tem 31.961.672 bytes e SHA-256 `d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88`. Passaram instalação limpa, atualização direta de 2.0.0/2.1.0/2.2.0, retorno exato, nova atualização, desinstalação e recuperação de interrupção. A interface instalada pelo próprio EXE foi testada nos dois jogos, sem copiar componentes por fora: cliques, ajuda e 12 quadros consecutivos com os ícones visíveis. Os relatórios em reports/windows-setup-* registram o mesmo hash do EXE. O recibo de publicação será atualizado após verificar os downloads públicos.
+
+Os registros abaixo descrevem o desenvolvimento e a decisão anterior de manter as mudanças locais. Essa restrição foi substituída pela autorização de publicação atual.
+
+---
+
+# Estado local: controles circulares concluídos, sem publicação
+
+Conferência final concluída: as alterações da outra IA foram efetivas. Os dois ícones passaram por 12 quadros consecutivos por jogo, mineração com carga visível, construção e nova regressão de políticas/saves/épocas. O patch arquivado reproduz as fontes atuais; a instalação confere 90 arquivos e 220 áudios. O script de restauração foi corrigido para calcular SHA-256 com .NET e passou por testes isolados de proteção, retorno completo e repetição. Relatório: [completion-audit.json](reports/local-circular-initiative/completion-audit.json). Não houve nova alteração da DLL, commit ou publicação nesta revisão.
+
+14/12/2026. Initiative e Search Range saíram do painel de atributos e passaram para medalhões acima e à direita de Stop, nas posições nativas 327 e 325. Ícones originais, estados ON/OFF/MIX e cinco alcances; descrições na barra de ajuda. A DLL foi aplicada à instalação real nos dois jogos após a validação em cópias isoladas.
+
+DLL final: `9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938` (inclui `ui_control_set_always_dirty` para manter os medalhões visíveis sobre o viewport 3D em todos os quadros). Backup: `backup-circular-initiative-20261214-092455`. O manifesto ativo tem 90 arquivos e um campo local_development; o snapshot anterior está em reports/local-circular-initiative/installation-manifest-before.json.
+
+Leia primeiro o [capítulo 22](docs/22-controles-circulares-locais.md), os [resultados da interface](reports/local-circular-initiative/native-ui-tests.json) e o [registro de instalação](reports/local-circular-initiative/installation.json). Fontes e patch em archive/source/circular-initiative; arte em assets/ui/citizen-initiative. As cópias operacionais dos scripts ficam em WORKSPACE/work. O documento CONTINUAR-AQUI.md, na raiz do workspace, reúne os caminhos para a próxima IA.
+
+Os dois jogos passaram nos cliques, ajuda dinâmica, cinco alcances, seleção mista e construção por BuildRepair. A regressão também passou por ociosidade, coleta manual, fronteira real de alcance, saves e todas as 14/15 épocas. Inspeção visual em 800×600 e 1920×1080. As demais personalizações e 220 falas foram preservadas.
+
+**Parar nesta etapa. Não fazer commit, push ou release.** A publicação deve esperar a série de melhorias e uma nova autorização. HEAD continua em 9078117, e a release pública permanece 2.2.0. O builder atual ainda precisa incluir os 27 SSTs antes de gerar um instalador para esta mudança. Não reaplicar instaladores antigos sobre os arquivos locais em desenvolvimento.
+
+Abaixo fica o estado publicado e o histórico. Avisos antigos de tarefas pendentes ou publicação não substituem este registro.
+
+---
+
 # Estado atual: 2.2.0, Initiative e Search Range
 
 A DLL da 2.2.0 tem SHA-256 2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Cada cidadão homem tem os botões Initiative e Search Range no painel, com padrão ON / 20% e faixas de 10, 15, 20, 30 e 40%. A interface acompanha a escala do jogo e aceita seleção múltipla. As preferências são salvas em g_gold_policy. Os relatórios initiative-native-ee/aoc cobrem gravação e carregamento de saves e as 14/15 épocas. Bancos e EXEs foram preservados. Fontes em archive/source/gold-initiative, documentação no capítulo 21 e backup local em reports/initiative-installation.json.

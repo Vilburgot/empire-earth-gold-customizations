@@ -11,13 +11,13 @@
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13612544,
-      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f"
+      "bytes": 13616128,
+      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938"
     },
     {
       "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 13711872,
-      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
+      "bytes": 13715456,
+      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57"
     },
     {
       "path": "Empire Earth/ageofai_config.exe",
@@ -81,13 +81,13 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13612544,
-      "sha256": "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f"
+      "bytes": 13616128,
+      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 13711872,
-      "sha256": "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
+      "bytes": 13715456,
+      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
@@ -183,7 +183,283 @@
       "path": "Empire Earth/Data/db/dbeffects.dat",
       "bytes": 136000,
       "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-off-hover.sst",
+      "bytes": 65569,
+      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-off-normal.sst",
+      "bytes": 65569,
+      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-off-pressed.sst",
+      "bytes": 65569,
+      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-on-hover.sst",
+      "bytes": 65569,
+      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-on-normal.sst",
+      "bytes": 65569,
+      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/initiative-on-pressed.sst",
+      "bytes": 65569,
+      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-10-hover.sst",
+      "bytes": 65569,
+      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-10-normal.sst",
+      "bytes": 65569,
+      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-10-pressed.sst",
+      "bytes": 65569,
+      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-15-hover.sst",
+      "bytes": 65569,
+      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-15-normal.sst",
+      "bytes": 65569,
+      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-15-pressed.sst",
+      "bytes": 65569,
+      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-20-hover.sst",
+      "bytes": 65569,
+      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-20-normal.sst",
+      "bytes": 65569,
+      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-20-pressed.sst",
+      "bytes": 65569,
+      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-30-hover.sst",
+      "bytes": 65569,
+      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-30-normal.sst",
+      "bytes": 65569,
+      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-30-pressed.sst",
+      "bytes": 65569,
+      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-40-hover.sst",
+      "bytes": 65569,
+      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-40-normal.sst",
+      "bytes": 65569,
+      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-40-pressed.sst",
+      "bytes": 65569,
+      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/eegc/range-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-hover.sst",
+      "bytes": 65569,
+      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-normal.sst",
+      "bytes": 65569,
+      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-off-pressed.sst",
+      "bytes": 65569,
+      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-hover.sst",
+      "bytes": 65569,
+      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-normal.sst",
+      "bytes": 65569,
+      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-on-pressed.sst",
+      "bytes": 65569,
+      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-hover.sst",
+      "bytes": 65569,
+      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-normal.sst",
+      "bytes": 65569,
+      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-10-pressed.sst",
+      "bytes": 65569,
+      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-hover.sst",
+      "bytes": 65569,
+      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-normal.sst",
+      "bytes": 65569,
+      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-15-pressed.sst",
+      "bytes": 65569,
+      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-hover.sst",
+      "bytes": 65569,
+      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-normal.sst",
+      "bytes": 65569,
+      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-20-pressed.sst",
+      "bytes": 65569,
+      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-hover.sst",
+      "bytes": 65569,
+      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-normal.sst",
+      "bytes": 65569,
+      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-30-pressed.sst",
+      "bytes": 65569,
+      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-hover.sst",
+      "bytes": 65569,
+      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-normal.sst",
+      "bytes": 65569,
+      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-40-pressed.sst",
+      "bytes": 65569,
+      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-hover.sst",
+      "bytes": 65569,
+      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-normal.sst",
+      "bytes": 65569,
+      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/range-mixed-pressed.sst",
+      "bytes": 65569,
+      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
     }
   ],
-  "customization_version": "2.2.0"
+  "customization_version": "2.2.0",
+  "local_development": {
+    "feature": "circular Initiative and Search Range controls",
+    "published": false,
+    "base_release": "2.2.0",
+    "report": "reports/local-circular-initiative/installation.json"
+  }
 }

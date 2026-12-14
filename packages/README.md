@@ -1,6 +1,6 @@
 # Pacotes para download
 
-O instalador atual é a [versão 2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0), com updates manuais, retorno de versão e recuperação. Os pacotes anteriores abaixo são snapshots históricos.
+O instalador atual é a [versão 2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0), com updates manuais, retorno de versão e recuperação. Os pacotes anteriores abaixo são snapshots históricos.
 
 ## Complemento instalável 1.1.0 (local)
 
