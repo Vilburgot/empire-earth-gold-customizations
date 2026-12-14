@@ -1,0 +1,678 @@
+[
+  {
+    "profile": "dc0",
+    "language": "la",
+    "language_label": "Latin; approximate synthetic pronunciation",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\dv1gruntq2.wav",
+        "source": "sounds\\dv1gruntq2.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\dv2grunt6.wav",
+        "source": "sounds\\dv2grunt6.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\dv2grunt3.wav",
+        "source": "sounds\\dv2grunt3.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\dv2grunt4.wav",
+        "source": "sounds\\dv2grunt4.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1asyouwish.wav",
+        "duration": 1.0681179138321995
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1certainly.wav",
+        "duration": 0.7724716553287981
+      }
+    ],
+    "lines": [
+      {
+        "text": "Adsum.",
+        "translation_pt": "Estou aqui.",
+        "file": "dc0-1.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-1.wav"
+      },
+      {
+        "text": "Paratus sum.",
+        "translation_pt": "Estou pronto.",
+        "file": "dc0-2.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-2.wav"
+      },
+      {
+        "text": "Te audio.",
+        "translation_pt": "Eu ouço você.",
+        "file": "dc0-3.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-3.wav"
+      },
+      {
+        "text": "Quid iubes?",
+        "translation_pt": "O que ordenas?",
+        "file": "dc0-4.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-4.wav"
+      },
+      {
+        "text": "Ad laborem.",
+        "translation_pt": "Ao trabalho.",
+        "file": "dc0-5.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-5.wav"
+      },
+      {
+        "text": "Terram colo.",
+        "translation_pt": "Cultivo a terra.",
+        "file": "dc0-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-6.wav"
+      },
+      {
+        "text": "Lapides colligo.",
+        "translation_pt": "Recolho pedras.",
+        "file": "dc0-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-7.wav"
+      },
+      {
+        "text": "Pro vico laboro.",
+        "translation_pt": "Trabalho pelo povoado.",
+        "file": "dc0-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc0-8.wav"
+      }
+    ],
+    "selection_policy": "eight spoken alternatives; no original grunt on successful load"
+  },
+  {
+    "profile": "nc0",
+    "language": "la",
+    "language_label": "Latin; approximate synthetic pronunciation",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\ngrunt1.wav",
+        "source": "sounds\\ngrunt1.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\references-local-only\\ngrunt2.wav",
+        "source": "sounds\\ngrunt2.wav"
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1asyouwish.wav",
+        "duration": 0.7945124716553288
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1certainly.wav",
+        "duration": 0.6878004535147392
+      }
+    ],
+    "lines": [
+      {
+        "text": "Adsum.",
+        "translation_pt": "Estou aqui.",
+        "file": "nc0-1.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-1.wav"
+      },
+      {
+        "text": "Parata sum.",
+        "translation_pt": "Estou pronta.",
+        "file": "nc0-2.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-2.wav"
+      },
+      {
+        "text": "Te audio.",
+        "translation_pt": "Eu ouço você.",
+        "file": "nc0-3.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-3.wav"
+      },
+      {
+        "text": "Quid iubes?",
+        "translation_pt": "O que ordenas?",
+        "file": "nc0-4.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-4.wav"
+      },
+      {
+        "text": "Ad laborem.",
+        "translation_pt": "Ao trabalho.",
+        "file": "nc0-5.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-5.wav"
+      },
+      {
+        "text": "Terram colo.",
+        "translation_pt": "Cultivo a terra.",
+        "file": "nc0-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-6.wav"
+      },
+      {
+        "text": "Lapides colligo.",
+        "translation_pt": "Recolho pedras.",
+        "file": "nc0-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-7.wav"
+      },
+      {
+        "text": "Pro vico laboro.",
+        "translation_pt": "Trabalho pelo povoado.",
+        "file": "nc0-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc0-8.wav"
+      }
+    ],
+    "selection_policy": "eight spoken alternatives; no original grunt on successful load"
+  },
+  {
+    "profile": "dc1",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1asyouwish.wav",
+        "duration": 1.0681179138321995
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1certainly.wav",
+        "duration": 0.7724716553287981
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1yes.wav",
+        "duration": 0.44081632653061226
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc1yesmelord.wav",
+        "duration": 0.8484807256235828
+      }
+    ],
+    "lines": [
+      {
+        "text": "Your people have work to do.",
+        "file": "dc1-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-6.wav"
+      },
+      {
+        "text": "The village can rely on me.",
+        "file": "dc1-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-7.wav"
+      },
+      {
+        "text": "I will gather what we need.",
+        "file": "dc1-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-8.wav"
+      },
+      {
+        "text": "Another task awaits.",
+        "file": "dc1-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-9.wav"
+      },
+      {
+        "text": "Let us build something lasting.",
+        "file": "dc1-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-10.wav"
+      },
+      {
+        "text": "The fields need tending.",
+        "file": "dc1-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-11.wav"
+      },
+      {
+        "text": "I am ready to begin.",
+        "file": "dc1-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-12.wav"
+      },
+      {
+        "text": "For the good of our people.",
+        "file": "dc1-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc1-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "nc1",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1asyouwish.wav",
+        "duration": 0.7945124716553288
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1certainly.wav",
+        "duration": 0.6878004535147392
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1yes.wav",
+        "duration": 0.5803628117913833
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc1yesmelord.wav",
+        "duration": 0.8081179138321996
+      }
+    ],
+    "lines": [
+      {
+        "text": "I am here to lend a hand.",
+        "file": "nc1-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-6.wav"
+      },
+      {
+        "text": "Our village must prosper.",
+        "file": "nc1-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-7.wav"
+      },
+      {
+        "text": "I will see to the supplies.",
+        "file": "nc1-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-8.wav"
+      },
+      {
+        "text": "There is always more to do.",
+        "file": "nc1-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-9.wav"
+      },
+      {
+        "text": "We shall raise a strong home.",
+        "file": "nc1-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-10.wav"
+      },
+      {
+        "text": "The harvest will sustain us.",
+        "file": "nc1-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-11.wav"
+      },
+      {
+        "text": "Tell me where I am needed.",
+        "file": "nc1-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-12.wav"
+      },
+      {
+        "text": "Our people are counting on us.",
+        "file": "nc1-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc1-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "dc2",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2ok.wav",
+        "duration": 0.47514739229024944
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2rightaway.wav",
+        "duration": 0.6152380952380953
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2yeah.wav",
+        "duration": 0.5224036281179139
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc2yes.wav",
+        "duration": 0.3538775510204082
+      }
+    ],
+    "lines": [
+      {
+        "text": "Ready for another day's work.",
+        "file": "dc2-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-6.wav"
+      },
+      {
+        "text": "Point me toward the next job.",
+        "file": "dc2-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-7.wav"
+      },
+      {
+        "text": "I will keep the supplies coming.",
+        "file": "dc2-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-8.wav"
+      },
+      {
+        "text": "We can put this land to use.",
+        "file": "dc2-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-9.wav"
+      },
+      {
+        "text": "I can handle that.",
+        "file": "dc2-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-10.wav"
+      },
+      {
+        "text": "There is progress to be made.",
+        "file": "dc2-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-11.wav"
+      },
+      {
+        "text": "Every load makes a difference.",
+        "file": "dc2-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-12.wav"
+      },
+      {
+        "text": "Let's get this done.",
+        "file": "dc2-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc2-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "nc2",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2ok.wav",
+        "duration": 0.5258503401360545
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2rightaway.wav",
+        "duration": 0.8138321995464852
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2yeah.wav",
+        "duration": 0.43179138321995464
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc2yes.wav",
+        "duration": 0.5107936507936508
+      }
+    ],
+    "lines": [
+      {
+        "text": "What needs doing next?",
+        "file": "nc2-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-6.wav"
+      },
+      {
+        "text": "I will make myself useful.",
+        "file": "nc2-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-7.wav"
+      },
+      {
+        "text": "We have a community to build.",
+        "file": "nc2-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-8.wav"
+      },
+      {
+        "text": "The next delivery is on its way.",
+        "file": "nc2-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-9.wav"
+      },
+      {
+        "text": "You can leave that job to me.",
+        "file": "nc2-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-10.wav"
+      },
+      {
+        "text": "A little hard work goes a long way.",
+        "file": "nc2-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-11.wav"
+      },
+      {
+        "text": "I am ready for something new.",
+        "file": "nc2-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-12.wav"
+      },
+      {
+        "text": "We will keep this place running.",
+        "file": "nc2-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc2-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "dc3",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3canihelp.wav",
+        "duration": 0.6053514739229024
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ok.wav",
+        "duration": 0.4442630385487528
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ready.wav",
+        "duration": 0.37723356009070297
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3rightaway.wav",
+        "duration": 0.5321088435374149
+      }
+    ],
+    "lines": [
+      {
+        "text": "Standing by for the next assignment.",
+        "file": "dc3-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-6.wav"
+      },
+      {
+        "text": "The work crew is ready.",
+        "file": "dc3-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-7.wav"
+      },
+      {
+        "text": "I will keep production moving.",
+        "file": "dc3-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-8.wav"
+      },
+      {
+        "text": "Send me the coordinates.",
+        "file": "dc3-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-9.wav"
+      },
+      {
+        "text": "We can improve this place.",
+        "file": "dc3-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-10.wav"
+      },
+      {
+        "text": "Materials are our first priority.",
+        "file": "dc3-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-11.wav"
+      },
+      {
+        "text": "One more job, one more step forward.",
+        "file": "dc3-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-12.wav"
+      },
+      {
+        "text": "Ready to support the colony.",
+        "file": "dc3-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc3-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "nc3",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3canihelp.wav",
+        "duration": 0.8967800453514739
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ok.wav",
+        "duration": 0.5421768707482993
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ready.wav",
+        "duration": 0.3815873015873016
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3rightaway.wav",
+        "duration": 0.6479818594104308
+      }
+    ],
+    "lines": [
+      {
+        "text": "Ready to take on the next assignment.",
+        "file": "nc3-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-6.wav"
+      },
+      {
+        "text": "I will keep the operation running.",
+        "file": "nc3-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-7.wav"
+      },
+      {
+        "text": "Our colony needs steady supplies.",
+        "file": "nc3-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-8.wav"
+      },
+      {
+        "text": "Tell me the plan and I will begin.",
+        "file": "nc3-9.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-9.wav"
+      },
+      {
+        "text": "There is a better future to build.",
+        "file": "nc3-10.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-10.wav"
+      },
+      {
+        "text": "The next project is in good hands.",
+        "file": "nc3-11.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-11.wav"
+      },
+      {
+        "text": "I can help wherever I am needed.",
+        "file": "nc3-12.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-12.wav"
+      },
+      {
+        "text": "We will turn these resources into progress.",
+        "file": "nc3-13.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc3-13.wav"
+      }
+    ],
+    "selection_policy": "original voices plus previous five and eight new alternatives"
+  },
+  {
+    "profile": "dc4",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3canihelp.wav",
+        "duration": 0.6053514739229024
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ok.wav",
+        "duration": 0.4442630385487528
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3ready.wav",
+        "duration": 0.37723356009070297
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\dc3rightaway.wav",
+        "duration": 0.5321088435374149
+      }
+    ],
+    "lines": [
+      {
+        "text": "Surface crew reporting.",
+        "file": "dc4-1.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-1.wav"
+      },
+      {
+        "text": "Ready to develop the colony.",
+        "file": "dc4-2.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-2.wav"
+      },
+      {
+        "text": "The next mineral deposit is ours.",
+        "file": "dc4-3.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-3.wav"
+      },
+      {
+        "text": "We can build a home on this world.",
+        "file": "dc4-4.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-4.wav"
+      },
+      {
+        "text": "I will secure the next shipment.",
+        "file": "dc4-5.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-5.wav"
+      },
+      {
+        "text": "The frontier needs skilled hands.",
+        "file": "dc4-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-6.wav"
+      },
+      {
+        "text": "New worlds, new work.",
+        "file": "dc4-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-7.wav"
+      },
+      {
+        "text": "Ready for the next construction site.",
+        "file": "dc4-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\dc4-8.wav"
+      }
+    ],
+    "selection_policy": "eight spoken space-age alternatives"
+  },
+  {
+    "profile": "nc4",
+    "language": "en",
+    "references": [
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3canihelp.wav",
+        "duration": 0.8967800453514739
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ok.wav",
+        "duration": 0.5421768707482993
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3ready.wav",
+        "duration": 0.3815873015873016
+      },
+      {
+        "path": "${WORKSPACE}\\outputs\\vozes-ee\\referencias-originais\\nc3rightaway.wav",
+        "duration": 0.6479818594104308
+      }
+    ],
+    "lines": [
+      {
+        "text": "Colony support is standing by.",
+        "file": "nc4-1.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-1.wav"
+      },
+      {
+        "text": "We have another world to build.",
+        "file": "nc4-2.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-2.wav"
+      },
+      {
+        "text": "I will prepare the next supply run.",
+        "file": "nc4-3.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-3.wav"
+      },
+      {
+        "text": "Our settlement will keep growing.",
+        "file": "nc4-4.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-4.wav"
+      },
+      {
+        "text": "Point me toward the next deposit.",
+        "file": "nc4-5.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-5.wav"
+      },
+      {
+        "text": "There is a future beyond this horizon.",
+        "file": "nc4-6.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-6.wav"
+      },
+      {
+        "text": "The surface team is ready.",
+        "file": "nc4-7.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-7.wav"
+      },
+      {
+        "text": "I will put these materials to good use.",
+        "file": "nc4-8.wav",
+        "path": "${WORKSPACE}\\outputs\\vozes-aldeoes\\audio\\nc4-8.wav"
+      }
+    ],
+    "selection_policy": "eight spoken space-age alternatives"
+  }
+]

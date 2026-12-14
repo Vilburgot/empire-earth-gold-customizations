@@ -1,0 +1,78 @@
+{
+  "baseline_commit": "6ced7073bd042a0721d3ac261fcf7caa44c59de8",
+  "patches": [
+    {
+      "path": "Empire Earth/Empire Earth.exe",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "cf86c65acff8af343b384c50cadad8bf68e50872bc749bf2a2f996420add2242",
+      "after_sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a",
+      "patch": "archive/patches/citizen-voices/00-Empire Earth.exe.bsdiff",
+      "patch_sha256": "81a2a16e58dee59b2638e6230f95b3c453f954bd71557bb4efa63d315b1a6069"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbsounds.dat",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "6a25802080af7271fc6a386063a4373a806ca1e98e50bdf95992c7a0d6c8b5a3",
+      "after_sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca",
+      "patch": "archive/patches/citizen-voices/01-dbsounds.dat.bsdiff",
+      "patch_sha256": "bc943ad3ba1ffe992cadf867d587b23e628b31fcec9ccfa4e2e0ba2ce25c9ca9"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbobjects.dat",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "da7f3ea342bdc3fd418c31a15b32a447f806ca2869c797d34cc0b388555f63e6",
+      "after_sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36",
+      "patch": "archive/patches/citizen-voices/02-dbobjects.dat.bsdiff",
+      "patch_sha256": "dd8039a73e853cc2d98e03967e9e91fe72ee003f30a422b5e81b9d57b3213a05"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbeffects.dat",
+      "source": "Empire Earth/Data/data.ssa:db\\dbeffects.dat",
+      "existed": false,
+      "before_sha256": "82b575141024b1b8264965a4469bfce921e70b4d1471ff869f76dde2dfe0bc78",
+      "after_sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1",
+      "patch": "archive/patches/citizen-voices/03-dbeffects.dat.bsdiff",
+      "patch_sha256": "10582398760483ce553be4924e037e1fb2f05b36472a599c67c87e27ad6ac252"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "1a8ac33eb40a196e66ea529f0bcdb3bf6bffb37a87b6124d9cfd09ea6b67dc50",
+      "after_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e",
+      "patch": "archive/patches/citizen-voices/04-EE-AOC.exe.bsdiff",
+      "patch_sha256": "9c244c998d9a8dcac82e3ddc0772f8a7a7d515ab838c8f89d01fdc89a9d7e10a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "51df44d735d45be047708a3335ebb5c9a9f32beb14a8c087155239f259453e75",
+      "after_sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9",
+      "patch": "archive/patches/citizen-voices/05-dbsounds.dat.bsdiff",
+      "patch_sha256": "b04541ac260aa132f0d42afbb42a2452e4135792b63d45a7432284de872309ae"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "a739cc7a45c672432557e1cb98e2cdf345a93bad960e75c7a9ff6be45ceffd90",
+      "after_sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13",
+      "patch": "archive/patches/citizen-voices/06-dbobjects.dat.bsdiff",
+      "patch_sha256": "a4b674a2f37247bc6cc7c5f207cbe0f3f5ebceca4d9f221246c99a7496f49ea9"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
+      "source": "backup",
+      "existed": true,
+      "before_sha256": "0c0835aaea8621618e7b7bc8d282c528a8416946d028e3748419eeb93e991844",
+      "after_sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3",
+      "patch": "archive/patches/citizen-voices/07-dbeffects.dat.bsdiff",
+      "patch_sha256": "a67ce7b7cd8fc8e49b74c9f8487410d5d9defbd18ac5797275ef7e3d14cbd17d"
+    }
+  ],
+  "reconstruction_passed": true
+}

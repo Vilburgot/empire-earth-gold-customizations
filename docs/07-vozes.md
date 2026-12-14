@@ -82,3 +82,7 @@ Na primeira conferência do motor, os 140 objetos novos existiam, mas os IDs de 
 A solução verifica o contador de uso do novo objeto. Se estiver zero, chama `EESoundObject::LoadMedia`, preservando o ponteiro através da chamada. Um ID de amostra inválido retorna à resposta original. As mídias já carregadas não recebem nova carga a cada clique.
 
 O teste real abriu uma instância de cada versão e acionou o carregador nativo para os 140 objetos, **sem reprodução de áudio e sem alteração do volume do sistema**. Cada jogo carregou 140 amostras distintas. As instâncias foram fechadas. A alternância durante uma partida longa ainda não foi auditada manualmente.
+
+## Continuação: cidadãos em todas as épocas
+
+Os números de 140 WAVs e cinco variantes acima descrevem a primeira etapa. A expansão local acrescenta 80 WAVs, oito por dez perfis de cidadãos, totalizando 220. Os seis perfis ingleses anteriores passam a treze variantes sintéticas. Os novos perfis primitivos e finais têm oito. Consulte o [capítulo 18](18-vozes-dos-aldeoes.md) para os roteiros latinos, as correções de efeitos de época e a validação final.

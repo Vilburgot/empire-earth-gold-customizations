@@ -1,0 +1,81 @@
+file,profile,language,text,translation_pt
+dc0-1.wav,dc0,la,Adsum.,Estou aqui.
+dc0-2.wav,dc0,la,Paratus sum.,Estou pronto.
+dc0-3.wav,dc0,la,Te audio.,Eu ouço você.
+dc0-4.wav,dc0,la,Quid iubes?,O que ordenas?
+dc0-5.wav,dc0,la,Ad laborem.,Ao trabalho.
+dc0-6.wav,dc0,la,Terram colo.,Cultivo a terra.
+dc0-7.wav,dc0,la,Lapides colligo.,Recolho pedras.
+dc0-8.wav,dc0,la,Pro vico laboro.,Trabalho pelo povoado.
+nc0-1.wav,nc0,la,Adsum.,Estou aqui.
+nc0-2.wav,nc0,la,Parata sum.,Estou pronta.
+nc0-3.wav,nc0,la,Te audio.,Eu ouço você.
+nc0-4.wav,nc0,la,Quid iubes?,O que ordenas?
+nc0-5.wav,nc0,la,Ad laborem.,Ao trabalho.
+nc0-6.wav,nc0,la,Terram colo.,Cultivo a terra.
+nc0-7.wav,nc0,la,Lapides colligo.,Recolho pedras.
+nc0-8.wav,nc0,la,Pro vico laboro.,Trabalho pelo povoado.
+dc1-6.wav,dc1,en,Your people have work to do.,
+dc1-7.wav,dc1,en,The village can rely on me.,
+dc1-8.wav,dc1,en,I will gather what we need.,
+dc1-9.wav,dc1,en,Another task awaits.,
+dc1-10.wav,dc1,en,Let us build something lasting.,
+dc1-11.wav,dc1,en,The fields need tending.,
+dc1-12.wav,dc1,en,I am ready to begin.,
+dc1-13.wav,dc1,en,For the good of our people.,
+nc1-6.wav,nc1,en,I am here to lend a hand.,
+nc1-7.wav,nc1,en,Our village must prosper.,
+nc1-8.wav,nc1,en,I will see to the supplies.,
+nc1-9.wav,nc1,en,There is always more to do.,
+nc1-10.wav,nc1,en,We shall raise a strong home.,
+nc1-11.wav,nc1,en,The harvest will sustain us.,
+nc1-12.wav,nc1,en,Tell me where I am needed.,
+nc1-13.wav,nc1,en,Our people are counting on us.,
+dc2-6.wav,dc2,en,Ready for another day's work.,
+dc2-7.wav,dc2,en,Point me toward the next job.,
+dc2-8.wav,dc2,en,I will keep the supplies coming.,
+dc2-9.wav,dc2,en,We can put this land to use.,
+dc2-10.wav,dc2,en,I can handle that.,
+dc2-11.wav,dc2,en,There is progress to be made.,
+dc2-12.wav,dc2,en,Every load makes a difference.,
+dc2-13.wav,dc2,en,Let's get this done.,
+nc2-6.wav,nc2,en,What needs doing next?,
+nc2-7.wav,nc2,en,I will make myself useful.,
+nc2-8.wav,nc2,en,We have a community to build.,
+nc2-9.wav,nc2,en,The next delivery is on its way.,
+nc2-10.wav,nc2,en,You can leave that job to me.,
+nc2-11.wav,nc2,en,A little hard work goes a long way.,
+nc2-12.wav,nc2,en,I am ready for something new.,
+nc2-13.wav,nc2,en,We will keep this place running.,
+dc3-6.wav,dc3,en,Standing by for the next assignment.,
+dc3-7.wav,dc3,en,The work crew is ready.,
+dc3-8.wav,dc3,en,I will keep production moving.,
+dc3-9.wav,dc3,en,Send me the coordinates.,
+dc3-10.wav,dc3,en,We can improve this place.,
+dc3-11.wav,dc3,en,Materials are our first priority.,
+dc3-12.wav,dc3,en,"One more job, one more step forward.",
+dc3-13.wav,dc3,en,Ready to support the colony.,
+nc3-6.wav,nc3,en,Ready to take on the next assignment.,
+nc3-7.wav,nc3,en,I will keep the operation running.,
+nc3-8.wav,nc3,en,Our colony needs steady supplies.,
+nc3-9.wav,nc3,en,Tell me the plan and I will begin.,
+nc3-10.wav,nc3,en,There is a better future to build.,
+nc3-11.wav,nc3,en,The next project is in good hands.,
+nc3-12.wav,nc3,en,I can help wherever I am needed.,
+nc3-13.wav,nc3,en,We will turn these resources into progress.,
+dc4-1.wav,dc4,en,Surface crew reporting.,
+dc4-2.wav,dc4,en,Ready to develop the colony.,
+dc4-3.wav,dc4,en,The next mineral deposit is ours.,
+dc4-4.wav,dc4,en,We can build a home on this world.,
+dc4-5.wav,dc4,en,I will secure the next shipment.,
+dc4-6.wav,dc4,en,The frontier needs skilled hands.,
+dc4-7.wav,dc4,en,"New worlds, new work.",
+dc4-8.wav,dc4,en,Ready for the next construction site.,
+nc4-1.wav,nc4,en,Colony support is standing by.,
+nc4-2.wav,nc4,en,We have another world to build.,
+nc4-3.wav,nc4,en,I will prepare the next supply run.,
+nc4-4.wav,nc4,en,Our settlement will keep growing.,
+nc4-5.wav,nc4,en,Point me toward the next deposit.,
+nc4-6.wav,nc4,en,There is a future beyond this horizon.,
+nc4-7.wav,nc4,en,The surface team is ready.,
+nc4-8.wav,nc4,en,I will put these materials to good use.,

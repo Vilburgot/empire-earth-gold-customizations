@@ -1,0 +1,146 @@
+[
+  {
+    "file": "dc0-1.wav",
+    "text": "Adsum.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.6986848072562358,
+    "seconds": 23.653794288635254,
+    "sha256": "7e19fb5548d2b958f3d59bc25511302fecd75eddff020fb89cd796ff7d7e7011"
+  },
+  {
+    "file": "dc0-2.wav",
+    "text": "Paratus sum.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.1253514739229025,
+    "seconds": 18.526132583618164,
+    "sha256": "da4394eac0bab34caa0a4504dcaa7484d5eaf0c2cac50a4d69f9008e7cd7bf85"
+  },
+  {
+    "file": "dc0-3.wav",
+    "text": "Te audio.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.9546938775510204,
+    "seconds": 16.970231771469116,
+    "sha256": "8f25ec5ca24dd949f9282ddebd2acf23ebabceb23c6c328450da4534302e1ac4"
+  },
+  {
+    "file": "dc0-4.wav",
+    "text": "Quid iubes?",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.0186848072562358,
+    "seconds": 20.00192403793335,
+    "sha256": "4e9b82e382b07a35f9b66eaf33c931f5ceeedf2f9281f72bf29cd2cbb2132d94"
+  },
+  {
+    "file": "dc0-5.wav",
+    "text": "Ad laborem.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.9973696145124716,
+    "seconds": 19.920937061309814,
+    "sha256": "6ab5a2ae8816a935fd646a6750ae34a2266560f488a73957a6c71febaaf2ac6a"
+  },
+  {
+    "file": "dc0-6.wav",
+    "text": "Terram colo.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.1040362811791382,
+    "seconds": 19.309585571289062,
+    "sha256": "b4ee486dbe74fd9341ff07693a72c404adfbf4397f72ecdc3fbadd5f5378ecf0"
+  },
+  {
+    "file": "dc0-7.wav",
+    "text": "Lapides colligo.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.4026757369614513,
+    "seconds": 20.130199432373047,
+    "sha256": "2c83cc4e910b02080839d0f4204d37ace41465c0f2e608ffb31ce61d08754a02"
+  },
+  {
+    "file": "dc0-8.wav",
+    "text": "Pro vico laboro.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.4240362811791383,
+    "seconds": 20.110391855239868,
+    "sha256": "737bf0bec247e15025c2a468eb50bfaca25ea338e19bebe6809b021fc09505c5"
+  },
+  {
+    "file": "nc0-1.wav",
+    "text": "Adsum.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.72,
+    "seconds": 17.539381504058838,
+    "sha256": "7807ad8c56ce603b2ac082a8293bc1884a58a0715db675c1298e80ce7cf892ec"
+  },
+  {
+    "file": "nc0-2.wav",
+    "text": "Parata sum.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.061360544217687,
+    "seconds": 17.380101203918457,
+    "sha256": "3b7a26a9e122c6f21d4dcf33ff82e9d013cf4a76b7483cec426732810b2ea0c3"
+  },
+  {
+    "file": "nc0-3.wav",
+    "text": "Te audio.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.9546938775510204,
+    "seconds": 17.29293131828308,
+    "sha256": "d6468fbf6da7980dea4cc7e5a13fa8ed30c14b1fe567787e79eed6f5bf14d03d"
+  },
+  {
+    "file": "nc0-4.wav",
+    "text": "Quid iubes?",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.061360544217687,
+    "seconds": 17.229100704193115,
+    "sha256": "8d29d42de4f99abb1bc8d370980143391bdfafdd53428cdd61f4914eb43a45b0"
+  },
+  {
+    "file": "nc0-5.wav",
+    "text": "Ad laborem.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 0.9973696145124716,
+    "seconds": 17.066465616226196,
+    "sha256": "c82a3c81cab1c0c7b4c28983e364c310468bb1c03ea663ca88990a22db256d93"
+  },
+  {
+    "file": "nc0-6.wav",
+    "text": "Terram colo.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.1466666666666667,
+    "seconds": 17.594794273376465,
+    "sha256": "653e735d758b41cf09d49655ce0910c2473ceedb8bdce6e36494138166832e62"
+  },
+  {
+    "file": "nc0-7.wav",
+    "text": "Lapides colligo.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.4026757369614513,
+    "seconds": 17.84697127342224,
+    "sha256": "e27bfcd1f4f409aaf1cf05f4ff2bdcc468de921550dab9a29f90f438430bd7dc"
+  },
+  {
+    "file": "nc0-8.wav",
+    "text": "Pro vico laboro.",
+    "pronunciation": "eSpeak NG 1.52.0, Latin voice, 150 words/minute",
+    "voice_conversion": "Chatterbox S3Gen with original citizen references",
+    "duration": 1.4453514739229025,
+    "seconds": 18.04433846473694,
+    "sha256": "a0fa8f25bc2963010490a52d5c95080fba53ed05c5344cf6b3a3fbde793b442e"
+  }
+]

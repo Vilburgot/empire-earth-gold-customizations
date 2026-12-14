@@ -1,3 +1,18 @@
+# HANDOFF atual — 80 novas falas de cidadãos
+
+13/12/2026. O usuário autorizou gerar as falas e um commit local. Sem push/release; origin/main permanece 57bc4b8. Esta seção é o estado atual; as seções seguintes são históricas.
+
+- Instalados 80 WAVs adicionais nas duas versões, total 220. Dez perfis com oito falas: dc0/nc0 em latim aproximado (épocas0–2), dc1..3/nc1..3 em inglês, dc4/nc4 nas épocas13–14 do AoC. Os perfis ingleses anteriores preservam cinco variantes além das oito novas.
+- 64 falas inglesas geradas com Chatterbox Nano; 16 latinas com eSpeak NG Latin e conversão Chatterbox S3Gen. Referências originais/modelos ficam fora do Git. ASR latino é diagnóstico; não alegar revisão auditiva ou pronúncia histórica certificada.
+- dbsounds1185/1307; somente oito campos de sons dos objetos32/480 por jogo; efeitos de época8/16 nos respectivos bancos. Seletor.eevox223B,32grupos,341associações; último argumento não é um identificador de unidade. EXE base b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a; AoC36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e.
+- DLL de mineração inalterada: 68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb. Preservadas as demais personalizações. Snapshot atualizado para36arquivos.
+- Testes:12.987casos de seletor por jogo;220amostras distintas carregadas;14/15épocas verificadas;4.332/4.295checks nativos;encerramento0;saves intactos. Não houve reprodução de áudio/alteração de volume no teste nativo.
+- Backup: backup-citizen-voices-80-20261213-222641 na raiz do jogo,168entradas. Script operacional em outputs/vozes-aldeoes/Restaurar-antes-vozes-aldeoes-80.ps1; cópia arquivada parametrizada. Retorna exatamente à etapa6ced707, removendo os novos arquivos quando não existiam.
+- Documentação:docs/18-vozes-dos-aldeoes.md;reports/citizen-voices-*;audio/citizens-expansion-manifest.json. Oito deltas sobre a base6ced707, reconstruídos e verificados. Scripts em archive/scripts/citizen-voices são fontes históricas de desenvolvimento, dependentes do workspace e dos modelos locais; não são instalador portátil.
+- ZIP de80WAVs somente mídia. O instalador1.1.0 permanece congelado e não deve ser reaplicado nesta instalação. Publicação remota e pacote universal futuro dependem de nova autorização/validação.
+
+---
+
 # HANDOFF atual — mineração animada, Advanced Mining 16 e recuperação
 
 Atualizado pelo Codex em 13/12/2026. Esta atualização substitui o estado técnico do handoff histórico do Antigravity, preservado abaixo. **Não publicar, não fazer commit/push/release sem ordem explícita do usuário.** O usuário confirmou o funcionamento e autorizou o commit local de todas as mudanças. A publicação remota continua sem autorização; origin/main permanece em 57bc4b8. Consulte git log -1 para o commit local.

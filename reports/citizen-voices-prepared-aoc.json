@@ -1,0 +1,718 @@
+{
+  "game": "Empire Earth - The Art of Conquest",
+  "old_sounds": 1227,
+  "new_sounds": 1307,
+  "section": "0xa7c000",
+  "code_bytes": 223,
+  "mapping_entries": 341,
+  "groups": [
+    {
+      "profile": "dc1",
+      "choices": [
+        1087,
+        1088,
+        1089,
+        1090,
+        1091,
+        1243,
+        1244,
+        1245,
+        1246,
+        1247,
+        1248,
+        1249,
+        1250
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dc2",
+      "choices": [
+        1092,
+        1093,
+        1094,
+        1095,
+        1096,
+        1259,
+        1260,
+        1261,
+        1262,
+        1263,
+        1264,
+        1265,
+        1266
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dc3",
+      "choices": [
+        1097,
+        1098,
+        1099,
+        1100,
+        1101,
+        1275,
+        1276,
+        1277,
+        1278,
+        1279,
+        1280,
+        1281,
+        1282
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nc1",
+      "choices": [
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1251,
+        1252,
+        1253,
+        1254,
+        1255,
+        1256,
+        1257,
+        1258
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nc2",
+      "choices": [
+        1107,
+        1108,
+        1109,
+        1110,
+        1111,
+        1267,
+        1268,
+        1269,
+        1270,
+        1271,
+        1272,
+        1273,
+        1274
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nc3",
+      "choices": [
+        1112,
+        1113,
+        1114,
+        1115,
+        1116,
+        1283,
+        1284,
+        1285,
+        1286,
+        1287,
+        1288,
+        1289,
+        1290
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dv1",
+      "choices": [
+        1117,
+        1118,
+        1119,
+        1120,
+        1121
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dv2",
+      "choices": [
+        1122,
+        1123,
+        1124,
+        1125,
+        1126
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dv3",
+      "choices": [
+        1127,
+        1128,
+        1129,
+        1130,
+        1131
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "kv1",
+      "choices": [
+        1132,
+        1133,
+        1134,
+        1135,
+        1136
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "kv2",
+      "choices": [
+        1137,
+        1138,
+        1139,
+        1140,
+        1141
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "kv3",
+      "choices": [
+        1142,
+        1143,
+        1144,
+        1145,
+        1146
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "wv1",
+      "choices": [
+        1147,
+        1148,
+        1149,
+        1150,
+        1151
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "wv2",
+      "choices": [
+        1152,
+        1153,
+        1154,
+        1155,
+        1156
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "wv3",
+      "choices": [
+        1157,
+        1158,
+        1159,
+        1160,
+        1161
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "fv1",
+      "choices": [
+        1162,
+        1163,
+        1164,
+        1165,
+        1166
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "fv2",
+      "choices": [
+        1167,
+        1168,
+        1169,
+        1170,
+        1171
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "fv3",
+      "choices": [
+        1172,
+        1173,
+        1174,
+        1175,
+        1176
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "jv3",
+      "choices": [
+        1177,
+        1178,
+        1179,
+        1180,
+        1181
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nv3",
+      "choices": [
+        1182,
+        1183,
+        1184,
+        1185,
+        1186
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dp1",
+      "choices": [
+        1187,
+        1188,
+        1189,
+        1190,
+        1191
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dp2",
+      "choices": [
+        1192,
+        1193,
+        1194,
+        1195,
+        1196
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dp3",
+      "choices": [
+        1197,
+        1198,
+        1199,
+        1200,
+        1201
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dpr1",
+      "choices": [
+        1202,
+        1203,
+        1204,
+        1205,
+        1206
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dpr2",
+      "choices": [
+        1207,
+        1208,
+        1209,
+        1210,
+        1211
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dpr3",
+      "choices": [
+        1212,
+        1213,
+        1214,
+        1215,
+        1216
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nm1",
+      "choices": [
+        1217,
+        1218,
+        1219,
+        1220,
+        1221
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "nm2",
+      "choices": [
+        1222,
+        1223,
+        1224,
+        1225,
+        1226
+      ],
+      "original_slots": 2
+    },
+    {
+      "profile": "dc0",
+      "choices": [
+        1227,
+        1228,
+        1229,
+        1230,
+        1231,
+        1232,
+        1233,
+        1234
+      ],
+      "original_slots": 0
+    },
+    {
+      "profile": "nc0",
+      "choices": [
+        1235,
+        1236,
+        1237,
+        1238,
+        1239,
+        1240,
+        1241,
+        1242
+      ],
+      "original_slots": 0
+    },
+    {
+      "profile": "dc4",
+      "choices": [
+        1291,
+        1292,
+        1293,
+        1294,
+        1295,
+        1296,
+        1297,
+        1298
+      ],
+      "original_slots": 0
+    },
+    {
+      "profile": "nc4",
+      "choices": [
+        1299,
+        1300,
+        1301,
+        1302,
+        1303,
+        1304,
+        1305,
+        1306
+      ],
+      "original_slots": 0
+    }
+  ],
+  "new_indices": {
+    "dc0": [
+      1227,
+      1228,
+      1229,
+      1230,
+      1231,
+      1232,
+      1233,
+      1234
+    ],
+    "nc0": [
+      1235,
+      1236,
+      1237,
+      1238,
+      1239,
+      1240,
+      1241,
+      1242
+    ],
+    "dc1": [
+      1243,
+      1244,
+      1245,
+      1246,
+      1247,
+      1248,
+      1249,
+      1250
+    ],
+    "nc1": [
+      1251,
+      1252,
+      1253,
+      1254,
+      1255,
+      1256,
+      1257,
+      1258
+    ],
+    "dc2": [
+      1259,
+      1260,
+      1261,
+      1262,
+      1263,
+      1264,
+      1265,
+      1266
+    ],
+    "nc2": [
+      1267,
+      1268,
+      1269,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274
+    ],
+    "dc3": [
+      1275,
+      1276,
+      1277,
+      1278,
+      1279,
+      1280,
+      1281,
+      1282
+    ],
+    "nc3": [
+      1283,
+      1284,
+      1285,
+      1286,
+      1287,
+      1288,
+      1289,
+      1290
+    ],
+    "dc4": [
+      1291,
+      1292,
+      1293,
+      1294,
+      1295,
+      1296,
+      1297,
+      1298
+    ],
+    "nc4": [
+      1299,
+      1300,
+      1301,
+      1302,
+      1303,
+      1304,
+      1305,
+      1306
+    ]
+  },
+  "object_changes": [
+    {
+      "unit": 32,
+      "field": "Action sound 1",
+      "before": 685,
+      "after": 1227
+    },
+    {
+      "unit": 32,
+      "field": "Action sound 2",
+      "before": 682,
+      "after": 1228
+    },
+    {
+      "unit": 32,
+      "field": "Selection sound 1",
+      "before": 256,
+      "after": 1229
+    },
+    {
+      "unit": 32,
+      "field": "Selection sound 2",
+      "before": 683,
+      "after": 1230
+    },
+    {
+      "unit": 480,
+      "field": "Action sound 1",
+      "before": 738,
+      "after": 1235
+    },
+    {
+      "unit": 480,
+      "field": "Action sound 2",
+      "before": 738,
+      "after": 1236
+    },
+    {
+      "unit": 480,
+      "field": "Selection sound 1",
+      "before": 739,
+      "after": 1237
+    },
+    {
+      "unit": 480,
+      "field": "Selection sound 2",
+      "before": 739,
+      "after": 1238
+    }
+  ],
+  "effect_changes": [
+    {
+      "record": 1333,
+      "unit": 480,
+      "effect": 18,
+      "before": 914,
+      "after": 1237
+    },
+    {
+      "record": 1334,
+      "unit": 480,
+      "effect": 21,
+      "before": 915,
+      "after": 1238
+    },
+    {
+      "record": 1335,
+      "unit": 480,
+      "effect": 15,
+      "before": 916,
+      "after": 1235
+    },
+    {
+      "record": 1336,
+      "unit": 480,
+      "effect": 20,
+      "before": 917,
+      "after": 1236
+    },
+    {
+      "record": 1337,
+      "unit": 32,
+      "effect": 18,
+      "before": 929,
+      "after": 1229
+    },
+    {
+      "record": 1338,
+      "unit": 32,
+      "effect": 21,
+      "before": 927,
+      "after": 1230
+    },
+    {
+      "record": 1339,
+      "unit": 32,
+      "effect": 15,
+      "before": 922,
+      "after": 1227
+    },
+    {
+      "record": 1340,
+      "unit": 32,
+      "effect": 20,
+      "before": 926,
+      "after": 1228
+    },
+    {
+      "record": 1555,
+      "unit": 32,
+      "effect": 18,
+      "before": 1059,
+      "after": 1293
+    },
+    {
+      "record": 1556,
+      "unit": 32,
+      "effect": 21,
+      "before": 1061,
+      "after": 1294
+    },
+    {
+      "record": 1557,
+      "unit": 480,
+      "effect": 18,
+      "before": 1059,
+      "after": 1301
+    },
+    {
+      "record": 1558,
+      "unit": 480,
+      "effect": 21,
+      "before": 1061,
+      "after": 1302
+    },
+    {
+      "record": 1559,
+      "unit": 32,
+      "effect": 15,
+      "before": 1060,
+      "after": 1291
+    },
+    {
+      "record": 1560,
+      "unit": 32,
+      "effect": 20,
+      "before": 1062,
+      "after": 1292
+    },
+    {
+      "record": 1561,
+      "unit": 480,
+      "effect": 15,
+      "before": 1060,
+      "after": 1299
+    },
+    {
+      "record": 1562,
+      "unit": 480,
+      "effect": 20,
+      "before": 1062,
+      "after": 1300
+    }
+  ],
+  "outputs": [
+    {
+      "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
+      "existed": true,
+      "before_sha256": "1a8ac33eb40a196e66ea529f0bcdb3bf6bffb37a87b6124d9cfd09ea6b67dc50",
+      "archive_source_sha256": null,
+      "after_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
+      "existed": true,
+      "before_sha256": "51df44d735d45be047708a3335ebb5c9a9f32beb14a8c087155239f259453e75",
+      "archive_source_sha256": null,
+      "after_sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
+      "existed": true,
+      "before_sha256": "a739cc7a45c672432557e1cb98e2cdf345a93bad960e75c7a9ff6be45ceffd90",
+      "archive_source_sha256": null,
+      "after_sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
+      "existed": true,
+      "before_sha256": "0c0835aaea8621618e7b7bc8d282c528a8416946d028e3748419eeb93e991844",
+      "archive_source_sha256": "0c0835aaea8621618e7b7bc8d282c528a8416946d028e3748419eeb93e991844",
+      "after_sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3"
+    }
+  ]
+}

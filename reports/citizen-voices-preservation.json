@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "games": [
+    {
+      "game": "Empire Earth",
+      "object_changed_bytes": 16,
+      "object_changes_only_citizen_sound_fields": true,
+      "unchanged_exe_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".cms_t",
+        ".cms_d",
+        ".idata",
+        ".rsrc"
+      ],
+      "old_sound_records_byte_identical": true
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "object_changed_bytes": 16,
+      "object_changes_only_citizen_sound_fields": true,
+      "unchanged_exe_sections": [
+        ".text",
+        ".rdata",
+        ".data",
+        ".cms_t",
+        ".cms_d",
+        ".idata",
+        ".rsrc",
+        ".eud"
+      ],
+      "old_sound_records_byte_identical": true
+    }
+  ],
+  "changed_existing_snapshot_files": [
+    "Empire Earth/Data/db/dbobjects.dat",
+    "Empire Earth/Data/db/dbsounds.dat",
+    "Empire Earth/Empire Earth.exe",
+    "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
+    "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
+    "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
+    "Empire Earth - The Art of Conquest/EE-AOC.exe"
+  ],
+  "mining_dll_and_other_snapshot_files_unchanged": true
+}

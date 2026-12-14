@@ -9,3 +9,7 @@
 O ZIP contém os 140 WAVs integrais sob `Data/Sounds/eevox/`, manifesto SHA-256 e instruções. Os arquivos são iguais aos de `audio/generated/`.
 
 São as falas sintéticas adicionais, sem gravações originais, EXE, banco DAT ou pesos de modelo. Copiar o ZIP para uma instalação limpa não instala a lógica de alternância. Leia a [documentação de integração](../docs/07-vozes.md).
+
+## Oitenta novas falas de cidadãos — somente mídia
+
+[empire-earth-citizen-voices-80.zip](empire-earth-citizen-voices-80.zip) contém os 80 WAVs novos completos e manifesto. Não registra os sons nem instala o seletor. A integração local está documentada no [capítulo 18](../docs/18-vozes-dos-aldeoes.md), com oito deltas dependentes da base 6ced707. Os pacotes anteriores continuam congelados; nenhuma release nova foi publicada nesta etapa.

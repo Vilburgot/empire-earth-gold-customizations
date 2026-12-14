@@ -10,6 +10,8 @@ Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of
 
 O papel de soldado e minerador reaproveita a força física e as habilidades de caça atribuídas ao Rock Thrower para manter sua utilidade na economia da colônia. Já a busca de minérios por aldeões homens ociosos representa uma iniciativa local de subsistência, respeitando as tarefas do jogador, a proximidade dos recursos e as vagas disponíveis.
 
+**Vozes ampliadas localmente:** mais 80 falas de cidadãos, totalizando 220 WAVs sintéticos. Aldeões e aldeãs recebem oito alternativas em cada perfil de época, com latim artístico nas primeiras eras e inglês nas seguintes. Integração instalada e testada nos dois motores; [documentação, testes e limites](docs/18-vozes-dos-aldeoes.md). O commit desta etapa é local, sem publicação remota. O instalador 1.1.0 continua sendo um snapshot anterior.
+
 ## Instalar junto ao Age of AI
 
 O pacote instalável local está atualizado na versão **1.1.0** ([cópia local do ZIP](packages/empire-earth-gold-customizations-addon-1.1.0.zip), aguardando autorização para publicação; a última release publicada no GitHub permanece a **[1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**). Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
@@ -42,7 +44,8 @@ Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do 
 | Staff Car com velocidade 18 → 19 → 20 → 21 | Sim | Sim |
 | Bônus Elite Units Department e unidades especiais | — | Sim |
 | Aparência da Tower of London e uma sede construível por jogador | — | Sim |
-| 140 falas sintéticas adicionais em 28 perfis ingleses | Sim | Sim |
+| 140 falas anteriores em 28 perfis, preservadas | Sim | Sim |
+| 80 novas falas de aldeões/aldeãs: 16 latinas e 64 inglesas | Local | Local |
 
 **Limites preservados:** o gerador próprio do Age of AI continua limitado internamente a 100 cidadãos iniciais; os 250 usam os mapas originais ampliados. Os executáveis continuam x86: Large Address Aware permite até 4 GiB de espaço virtual em Windows de 64 bits, sem ultrapassar esse teto por configuração.
 
@@ -66,9 +69,14 @@ Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do 
 16. [Rock Thrower minerador: etapa herdada](docs/16-rock-thrower-minerador.md).
 17. [Mineração animada, Advanced Mining 16 e recuperação de trabalhadores](docs/17-mineracao-animada-e-recuperacao.md).
 
+18. [Oitenta falas adicionais de aldeões e aldeãs](docs/18-vozes-dos-aldeoes.md).
+
 ## Arquivos de voz completos
 
-- [140 WAVs individuais](audio/generated/), cinco por perfil.
+- [220 WAVs individuais](audio/generated/): 140 anteriores e 80 desta etapa.
+- [Novo manifesto de 80 falas](audio/citizens-expansion-manifest.json) e [roteiro](catalogs/Frases-aldeoes-80.csv).
+- [ZIP das 80 novas falas, somente mídia](packages/empire-earth-citizen-voices-80.zip).
+- [Amostra das 16 falas latinas](audio/previews/cidadaos-latim-16.wav).
 - [Manifesto com SHA-256, duração e formato](audio/manifest.json).
 - [Amostra: cinco frases de cidadãos e cidadãs](audio/previews/cidadaos-cinco-frases.wav).
 - [Piloto militar](audio/previews/piloto-infantaria.wav).

@@ -1,0 +1,24 @@
+[
+  {
+    "game": "Empire Earth",
+    "passed": true,
+    "cases": 12987,
+    "profiles": 32,
+    "all_variant_choices_reached": true,
+    "primitive_grunts_for_non_citizens_preserved": true,
+    "registers_and_stack_preserved": true,
+    "null_and_bounds_and_load_failure_safe": true,
+    "prepared_exe_sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a"
+  },
+  {
+    "game": "Empire Earth - The Art of Conquest",
+    "passed": true,
+    "cases": 12987,
+    "profiles": 32,
+    "all_variant_choices_reached": true,
+    "primitive_grunts_for_non_citizens_preserved": true,
+    "registers_and_stack_preserved": true,
+    "null_and_bounds_and_load_failure_safe": true,
+    "prepared_exe_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
+  }
+]

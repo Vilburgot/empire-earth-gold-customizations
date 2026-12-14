@@ -104,3 +104,7 @@ Os backups são específicos de cada máquina. Não copie o estado de instalaç�
 Patches BSDIFF40 que derivam os novos arquivos de uma origem verificada, código-fonte do instalador, licenças e as 140 falas sintéticas. Não contém EXEs, DLLs, bancos completos, SSAs, gravações originais ou pesos de IA. O descompactador lê apenas os recursos necessários dos arquivos SSA locais.
 
 O código do instalador está sob GPL versão 3, com os avisos de terceiros em `installer/THIRD_PARTY.md`. Isso não atribui direitos sobre os recursos originais do jogo ou as vozes dos atores.
+
+## Desenvolvimento local posterior: vozes dos cidadãos
+
+A etapa de 80 falas, descrita no [capítulo 18](docs/18-vozes-dos-aldeoes.md), já está instalada no computador de desenvolvimento e tem commit local. O ZIP 1.1.0 não contém esta etapa nem a DLL de mineração estendida. Não o reaplique nessa instalação. O novo ZIP de 80 WAVs contém somente mídia; os arquivos precisam também do registro nos bancos e do seletor nos EXEs. Os deltas arquivados exigem a base exata 6ced707 e não são um instalador universal. Uma atualização do pacote distribuível requer uma etapa própria de compatibilidade e testes.

@@ -1,5 +1,13 @@
 # Registro resumido
 
+## 2026-12-13 — 80 falas adicionais para cidadãos, commit local
+
+- Oito falas por perfil masculino e feminino: latim artístico nas três primeiras épocas; inglês nas demais gerações, incluindo Nano/Space do AoC. Total: 220 WAVs sintéticos, contando os 140 anteriores.
+- eSpeak NG Latin seguido de conversão Chatterbox S3Gen para as 16 falas antigas; Chatterbox Nano para 64 falas inglesas. Referências originais e modelos permanecem locais.
+- Seletor variável com 32 grupos e 341 associações; referências e efeitos de época restritos aos cidadãos 32/480. Preservados combate, mineração, DLL estendida e demais personalizações.
+- 12.987 casos de seletor por jogo; 220 amostras carregadas em cada motor; 14 épocas no base e 15 no AoC conferidas. ASR das 64 falas inglesas aprovado; latim registrado como diagnóstico, sem certificação auditiva.
+- Oito deltas reconstruídos e verificados, fontes, roteiro, hashes, backup e ZIP dos 80 novos WAVs. Sem push ou release. [Detalhes](docs/18-vozes-dos-aldeoes.md).
+
 ## 2026-12-13 — mineração animada e recuperação de trabalhadores, somente local
 
 - Leitura do handoff e preservação das alterações do Antigravity.

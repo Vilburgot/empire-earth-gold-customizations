@@ -11,8 +11,10 @@ def main():
     root = Path(__file__).resolve().parents[1]
     manifest = json.loads((root / 'audio/manifest.json').read_text(encoding='utf8'))
     assert len(manifest) == 140
+    expansion = json.loads((root / 'audio/citizens-expansion-manifest.json').read_text(encoding='utf8'))
+    assert len(expansion) == 80
     hashes = set()
-    for row in manifest:
+    for row in manifest + expansion:
         path = root / 'audio/generated' / row['file']
         data = path.read_bytes()
         digest = hashlib.sha256(data).hexdigest()
@@ -22,8 +24,29 @@ def main():
         with wave.open(str(path)) as sound:
             assert (sound.getnchannels(), sound.getsampwidth(), sound.getframerate()) == (1, 1, 22050), path
             assert sound.getnframes() == row['frames'], path
-    assert len(hashes) == 140
-    assert len(list((root / 'audio/generated').glob('*.wav'))) == 140
+    assert len(hashes) == 220
+    assert len(list((root / 'audio/generated').glob('*.wav'))) == 220
+    checks_new = json.loads((root / 'reports/citizen-voices-verification-final.json').read_text(encoding='utf8'))
+    assert len(checks_new) == 80 and all(r['technical_pass'] for r in checks_new)
+    assert sum(r['language'] == 'en' and r['english_transcript_pass'] for r in checks_new) == 64
+    assert {r['file']: r['sha256'] for r in checks_new} == {r['file']: r['sha256'] for r in expansion}
+    for game in ['ee', 'aoc']:
+        native = json.loads((root / f'reports/citizen-voices-native-{game}.json').read_text())
+        assert native['passed'] and native['all_epochs_covered']
+        assert native['complete_generated_voice_set_loaded'] == 220
+    deltas = json.loads((root / 'reports/citizen-voices-deltas.json').read_text())
+    assert len(deltas['patches']) == 8 and deltas['reconstruction_passed']
+    for row in deltas['patches']:
+        data = (root / row['patch']).read_bytes()
+        assert data.startswith(b'BSDIFF40') and hashlib.sha256(data).hexdigest() == row['patch_sha256']
+    receipt_new = json.loads((root / 'reports/citizen-voices-package.json').read_text())
+    zip_new = root / 'packages' / receipt_new['file']
+    assert hashlib.sha256(zip_new.read_bytes()).hexdigest() == receipt_new['sha256']
+    with zipfile.ZipFile(zip_new) as package_new:
+        assert package_new.testzip() is None
+        assert sum(p.endswith('.wav') for p in package_new.namelist()) == 80
+        for row in expansion:
+            assert hashlib.sha256(package_new.read('Data/Sounds/eevox/' + row['file'])).hexdigest() == row['sha256']
 
     catalog = json.loads((root / 'catalogs/Elite-Units-Department.json').read_text(encoding='utf8'))
     assert len(catalog['units']) == 100
@@ -65,7 +88,7 @@ def main():
             if path == 'INSTALL.md':
                 continue
             assert archive.read(path) == (root / path).read_bytes(), path
-    print('PASS: 140 WAVs, formats, hashes, catalogue, transcriptions, links, 24 patches and both ZIPs.')
+    print('PASS: 220 WAVs, formats, hashes, catalogue, English transcriptions, native epoch tests, links, 32 patches and all ZIPs.')
 
 
 if __name__ == '__main__':

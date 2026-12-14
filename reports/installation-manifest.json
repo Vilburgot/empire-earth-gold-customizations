@@ -32,12 +32,12 @@
     {
       "path": "Empire Earth/Data/db/dbobjects.dat",
       "bytes": 1410356,
-      "sha256": "da7f3ea342bdc3fd418c31a15b32a447f806ca2869c797d34cc0b388555f63e6"
+      "sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36"
     },
     {
       "path": "Empire Earth/Data/db/dbsounds.dat",
-      "bytes": 169353,
-      "sha256": "6a25802080af7271fc6a386063a4373a806ca1e98e50bdf95992c7a0d6c8b5a3"
+      "bytes": 182017,
+      "sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca"
     },
     {
       "path": "Empire Earth/Data/db/dbtechtree.dat",
@@ -66,8 +66,8 @@
     },
     {
       "path": "Empire Earth/Empire Earth.exe",
-      "bytes": 6326272,
-      "sha256": "cf86c65acff8af343b384c50cadad8bf68e50872bc749bf2a2f996420add2242"
+      "bytes": 6328832,
+      "sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a"
     },
     {
       "path": "Empire Earth/Language.dll",
@@ -107,7 +107,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
       "bytes": 176000,
-      "sha256": "0c0835aaea8621618e7b7bc8d282c528a8416946d028e3748419eeb93e991844"
+      "sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbevents.dat",
@@ -117,12 +117,12 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
       "bytes": 1664044,
-      "sha256": "a739cc7a45c672432557e1cb98e2cdf345a93bad960e75c7a9ff6be45ceffd90"
+      "sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
-      "bytes": 188869,
-      "sha256": "51df44d735d45be047708a3335ebb5c9a9f32beb14a8c087155239f259453e75"
+      "bytes": 201533,
+      "sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbtechtree.dat",
@@ -162,7 +162,7 @@
     {
       "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
       "bytes": 6279168,
-      "sha256": "1a8ac33eb40a196e66ea529f0bcdb3bf6bffb37a87b6124d9cfd09ea6b67dc50"
+      "sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Language.dll",
@@ -178,6 +178,11 @@
       "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
       "bytes": 936470,
       "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbeffects.dat",
+      "bytes": 136000,
+      "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
     }
   ],
   "local_development": "Mining animation, 12/16 mining limit, human idle/recovery routine; not published"
