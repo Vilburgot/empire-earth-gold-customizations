@@ -1,5 +1,7 @@
 # Pacotes para download
 
+O instalador atual é a [versão2.1.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.1.0), com updates manuais, retorno de versão e recuperação. Os pacotes anteriores abaixo são snapshots históricos.
+
 ## Complemento instalável 1.1.0 (local)
 
 `empire-earth-gold-customizations-addon-1.1.0.zip` reúne instalador, 24 patches diferenciais atualizados (incluindo o limite de 12 aldeões por mina) e 140 WAVs completos. Instale primeiro o Age of AI compatível e siga o [guia de instalação](../INSTALL.md). O pacote tem backup, simulação, verificação e desinstalação. A última release publicada no GitHub permanece a `addon-v1.0.0` até nova publicação autorizada.

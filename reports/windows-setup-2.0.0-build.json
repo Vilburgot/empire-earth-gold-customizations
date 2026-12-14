@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "file": "EmpireEarthGoldCustomizations-Setup-2.0.0.exe",
+  "bytes": 30596410,
+  "sha256": "90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482",
+  "patches": 27,
+  "voices": 220,
+  "runtime_files": 32,
+  "offline": true,
+  "python_required_on_target": false,
+  "corresponding_source_embedded": true,
+  "unsigned": true
+}

@@ -1,5 +1,7 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
+  "state_format": 2,
+  "update_policy": "manual-github-download",
   "format": "BSDIFF40",
   "upstream_commit": "772db66e123b97fc28ab66b9117756e6898ca398",
   "required_ini": [
@@ -440,7 +442,9 @@
       "file": "runtime/ageofai/LICENSE-EXCEPTION.txt",
       "sha256": "c08d746e38d6c53f069c5db2ae94d3f5a16db5556c696b955624a8f86d48c8f9",
       "bytes": 1313,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "c08d746e38d6c53f069c5db2ae94d3f5a16db5556c696b955624a8f86d48c8f9"
+      ]
     },
     {
       "target": "ageofai/LICENSE.txt",
@@ -467,7 +471,8 @@
       "sha256": "d302b56f974733fce83b18303aeec9d6b40f3855baf0ccf70e4b23be031e375d",
       "bytes": 34269,
       "accepted_existing_sha256": [
-        "888c68999d0763bb1584d7ddb748ca598bb76680e442a23b7ba069540ea2dc39"
+        "888c68999d0763bb1584d7ddb748ca598bb76680e442a23b7ba069540ea2dc39",
+        "d302b56f974733fce83b18303aeec9d6b40f3855baf0ccf70e4b23be031e375d"
       ]
     },
     {
@@ -477,7 +482,8 @@
       "bytes": 67562,
       "accepted_existing_sha256": [
         "6560f65977ee913bebb0079e9a41e25ddbe3a65ae73523f15ad64e131ce89878",
-        "8acce4dc82224fbe17ced6d44e49788e90b187c8cebd183aacad73dc38fe9783"
+        "8acce4dc82224fbe17ced6d44e49788e90b187c8cebd183aacad73dc38fe9783",
+        "8f3a93adda8c890e73cc2344c5b84a119c2304a20b2a64de00c20c1781214f1b"
       ]
     },
     {
@@ -485,13 +491,31 @@
       "file": "runtime/ageofai/licenses/Customizations-GPL-3.txt",
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "bytes": 35149,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      ]
     },
     {
       "target": "ageofai/licenses/Customizations-exception.txt",
       "file": "runtime/ageofai/licenses/Customizations-exception.txt",
       "sha256": "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd",
       "bytes": 1287,
+      "accepted_existing_sha256": [
+        "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Gold-Customizations-LICENSE.txt",
+      "file": "runtime/ageofai/licenses/Gold-Customizations-LICENSE.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "ageofai/licenses/Gold-Customizations-NOTICE.md",
+      "file": "runtime/ageofai/licenses/Gold-Customizations-NOTICE.md",
+      "sha256": "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c",
+      "bytes": 1927,
       "accepted_existing_sha256": []
     },
     {
@@ -499,42 +523,54 @@
       "file": "runtime/ageofai/licenses/PyInstaller-COPYING.txt",
       "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
       "bytes": 32604,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+      ]
     },
     {
       "target": "ageofai/licenses/Python-LICENSE.txt",
       "file": "runtime/ageofai/licenses/Python-LICENSE.txt",
       "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
       "bytes": 35407,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68"
+      ]
     },
     {
       "target": "ageofai/licenses/README.md",
       "file": "runtime/ageofai/licenses/README.md",
       "sha256": "307c7e4be3b183660fc3749d38fe292d65280b30de0ab8b2efb2846aabec250d",
       "bytes": 475,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "307c7e4be3b183660fc3749d38fe292d65280b30de0ab8b2efb2846aabec250d"
+      ]
     },
     {
       "target": "ageofai/licenses/Tcl-license.terms",
       "file": "runtime/ageofai/licenses/Tcl-license.terms",
       "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
       "bytes": 2255,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16"
+      ]
     },
     {
       "target": "ageofai/licenses/Tk-license.terms",
       "file": "runtime/ageofai/licenses/Tk-license.terms",
       "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
       "bytes": 2267,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+      ]
     },
     {
       "target": "ageofai/licenses/ZLIB-LICENSE.txt",
       "file": "runtime/ageofai/licenses/ZLIB-LICENSE.txt",
       "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
       "bytes": 1002,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+      ]
     },
     {
       "target": "ageofai/personalities/README.md",
@@ -669,16 +705,20 @@
     {
       "target": "ageofai/source/ageofai-corresponding-source.zip",
       "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
-      "sha256": "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
+      "sha256": "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a",
       "bytes": 6490514,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96"
+      ]
     },
     {
       "target": "ageofai/source/customizations-installer-source.zip",
       "file": "runtime/ageofai/source/customizations-installer-source.zip",
-      "sha256": "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
-      "bytes": 118254,
-      "accepted_existing_sha256": []
+      "sha256": "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4",
+      "bytes": 165136,
+      "accepted_existing_sha256": [
+        "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c"
+      ]
     },
     {
       "target": "ageofai/texfix.eeai",
@@ -694,7 +734,9 @@
       "file": "runtime/ageofai_check.exe",
       "sha256": "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b",
       "bytes": 13704192,
-      "accepted_existing_sha256": []
+      "accepted_existing_sha256": [
+        "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b"
+      ]
     },
     {
       "target": "ageofai_config.exe",
@@ -702,7 +744,8 @@
       "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328",
       "bytes": 497152,
       "accepted_existing_sha256": [
-        "65c79ffa1d96cf0538104566fd31e0368d11630e709501e916cae5057500f2ed"
+        "65c79ffa1d96cf0538104566fd31e0368d11630e709501e916cae5057500f2ed",
+        "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
       ]
     }
   ],

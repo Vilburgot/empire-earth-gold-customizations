@@ -50,11 +50,22 @@ def main():
     setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
     setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
-    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.0.0'
+    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.1.0'
+    assert setup_manifest['update_policy'] == 'manual-github-download'
+    assert setup_tests['previous_release_upgrade_tested']
     assert len(setup_manifest['audio']) == 220
     assert sum(len(game['patches']) for game in setup_manifest['games'].values()) == 27
     assert setup_tests['passed'] and setup_tests['native_fixture_tested']
     assert setup_tests['exe_sha256'] == setup_build['sha256']
+    updates = json.loads((root / 'reports/manual-update-regressions.json').read_text())
+    recovery = json.loads((root / 'reports/windows-setup-recovery-tests.json').read_text())
+    assert updates['passed'] and updates['tests_run'] >= 8 and not updates['network_calls']
+    assert recovery['passed'] and recovery['explicit_recovery_tested']
+    assert recovery['exe_sha256'] == setup_build['sha256']
+    introduction = (root / 'README.md').read_text(encoding='utf8')
+    assert all(phrase not in introduction.lower() for phrase in ['o usuário pediu', 'o usuário solicitou', 'por autorização do usuário'])
+    assert introduction.rsplit('\n## ', 1)[1].startswith('Licença')
+    assert (root / 'LICENSE').is_file() and (root / 'CONTRIBUTING.md').is_file()
     for game in ['ee', 'aoc']:
         report = json.loads((root / f'reports/windows-setup-native-{game}.json').read_text())
         assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == 220

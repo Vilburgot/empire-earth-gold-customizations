@@ -22,6 +22,19 @@ def main():
     import bsdiff4
     w = args.workspace.resolve()
     r = Path(__file__).resolve().parents[1]
+    import runpy
+    package_version = runpy.run_path(str(r / 'setup/version.py'))['VERSION']
+    previous_path = r / 'setup/manifest.json'
+    if previous_path.exists():
+        previous_manifest = json.loads(previous_path.read_text(encoding='utf8'))
+        if previous_manifest['version'] != package_version:
+            previous_version = tuple(int(p) for p in previous_manifest['version'].split('.'))
+            if tuple(int(p) for p in package_version.split('.')) < previous_version:
+                raise RuntimeError('A versão de build não pode retroceder.')
+            compatibility = r / 'setup/compatibility' / (previous_manifest['version'] + '.json')
+            compatibility.parent.mkdir(parents=True, exist_ok=True)
+            if not compatibility.exists():
+                compatibility.write_bytes(previous_path.read_bytes())
     g = args.game_root.resolve()
     source = w / 'work/ageofai-update-772db66'
     stage = w / 'work/setup-build'
@@ -40,7 +53,7 @@ def main():
     snapshot = json.loads((r / 'reports/installation-manifest.json').read_text())
     for row in snapshot['files']:
         assert sha((g / row['path']).read_bytes()) == row['sha256'], row['path']
-    manifest = dict(version='2.0.0', format='BSDIFF40', upstream_commit='772db66e123b97fc28ab66b9117756e6898ca398',
+    manifest = dict(version=package_version, state_format=2, update_policy='manual-github-download', format='BSDIFF40', upstream_commit='772db66e123b97fc28ab66b9117756e6898ca398',
                     required_ini=old['required_ini'], performance_ini=old['performance_ini'],
                     supported_ageofai_sha256=dict(old['supported_ageofai_sha256']), games={}, runtime=[],
                     audio=json.loads((r / 'audio/manifest.json').read_text()) +
@@ -97,6 +110,8 @@ def main():
     runtime['ageofai/licenses/Customizations-GPL-3.txt'] = (r / 'installer/LICENSE.txt').read_bytes()
     runtime['ageofai/licenses/Customizations-exception.txt'] = (r / 'installer/LICENSE-EXCEPTION.txt').read_bytes()
     runtime['ageofai/licenses/ZLIB-LICENSE.txt'] = (r / 'installer/vendor/ZLIB-LICENSE.txt').read_bytes()
+    runtime['ageofai/licenses/Gold-Customizations-LICENSE.txt'] = (r / 'LICENSE').read_bytes()
+    runtime['ageofai/licenses/Gold-Customizations-NOTICE.md'] = (r / 'NOTICE.md').read_bytes()
     runtime['ageofai/licenses/Python-LICENSE.txt'] = (Path(sys.base_prefix) / 'LICENSE.txt').read_bytes()
     pyinstaller = importlib.metadata.distribution('pyinstaller')
     for entry in pyinstaller.files:
@@ -134,11 +149,17 @@ def main():
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
-        for relative in ['INSTALL.md', 'README.md', 'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md']:
+        for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
+                         'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
     with zipfile.ZipFile(w / 'work/ageofai-v02-baseline.zip') as v02:
         old_files = {n: sha(v02.read(n)) for n in v02.namelist() if not n.endswith('/')}
+    previous_runtime = {}
+    for compatibility in sorted((r / 'setup/compatibility').glob('*.json')):
+        put('compatibility/' + compatibility.name, compatibility.read_bytes())
+        for row in json.loads(compatibility.read_text(encoding='utf8'))['runtime']:
+            previous_runtime.setdefault(row['target'], set()).add(row['sha256'])
     for target, data in sorted(runtime.items()):
         name = 'runtime/' + target
         put(name, data)
@@ -147,6 +168,7 @@ def main():
             accepted = list(manifest['supported_ageofai_sha256'])
         if target in old_files:
             accepted.append(old_files[target])
+        accepted.extend(previous_runtime.get(target, []))
         # Accept only known upstream versions; user-modified scripts are protected.
         upstream = w / 'work/ageofai-source'
         candidate = upstream / ('dll/' + target if '/' not in target else 'config/' + target.removeprefix('ageofai/'))
@@ -163,15 +185,16 @@ def main():
     count = sum(len(info['patches']) for info in manifest['games'].values())
     print('Prepared', count, 'patches,', len(runtime), 'runtime files,', len(manifest['audio']), 'WAVs', flush=True)
     subprocess.run([sys.executable, '-m', 'PyInstaller', '--noconfirm', '--clean', '--onefile', '--windowed',
-                    '--name', 'EmpireEarthGoldCustomizations-Setup-2.0.0', '--noupx',
+                    '--name', 'EmpireEarthGoldCustomizations-Setup-' + package_version, '--noupx',
                     '--paths', str(r / 'installer'), '--paths', str(r / 'setup'),
                     '--add-data', str(payload) + ';payload', '--distpath', str(w / 'outputs/windows-setup'),
                     '--workpath', str(stage / 'pyinstaller'), '--specpath', str(stage),
                     str(r / 'setup/launcher.py')], check=True)
-    exe = w / 'outputs/windows-setup/EmpireEarthGoldCustomizations-Setup-2.0.0.exe'
-    report = dict(version='2.0.0', file=exe.name, bytes=exe.stat().st_size, sha256=sha(exe.read_bytes()),
+    exe = w / ('outputs/windows-setup/EmpireEarthGoldCustomizations-Setup-' + package_version + '.exe')
+    report = dict(version=package_version, file=exe.name, bytes=exe.stat().st_size, sha256=sha(exe.read_bytes()),
                   patches=count, voices=220, runtime_files=len(runtime), offline=True, python_required_on_target=False,
-                  corresponding_source_embedded=True, unsigned=True)
+                  corresponding_source_embedded=True, unsigned=True, supports_manual_updates=True, state_format=2,
+                  network_update_checks=False)
     (r / 'reports/windows-setup-build.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')
     print(json.dumps(report), flush=True)
 

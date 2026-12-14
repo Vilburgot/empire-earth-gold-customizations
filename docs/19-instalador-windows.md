@@ -1,4 +1,6 @@
-# Instalador Windows completo 2.0.0
+# Instalador Windows completo
+
+A versão atual é 2.1.0, com [atualização manual, retorno de versão e recuperação](20-atualizacoes-manuais.md). A arquitetura abaixo registra a base de instalação introduzida em 2.0.0; a política anterior de desinstalar antes de trocar versão foi substituída para instalações gerenciadas2.0+ pelo novo fluxo.
 
 ## Resultado e origem
 

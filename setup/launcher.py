@@ -1,4 +1,4 @@
-"""Windows wizard and automation entry point for Gold Customizations 2.0.0."""
+"""Windows wizard and automation entry point for Gold Customizations 2.1.0."""
 from pathlib import Path
 import argparse
 import contextlib
@@ -15,24 +15,34 @@ if not getattr(sys, 'frozen', False):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'installer'))
 import engine
 
-VERSION = '2.0.0'
+from version import VERSION
+import maintenance
 
 
 def execute(action, root, game='both', performance=False, dry_run=False):
-    manifest = json.loads((engine.BUNDLE / 'manifest.json').read_text(encoding='utf8'))
     args = argparse.Namespace(root=Path(root), ee_dir=None, aoc_dir=None, game=game,
                               performance_profile=performance, dry_run=dry_run, force=False)
     log = io.StringIO()
     result = dict(action=action, version=VERSION, passed=False, dry_run=dry_run)
     try:
         with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            manifest = json.loads((engine.BUNDLE / 'manifest.json').read_text(encoding='utf8'))
             if action == 'uninstall':
                 engine.uninstall(args, args.root.expanduser().resolve())
+            elif action in ['rollback', 'recover']:
+                getattr(maintenance, action)(args, args.root.expanduser().resolve())
             else:
                 resolved, games = engine.folders(args, manifest)
                 if action == 'install':
                     engine.install(args, manifest, resolved, games)
+                elif action == 'update':
+                    maintenance.install(args, manifest, resolved, games, require_existing=True)
                 elif action == 'verify':
+                    manifest = maintenance.installed_manifest(resolved, manifest)
+                    state = maintenance.read_state(resolved)
+                    if args.game == 'both' and state:
+                        keys = state.get('managed_games', sorted({r['game'] for r in state['entries']}))
+                        games = {k: games[k] for k in keys}
                     engine.verify(args, manifest, games)
                 else:
                     raise ValueError('Operação desconhecida.')
@@ -78,8 +88,8 @@ def wizard(self_test=False):
     from tkinter import ttk, filedialog, messagebox
     app = tk.Tk()
     app.title('Empire Earth Gold Customizations — instalação ' + VERSION)
-    app.geometry('830x700')
-    app.minsize(760, 650)
+    app.geometry('850x760')
+    app.minsize(800, 720)
     app.configure(bg='#f3f1ea')
     style = ttk.Style(app)
     if 'vista' in style.theme_names():
@@ -87,18 +97,30 @@ def wizard(self_test=False):
     frame = ttk.Frame(app, padding=24)
     frame.pack(fill='both', expand=True)
     ttk.Label(frame, text='Uma nova vida para Empire Earth', font=('Segoe UI', 21, 'bold')).pack(anchor='w')
-    ttk.Label(frame, text='Gold Customizations 2.0.0 · Age of AI 0.3-dev com extensão do projeto',
+    ttk.Label(frame, text='Gold Customizations 2.1.0 · Age of AI 0.3-dev com extensão do projeto',
               font=('Segoe UI', 10)).pack(anchor='w', pady=(6, 16))
     ttk.Label(frame, text='Instala tudo sobre uma cópia inglesa GOG compatível do jogo.\n'
-              'Não precisa de Python, downloads adicionais ou IA em execução.', wraplength=740).pack(anchor='w')
+              'Updates manuais: baixe o próximo EXE no GitHub e abra sobre esta instalação.', wraplength=740).pack(anchor='w')
     features = ('250 cidadãos iniciais · 1.000 pontos de civilização · 220 falas adicionais\n'
                 'Transportes na Siege Factory · Elite Units Department no AoC\n'
                 'Rock Thrower minerador animado · mineração 12/16 · recuperação de trabalhadores')
     ttk.Label(frame, text=features, wraplength=740).pack(anchor='w', pady=14)
     ttk.Label(frame, text='Pasta da coleção Gold ou de um dos jogos:').pack(anchor='w')
+    installed_label = tk.StringVar(value='')
+    ttk.Label(frame, textvariable=installed_label).pack(anchor='w', pady=(4, 0))
     row = ttk.Frame(frame)
     row.pack(fill='x', pady=(5, 10))
     location = tk.StringVar(value=discover())
+    def refresh_version(*_):
+        try:
+            state = maintenance.read_state(Path(location.get()).expanduser().resolve())
+            value = state['version'] if state else 'não gerenciada'
+            interrupted = (Path(location.get()) / engine.STATE_FOLDER / 'pending.json').exists()
+            installed_label.set('Instalada: ' + value + '   →   Pacote: ' + VERSION + (' · recuperação pendente' if interrupted else ''))
+        except Exception:
+            installed_label.set('Não foi possível ler o estado desta pasta.')
+    location.trace_add('write', refresh_version)
+    refresh_version()
     entry = ttk.Entry(row, textvariable=location)
     entry.pack(side='left', fill='x', expand=True)
     def browse():
@@ -117,8 +139,8 @@ def wizard(self_test=False):
     performance = tk.BooleanVar(value=False)
     performance_button = ttk.Checkbutton(frame, text='Aplicar também o perfil opcional de efeitos reduzidos', variable=performance)
     performance_button.pack(anchor='w', pady=(10, 0))
-    ttk.Label(frame, text='Feche os jogos. A instalação confere os arquivos antes de gravar, cria backup e permite\n'
-              'desinstalar. Arquivos de versões desconhecidas são recusados. Não inclui o jogo original.',
+    ttk.Label(frame, text='Feche os jogos. Instale ou atualize sem perder o backup original. Voltar versão desfaz o último update.\n'
+              'Nenhuma versão é buscada ou baixada automaticamente. Não inclui o jogo original.',
               wraplength=740).pack(anchor='w', pady=12)
     buttons_row = ttk.Frame(frame)
     buttons_row.pack(fill='x')
@@ -143,9 +165,13 @@ def wizard(self_test=False):
             messagebox.showerror('Pasta necessária', 'Selecione a pasta do jogo.', parent=app)
             return
         if action == 'install' and not dry_run:
-            if not messagebox.askyesno('Instalar o pacote completo?',
-                    'O Age of AI com a extensão do projeto e as personalizações serão instalados nos jogos escolhidos.\n\n'
+            if not messagebox.askyesno('Instalar ou atualizar o pacote?',
+                    'O pacote será instalado ou atualizado nos jogos escolhidos, com backup da versão anterior.\n\n'
                     'Será criado um backup dos arquivos substituídos. Continuar?', parent=app):
+                return
+        if action in ['rollback', 'recover']:
+            text = 'Restaurar a versão anterior ao último update?' if action == 'rollback' else 'Desfazer a operação interrompida e restaurar seu estado anterior?'
+            if not messagebox.askyesno('Recuperação', text, parent=app):
                 return
         if action == 'uninstall':
             if not messagebox.askyesno('Restaurar a instalação anterior?',
@@ -160,10 +186,12 @@ def wizard(self_test=False):
         def worker():
             messages.put(execute(action, root, game, reduced, dry_run))
         threading.Thread(target=worker, daemon=True).start()
-    for title, action, dry_run in [('Conferir compatibilidade', 'install', True), ('Instalar', 'install', False),
-                                    ('Verificar instalação', 'verify', False), ('Desinstalar', 'uninstall', False)]:
+    for index, (title, action, dry_run) in enumerate([('Conferir compatibilidade', 'install', True), ('Instalar / atualizar', 'install', False),
+                                    ('Verificar instalação', 'verify', False), ('Voltar versão', 'rollback', False),
+                                    ('Desinstalar', 'uninstall', False), ('Recuperar operação', 'recover', False)]):
         button = ttk.Button(buttons_row, text=title, command=lambda a=action, d=dry_run: start(a, d))
-        button.pack(side='left', padx=(0, 8))
+        button.grid(row=index // 3, column=index % 3, sticky='ew', padx=(0, 8), pady=(0, 6))
+        buttons_row.columnconfigure(index % 3, weight=1)
         buttons.append(button)
     progress = ttk.Progressbar(frame, mode='indeterminate')
     progress.pack(fill='x', pady=(14, 6))
@@ -181,6 +209,7 @@ def wizard(self_test=False):
             app.after(100, poll)
             return
         set_busy(False)
+        refresh_version()
         log.configure(state='normal')
         log.insert('end', result['log'] + ('\nERRO: ' + result['error'] if not result['passed'] else '') + '\n')
         log.see('end')
@@ -199,7 +228,7 @@ def wizard(self_test=False):
     app.protocol('WM_DELETE_WINDOW', close)
     if self_test:
         app.update_idletasks()
-        assert len(buttons) == 4 and choice.current() == 0
+        assert len(buttons) == 6 and choice.current() == 0
         assert all(button.cget('command') for button in buttons)
         set_busy(True)
         assert str(entry.cget('state')) == 'disabled'
@@ -212,7 +241,7 @@ def wizard(self_test=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--action', choices=['install', 'verify', 'uninstall'])
+    parser.add_argument('--action', choices=['install', 'update', 'verify', 'uninstall', 'rollback', 'recover'])
     parser.add_argument('--root')
     parser.add_argument('--game', choices=['ee', 'aoc', 'both'], default='both')
     parser.add_argument('--dry-run', action='store_true')

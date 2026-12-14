@@ -1,5 +1,13 @@
 # Registro resumido
 
+## 2026-12-13 — 2.1.0: updates manuais e colaboração aberta
+
+- Instalação e atualização no mesmo EXE, sem busca de versões ou downloads em segundo plano; migração de2.0.0 sem desinstalar.
+- Backups originais preservados entre versões, preferências do INI mantidas, retirada de componentes, retorno da versão e diário de recuperação de interrupções.
+- Interface com versão instalada/pacote e comandos de retorno/recuperação; versão do build centralizada.
+- Apresentação reescrita como projeto comunitário, com guia de contribuição, GPL-3.0 na raiz e avisos de terceiros; licença e liberdade de edição ao fim do README.
+- Regressões com deltas reais e testes dos EXEs publicados, instalação limpa, update, retorno e desinstalação. [Contrato técnico](docs/20-atualizacoes-manuais.md).
+
 ## 2026-12-13 — instalador Windows completo 2.0.0
 
 - Um único EXE com janela, runtime Python incorporado, Age of AI fixado com extensão Gold,27patches e220WAVs; instalação vanilla sem downloads adicionais.

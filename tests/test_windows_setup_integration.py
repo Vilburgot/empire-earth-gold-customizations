@@ -21,6 +21,7 @@ def main():
     parser.add_argument('--game-root', type=Path, required=True)
     parser.add_argument('--exe', type=Path, required=True)
     parser.add_argument('--native', action='store_true', help='Also run the native all-epochs/media probe on the isolated installation')
+    parser.add_argument('--previous-exe', type=Path, help='Published 2.0.0 EXE for a real upgrade/rollback round trip')
     args = parser.parse_args()
     w = args.workspace.resolve()
     g = args.game_root.resolve()
@@ -54,11 +55,11 @@ def main():
         return {p.relative_to(root).as_posix(): sha(p.read_bytes()) for p in root.rglob('*')
                 if p.is_file() and '.ee-gold-customizations' not in p.parts and p.suffix != '.ssa'}
     counter = 0
-    def run(action=None, *more, passed=True):
+    def run(action=None, *more, passed=True, binary=None):
         nonlocal counter
         counter += 1
         output = report_dir / f'{counter:02d}.json'
-        command = [str(exe), '--report-json', str(output)]
+        command = [str(binary or exe), '--report-json', str(output)]
         if action:
             command += ['--action', action, '--root', str(root)]
         command += list(more)
@@ -228,10 +229,36 @@ def main():
     run('uninstall')
     assert snap() == with_old_mod
     events.append('Known Age of AI 0.2 upgraded and restored with original DLL/INI intact')
-    report = dict(passed=True, version='2.0.0', exe_sha256=sha(exe.read_bytes()),
+    # Return the fixture to vanilla before exercising the exact previous release binary.
+    for info in manifest['games'].values():
+        (root / info['folder'] / 'ageofai.dll').unlink()
+        (root / info['folder'] / 'ageofai/ageofai.ini').unlink()
+    assert snap() == initial
+    if args.previous_exe:
+        previous_exe = args.previous_exe.resolve()
+        run('install', binary=previous_exe)
+        previous = snap()
+        ini = root / 'Empire Earth/ageofai/ageofai.ini'
+        ini.write_bytes(ini.read_bytes() + b'\n[customization_test]\npreference=preserved\n')
+        edited_previous = snap()
+        run('update', '--dry-run')
+        assert snap() == edited_previous
+        run('update')
+        run('verify')
+        assert b'preference=preserved' in ini.read_bytes()
+        run('rollback', '--dry-run')
+        run('rollback')
+        assert snap() == edited_previous
+        run('verify')
+        run('update')
+        run('uninstall')
+        assert snap() == initial
+        events.append('Actual published 2.0.0 EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed')
+    report = dict(passed=True, version=manifest['version'], exe_sha256=sha(exe.read_bytes()),
                   isolated_fixture='${TEMP}/' + root.name, cases=events,
                   actual_game_written=False, patched_files=27, voices_per_game=220,
-                  gui_visual_review=False, native_fixture_tested=args.native, target_has_python_requirement=False)
+                  gui_visual_review=False, native_fixture_tested=args.native, target_has_python_requirement=False,
+                  previous_release_upgrade_tested=bool(args.previous_exe))
     (r / 'reports/windows-setup-tests.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')
     print(json.dumps(report), flush=True)
 

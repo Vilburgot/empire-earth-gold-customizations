@@ -1,3 +1,13 @@
+# HANDOFF atual —2.1.0, atualização manual
+
+Instalador com estadoformato2 em setup/maintenance.py; migra registros da2.0.0, mantém os backups originais, salva snapshots por update, preserva preferências INI e permite rollback/recover explícitos. Sem consultas de versão ou downloads automáticos. Versão centralizada em setup/version.py. Manifesto anterior em setup/compatibility/2.0.0.json.
+
+README apresenta o projeto diretamente, sem narrativa de conversa. GPL-3.0 na raiz; NOTICE preserva licenças/recursos de terceiros, CONTRIBUTING orienta forks e contribuições. A seção de licença fecha a apresentação. Capítulo20 e INSTALL descrevem o novo fluxo. Relatórios2.0 preservados com nome versionado. Build/testes/release atuais devem coincidir em SHA-256.
+
+As seções abaixo são registros históricos e não substituem o estado atual.
+
+---
+
 # HANDOFF atual — instalador Windows2.0.0
 
 Publicação concluída: release setup-v2.0.0, código-base9218c13. EXE30.596.410bytes, SHA-25690b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482. Os quatro assets foram baixados novamente e comparados byte a byte. Comprovante: reports/windows-setup-release.json.

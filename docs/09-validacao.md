@@ -52,3 +52,10 @@ A avaliação humana pode ouvir cada perfil e testar seleção, ordens, troca de
 O seletor passou por 12.987 casos em cada EXE. O motor nativo carregou 220 amostras distintas por jogo, conferiu os quatro sons de ação/seleção dos cidadãos masculino/feminino nas 14 épocas do base e 15 do AoC e encerrou com código zero. Saves de entrada permanecem iguais. Foram executadas 4.332/4.295 verificações nativas. O teste não reproduz áudio nem altera o volume.
 
 Os 80 arquivos passaram pelo controle técnico; 64 falas inglesas passaram pelo reconhecimento do texto. ASR latino é diagnóstico, sem aprovação de pronúncia. Revisão auditiva humana, campanhas longas e multiplayer não estão cobertos. O verificador do snapshot compara agora 36 arquivos e os 220 WAVs nos dois jogos. Os oito deltas desta etapa foram aplicados às respectivas fontes em memória e reconstruíram exatamente os arquivos instalados. [Relatório base](../reports/citizen-voices-native-ee.json), [relatório AoC](../reports/citizen-voices-native-aoc.json), [verificação de áudio](../reports/citizen-voices-verification-final.json) e [seletor](../reports/citizen-voices-selector-tests.json).
+
+
+## Atualizações manuais —2.1.0
+
+O EXE2.0.0 publicado foi instalado em uma fixture separada, atualizado pelo novo EXE, restaurado por rollback e atualizado novamente antes da desinstalação. Preferências do INI e originais foram conferidos. O novo EXE também desfez uma interrupção simulada registrada pelo motor-fonte, depois de recusar outra instalação enquanto havia operação pendente.
+
+[Integração dos EXEs](../reports/windows-setup-tests.json), [recuperação explícita](../reports/windows-setup-recovery-tests.json) e [oito regressões com deltas reais](../reports/manual-update-regressions.json). Os testes nativos dos dois motores e a conferência das220amostras permanecem aprovados.

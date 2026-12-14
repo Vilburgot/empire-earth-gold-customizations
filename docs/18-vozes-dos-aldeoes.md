@@ -1,8 +1,8 @@
 # Oitenta novas falas para aldeões e aldeãs
 
-## Pedido e resultado
+## Implementação e resultado
 
-O usuário pediu fala articulada para a aldeã das primeiras épocas, oito alternativas antigas sem inglês e mais oito falas para aldeões e aldeãs nas gerações seguintes. Autorizou um commit local com os novos áudios. Esta etapa acrescenta **80 WAVs completos**, além dos 140 anteriores: **220 gravações sintéticas no total**.
+A expansão substitui os grunhidos iniciais por fala articulada, acrescenta oito alternativas antigas sem inglês e amplia os perfis masculinos e femininos das gerações seguintes. São **80 WAVs completos**, além dos 140 anteriores: **220 gravações sintéticas no total**.
 
 O jogo reutiliza os mesmos perfis de voz em várias épocas. Foram cobertos os perfis efetivamente encontrados no motor, incluindo os sons de arroto usados pelos cidadãos das últimas épocas do AoC. Cada perfil novo tem oito gravações; os seis perfis ingleses já ampliados conservam também suas cinco variantes anteriores.
 

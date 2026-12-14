@@ -1,14 +1,14 @@
 # Instalar Gold Customizations no Windows
 
-O instalador **2.0.0** instala o Age of AI com a extensão do projeto e todas as personalizações atuais sobre uma cópia inglesa GOG compatível de Empire Earth Gold. É um único EXE: **não precisa instalar Python nem o Age of AI separadamente**. Funciona offline.
+O instalador **2.1.0** instala o Age of AI com a extensão do projeto e todas as personalizações atuais sobre uma cópia inglesa GOG compatível de Empire Earth Gold. É um único EXE: **não precisa instalar Python nem o Age of AI separadamente**. Funciona offline.
 
 ## Instalação pela janela
 
 1. Tenha o jogo legítimo instalado e feche Empire Earth e Art of Conquest.
-2. Baixe `EmpireEarthGoldCustomizations-Setup-2.0.0.exe` da [release 2.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.0.0).
+2. Baixe `EmpireEarthGoldCustomizations-Setup-2.1.0.exe` da [release 2.1.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.1.0).
 3. Abra o arquivo e confira a pasta detectada. Se necessário, clique em **Procurar…** e selecione a coleção Gold ou a pasta de um dos jogos.
 4. Clique em **Conferir compatibilidade**. Esse passo não altera o jogo.
-5. Clique em **Instalar** e aguarde a confirmação de conclusão.
+5. Clique em **Instalar / atualizar** e aguarde a confirmação de conclusão.
 6. Abra o jogo pelo seu atalho habitual.
 
 O menu permite instalar nos jogos encontrados ou escolher somente Empire Earth ou somente Art of Conquest. O perfil de efeitos reduzidos é opcional. A pasta precisa permitir gravação e ter espaço para os arquivos e o backup.
@@ -30,18 +30,28 @@ O pacote não inclui o jogo original, suas gravações originais ou modelos de I
 
 O alvo é **Windows de 64 bits** com os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Outros builds, traduções ou modificações desconhecidas são recusados antes de gravar. O instalador não torna qualquer edição do jogo compatível automaticamente.
 
-O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.0.0. Não use o instalador antigo sobre esta nova instalação.
+O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.1.0. Não use o instalador antigo sobre esta nova instalação.
 
 Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of AI continua com teto de 100. Os jogos continuam x86; LAA permite até 4 GiB de espaço virtual em Windows de 64 bits. O instalador não remove esse limite do motor.
 
-## Conferir ou desinstalar
+## Atualizar manualmente
+
+Baixe o novo EXE nas releases do GitHub, feche os jogos e selecione a **mesma pasta da instalação anterior**. Clique em **Conferir compatibilidade** e **Instalar / atualizar**. A janela mostra a versão encontrada e a versão do pacote.
+
+A migração a partir do instalador2.0.0 não exige desinstalação. As preferências do INI são preservadas; as opções necessárias à nova versão são ajustadas. Os backups originais da primeira instalação permanecem intactos e uma cópia da versão anterior é guardada antes do update. Todos os jogos já gerenciados devem ser atualizados juntos.
+
+Não há busca automática de versões nem download em segundo plano. Uma edição externa em arquivo gerenciado faz o processo parar para preservar a edição. Guarde `.ee-gold-customizations` e não mova a instalação ou seus backups durante o processo.
+
+## Conferir, voltar versão ou desinstalar
 
 Abra novamente o mesmo EXE e selecione a **mesma pasta usada na instalação**.
 
 - **Verificar instalação** confere os componentes e áudios por SHA-256.
-- **Desinstalar** restaura o backup e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação para para você preservar sua edição.
+- **Voltar versão** desfaz o último update e restaura os arquivos e o estado anterior.
+- **Recuperar operação** desfaz uma operação interrompida, quando houver um diário pendente.
+- **Desinstalar** restaura o backup original da primeira instalação e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação para para você preservar sua edição.
 
-O estado e os backups ficam em `.ee-gold-customizations` dentro da pasta escolhida. Guarde essa pasta enquanto quiser manter a opção de restauração. Logs criados pelo próprio jogo e pastas vazias podem permanecer.
+A verificação usa a versão instalada, inclusive depois de um retorno. O estado e os backups ficam em `.ee-gold-customizations` dentro da pasta escolhida. Guarde essa pasta enquanto quiser manter a opção de restauração. Logs criados pelo próprio jogo e pastas vazias podem permanecer.
 
 O EXE não tem assinatura digital. O Windows pode exibir “editor desconhecido”; compare o SHA-256 com o arquivo de hashes da release para conferir se o download corresponde ao publicado.
 
@@ -50,12 +60,17 @@ O EXE não tem assinatura digital. O Windows pode exibir “editor desconhecido�
 O mesmo executável aceita argumentos, sem Python:
 
 ```powershell
-.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
-.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
-.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
-.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action update --root "C:\Games\GOG\Empire Earth Gold" --report-json "atualizacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action rollback --root "C:\Games\GOG\Empire Earth Gold" --report-json "retorno.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action recover --root "C:\Games\GOG\Empire Earth Gold" --report-json "recuperacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.1.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
 ```
 
 O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Automação deve aguardar o processo terminar e conferir seu código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.
 
 Os antigos ZIPs 1.1.0 e de áudio permanecem como snapshots históricos. O ZIP de áudio contém somente mídia e não instala o mod. Consulte [arquitetura, recuperação, fontes e testes do novo instalador](docs/19-instalador-windows.md).
+
+[Detalhes do formato e da recuperação de updates](docs/20-atualizacoes-manuais.md) · [Contribuir](CONTRIBUTING.md) · [Licença](LICENSE).

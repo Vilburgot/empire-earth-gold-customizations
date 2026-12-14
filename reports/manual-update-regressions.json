@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "tests_run": 8,
+  "cases": [
+    "update_tests.UpdateTests.test_accepts_legacy_2_0_state",
+    "update_tests.UpdateTests.test_damaged_original_backup_stops_before_writes",
+    "update_tests.UpdateTests.test_dry_run_downgrade_and_foreign_edits",
+    "update_tests.UpdateTests.test_interrupted_update_requires_explicit_recovery",
+    "update_tests.UpdateTests.test_multiple_updates_rollback_and_original_uninstall",
+    "update_tests.UpdateTests.test_numeric_versions",
+    "update_tests.UpdateTests.test_retired_file_edit_blocks_rollback",
+    "update_tests.UpdateTests.test_write_exception_restores_previous_files_and_state"
+  ],
+  "uses_real_bsdiff40": true,
+  "simulates_interruption": true,
+  "network_calls": false
+}
