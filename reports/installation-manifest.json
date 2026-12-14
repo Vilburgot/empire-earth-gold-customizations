@@ -545,7 +545,7 @@
       "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
     }
   ],
-  "customization_version": "2.4.0-dev",
+  "customization_version": "2.4.0",
   "local_development": "new-horizons-upstream-integration",
   "project_name": "Empire Earth: New Horizons"
 }
