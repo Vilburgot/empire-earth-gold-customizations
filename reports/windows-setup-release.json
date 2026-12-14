@@ -1,32 +1,32 @@
 {
   "published": true,
-  "tag": "setup-v2.2.0",
-  "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0",
-  "commit": "98067f9460887d0a130fec66d14d7fcfe7ce8a71",
+  "tag": "setup-v2.3.0",
+  "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0",
+  "commit": "c8b5e0bde8909a0a20e2ccd12f160bc6ac8e2fa4",
   "assets": [
     {
-      "name": "EmpireEarthGoldCustomizations-Setup-2.2.0.exe",
-      "bytes": 30749402,
-      "sha256": "532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af",
-      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.2.0/EmpireEarthGoldCustomizations-Setup-2.2.0.exe"
+      "name": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe",
+      "bytes": 31961672,
+      "sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.3.0/EmpireEarthGoldCustomizations-Setup-2.3.0.exe"
     },
     {
-      "name": "GoldCustomizations-2.2.0-Corresponding-Source.zip",
-      "bytes": 6718715,
-      "sha256": "5b23db98627681489be9530f58686eaa2ed66180ac53b56ec2fde357fd6d7a5d",
-      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.2.0/GoldCustomizations-2.2.0-Corresponding-Source.zip"
+      "name": "GoldCustomizations-2.3.0-Corresponding-Source.zip",
+      "bytes": 9761829,
+      "sha256": "4ac3b70d2a89eba97bda3b9f9409aa3340f1f9b67b53cb8ff81b6125e7ce5852",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.3.0/GoldCustomizations-2.3.0-Corresponding-Source.zip"
     },
     {
       "name": "LEIA-ME.txt",
-      "bytes": 1683,
-      "sha256": "67f6aff8bba70723a6a2a9005fc6e75d6defcaae28512bcc3751feeed52328ef",
-      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.2.0/LEIA-ME.txt"
+      "bytes": 1861,
+      "sha256": "ca93cd3e7a062f9baaad853d731a41e073c8057ef1a0517edc041a8c8239c9dc",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.3.0/LEIA-ME.txt"
     },
     {
       "name": "SHA256SUMS.txt",
       "bytes": 309,
-      "sha256": "545f3a11d6158b0eee84bbe126e3ca05db58c960280cb091481b933d7fa1754c",
-      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.2.0/SHA256SUMS.txt"
+      "sha256": "53a49cb03f515c920dfa419d8fe2889497f48100455a9e3c5dcaa71bb9e8d968",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/download/setup-v2.3.0/SHA256SUMS.txt"
     }
   ],
   "downloads_verified": true

@@ -1,8 +1,10 @@
-# Versão 2.3.0: validada para publicação
+# Versão 2.3.0: publicada
 
 A publicação dos controles circulares foi autorizada em 14/12/2026. A DLL permanece 9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938. O instalador inclui os 27 SSTs, 61 arquivos de runtime, 27 patches e 220 falas. Os geradores dos ícones acompanham as fontes correspondentes.
 
-O EXE 2.3.0 tem 31.961.672 bytes e SHA-256 `d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88`. Passaram instalação limpa, atualização direta de 2.0.0/2.1.0/2.2.0, retorno exato, nova atualização, desinstalação e recuperação de interrupção. A interface instalada pelo próprio EXE foi testada nos dois jogos, sem copiar componentes por fora: cliques, ajuda e 12 quadros consecutivos com os ícones visíveis. Os relatórios em reports/windows-setup-* registram o mesmo hash do EXE. O recibo de publicação será atualizado após verificar os downloads públicos.
+O EXE 2.3.0 tem 31.961.672 bytes e SHA-256 `d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88`. Passaram instalação limpa, atualização direta de 2.0.0/2.1.0/2.2.0, retorno exato, nova atualização, desinstalação e recuperação de interrupção. A interface instalada pelo próprio EXE foi testada nos dois jogos, sem copiar componentes por fora: cliques, ajuda e 12 quadros consecutivos com os ícones visíveis. Os relatórios em reports/windows-setup-* registram o mesmo hash do EXE.
+
+Release pública [setup-v2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0), código `c8b5e0bde8909a0a20e2ccd12f160bc6ac8e2fa4`. Os quatro arquivos — instalador, fontes correspondentes, guia e SHA256SUMS — foram baixados sem autenticação e comparados byte a byte aos arquivos locais. Comprovante em [reports/windows-setup-release.json](reports/windows-setup-release.json). O registro da versão 2.2.0 foi preservado em reports/windows-setup-2.2.0-release.json.
 
 Os registros abaixo descrevem o desenvolvimento e a decisão anterior de manter as mudanças locais. Essa restrição foi substituída pela autorização de publicação atual.
 
