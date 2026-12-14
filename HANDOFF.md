@@ -1,5 +1,7 @@
 # HANDOFF atual — instalador Windows2.0.0
 
+Publicação concluída: release setup-v2.0.0, código-base9218c13. EXE30.596.410bytes, SHA-25690b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482. Os quatro assets foram baixados novamente e comparados byte a byte. Comprovante: reports/windows-setup-release.json.
+
 13/12/2026. O usuário pediu um executável para facilitar a instalação por quem tem o jogo vanilla. Implementado em setup/launcher.py e setup/engine.py, usando os leitores delta/SSA do instalador legado sem alterar o snapshot1.1.0. Build por tools/build_windows_setup.py. Testes por tests/test_windows_setup_integration.py.
 
 O EXE inclui Age of AI772db66 com a DLL de mineração68ba50..., configurações upstream, ferramentas,27deltas,220WAVs, licenças e fontes correspondentes. Sem Python/internet no destino. Restrito aos bytes ingleses GOG e Windows64bits. SHA e tamanho finais estão em reports/windows-setup-build.json; os testes devem ter o mesmo SHA. Não reutilizar um relatório de build anterior após recompilar.
