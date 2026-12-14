@@ -8,7 +8,7 @@ Leia [o capítulo 24](docs/24-new-horizons-e-atualizacao-ageofai.md), [o relató
 
 A próxima versão do instalador está reservada como **2.4.0**, com nome New Horizons na interface. O builder já aponta à nova árvore e inclui suas fontes, mas **nenhum EXE 2.4.0 foi gerado ou publicado**. Os manifests e relatórios windows-setup atuais ainda identificam o EXE público 2.3.0. Não reaplicar esse EXE sobre o desenvolvimento local. Uma nova release precisa de pacote completo e da matriz de instalação limpa e saltos diretos 2.0/2.1/2.2/2.3, retorno, recuperação e desinstalação. Preservar os registros da 2.3 antes de substituí-los pelos novos.
 
-O endereço do repositório, os nomes de assets antigos e `.ee-gold-customizations` continuam estáveis para compatibilidade. Textos novos usam New Horizons e humanizer; sempre atualizar o guia de funções, justificando finalidade, uso e efeito na jogabilidade. Os registros abaixo são históricos.
+O repositório foi renomeado para [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo e origin local atualizado. Os seis registros de release e os identificadores, tamanhos e digests dos assets foram preservados; comprovante em reports/repository-rename.json. Nomes de assets antigos e `.ee-gold-customizations` permanecem para compatibilidade. Textos novos usam New Horizons e humanizer; sempre atualizar o guia de funções, justificando finalidade, uso e efeito na jogabilidade. Os registros abaixo são históricos.
 
 ---
 
@@ -18,7 +18,7 @@ A publicação dos controles circulares foi autorizada em 14/12/2026. A DLL perm
 
 O EXE 2.3.0 tem 31.961.672 bytes e SHA-256 `d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88`. Passaram instalação limpa, atualização direta de 2.0.0/2.1.0/2.2.0, retorno exato, nova atualização, desinstalação e recuperação de interrupção. A interface instalada pelo próprio EXE foi testada nos dois jogos, sem copiar componentes por fora: cliques, ajuda e 12 quadros consecutivos com os ícones visíveis. Os relatórios em reports/windows-setup-* registram o mesmo hash do EXE.
 
-Release pública [setup-v2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0), código `c8b5e0bde8909a0a20e2ccd12f160bc6ac8e2fa4`. Os quatro arquivos — instalador, fontes correspondentes, guia e SHA256SUMS — foram baixados sem autenticação e comparados byte a byte aos arquivos locais. Comprovante em [reports/windows-setup-release.json](reports/windows-setup-release.json). O registro da versão 2.2.0 foi preservado em reports/windows-setup-2.2.0-release.json.
+Release pública [setup-v2.3.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.3.0), código `c8b5e0bde8909a0a20e2ccd12f160bc6ac8e2fa4`. Os quatro arquivos — instalador, fontes correspondentes, guia e SHA256SUMS — foram baixados sem autenticação e comparados byte a byte aos arquivos locais. Comprovante em [reports/windows-setup-release.json](reports/windows-setup-release.json). O registro da versão 2.2.0 foi preservado em reports/windows-setup-2.2.0-release.json.
 
 Os registros abaixo descrevem o desenvolvimento e a decisão anterior de manter as mudanças locais. Essa restrição foi substituída pela autorização de publicação atual.
 
@@ -46,7 +46,7 @@ Abaixo fica o estado publicado e o histórico. Avisos antigos de tarefas pendent
 
 A DLL da 2.2.0 tem SHA-256 2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Cada cidadão homem tem os botões Initiative e Search Range no painel, com padrão ON / 20% e faixas de 10, 15, 20, 30 e 40%. A interface acompanha a escala do jogo e aceita seleção múltipla. As preferências são salvas em g_gold_policy. Os relatórios initiative-native-ee/aoc cobrem gravação e carregamento de saves e as 14/15 épocas. Bancos e EXEs foram preservados. Fontes em archive/source/gold-initiative, documentação no capítulo 21 e backup local em reports/initiative-installation.json.
 
-Release pública [setup-v2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0), código 98067f9. EXE de 30.749.402 bytes, SHA-256 532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af. Quatro assets públicos baixados e comparados byte a byte. Migração real 2.1.0 → 2.2.0, rollback, re-update, desinstalação e recuperação de interrupção aprovados. Comprovante em reports/windows-setup-release.json; README público conferido contra o blob do commit publicado.
+Release pública [setup-v2.2.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.2.0), código 98067f9. EXE de 30.749.402 bytes, SHA-256 532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af. Quatro assets públicos baixados e comparados byte a byte. Migração real 2.1.0 → 2.2.0, rollback, re-update, desinstalação e recuperação de interrupção aprovados. Comprovante em reports/windows-setup-release.json; README público conferido contra o blob do commit publicado.
 
 Política permanente para todas as releases futuras: instalador completo e cumulativo, instalação limpa ou atualização direta das versões gerenciadas suportadas, sem intermediárias. Atualizações continuam manuais pelo GitHub. Regras em AGENTS.md, CONTRIBUTING.md e docs/20-atualizacoes-manuais.md.
 

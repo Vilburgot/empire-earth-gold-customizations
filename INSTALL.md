@@ -7,7 +7,7 @@ O instalador **2.3.0** reúne o Age of AI, a extensão Gold e todas as personali
 ## Instalação pela janela
 
 1. Tenha o jogo legítimo instalado e feche Empire Earth e Art of Conquest.
-2. Baixe `EmpireEarthGoldCustomizations-Setup-2.3.0.exe` da [release 2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0).
+2. Baixe `EmpireEarthGoldCustomizations-Setup-2.3.0.exe` da [release 2.3.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.3.0).
 3. Abra o arquivo e confira a pasta detectada. Se necessário, clique em **Procurar…** e selecione a coleção Gold ou a pasta de um dos jogos.
 4. Clique em **Conferir compatibilidade**. Esse passo não altera o jogo.
 5. Clique em **Instalar / atualizar** e aguarde a confirmação de conclusão.

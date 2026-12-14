@@ -69,7 +69,7 @@ Resultados em [reports/new-horizons-7e6164b](../reports/new-horizons-7e6164b/), 
 
 A versão pública 2.3.0 continua sendo o pacote anterior, com base 772db66. O código do próximo instalador usa o nome New Horizons e reserva a versão **2.4.0**, mas isso não representa uma release já empacotada ou publicada.
 
-Uma futura distribuição precisa incluir todos os componentes e passar pelos testes de instalação limpa, atualização direta de cada versão gerenciada suportada, retorno, recuperação e desinstalação. Os registros das versões anteriores não devem ser sobrescritos para sugerir testes do novo EXE. O endereço atual do repositório e `.ee-gold-customizations` são mantidos para compatibilidade.
+Uma futura distribuição precisa incluir todos os componentes e passar pelos testes de instalação limpa, atualização direta de cada versão gerenciada suportada, retorno, recuperação e desinstalação. Os registros das versões anteriores não devem ser sobrescritos para sugerir testes do novo EXE. O repositório passou a se chamar `empire-earth-new-horizons`, com redirecionamento do endereço anterior. A pasta `.ee-gold-customizations` é mantida para compatibilidade.
 
 ## Fontes
 

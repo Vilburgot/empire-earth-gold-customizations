@@ -2,7 +2,7 @@
 
 Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest** que funciona junto ao [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Ele libera unidades e edifícios de cenário para partidas normais, permite começar com mais cidadãos e acrescenta opções de mineração e novas falas, mantendo o visual e os sons no estilo do jogo.
 
-O projeto se chamava Empire Earth Gold Customizations. Releases antigas, nomes de arquivos, o endereço do repositório e a pasta de manutenção `.ee-gold-customizations` preservam essa identificação para manter links, instalações e backups compatíveis.
+O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
 
 A atualização em desenvolvimento integra o Age of AI `7e6164b` às funções do New Horizons. Ela está descrita em [mudanças de IA, compatibilidade e validação](docs/24-new-horizons-e-atualizacao-ageofai.md). O instalador público 2.3.0 abaixo corresponde à base anterior, `772db66`.
 
@@ -12,7 +12,7 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0)** · **[Guia de instalação e updates](INSTALL.md)**
+**[Baixar o instalador Windows 2.3.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.3.0)** · **[Guia de instalação e updates](INSTALL.md)**
 
 O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 

@@ -3,6 +3,7 @@
 ## Identidade do projeto
 
 - O nome público é **Empire Earth: New Horizons**, escolhido em 14/12/2026. Usá-lo nos novos textos e interfaces.
+- O repositório é `Vilburgot/empire-earth-new-horizons`. Usar esse endereço em novos links e operações Git. O endereço anterior redireciona ao novo; os recibos históricos preservam as URLs verificadas na época.
 - Empire Earth Gold Customizations é o nome anterior. Preservar nomes históricos, links publicados, identificadores de instalação, a pasta `.ee-gold-customizations` e formatos de save para manter compatibilidade. Uma mudança de nome não deve criar uma segunda instalação nem perder backups.
 - Animais adicionais estão reservados para uma etapa futura. O levantamento do Extra Animals é pesquisa; não incorporar esses recursos nesta atualização.
 
