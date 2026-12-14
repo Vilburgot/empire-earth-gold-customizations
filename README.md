@@ -4,7 +4,7 @@ Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest**
 
 O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
 
-A atualização em desenvolvimento integra o Age of AI `7e6164b` às funções do New Horizons. Ela está descrita em [mudanças de IA, compatibilidade e validação](docs/24-new-horizons-e-atualizacao-ageofai.md). O instalador público 2.3.0 abaixo corresponde à base anterior, `772db66`.
+A versão 2.4.0 integra o Age of AI `7e6164b` às funções do New Horizons. A IA passa a planejar bombardeiros atômicos e escoltas, respeitar melhor o território aliado e usar novas regras diplomáticas. Veja [como essas mudanças afetam a partida](docs/24-new-horizons-e-atualizacao-ageofai.md). A base é uma revisão de desenvolvimento da 0.3 do Age of AI, incorporada e testada por este projeto.
 
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 
@@ -12,11 +12,11 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.3.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.3.0)** · **[Guia de instalação e updates](INSTALL.md)**
+**[Baixar o instalador Windows 2.4.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.4.0)** · **[Guia de instalação e updates](INSTALL.md)**
 
 O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 
-**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.3.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0 e da 2.2.0, sem passar por versões intermediárias.
+**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.4.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0, da 2.2.0 e da 2.3.0, sem passar por versões intermediárias.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 
@@ -24,7 +24,7 @@ As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a
 
 | Recurso | Empire Earth | Art of Conquest |
 |---|---|---|
-| Age of AI 772db66 com extensão Gold de mineração | Sim | Sim |
+| Age of AI 7e6164b com extensão New Horizons | Sim | Sim |
 | Até 250 cidadãos iniciais nos mapas originais ampliados | Sim | Sim |
 | 1.000 pontos para personalizar a civilização | Sim | Sim |
 | Até 12 coletores por mina de pedra, ouro ou ferro | Sim | Sim |

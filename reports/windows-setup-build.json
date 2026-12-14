@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
-  "file": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe",
-  "bytes": 31961672,
-  "sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
+  "version": "2.4.0",
+  "file": "EmpireEarthNewHorizons-Setup-2.4.0.exe",
+  "bytes": 32519590,
+  "sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
   "patches": 27,
   "voices": 220,
   "circular_icon_files": 27,

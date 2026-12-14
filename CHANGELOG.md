@@ -2,12 +2,12 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
-## 2026-12-14 — New Horizons e Age of AI 7e6164b, em desenvolvimento
+## 2026-12-14 — 2.4.0: New Horizons e Age of AI 7e6164b
 
 - O projeto passa a se chamar Empire Earth: New Horizons. A apresentação, o guia e as fontes da janela do instalador usam o novo nome; links históricos e identificadores de instalação são preservados.
 - Age of AI integrado sobre 7e6164b, revisão de desenvolvimento da 0.3: bombardeiros atômicos, escoltas, retirada de feridos, respeito ao território aliado e novas relações diplomáticas. [Funcionamento e impacto na partida](docs/24-new-horizons-e-atualizacao-ageofai.md).
 - Preferências individuais dos aldeões mantidas junto dos novos blocos de salvamento do upstream. Fontes e patch reproduzível arquivados.
-- Próximo instalador reservado como 2.4.0. Esta entrada não indica que um novo EXE foi publicado. Os animais adicionais ficam para uma etapa futura.
+- Instalador completo 2.4.0 com nome New Horizons, para instalação limpa ou atualização direta de 2.0.0, 2.1.0, 2.2.0 e 2.3.0. Os animais adicionais ficam para uma etapa futura.
 
 ## 2026-12-14 — 2.3.0: controles circulares
 

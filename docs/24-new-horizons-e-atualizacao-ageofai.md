@@ -67,7 +67,9 @@ Resultados em [reports/new-horizons-7e6164b](../reports/new-horizons-7e6164b/), 
 
 ## Distribuição
 
-A versão pública 2.3.0 continua sendo o pacote anterior, com base 772db66. O código do próximo instalador usa o nome New Horizons e reserva a versão **2.4.0**, mas isso não representa uma release já empacotada ou publicada.
+A versão **2.4.0** reúne esta integração no instalador completo `EmpireEarthNewHorizons-Setup-2.4.0.exe`. A versão 2.3.0 permanece disponível como pacote anterior, com base 772db66. O mesmo EXE 2.4.0 atende instalação limpa e atualização direta de 2.0.0, 2.1.0, 2.2.0 ou 2.3.0, sem intermediárias.
+
+O EXE distribuído passou pela instalação limpa e pelos quatro caminhos de atualização, incluindo retorno exato, nova atualização e desinstalação aos originais. A recuperação de uma operação interrompida também passou. Os testes dos jogos instalados pelo pacote conferiram 220 amostras, 14/15 épocas e os botões circulares em 12 quadros consecutivos, sem copiar componentes do mod por fora. Veja [o teste do instalador](../reports/windows-setup-tests.json), [a recuperação](../reports/windows-setup-recovery-tests.json) e os relatórios `windows-setup-upgrade-*-to-2.4.0.json` em [reports](../reports/). Esses registros usam o SHA-256 do EXE 2.4.0; a evidência da 2.3.0 está arquivada com a versão no nome.
 
 Uma futura distribuição precisa incluir todos os componentes e passar pelos testes de instalação limpa, atualização direta de cada versão gerenciada suportada, retorno, recuperação e desinstalação. Os registros das versões anteriores não devem ser sobrescritos para sugerir testes do novo EXE. O repositório passou a se chamar `empire-earth-new-horizons`, com redirecionamento do endereço anterior. A pasta `.ee-gold-customizations` é mantida para compatibilidade.
 

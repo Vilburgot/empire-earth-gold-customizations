@@ -1,0 +1,3236 @@
+{
+  "version": "2.3.0",
+  "state_format": 2,
+  "update_policy": "manual-github-download",
+  "format": "BSDIFF40",
+  "upstream_commit": "772db66e123b97fc28ab66b9117756e6898ca398",
+  "required_ini": [
+    [
+      "general",
+      "enabled",
+      "1"
+    ],
+    [
+      "general",
+      "vanilla_compatible",
+      "0"
+    ],
+    [
+      "general",
+      "population_limit_max",
+      "4000"
+    ],
+    [
+      "general",
+      "skirmish_civ_powers",
+      "1"
+    ],
+    [
+      "display",
+      "draw_limit",
+      "16384"
+    ],
+    [
+      "random_map",
+      "map_start_citizens",
+      "per_player"
+    ]
+  ],
+  "performance_ini": [
+    [
+      "general",
+      "skip_intro",
+      "1"
+    ],
+    [
+      "display",
+      "vsync",
+      "0"
+    ],
+    [
+      "display",
+      "shadows",
+      "game"
+    ],
+    [
+      "display",
+      "antialias",
+      "0"
+    ],
+    [
+      "display",
+      "antialias_depth",
+      "0"
+    ],
+    [
+      "display",
+      "ambient_occlusion",
+      "0"
+    ],
+    [
+      "display",
+      "anisotropy",
+      "off"
+    ],
+    [
+      "display",
+      "water_look",
+      "0"
+    ],
+    [
+      "display",
+      "water_reflections",
+      "0"
+    ],
+    [
+      "display",
+      "water_caustics",
+      "0%"
+    ],
+    [
+      "display",
+      "water_caustics_objects",
+      "0%"
+    ],
+    [
+      "display",
+      "water_refraction",
+      "0"
+    ],
+    [
+      "display",
+      "unit_soft_edges",
+      "0"
+    ],
+    [
+      "display",
+      "unit_transparency",
+      "0"
+    ],
+    [
+      "display",
+      "unit_silhouettes",
+      "0"
+    ],
+    [
+      "display",
+      "remains_physics",
+      "0"
+    ],
+    [
+      "display",
+      "remains_lie_seconds",
+      "5"
+    ],
+    [
+      "display",
+      "remains_sink_seconds",
+      "15"
+    ],
+    [
+      "display",
+      "ground_blend",
+      "0"
+    ],
+    [
+      "display",
+      "ground_margin",
+      "25%"
+    ],
+    [
+      "display",
+      "object_margin",
+      "5%"
+    ]
+  ],
+  "supported_ageofai_sha256": {
+    "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d": "Official0.2",
+    "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a": "Source0.3-dev772db66",
+    "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938": "772db66 + Gold mining extension",
+    "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "Gold Customizations 2.1.0",
+    "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f": "Gold Customizations 2.2.0"
+  },
+  "games": {
+    "ee": {
+      "folder": "Empire Earth",
+      "exe": "Empire Earth.exe",
+      "patches": [
+        {
+          "target": "Empire Earth.exe",
+          "source": "file",
+          "source_sha256": "957e35d75ba80309d094cbfb7367f7c6d61c5fd19fc5f7ca3f2e1cf636a065ab",
+          "target_sha256": "b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a",
+          "target_size": 6328832,
+          "patch": "patches/ee-00.bsdiff",
+          "patch_sha256": "7852dbcf2b49608999ec7135cf7853f25ca1ee6f8e1d029caeb065e3aa22333d",
+          "normalize_laa": true
+        },
+        {
+          "target": "Data/Random Map Scripts/Common/Common Initial Units.rmv",
+          "source": "file",
+          "source_sha256": "6a94c75a5ea4785caf454b75498c22ee54609fba60afe60ff7965f643ea66152",
+          "target_sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801",
+          "target_size": 15730,
+          "patch": "patches/ee-01.bsdiff",
+          "patch_sha256": "6274f5b110354bc06eab8e003925a0010283fc50f28fae74946f7c013a5a013b"
+        },
+        {
+          "target": "Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+          "source": "file",
+          "source_sha256": "b16aca6acb9f9bce8d0c9e18af1d7d4156e2c757ee6f742d2ed65a1d9bec4e8a",
+          "target_sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343",
+          "target_size": 15795,
+          "patch": "patches/ee-02.bsdiff",
+          "patch_sha256": "d4f590bd321344ccf057325a203d748438603c531beb68bc7851cf6cb8444c7e"
+        },
+        {
+          "target": "Data/db/dbbuttons.dat",
+          "source": "archive",
+          "source_sha256": "129055010318a8eb216bd95d595aa1666c18d18fa33b78d26755ddbcaa274aba",
+          "target_sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1",
+          "target_size": 293220,
+          "patch": "patches/ee-03.bsdiff",
+          "patch_sha256": "b84c38fe5c9d155c7484dc58a3fb8b45ffe9caa646128595c419cf15796ff9e2",
+          "resource": "db\\dbbuttons.dat"
+        },
+        {
+          "target": "Data/db/dbeffects.dat",
+          "source": "archive",
+          "source_sha256": "82b575141024b1b8264965a4469bfce921e70b4d1471ff869f76dde2dfe0bc78",
+          "target_sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1",
+          "target_size": 136000,
+          "patch": "patches/ee-04.bsdiff",
+          "patch_sha256": "10582398760483ce553be4924e037e1fb2f05b36472a599c67c87e27ad6ac252",
+          "resource": "db\\dbeffects.dat"
+        },
+        {
+          "target": "Data/db/dbgraphics.dat",
+          "source": "archive",
+          "source_sha256": "d1c348d8b06d111f1f76a6eec18ec438e4f687f85c28c9bdf0ef099ca028174f",
+          "target_sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0",
+          "target_size": 803457,
+          "patch": "patches/ee-05.bsdiff",
+          "patch_sha256": "d3b8c4a7dcb06f3530fe572c877ec1214e357c5bb3f37afa2bcc6ff11e651c3d",
+          "resource": "db\\dbgraphics.dat"
+        },
+        {
+          "target": "Data/db/dbobjects.dat",
+          "source": "archive",
+          "source_sha256": "845e0185758e54f3a87f18abb227ad02154d866abef8fc7ff687226ddb8ae50d",
+          "target_sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36",
+          "target_size": 1410356,
+          "patch": "patches/ee-06.bsdiff",
+          "patch_sha256": "64bff8b033b79af2595fdc0e3985d6aa3c4d5cbfb63d50269eef4475a9911772",
+          "resource": "db\\dbobjects.dat"
+        },
+        {
+          "target": "Data/db/dbsounds.dat",
+          "source": "archive",
+          "source_sha256": "33b187d70b90e4790537a2b7be70d09274159be55ede691f21a2402e5af54033",
+          "target_sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca",
+          "target_size": 182017,
+          "patch": "patches/ee-07.bsdiff",
+          "patch_sha256": "8e757fd269716370492137f42b9318fe6c6c978178aaa9fdc37a6128720daa44",
+          "resource": "db\\dbsounds.dat"
+        },
+        {
+          "target": "Data/db/dbtechtree.dat",
+          "source": "archive",
+          "source_sha256": "d8215f6941359670e8d9a9078d03d05fa1939b558eba82217cdcadabf768d57f",
+          "target_sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d",
+          "target_size": 1190076,
+          "patch": "patches/ee-08.bsdiff",
+          "patch_sha256": "53ceafbf1a0f80ab835541b212fbdaa7973f7eddaad198fe93d60e3b51234bc9",
+          "resource": "db\\dbtechtree.dat"
+        },
+        {
+          "target": "Data/db/dbupgrade.dat",
+          "source": "archive",
+          "source_sha256": "9af8bffc28ac12a9ede3c4125940121c50436b84a210ea6da89adb0acb7ddd02",
+          "target_sha256": "cc85530b73b1979f93145722fe035cd29ec11db0732819f1b3487b5b3e3b21c8",
+          "target_size": 16804,
+          "patch": "patches/ee-09.bsdiff",
+          "patch_sha256": "1fb0acf19292fc502ea8c99e1a00bcf3b5925f6b791457a27771291814ce0cbe",
+          "resource": "db\\dbupgrade.dat"
+        },
+        {
+          "target": "Data/db/dbworld.dat",
+          "source": "archive",
+          "source_sha256": "1a5c16f19b01468d8a376a7eb398db2cce408442a6a9a8b6b47c661091c8fb43",
+          "target_sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434",
+          "target_size": 2356,
+          "patch": "patches/ee-10.bsdiff",
+          "patch_sha256": "84243b1356a7b111464f520d5c0b8110f829584a13eac904101a1ee30047fa13",
+          "resource": "db\\dbworld.dat"
+        }
+      ]
+    },
+    "aoc": {
+      "folder": "Empire Earth - The Art of Conquest",
+      "exe": "EE-AOC.exe",
+      "patches": [
+        {
+          "target": "EE-AOC.exe",
+          "source": "file",
+          "source_sha256": "632246d25f0d7ab9729581a77b62de389422f3cdb638355ce59ad6deee9f9e0d",
+          "target_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e",
+          "target_size": 6279168,
+          "patch": "patches/aoc-00.bsdiff",
+          "patch_sha256": "83e9731b535295ac25fb2c6a45c90a8e41b2ce56973e50d8112cca3cba8cb93f",
+          "normalize_laa": true
+        },
+        {
+          "target": "Language.dll",
+          "source": "file",
+          "source_sha256": "4e7fc7c38caee97ac5e44dd3ba47a70add8c6ba14dfbca9f7c2b109411dbc6f0",
+          "target_sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d",
+          "target_size": 217154,
+          "patch": "patches/aoc-01.bsdiff",
+          "patch_sha256": "face35aab6337ccf4448a5ef57d952bba298d66f29ff5d2905a23990647a5161"
+        },
+        {
+          "target": "Data/Random Map Scripts/Mars.rmv",
+          "source": "file",
+          "source_sha256": "b039b08e256682156c8631ffb50227387a507d37634243e89c7018561c9914d7",
+          "target_sha256": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633",
+          "target_size": 16577,
+          "patch": "patches/aoc-02.bsdiff",
+          "patch_sha256": "a6933d850d8d91776db408aff0c7be081b73612e6646286f4d3ad67348eacc2e"
+        },
+        {
+          "target": "Data/Random Map Scripts/Common/Common Initial Units.rmv",
+          "source": "file",
+          "source_sha256": "6a94c75a5ea4785caf454b75498c22ee54609fba60afe60ff7965f643ea66152",
+          "target_sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801",
+          "target_size": 15730,
+          "patch": "patches/aoc-03.bsdiff",
+          "patch_sha256": "6274f5b110354bc06eab8e003925a0010283fc50f28fae74946f7c013a5a013b"
+        },
+        {
+          "target": "Data/Random Map Scripts/Common/Planet Initial Units.rmv",
+          "source": "file",
+          "source_sha256": "cda9e0e22f57f24a169c5310f1ee0f2b449790ca220c238aa403619ed20c0d0f",
+          "target_sha256": "f8d7f18e4776f787233fad1ffb356204e3306e52496aacfeb3aefeb9f8276001",
+          "target_size": 10636,
+          "patch": "patches/aoc-04.bsdiff",
+          "patch_sha256": "005895e4387da73b504dc124f742e6adda6db280f0c07a33cbb8df3188bc9b24"
+        },
+        {
+          "target": "Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
+          "source": "file",
+          "source_sha256": "b16aca6acb9f9bce8d0c9e18af1d7d4156e2c757ee6f742d2ed65a1d9bec4e8a",
+          "target_sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343",
+          "target_size": 15795,
+          "patch": "patches/aoc-05.bsdiff",
+          "patch_sha256": "d4f590bd321344ccf057325a203d748438603c531beb68bc7851cf6cb8444c7e"
+        },
+        {
+          "target": "Data/db/dbbuttons.dat",
+          "source": "archive",
+          "source_sha256": "b60b1a1e2db7566fcc6c00e01aeccb016060540c9c5210e4bbdb6074a80489e8",
+          "target_sha256": "0f16b28d194f1d09191e0cd52a3ce2944280892c13b75689c4b8f0dbc83a6812",
+          "target_size": 369604,
+          "patch": "patches/aoc-06.bsdiff",
+          "patch_sha256": "135243db1297c972b7bcbcbf44e057a0a260184967c5a32c46f428bf986186bc",
+          "resource": "db\\dbbuttons.dat"
+        },
+        {
+          "target": "Data/db/dbcivpowers.dat",
+          "source": "archive",
+          "source_sha256": "b7d4e0b0e4f1793680e9ce2631eb56d447486d30513304ac62473c7951581c41",
+          "target_sha256": "f420ec97ebbd10dd74c87f2242eb151aecaffe909e0ad929b9949051202f547e",
+          "target_size": 3652,
+          "patch": "patches/aoc-07.bsdiff",
+          "patch_sha256": "d14a4e3d06fa35db7fcbcd9cd7d874a4366a1f64f4cd835fcdc241d1461f1417",
+          "resource": "db\\dbcivpowers.dat"
+        },
+        {
+          "target": "Data/db/dbeffects.dat",
+          "source": "archive",
+          "source_sha256": "a389da1e1621693e1db822c47afb4f589feabb0366ac10fe143d627718b579fe",
+          "target_sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3",
+          "target_size": 176000,
+          "patch": "patches/aoc-08.bsdiff",
+          "patch_sha256": "895546f0cabc209103aaee28ec82706e1a02c5803c188949838dd734d25afb23",
+          "resource": "db\\dbeffects.dat"
+        },
+        {
+          "target": "Data/db/dbevents.dat",
+          "source": "archive",
+          "source_sha256": "c9fffc58a59f140d76f851d61df3339c5657a1d01bfc04c8fefa626777ce713d",
+          "target_sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae",
+          "target_size": 167084,
+          "patch": "patches/aoc-09.bsdiff",
+          "patch_sha256": "3db063630ffeed9256251fe5687c8db8894e8ff9eb5047ee2003f6b10b0ae3ca",
+          "resource": "db\\dbevents.dat"
+        },
+        {
+          "target": "Data/db/dbgraphics.dat",
+          "source": "archive",
+          "source_sha256": "22a0213c282a93615beb24b4d261e4dd725c81386061c01573169b750158fce7",
+          "target_sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae",
+          "target_size": 936470,
+          "patch": "patches/aoc-10.bsdiff",
+          "patch_sha256": "a341abf31d5247c0dfbf5bae47705713c9f4abad04e6bb982ef0e4b2b5545513",
+          "resource": "db\\dbgraphics.dat"
+        },
+        {
+          "target": "Data/db/dbobjects.dat",
+          "source": "archive",
+          "source_sha256": "59cd217122cc2d7f749360eb9b52313653a3a8d9ee0438d9629dadd7018b4442",
+          "target_sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13",
+          "target_size": 1664044,
+          "patch": "patches/aoc-11.bsdiff",
+          "patch_sha256": "c9d9eff2a6264e17438110a25e22e7f2d53f2ba1998a1ad2397cd971be3645cf",
+          "resource": "db\\dbobjects.dat"
+        },
+        {
+          "target": "Data/db/dbsounds.dat",
+          "source": "archive",
+          "source_sha256": "fa88dc1af5fc746d7317dbd92c4c14e86a4494a94043dc1b37f810e4ada16738",
+          "target_sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9",
+          "target_size": 201533,
+          "patch": "patches/aoc-12.bsdiff",
+          "patch_sha256": "a2e1574692409ab4766ccb67c2358944075928e5592eb4a4b5147e7778618f5d",
+          "resource": "db\\dbsounds.dat"
+        },
+        {
+          "target": "Data/db/dbtechtree.dat",
+          "source": "archive",
+          "source_sha256": "580e3a2d0e63094f5c45a36f2dc50d56c76bff035f170ea61bb4d3a864588b1d",
+          "target_sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2",
+          "target_size": 1255084,
+          "patch": "patches/aoc-13.bsdiff",
+          "patch_sha256": "0b960966c0e49f3700715e38d749fc3fae81ccdffc3c80f8b2feeb029930bbab",
+          "resource": "db\\dbtechtree.dat"
+        },
+        {
+          "target": "Data/db/dbupgrade.dat",
+          "source": "archive",
+          "source_sha256": "7220f57e5595822e329fb3097f9bdf48b95e90162dabf3d34dad2081643cf58b",
+          "target_sha256": "33132e877f9dc66e2ef31a507423f7ab2314062e86632089fe8187b887e50f97",
+          "target_size": 18484,
+          "patch": "patches/aoc-14.bsdiff",
+          "patch_sha256": "f7dcc583c963dfaae7c2b9ae1ca66ed87c404f21dd973e054d336c85ec5e5ac8",
+          "resource": "db\\dbupgrade.dat"
+        },
+        {
+          "target": "Data/db/dbworld.dat",
+          "source": "archive",
+          "source_sha256": "11698fd1f99b91261a29aa640d5c51919302adb0ef5117a93b8b5244b940c4da",
+          "target_sha256": "4636a87b7f8868ce5feec345b1ec4d68139c73f330d8df2bbaa49a7fc7df37cb",
+          "target_size": 2664,
+          "patch": "patches/aoc-15.bsdiff",
+          "patch_sha256": "c861060e04d99c8b9868d41b98594fe69d491e1d37fd70155e1f8300ed52f86c",
+          "resource": "db\\dbworld.dat"
+        }
+      ]
+    }
+  },
+  "runtime": [
+    {
+      "target": "Data/Textures/eegc/initiative-mixed-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-hover.sst",
+      "sha256": "e762f002f4c207a802d38cceb5718a3b1d6be7c93c8bea9a6b5b30a0f53aa5ee",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-mixed-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-normal.sst",
+      "sha256": "bcb79ff77cfff804ec1cca50b56bbcca5fd466a2ae5e9b07cb18da92c46117a3",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-mixed-pressed.sst",
+      "sha256": "73d76dc6f69d00d8a97ecc1388dfe2f83ce950f2bf24b1c4d667263682a585a3",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-hover.sst",
+      "sha256": "14532ab1fd2bb831427a5e04f3a98a3ccb1fb8da70ffe651fb175bdd8cd7173f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-normal.sst",
+      "sha256": "02bd673ae0edab603e99c5aef8ad2cbc55cf9e0a8f89b68e0047b5c54fcedabe",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-off-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-off-pressed.sst",
+      "sha256": "1b555e8e27e06b6373ab028fe42544fefee09f4f1083624bc0fbffb00ddf42a6",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-hover.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-hover.sst",
+      "sha256": "cc630daef826f18b7f01732f081cb038024e68ca0317c669218dbb80f20c480f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-normal.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-normal.sst",
+      "sha256": "522e899ce7b1b23de565754a1d6a7498c32fdb562f5340bf374bbd53ea116ea9",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/initiative-on-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/initiative-on-pressed.sst",
+      "sha256": "43deb909382c640d1545bcc79f43a2eb8ee1fea206f02b58626e8d4b7066377f",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-hover.sst",
+      "sha256": "2f2ad19df3b56a60b792eb56eaff8d2cc2edf8300ccd205ef542b73597d28308",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-normal.sst",
+      "sha256": "0e2dc4afc79dbfa8e0a38c9ee7baca0affa3217ed12493cde945fc2b85e4c29d",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-10-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-10-pressed.sst",
+      "sha256": "da058e8c2dcbeae246115ed36d23aff20541594e618b468d40a5a11126b8c8aa",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-hover.sst",
+      "sha256": "79a47ba43df516eaf5cf260423d15135b9f717cceb3a4589ccf5bcc2cb45df72",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-normal.sst",
+      "sha256": "55bc7379c72cf054d2bcfe182c245d147d8839260fecaa386b3c7505c04e5fcd",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-15-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-15-pressed.sst",
+      "sha256": "00b85245297c7ee6b1a0d7b3752819e67f9cf2687c405f7e54eb4ecc4bb42b4b",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-hover.sst",
+      "sha256": "fc121d72f494bfd659e551c1b80aa2006f06ac10d74dd1767f5ed538f4e9b299",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-normal.sst",
+      "sha256": "0951fa1fe9f62f7e7f5163bc3478db52de82742452dad18a3befd796c3c489dd",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-20-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-20-pressed.sst",
+      "sha256": "64bd63c2c604599967eedad81503a6d6e2096689d4ceb9e22d81f13d2fc9cdc4",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-hover.sst",
+      "sha256": "fb9ca9a55e4f6bf3ce5b5f54fcd09a5abf83f61b845c9372a830c606066d05e6",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-normal.sst",
+      "sha256": "8962a374f993086629c5c484a1a0475ba5edf3bd07d30146977bb965e78d4a7b",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-30-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-30-pressed.sst",
+      "sha256": "5e32c7bb610e16e5fbe67ddf54a778b81d517a49b1def71bc356d4ab5ad86051",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-hover.sst",
+      "sha256": "63385732a9922a71f625d60976fc4e1a1870dd6bcf988e546d57a7d9ff568619",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-normal.sst",
+      "sha256": "931ebac5fc5d622a4f4dac40276b5a76bbc224d80f970adc421ca9012326686d",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-40-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-40-pressed.sst",
+      "sha256": "f6a8a0ef57bd52c0e9c0dea8a1aa71037e41961a07f074034fca320a1a8e1aa8",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-hover.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-hover.sst",
+      "sha256": "887c0aa1254d8ea8078efd129cc26049fd4c6574800ab0844b19bef9773e7180",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-normal.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-normal.sst",
+      "sha256": "f2d5681428319961770c2a296249409253958a45af800fc7c8794b1fae24a356",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/eegc/range-mixed-pressed.sst",
+      "file": "runtime/Data/Textures/eegc/range-mixed-pressed.sst",
+      "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4",
+      "bytes": 65569,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "ageofai.dll",
+      "file": "runtime/ageofai.dll",
+      "sha256": "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+      "bytes": 13616128,
+      "accepted_existing_sha256": [
+        "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
+        "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
+        "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a",
+        "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
+        "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d"
+      ]
+    },
+    {
+      "target": "ageofai/LICENSE-EXCEPTION.txt",
+      "file": "runtime/ageofai/LICENSE-EXCEPTION.txt",
+      "sha256": "c08d746e38d6c53f069c5db2ae94d3f5a16db5556c696b955624a8f86d48c8f9",
+      "bytes": 1313,
+      "accepted_existing_sha256": [
+        "c08d746e38d6c53f069c5db2ae94d3f5a16db5556c696b955624a8f86d48c8f9"
+      ]
+    },
+    {
+      "target": "ageofai/LICENSE.txt",
+      "file": "runtime/ageofai/LICENSE.txt",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "bytes": 35823,
+      "accepted_existing_sha256": [
+        "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+      ]
+    },
+    {
+      "target": "ageofai/README.txt",
+      "file": "runtime/ageofai/README.txt",
+      "sha256": "e489e79d161aadedf408a7eb11690a4912608c98c5c5c301463b9d566075a566",
+      "bytes": 3358,
+      "accepted_existing_sha256": [
+        "99cc044ca64e1e6ca436cffda69bf180b238449567fb7e81525229492a52e083",
+        "e489e79d161aadedf408a7eb11690a4912608c98c5c5c301463b9d566075a566"
+      ]
+    },
+    {
+      "target": "ageofai/changelog.md",
+      "file": "runtime/ageofai/changelog.md",
+      "sha256": "d302b56f974733fce83b18303aeec9d6b40f3855baf0ccf70e4b23be031e375d",
+      "bytes": 34269,
+      "accepted_existing_sha256": [
+        "888c68999d0763bb1584d7ddb748ca598bb76680e442a23b7ba069540ea2dc39",
+        "d302b56f974733fce83b18303aeec9d6b40f3855baf0ccf70e4b23be031e375d"
+      ]
+    },
+    {
+      "target": "ageofai/language.eeai",
+      "file": "runtime/ageofai/language.eeai",
+      "sha256": "8f3a93adda8c890e73cc2344c5b84a119c2304a20b2a64de00c20c1781214f1b",
+      "bytes": 67562,
+      "accepted_existing_sha256": [
+        "6560f65977ee913bebb0079e9a41e25ddbe3a65ae73523f15ad64e131ce89878",
+        "8acce4dc82224fbe17ced6d44e49788e90b187c8cebd183aacad73dc38fe9783",
+        "8f3a93adda8c890e73cc2344c5b84a119c2304a20b2a64de00c20c1781214f1b"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Customizations-GPL-3.txt",
+      "file": "runtime/ageofai/licenses/Customizations-GPL-3.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "accepted_existing_sha256": [
+        "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Customizations-exception.txt",
+      "file": "runtime/ageofai/licenses/Customizations-exception.txt",
+      "sha256": "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd",
+      "bytes": 1287,
+      "accepted_existing_sha256": [
+        "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Gold-Customizations-LICENSE.txt",
+      "file": "runtime/ageofai/licenses/Gold-Customizations-LICENSE.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "accepted_existing_sha256": [
+        "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Gold-Customizations-NOTICE.md",
+      "file": "runtime/ageofai/licenses/Gold-Customizations-NOTICE.md",
+      "sha256": "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c",
+      "bytes": 1927,
+      "accepted_existing_sha256": [
+        "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/PyInstaller-COPYING.txt",
+      "file": "runtime/ageofai/licenses/PyInstaller-COPYING.txt",
+      "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+      "bytes": 32604,
+      "accepted_existing_sha256": [
+        "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Python-LICENSE.txt",
+      "file": "runtime/ageofai/licenses/Python-LICENSE.txt",
+      "sha256": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+      "bytes": 35407,
+      "accepted_existing_sha256": [
+        "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/README.md",
+      "file": "runtime/ageofai/licenses/README.md",
+      "sha256": "307c7e4be3b183660fc3749d38fe292d65280b30de0ab8b2efb2846aabec250d",
+      "bytes": 475,
+      "accepted_existing_sha256": [
+        "307c7e4be3b183660fc3749d38fe292d65280b30de0ab8b2efb2846aabec250d"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Tcl-license.terms",
+      "file": "runtime/ageofai/licenses/Tcl-license.terms",
+      "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+      "bytes": 2255,
+      "accepted_existing_sha256": [
+        "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/Tk-license.terms",
+      "file": "runtime/ageofai/licenses/Tk-license.terms",
+      "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
+      "bytes": 2267,
+      "accepted_existing_sha256": [
+        "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+      ]
+    },
+    {
+      "target": "ageofai/licenses/ZLIB-LICENSE.txt",
+      "file": "runtime/ageofai/licenses/ZLIB-LICENSE.txt",
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "bytes": 1002,
+      "accepted_existing_sha256": [
+        "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/README.md",
+      "file": "runtime/ageofai/personalities/README.md",
+      "sha256": "4256e559292a2dd5674f61d7f96b9995522e7c707b3fedea881ca506adf45238",
+      "bytes": 66512,
+      "accepted_existing_sha256": [
+        "4256e559292a2dd5674f61d7f96b9995522e7c707b3fedea881ca506adf45238",
+        "5218e3c797225cec55763f64b0316a1294c2ab259feb3c03f3ba32bca5b060e2"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/_template.eeai",
+      "file": "runtime/ageofai/personalities/_template.eeai",
+      "sha256": "b6cf5d4322a7f79e14156f196b91b592fa4f73ed4eb18dea2f7345b54f757546",
+      "bytes": 13771,
+      "accepted_existing_sha256": [
+        "5ba54d6ce541b787e6b7467dd1c2d02e5406c1d77ab0be424a0a5cc4d2e891a3",
+        "b6cf5d4322a7f79e14156f196b91b592fa4f73ed4eb18dea2f7345b54f757546"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/baumeister.eeai",
+      "file": "runtime/ageofai/personalities/baumeister.eeai",
+      "sha256": "5c825e4a7e6f2bcaf71395a90911f0319876d902bd4a21b3d9c0f210a002d958",
+      "bytes": 16010,
+      "accepted_existing_sha256": [
+        "3cb60e714b47faf9c38c18527835e15dc7d6344868b375e5cdb54863e7d59247",
+        "5c825e4a7e6f2bcaf71395a90911f0319876d902bd4a21b3d9c0f210a002d958"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/eroberer.eeai",
+      "file": "runtime/ageofai/personalities/eroberer.eeai",
+      "sha256": "04342347f5f4166a9db831dc648b4d73d496ae3f4d64cdfe9580d9f69613eed2",
+      "bytes": 13311,
+      "accepted_existing_sha256": [
+        "04342347f5f4166a9db831dc648b4d73d496ae3f4d64cdfe9580d9f69613eed2",
+        "13df30c7794fe14a495a0f07c62407ae5cf8cddaa05c1bc90850c4abe4607d7f"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/fuchs.eeai",
+      "file": "runtime/ageofai/personalities/fuchs.eeai",
+      "sha256": "2e13b1be82397cac24e357e324ed53a08edfb5e2c776f62c537da0e15a720e5f",
+      "bytes": 22045,
+      "accepted_existing_sha256": [
+        "0ab0e64ac62bb97cb9b2d7134c9d58cb8dcc9dcb1836e3adf3e7cf5a36d866f5",
+        "2e13b1be82397cac24e357e324ed53a08edfb5e2c776f62c537da0e15a720e5f"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/haendler.eeai",
+      "file": "runtime/ageofai/personalities/haendler.eeai",
+      "sha256": "cd53ff4f5f241ae14752a9fdf48b6a3168451e3c71d97d8cfc5d5f5e33845d5c",
+      "bytes": 17091,
+      "accepted_existing_sha256": [
+        "63d4815d81d36c3e71658bffc1f80152baf159f0fef188b76a9a01ffd14fd7a3",
+        "cd53ff4f5f241ae14752a9fdf48b6a3168451e3c71d97d8cfc5d5f5e33845d5c"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/hitzkopf.eeai",
+      "file": "runtime/ageofai/personalities/hitzkopf.eeai",
+      "sha256": "72a3aa456ad63dd39828d762fb8e0293bfe35168c0080b59199fd945994da7a3",
+      "bytes": 13838,
+      "accepted_existing_sha256": [
+        "72a3aa456ad63dd39828d762fb8e0293bfe35168c0080b59199fd945994da7a3",
+        "e2c95845926357c4ce039750ee810d3332b7aa3496733f28c5732b10d67d3e97"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/mod/computer.eeai",
+      "file": "runtime/ageofai/personalities/mod/computer.eeai",
+      "sha256": "625964cd6d2eacd0e08497c100a33b8e0bf6d05812282d13586f43269bd1d49a",
+      "bytes": 8236,
+      "accepted_existing_sha256": [
+        "625964cd6d2eacd0e08497c100a33b8e0bf6d05812282d13586f43269bd1d49a",
+        "c696202eca9218e861b80197840ec489f30141422e35691b1bab17098b02157d"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/mod/prompt.eeai",
+      "file": "runtime/ageofai/personalities/mod/prompt.eeai",
+      "sha256": "c75b969ce8256eddb28a7fc896b915c1b73ca81fa6695a54cc02b3077c2dd9ef",
+      "bytes": 28275,
+      "accepted_existing_sha256": [
+        "323b753517c60d9a7f680aa4296b26eda34cff799c7d4991629aaa675d3492c5",
+        "c75b969ce8256eddb28a7fc896b915c1b73ca81fa6695a54cc02b3077c2dd9ef"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/mod/system.eeai",
+      "file": "runtime/ageofai/personalities/mod/system.eeai",
+      "sha256": "6a66c507ea96c515dca3ac93f5c768b97ab5ba87a69bfb162b474f70ace07ff5",
+      "bytes": 5520,
+      "accepted_existing_sha256": [
+        "53f98caa0da62f3b1f6b3d6b25fffa589a9445b2c41bb1d160c701aec8e860f2",
+        "6a66c507ea96c515dca3ac93f5c768b97ab5ba87a69bfb162b474f70ace07ff5"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/mod/units.eeai",
+      "file": "runtime/ageofai/personalities/mod/units.eeai",
+      "sha256": "e34a9f7292567bd8df501d26097a2e4a13eb2765beb871d31ca2db719eb44ebb",
+      "bytes": 3194,
+      "accepted_existing_sha256": [
+        "e34a9f7292567bd8df501d26097a2e4a13eb2765beb871d31ca2db719eb44ebb",
+        "f867b0efabd2538d798cb42bcfbc2f46e790d7668f2699ebe7f71c66f4700582"
+      ]
+    },
+    {
+      "target": "ageofai/personalities/ritter.eeai",
+      "file": "runtime/ageofai/personalities/ritter.eeai",
+      "sha256": "28fbc37b0a3f9ee1e47a950c38b8f9bdc80fb79531eb909290b990e9319ce40c",
+      "bytes": 16261,
+      "accepted_existing_sha256": [
+        "28fbc37b0a3f9ee1e47a950c38b8f9bdc80fb79531eb909290b990e9319ce40c",
+        "a5ac65e659a0a0862050fe53cb5cc6ab39d0ecfcb66eb03137444275442e74f2"
+      ]
+    },
+    {
+      "target": "ageofai/setup.eeai",
+      "file": "runtime/ageofai/setup.eeai",
+      "sha256": "82c454626e13dc93c3e313824678aff6fd138d478bd469b095a9984418a7ecf9",
+      "bytes": 1365,
+      "accepted_existing_sha256": [
+        "521b611d41c9010ad214760929833a83dfe9a0d392ddc3ed56752882aa64ab26",
+        "82c454626e13dc93c3e313824678aff6fd138d478bd469b095a9984418a7ecf9"
+      ]
+    },
+    {
+      "target": "ageofai/source/ageofai-corresponding-source.zip",
+      "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
+      "sha256": "325f5c00ac008744ec178b870c98cc0f7b410d24385f949b88d38eb38a29cbf4",
+      "bytes": 6495509,
+      "accepted_existing_sha256": [
+        "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
+        "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a",
+        "f1c4956317ca84f902deb1066f589ca1d3d7a717d64672f179a8b6a32e739668"
+      ]
+    },
+    {
+      "target": "ageofai/source/customizations-installer-source.zip",
+      "file": "runtime/ageofai/source/customizations-installer-source.zip",
+      "sha256": "7934c7b48672d7940ba3a16e8bf9faa7cf8d4a1680d5d6a9541bd0e694e4a108",
+      "bytes": 1045206,
+      "accepted_existing_sha256": [
+        "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
+        "4e40544899f464ea8e5ebc99ab5cebf69421ad4801bb94d33bea1c474ccc37d6",
+        "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4"
+      ]
+    },
+    {
+      "target": "ageofai/texfix.eeai",
+      "file": "runtime/ageofai/texfix.eeai",
+      "sha256": "6c64335cf5190c1c8821b6579553d118fd387ff840390a0cfd403649337774a6",
+      "bytes": 308,
+      "accepted_existing_sha256": [
+        "6c64335cf5190c1c8821b6579553d118fd387ff840390a0cfd403649337774a6"
+      ]
+    },
+    {
+      "target": "ageofai_check.exe",
+      "file": "runtime/ageofai_check.exe",
+      "sha256": "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57",
+      "bytes": 13715456,
+      "accepted_existing_sha256": [
+        "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b",
+        "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
+      ]
+    },
+    {
+      "target": "ageofai_config.exe",
+      "file": "runtime/ageofai_config.exe",
+      "sha256": "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328",
+      "bytes": 497152,
+      "accepted_existing_sha256": [
+        "65c79ffa1d96cf0538104566fd31e0368d11630e709501e916cae5057500f2ed",
+        "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "file": "dc1-1.wav",
+      "bytes": 32856,
+      "sha256": "c19816bd86a175f446c7928f5843f09cd670891214972d1c3c58465a68737de5",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32811,
+      "duration_seconds": 1.4880272108843537
+    },
+    {
+      "file": "dc1-2.wav",
+      "bytes": 28622,
+      "sha256": "55ac9aa7dc48d3aa0f2ff6daefdf8fd933a9e7bec1f33293bfed9ae255e3ca8c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28577,
+      "duration_seconds": 1.2960090702947846
+    },
+    {
+      "file": "dc1-3.wav",
+      "bytes": 28152,
+      "sha256": "a90777205e5862423681d7bc887f3e9db44315d68a2680269d08574b2853013d",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "dc1-4.wav",
+      "bytes": 28622,
+      "sha256": "b87728b8a0728ad2faa62ef6a3df30273b8b3cb3fa1c557a93bf66ae1025a502",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28577,
+      "duration_seconds": 1.2960090702947846
+    },
+    {
+      "file": "dc1-5.wav",
+      "bytes": 29562,
+      "sha256": "0cae0046ef64ec87653e426e241d0776a6fcd616be726c2e919f035e8a37b49b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "dc2-1.wav",
+      "bytes": 28152,
+      "sha256": "89ce8be7c087df4a6c3c5f75768e8987ee1f80f1d4efbe233b63e3deb3bf65eb",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "dc2-2.wav",
+      "bytes": 29562,
+      "sha256": "191e2e8ec003b1d33ce3fd8b543d020683d659819a60b1356ade20b4e5f44f38",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "dc2-3.wav",
+      "bytes": 27680,
+      "sha256": "051191da12aa7786e328a5ea79a9a655b8f5cae8ed9f34f2bcbda33af36ae3f7",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "dc2-4.wav",
+      "bytes": 24388,
+      "sha256": "ddb72231f2ff7953042c9137926d23366b86f60ff4d5086512f7df7c54833e8c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24344,
+      "duration_seconds": 1.1040362811791382
+    },
+    {
+      "file": "dc2-5.wav",
+      "bytes": 25800,
+      "sha256": "4ace8c5b9936a5e5ed9365b03644fa6c43eaa38e44d4ce81dc5cf27f7b1e03a0",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 25755,
+      "duration_seconds": 1.1680272108843537
+    },
+    {
+      "file": "dc3-1.wav",
+      "bytes": 30032,
+      "sha256": "79afe244933296d7d75fb0c90567313c144cb60fa1579d7891dbb0dbd2275487",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29988,
+      "duration_seconds": 1.36
+    },
+    {
+      "file": "dc3-2.wav",
+      "bytes": 23918,
+      "sha256": "e3e7a090005d8d562dff11ddb5606b1276cbc2c716d108504c381aad2c1ddef4",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23873,
+      "duration_seconds": 1.0826757369614513
+    },
+    {
+      "file": "dc3-3.wav",
+      "bytes": 22506,
+      "sha256": "6165198bc305e98b33d157e8f095204bdd0682b661c19ec977379cb7d5ce657c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22462,
+      "duration_seconds": 1.0186848072562358
+    },
+    {
+      "file": "dc3-4.wav",
+      "bytes": 24858,
+      "sha256": "d5404009c47584a31b8ff7fd0983dcdebe5edddd8904a04f90c518446418b4ee",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "dc3-5.wav",
+      "bytes": 23448,
+      "sha256": "3424666a4f4a2ac7ab4f6fcc60d2d2624fe7e4fc89d09ce553ed63fb0ea73c70",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "dp1-1.wav",
+      "bytes": 32384,
+      "sha256": "aaf22f678d7ada95a1f7422e5d1b5357a88f8b96c096b1ee08ea02bddfe4d5be",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32340,
+      "duration_seconds": 1.4666666666666666
+    },
+    {
+      "file": "dp1-2.wav",
+      "bytes": 31444,
+      "sha256": "e267f877f3f62bdba6c9cdf7f80235d1d7663d514eae9c34a472312b3af7467d",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31400,
+      "duration_seconds": 1.4240362811791383
+    },
+    {
+      "file": "dp1-3.wav",
+      "bytes": 32384,
+      "sha256": "d0206bd2b31f3da4942a79bb2582e4a8d7bf6641ac8157b36685cd1c99680894",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32340,
+      "duration_seconds": 1.4666666666666666
+    },
+    {
+      "file": "dp1-4.wav",
+      "bytes": 38030,
+      "sha256": "48cff364e20cd1d642c30a050c7e9f5ba0a16aa1273d4f890abe732cf16ecc83",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 37985,
+      "duration_seconds": 1.7226757369614512
+    },
+    {
+      "file": "dp1-5.wav",
+      "bytes": 34266,
+      "sha256": "8fecb78839b05e72a01805c168bc281abd494a38883a8a597406bb60239a2d6d",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34222,
+      "duration_seconds": 1.5520181405895692
+    },
+    {
+      "file": "dp2-1.wav",
+      "bytes": 32384,
+      "sha256": "27fde67129bfe7ec7b4beb44687f5159e9a3b4a62b7a0ed8ebf6d191b169f4ee",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32340,
+      "duration_seconds": 1.4666666666666666
+    },
+    {
+      "file": "dp2-2.wav",
+      "bytes": 35208,
+      "sha256": "d12324096a80dd3a3512660d6a5911976ad18a6f1a55e04ab726229e1a46a730",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 35163,
+      "duration_seconds": 1.5946938775510204
+    },
+    {
+      "file": "dp2-3.wav",
+      "bytes": 34266,
+      "sha256": "ab2c8112db1708463f407a86c2b00def0e8dee3864b8773178ec3c9514d73cf9",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34222,
+      "duration_seconds": 1.5520181405895692
+    },
+    {
+      "file": "dp2-4.wav",
+      "bytes": 34736,
+      "sha256": "e9e10bd973f478c3e542c2dea3f97685d4bb6e952510dff7b76d1d969ce380c4",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34692,
+      "duration_seconds": 1.5733333333333333
+    },
+    {
+      "file": "dp2-5.wav",
+      "bytes": 34736,
+      "sha256": "af062825fe16aab722e405d612b564ec8ad8a29a0ff7aa01747958b669f5543c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34692,
+      "duration_seconds": 1.5733333333333333
+    },
+    {
+      "file": "dp3-1.wav",
+      "bytes": 32856,
+      "sha256": "cee7ed935ece0a326625fb92aee398029766acc72fe6047d93038fe184391b84",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32811,
+      "duration_seconds": 1.4880272108843537
+    },
+    {
+      "file": "dp3-2.wav",
+      "bytes": 33326,
+      "sha256": "c3d027ab84f92b891efdd6a73f4d60e01d35006b5b011d6268c032387e270af6",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 33281,
+      "duration_seconds": 1.509342403628118
+    },
+    {
+      "file": "dp3-3.wav",
+      "bytes": 31444,
+      "sha256": "98ad786fe1497994b0e15856b792206c35e3a89dbea570df5e0c0ccb57399e47",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31400,
+      "duration_seconds": 1.4240362811791383
+    },
+    {
+      "file": "dp3-4.wav",
+      "bytes": 39912,
+      "sha256": "9923d4f0c5b48621c3e8c7cbbecbbd07a31152d66cda9cc48b74e16138dc8a6c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 39867,
+      "duration_seconds": 1.8080272108843538
+    },
+    {
+      "file": "dp3-5.wav",
+      "bytes": 34736,
+      "sha256": "0d2dc263e442d17ce596b0464a087a4d9dbfe95021092f861a896dc41d16233b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34692,
+      "duration_seconds": 1.5733333333333333
+    },
+    {
+      "file": "dpr1-1.wav",
+      "bytes": 35678,
+      "sha256": "808e50e2d254835e1ee5214203733cd8481ff850e1035d3506859a1aefe7346f",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 35633,
+      "duration_seconds": 1.6160090702947847
+    },
+    {
+      "file": "dpr1-2.wav",
+      "bytes": 34266,
+      "sha256": "fe25f1119b6809186241be452384813f8d800bf36cdd1c00773dcd95d739a4a1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34222,
+      "duration_seconds": 1.5520181405895692
+    },
+    {
+      "file": "dpr1-3.wav",
+      "bytes": 36618,
+      "sha256": "18de6079e783780ea821b6e8d74bf4cf531e1c8122397a4a1acdbd910da06118",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 36574,
+      "duration_seconds": 1.658684807256236
+    },
+    {
+      "file": "dpr1-4.wav",
+      "bytes": 42734,
+      "sha256": "1fd2e66a9e1df95e68b58fe23e55fdb0e785a2ae2fa1d34f0f438e4d3fa1f9e2",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 42689,
+      "duration_seconds": 1.9360090702947845
+    },
+    {
+      "file": "dpr1-5.wav",
+      "bytes": 42734,
+      "sha256": "def026adc5395f81a7982e8769a1a77f93e1f039376a7849e0becff29caff6ff",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 42689,
+      "duration_seconds": 1.9360090702947845
+    },
+    {
+      "file": "dpr2-1.wav",
+      "bytes": 27680,
+      "sha256": "ba2703a9c2c864df40c33d1d7912155df953854991a0848d054b74dfee80027b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "dpr2-2.wav",
+      "bytes": 37560,
+      "sha256": "0a01da04b7df8fdffa02b29b6cb79954df6fef53094eb69d0a7c8d14054d4d55",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 37515,
+      "duration_seconds": 1.7013605442176871
+    },
+    {
+      "file": "dpr2-3.wav",
+      "bytes": 34266,
+      "sha256": "59481487333ad8a4cca5c0043dee1028d58d1bc6939df3c99ab44f9c9ac2633e",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 34222,
+      "duration_seconds": 1.5520181405895692
+    },
+    {
+      "file": "dpr2-4.wav",
+      "bytes": 46496,
+      "sha256": "b94b315b4c4f7372891201208a362139c8522eea2616e4888bacd0c448f6b63a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 46452,
+      "duration_seconds": 2.1066666666666665
+    },
+    {
+      "file": "dpr2-5.wav",
+      "bytes": 39912,
+      "sha256": "5ee152af1b5278721fbdb893e4572c474b6871bd1a39356e70d76aa4d82d2ec2",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 39867,
+      "duration_seconds": 1.8080272108843538
+    },
+    {
+      "file": "dpr3-1.wav",
+      "bytes": 30504,
+      "sha256": "575d9746100033d16ba82b1c7ca8bae6c7e39be7d4ec2a840262c3cecd1ffc4d",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30459,
+      "duration_seconds": 1.381360544217687
+    },
+    {
+      "file": "dpr3-2.wav",
+      "bytes": 38970,
+      "sha256": "0cf525917292fb813f3f5ed5baddc47d9714932ccdca4e88a9bf731eaf1e3e57",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 38926,
+      "duration_seconds": 1.7653514739229026
+    },
+    {
+      "file": "dpr3-3.wav",
+      "bytes": 35678,
+      "sha256": "ea53dae24889322bc2acf3d7e878e28b58902d6d25371fc1ffc4c2dfdb6794bc",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 35633,
+      "duration_seconds": 1.6160090702947847
+    },
+    {
+      "file": "dpr3-4.wav",
+      "bytes": 40852,
+      "sha256": "e8a40ad3d5bbdc767ceba9ec21a63eba7e7ad39b1ede692ac5ba7fc6953b5448",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 40808,
+      "duration_seconds": 1.850702947845805
+    },
+    {
+      "file": "dpr3-5.wav",
+      "bytes": 43674,
+      "sha256": "3ede483c3f56bf305ad8692c66964a5e1e8c0efbda335f609df4c2885ea3259e",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 43630,
+      "duration_seconds": 1.9786848072562357
+    },
+    {
+      "file": "dv1-1.wav",
+      "bytes": 23448,
+      "sha256": "77fc261a205be4d081e23f5bf903f1d1b6ec51b1f9d2e38c16d06c17466f1eff",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "dv1-2.wav",
+      "bytes": 24858,
+      "sha256": "6dce71d84a0fa2c0fff3499d70e6f1f217142e21f09d7d6dcc9f6fa52e717973",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "dv1-3.wav",
+      "bytes": 29092,
+      "sha256": "406f6743b8994ef71da46ee51a1dfd2c693c1650f3028e524296dcc49f0cb083",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "dv1-4.wav",
+      "bytes": 29562,
+      "sha256": "bb3b6435ca7cc0eb3d180c0b8fe4443d924243485eb084fb12d25ab215a65347",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "dv1-5.wav",
+      "bytes": 29092,
+      "sha256": "ca88e3e479498cf5fd0753667ee4da0e1edc3fb0f84f4e9022cc92aceee27430",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "dv2-1.wav",
+      "bytes": 24858,
+      "sha256": "5c26be98f8e1aa71a3e70431ff243a21caae847dfa8405ab78ac0782a453c9f6",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "dv2-2.wav",
+      "bytes": 24858,
+      "sha256": "bf2c3f8d43f11ca964bae1607ea361f0ca271d718529c16e9a22449245b9f8f6",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "dv2-3.wav",
+      "bytes": 24858,
+      "sha256": "ac80eed4729e697ddaee26d059f0fb24d29ff79bf291e3ed6cee1f7edf50015a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "dv2-4.wav",
+      "bytes": 30032,
+      "sha256": "da382d25d47a9db48b677f8674780177fca143f5c7bce60f5fba3ae7addced5b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29988,
+      "duration_seconds": 1.36
+    },
+    {
+      "file": "dv2-5.wav",
+      "bytes": 28622,
+      "sha256": "85b30dfab85f8b6efac4eb47f38c0db7b818bedae42ff55effbfa17181973ce5",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28577,
+      "duration_seconds": 1.2960090702947846
+    },
+    {
+      "file": "dv3-1.wav",
+      "bytes": 20624,
+      "sha256": "78cde256e67dd9eb4ceba7ac89b63282f9ca6d175beffd0a97caa53aca3e58b0",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 20580,
+      "duration_seconds": 0.9333333333333333
+    },
+    {
+      "file": "dv3-2.wav",
+      "bytes": 21566,
+      "sha256": "509f85fdb36df830ef1a53bf99b078999e34737b9a31531b7331587940401565",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21521,
+      "duration_seconds": 0.9760090702947846
+    },
+    {
+      "file": "dv3-3.wav",
+      "bytes": 25800,
+      "sha256": "a23ab4e2a0198dbdccd46b12b106d0bf40bef48fc44f5118f812edefee410deb",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 25755,
+      "duration_seconds": 1.1680272108843537
+    },
+    {
+      "file": "dv3-4.wav",
+      "bytes": 27680,
+      "sha256": "682e84122c9abe1125ce3eba4b77e914ccf22a4a67f2708cd131224dba76434c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "dv3-5.wav",
+      "bytes": 28152,
+      "sha256": "de1f6f92c31b5a64a7f22202ecdc8acec0d0617684b07e1260f7ddcb3282cd2c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "fv1-1.wav",
+      "bytes": 20154,
+      "sha256": "f7b8908460a579a9deb14c14ce0bddb8954b0d20d5a2416bc2fd556801ab5fc3",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 20110,
+      "duration_seconds": 0.9120181405895692
+    },
+    {
+      "file": "fv1-2.wav",
+      "bytes": 21096,
+      "sha256": "d61b3a2316adbfd4c69ce518bf2cc19439978df3cf08c81aa1bf3961576e5e1b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21051,
+      "duration_seconds": 0.9546938775510204
+    },
+    {
+      "file": "fv1-3.wav",
+      "bytes": 22506,
+      "sha256": "fe89d19a9c3020ef055a7544fb875b8311dac261cec32cae740b5c770f8f7170",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22462,
+      "duration_seconds": 1.0186848072562358
+    },
+    {
+      "file": "fv1-4.wav",
+      "bytes": 29562,
+      "sha256": "0c2204e77a9cf88bbf25baa60a39c8b33ded033416c66052aaaf333bae462958",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "fv1-5.wav",
+      "bytes": 26740,
+      "sha256": "5ae1702eb0f4fbef465b14739aeca2569aef35e49f4188309ac1ed6cf2f2c0f0",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "fv2-1.wav",
+      "bytes": 20624,
+      "sha256": "1e0bb0b45531c8f016257d25f944d6fd3490caed1fece1287fa32df8a943673b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 20580,
+      "duration_seconds": 0.9333333333333333
+    },
+    {
+      "file": "fv2-2.wav",
+      "bytes": 23918,
+      "sha256": "1dc482850224ba2d45a4276bf2d79197521e25a8006cb479b3b70c31c85b4d83",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23873,
+      "duration_seconds": 1.0826757369614513
+    },
+    {
+      "file": "fv2-3.wav",
+      "bytes": 23448,
+      "sha256": "c5c850a066237825b85da2e6c79c06a4713bfab632fe2ed82b2c83dc64b2add3",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "fv2-4.wav",
+      "bytes": 30504,
+      "sha256": "a1cadcd9f41db071ea95f0d13265d758189558ae328436a7073b724b707ccf4c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30459,
+      "duration_seconds": 1.381360544217687
+    },
+    {
+      "file": "fv2-5.wav",
+      "bytes": 25800,
+      "sha256": "b775b9f1bc51845227bb42bb9c8dde934d6f20c43b7e817995d3dfb49b48a6a2",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 25755,
+      "duration_seconds": 1.1680272108843537
+    },
+    {
+      "file": "fv3-1.wav",
+      "bytes": 20624,
+      "sha256": "15ab074abeb9d94374e6ff378bf2f2337bef58d567edab241cb307f5b44b71fa",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 20580,
+      "duration_seconds": 0.9333333333333333
+    },
+    {
+      "file": "fv3-2.wav",
+      "bytes": 22976,
+      "sha256": "6d9fb94cf6d92dd017f3a0ed5dfae1eca900fd7437339675bcf85a2de67c2be0",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22932,
+      "duration_seconds": 1.04
+    },
+    {
+      "file": "fv3-3.wav",
+      "bytes": 26740,
+      "sha256": "6475a3636250f350cb33fe27b086a8b994b04d0997a73169aeee506aa394b8a1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "fv3-4.wav",
+      "bytes": 27680,
+      "sha256": "68587d0695409667e0afbeb8ed39cf9d437a538e03446cf2b6475285b624b187",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "fv3-5.wav",
+      "bytes": 30504,
+      "sha256": "9cbddd2f33793cfa82fdb424f0ac1006a3e4a709e7ce764b4a158b155f787d31",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30459,
+      "duration_seconds": 1.381360544217687
+    },
+    {
+      "file": "jv3-1.wav",
+      "bytes": 22976,
+      "sha256": "ad0d61a8e972a4bda9a32131fd82ce88f747b25d42517d838bb730df8ccb4443",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22932,
+      "duration_seconds": 1.04
+    },
+    {
+      "file": "jv3-2.wav",
+      "bytes": 24858,
+      "sha256": "165434933225701a32887f52255076895cf8f2b2ca386f70274e57363a58d35e",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "jv3-3.wav",
+      "bytes": 25328,
+      "sha256": "113844ea68abe115cf3443c1923bf4244b26724fb3ca766dab7b70ef0bc3bc27",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 25284,
+      "duration_seconds": 1.1466666666666667
+    },
+    {
+      "file": "jv3-4.wav",
+      "bytes": 29092,
+      "sha256": "def49c9da9f0b415d99679a2f42a91ba0f135d2e357047f08602674688074889",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "jv3-5.wav",
+      "bytes": 30032,
+      "sha256": "7d2ab3cc54040d24b9a6ac0bac506d2e11af025501181d1593c735e4f99b0a91",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29988,
+      "duration_seconds": 1.36
+    },
+    {
+      "file": "kv1-1.wav",
+      "bytes": 22976,
+      "sha256": "f9e285dc92e76be791978d0139605be37083936a6364bc951cfdc47173215f08",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22932,
+      "duration_seconds": 1.04
+    },
+    {
+      "file": "kv1-2.wav",
+      "bytes": 24388,
+      "sha256": "e8b00217564eab74dcfa23a3576a53e883f3184e6a5e9857a8e8ece0d378e198",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24344,
+      "duration_seconds": 1.1040362811791382
+    },
+    {
+      "file": "kv1-3.wav",
+      "bytes": 26270,
+      "sha256": "f49b046b0bd5e4f5ddb6ff9f8037637500adccad6508527421713c1d79fc4bc8",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26225,
+      "duration_seconds": 1.189342403628118
+    },
+    {
+      "file": "kv1-4.wav",
+      "bytes": 28152,
+      "sha256": "d4b3f30e4ee12c87619fdbbcb6516f3c3547286b803403b0a30a3ac460ef6cba",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "kv1-5.wav",
+      "bytes": 29562,
+      "sha256": "766368eab09ea0a9b2b6c9991e2e305884d716feb19edda6cb8a3cb3dfcc516d",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "kv2-1.wav",
+      "bytes": 22976,
+      "sha256": "eeb5ecea6e8e22373c1b8a088a61b9bc150f1d882ca3c4b54c8bcecfc282e2d2",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22932,
+      "duration_seconds": 1.04
+    },
+    {
+      "file": "kv2-2.wav",
+      "bytes": 24858,
+      "sha256": "43928c15c168697b62b97094a4ea7e5665b04e32908a2771223f163e35c431d9",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "kv2-3.wav",
+      "bytes": 22036,
+      "sha256": "78ff7bec58afcf9e7697c1c684625886c9caf57f9878fbeba1a3402d8d6a74cd",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21992,
+      "duration_seconds": 0.9973696145124716
+    },
+    {
+      "file": "kv2-4.wav",
+      "bytes": 27210,
+      "sha256": "9c130224c7588f46b245899879f7a67c9a6ceb88e81b48db8b7df9fa184ee4d1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27166,
+      "duration_seconds": 1.2320181405895692
+    },
+    {
+      "file": "kv2-5.wav",
+      "bytes": 27680,
+      "sha256": "85bca2e6b119fcdc6542e4e4298c54f51ce5241f305c51506cb756fd772fed62",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "kv3-1.wav",
+      "bytes": 28210,
+      "sha256": "9bee33a114cea12dddcec65e5b295c8b48661c821d7eef78ec0c2bfcbc5516d7",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28166,
+      "duration_seconds": 1.2773696145124716
+    },
+    {
+      "file": "kv3-2.wav",
+      "bytes": 24388,
+      "sha256": "f6f7c7b363296de2b675b4073c49cc049b4140a66ccf5e6b8de13e140f281442",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24344,
+      "duration_seconds": 1.1040362811791382
+    },
+    {
+      "file": "kv3-3.wav",
+      "bytes": 27680,
+      "sha256": "c46f6afdd071bf49f2f67ebd6f30b299fbea53123dfd9acee42d981074483fc6",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "kv3-4.wav",
+      "bytes": 30974,
+      "sha256": "09583b81aca37448c03d81071336f1c7bd17945acdc1c184ac99ec081e73184a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30929,
+      "duration_seconds": 1.4026757369614513
+    },
+    {
+      "file": "kv3-5.wav",
+      "bytes": 28622,
+      "sha256": "772870806de225fcd511db631784f5fb23822e31c5d103f5b2caa0de3bd253f2",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28577,
+      "duration_seconds": 1.2960090702947846
+    },
+    {
+      "file": "nc1-1.wav",
+      "bytes": 31914,
+      "sha256": "cef36c1b4c563a6df605a630ea24b975e4fd07db9d332015ec998003ea849e1c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31870,
+      "duration_seconds": 1.4453514739229025
+    },
+    {
+      "file": "nc1-2.wav",
+      "bytes": 36148,
+      "sha256": "7beaf7495e538273241b8608b012961aa55ebb08139c74db14759ee860bfd749",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 36104,
+      "duration_seconds": 1.6373696145124716
+    },
+    {
+      "file": "nc1-3.wav",
+      "bytes": 27210,
+      "sha256": "186b4438e6cebf82256f9f01e8b21dbb70dcdae560cb71f092448dc017a220a1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27166,
+      "duration_seconds": 1.2320181405895692
+    },
+    {
+      "file": "nc1-4.wav",
+      "bytes": 26740,
+      "sha256": "c38c64b7670a5f552b81bb9a412d6096274c8c14e59343c91256299cd752a0cf",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "nc1-5.wav",
+      "bytes": 29092,
+      "sha256": "79d0b7832c75cea2e64971cd643827e9c2ffa92d1a9af78cd29213506e64172e",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "nc2-1.wav",
+      "bytes": 32384,
+      "sha256": "ab6751ac8bbf1f9cad0b8f631958e5916ff0e6d94a20da6fe07628a218b3d5a3",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32340,
+      "duration_seconds": 1.4666666666666666
+    },
+    {
+      "file": "nc2-2.wav",
+      "bytes": 31444,
+      "sha256": "2ac423536bc7a915dd8aae170a8ec3048d0437a9bc7d401274384ddb85b49eaf",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31400,
+      "duration_seconds": 1.4240362811791383
+    },
+    {
+      "file": "nc2-3.wav",
+      "bytes": 23918,
+      "sha256": "6c5e3e7893d488178945da714c46e4957ba0e309d0f1f3ecfe914806ad309902",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23873,
+      "duration_seconds": 1.0826757369614513
+    },
+    {
+      "file": "nc2-4.wav",
+      "bytes": 26740,
+      "sha256": "83dcc0cfbfd8a2ba541192a1c83f751befe6998d80b8f02ca7727e77ae8924f1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "nc2-5.wav",
+      "bytes": 23448,
+      "sha256": "8a2c87fdcdc9684418679c1bb4416e007cf6a89a1413cc250e821e34db3c3218",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "nc3-1.wav",
+      "bytes": 32856,
+      "sha256": "39d46ca7d0a63c52dde0dddc3c9a398e191b91aea1c466af8a03595178252692",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32811,
+      "duration_seconds": 1.4880272108843537
+    },
+    {
+      "file": "nc3-2.wav",
+      "bytes": 30032,
+      "sha256": "74e8d6ee7320acfd9ed33e987f188d641b49a2010e98472012f0afaa93602c31",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29988,
+      "duration_seconds": 1.36
+    },
+    {
+      "file": "nc3-3.wav",
+      "bytes": 24858,
+      "sha256": "e1ce03ca2237c1419855fd26723d6a40736f7f547ba76b992948db79febd07c1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "nc3-4.wav",
+      "bytes": 29092,
+      "sha256": "770bd7856a2d07ea5d56b23c82e1b5f636fa30f342207fd39039c73f66bc7ec8",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "nc3-5.wav",
+      "bytes": 26270,
+      "sha256": "20ac06ddb30b64bc9e4c6d082a01535a4446bf19e6620e69035782ae5259b4ad",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26225,
+      "duration_seconds": 1.189342403628118
+    },
+    {
+      "file": "nm1-1.wav",
+      "bytes": 31444,
+      "sha256": "8243bfc411b71a30b54bf32cf54998e2a6af10bfe421a223f14b7d48ea642083",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31400,
+      "duration_seconds": 1.4240362811791383
+    },
+    {
+      "file": "nm1-2.wav",
+      "bytes": 29092,
+      "sha256": "8d8e885b2dc3494e523e03fe531d5e798fac2f4386b90e1f91a0840b759154bb",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "nm1-3.wav",
+      "bytes": 29092,
+      "sha256": "a71c28fc7f9821e4ed073469aed1f69c40f7ca24c6888bae7a90220b0d65f422",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "nm1-4.wav",
+      "bytes": 26740,
+      "sha256": "06f5020b272a7c6e0961f53f184d968dd533a0e76594ba29e54d346e064897d9",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "nm1-5.wav",
+      "bytes": 33326,
+      "sha256": "6d35f147fe37a99e3ebaffe19705b318da0eaa32eb9ae8e968d9c8e625ee48c4",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 33281,
+      "duration_seconds": 1.509342403628118
+    },
+    {
+      "file": "nm2-1.wav",
+      "bytes": 31444,
+      "sha256": "75548bddfcb45da46d5170a8c2f3fa882fec15448bbbf9d7b043fbc260e2c848",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 31400,
+      "duration_seconds": 1.4240362811791383
+    },
+    {
+      "file": "nm2-2.wav",
+      "bytes": 29562,
+      "sha256": "a48459a2b20c78cf2d09db780e0209bf4fbd5b0b716bcf1e29c140960a3e8b10",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29518,
+      "duration_seconds": 1.3386848072562358
+    },
+    {
+      "file": "nm2-3.wav",
+      "bytes": 32384,
+      "sha256": "7a9b8a485b940ecfb295a424d572533495e6cf103e02eed5bffca9eb8a874db6",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 32340,
+      "duration_seconds": 1.4666666666666666
+    },
+    {
+      "file": "nm2-4.wav",
+      "bytes": 27680,
+      "sha256": "ab19a124c5198928c87aa5b4e364dae8e70149cf02d1ad8aa851cb435a9dd590",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "nm2-5.wav",
+      "bytes": 36618,
+      "sha256": "96794d848b45389ea681c9745dbac17e175438f12bd08b74c8ccebf595d97fb9",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 36574,
+      "duration_seconds": 1.658684807256236
+    },
+    {
+      "file": "nv3-1.wav",
+      "bytes": 22506,
+      "sha256": "db69139c941b2f666593f5548faa3d9857dba909e200b749035cfcc4d55a641b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 22462,
+      "duration_seconds": 1.0186848072562358
+    },
+    {
+      "file": "nv3-2.wav",
+      "bytes": 21096,
+      "sha256": "30e91ae4aef5ea9e0a5113d6f9ed20f4848641d4828af6ca2e138ffc040ef106",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21051,
+      "duration_seconds": 0.9546938775510204
+    },
+    {
+      "file": "nv3-3.wav",
+      "bytes": 23918,
+      "sha256": "697104ebab007facf06cf78793752756a71bd49446c65b0e005d784541e6e34c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23873,
+      "duration_seconds": 1.0826757369614513
+    },
+    {
+      "file": "nv3-4.wav",
+      "bytes": 29092,
+      "sha256": "344a23caf27a5d444660906a003c3534e8e47e4a95ac516bf943a29e03a75af5",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "nv3-5.wav",
+      "bytes": 28152,
+      "sha256": "63002438c994b884bc66467a9c1b04307ecb383c0c1ce6f6561487eb715a8c9c",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "wv1-1.wav",
+      "bytes": 24388,
+      "sha256": "a70c52950a322ecff09748f8edd1e2e361c45f1bcc58042b71a9bf9dca49dcc0",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24344,
+      "duration_seconds": 1.1040362811791382
+    },
+    {
+      "file": "wv1-2.wav",
+      "bytes": 23448,
+      "sha256": "48cd34cba43bfb74d22dec3bbdbb228d9291c18dd7860caf7ff7bfdcb3ac1ba1",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "wv1-3.wav",
+      "bytes": 26740,
+      "sha256": "cab9450b1a3b19223f8c8fa4145c824184212c52a79851453107f277c86fdf9a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26696,
+      "duration_seconds": 1.210702947845805
+    },
+    {
+      "file": "wv1-4.wav",
+      "bytes": 30504,
+      "sha256": "a748c51572814136e0a2a6323f39164600e7ca37b1665c945f4f8c1bbedd4419",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30459,
+      "duration_seconds": 1.381360544217687
+    },
+    {
+      "file": "wv1-5.wav",
+      "bytes": 30974,
+      "sha256": "fcf54dfab74b1a12c536202943d0c9ae29ff7a0acedfbec9ff504874bb7908e9",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 30929,
+      "duration_seconds": 1.4026757369614513
+    },
+    {
+      "file": "wv2-1.wav",
+      "bytes": 22036,
+      "sha256": "751fd3bf4b60ac2097626c20491e50e9c24f9b2e8c511949bf888345fb043cae",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21992,
+      "duration_seconds": 0.9973696145124716
+    },
+    {
+      "file": "wv2-2.wav",
+      "bytes": 23448,
+      "sha256": "45bbdcf15e0fad6012fc5f71c0ffa69e243978ef53b5b7ef3784f9d5f40ca035",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23403,
+      "duration_seconds": 1.061360544217687
+    },
+    {
+      "file": "wv2-3.wav",
+      "bytes": 26270,
+      "sha256": "fa31e1ee90dce8f19245336150a74b17a3240107acfe63551288cbe7eefb300a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 26225,
+      "duration_seconds": 1.189342403628118
+    },
+    {
+      "file": "wv2-4.wav",
+      "bytes": 27680,
+      "sha256": "692f41d101ac2f6a96e7064e9e11d3c5dd6e60c996c5bd6990214aa89dd4330b",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 27636,
+      "duration_seconds": 1.2533333333333334
+    },
+    {
+      "file": "wv2-5.wav",
+      "bytes": 29092,
+      "sha256": "7101fb0a2cef3d8391aa0002107fc78e1bd81046f8e409717769f359cc4dab20",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 29048,
+      "duration_seconds": 1.3173696145124716
+    },
+    {
+      "file": "wv3-1.wav",
+      "bytes": 21096,
+      "sha256": "b0df0322e9f4fddbb830ec6f13a463398a1faff29ef6aeccc209dcf67e4383ca",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 21051,
+      "duration_seconds": 0.9546938775510204
+    },
+    {
+      "file": "wv3-2.wav",
+      "bytes": 23918,
+      "sha256": "3ba763d2bd8b5df265dca9b30c84fd4bbe04f9f67f5d8c6cefd4c8431c7cb52a",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 23873,
+      "duration_seconds": 1.0826757369614513
+    },
+    {
+      "file": "wv3-3.wav",
+      "bytes": 24858,
+      "sha256": "a85af8efab4c4868e3538ec14dca28cec24277082320353964c94dbac48e20ee",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 24814,
+      "duration_seconds": 1.1253514739229025
+    },
+    {
+      "file": "wv3-4.wav",
+      "bytes": 25800,
+      "sha256": "b7d95b4b9e14c4443e37d9ad01f099a58f6fecb649d41e2b426b1105dc266543",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 25755,
+      "duration_seconds": 1.1680272108843537
+    },
+    {
+      "file": "wv3-5.wav",
+      "bytes": 28152,
+      "sha256": "268fae5394edb886e81a22f12e416d631fbe04e42b9991faa3e7dc0bd69e3f72",
+      "channels": 1,
+      "sample_width_bytes": 1,
+      "sample_rate": 22050,
+      "frames": 28107,
+      "duration_seconds": 1.2746938775510204
+    },
+    {
+      "file": "dc0-1.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Adsum.",
+      "translation_pt": "Estou aqui.",
+      "frames": 15406,
+      "duration": 0.6986848072562358,
+      "bytes": 15450,
+      "sha256": "7e19fb5548d2b958f3d59bc25511302fecd75eddff020fb89cd796ff7d7e7011"
+    },
+    {
+      "file": "dc0-2.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Paratus sum.",
+      "translation_pt": "Estou pronto.",
+      "frames": 24814,
+      "duration": 1.1253514739229025,
+      "bytes": 24858,
+      "sha256": "da4394eac0bab34caa0a4504dcaa7484d5eaf0c2cac50a4d69f9008e7cd7bf85"
+    },
+    {
+      "file": "dc0-3.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Te audio.",
+      "translation_pt": "Eu ouço você.",
+      "frames": 21051,
+      "duration": 0.9546938775510204,
+      "bytes": 21096,
+      "sha256": "8f25ec5ca24dd949f9282ddebd2acf23ebabceb23c6c328450da4534302e1ac4"
+    },
+    {
+      "file": "dc0-4.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Quid iubes?",
+      "translation_pt": "O que ordenas?",
+      "frames": 22462,
+      "duration": 1.0186848072562358,
+      "bytes": 22506,
+      "sha256": "4e9b82e382b07a35f9b66eaf33c931f5ceeedf2f9281f72bf29cd2cbb2132d94"
+    },
+    {
+      "file": "dc0-5.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Ad laborem.",
+      "translation_pt": "Ao trabalho.",
+      "frames": 21992,
+      "duration": 0.9973696145124716,
+      "bytes": 22036,
+      "sha256": "6ab5a2ae8816a935fd646a6750ae34a2266560f488a73957a6c71febaaf2ac6a"
+    },
+    {
+      "file": "dc0-6.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Terram colo.",
+      "translation_pt": "Cultivo a terra.",
+      "frames": 24344,
+      "duration": 1.1040362811791382,
+      "bytes": 24388,
+      "sha256": "b4ee486dbe74fd9341ff07693a72c404adfbf4397f72ecdc3fbadd5f5378ecf0"
+    },
+    {
+      "file": "dc0-7.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Lapides colligo.",
+      "translation_pt": "Recolho pedras.",
+      "frames": 30929,
+      "duration": 1.4026757369614513,
+      "bytes": 30974,
+      "sha256": "2c83cc4e910b02080839d0f4204d37ace41465c0f2e608ffb31ce61d08754a02"
+    },
+    {
+      "file": "dc0-8.wav",
+      "profile": "dc0",
+      "language": "la",
+      "text": "Pro vico laboro.",
+      "translation_pt": "Trabalho pelo povoado.",
+      "frames": 31400,
+      "duration": 1.4240362811791383,
+      "bytes": 31444,
+      "sha256": "737bf0bec247e15025c2a468eb50bfaca25ea338e19bebe6809b021fc09505c5"
+    },
+    {
+      "file": "nc0-1.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Adsum.",
+      "translation_pt": "Estou aqui.",
+      "frames": 15876,
+      "duration": 0.72,
+      "bytes": 15920,
+      "sha256": "7807ad8c56ce603b2ac082a8293bc1884a58a0715db675c1298e80ce7cf892ec"
+    },
+    {
+      "file": "nc0-2.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Parata sum.",
+      "translation_pt": "Estou pronta.",
+      "frames": 23403,
+      "duration": 1.061360544217687,
+      "bytes": 23448,
+      "sha256": "3b7a26a9e122c6f21d4dcf33ff82e9d013cf4a76b7483cec426732810b2ea0c3"
+    },
+    {
+      "file": "nc0-3.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Te audio.",
+      "translation_pt": "Eu ouço você.",
+      "frames": 21051,
+      "duration": 0.9546938775510204,
+      "bytes": 21096,
+      "sha256": "d6468fbf6da7980dea4cc7e5a13fa8ed30c14b1fe567787e79eed6f5bf14d03d"
+    },
+    {
+      "file": "nc0-4.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Quid iubes?",
+      "translation_pt": "O que ordenas?",
+      "frames": 23403,
+      "duration": 1.061360544217687,
+      "bytes": 23448,
+      "sha256": "8d29d42de4f99abb1bc8d370980143391bdfafdd53428cdd61f4914eb43a45b0"
+    },
+    {
+      "file": "nc0-5.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Ad laborem.",
+      "translation_pt": "Ao trabalho.",
+      "frames": 21992,
+      "duration": 0.9973696145124716,
+      "bytes": 22036,
+      "sha256": "c82a3c81cab1c0c7b4c28983e364c310468bb1c03ea663ca88990a22db256d93"
+    },
+    {
+      "file": "nc0-6.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Terram colo.",
+      "translation_pt": "Cultivo a terra.",
+      "frames": 25284,
+      "duration": 1.1466666666666667,
+      "bytes": 25328,
+      "sha256": "653e735d758b41cf09d49655ce0910c2473ceedb8bdce6e36494138166832e62"
+    },
+    {
+      "file": "nc0-7.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Lapides colligo.",
+      "translation_pt": "Recolho pedras.",
+      "frames": 30929,
+      "duration": 1.4026757369614513,
+      "bytes": 30974,
+      "sha256": "e27bfcd1f4f409aaf1cf05f4ff2bdcc468de921550dab9a29f90f438430bd7dc"
+    },
+    {
+      "file": "nc0-8.wav",
+      "profile": "nc0",
+      "language": "la",
+      "text": "Pro vico laboro.",
+      "translation_pt": "Trabalho pelo povoado.",
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "a0fa8f25bc2963010490a52d5c95080fba53ed05c5344cf6b3a3fbde793b442e"
+    },
+    {
+      "file": "dc1-6.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "Your people have work to do.",
+      "translation_pt": null,
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "e45eae412152eb68fe3d7729d98fe3e6539fd8996600555bfc1ce2432e7d44c5"
+    },
+    {
+      "file": "dc1-7.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "The village can rely on me.",
+      "translation_pt": null,
+      "frames": 34692,
+      "duration": 1.5733333333333333,
+      "bytes": 34736,
+      "sha256": "e9116e10a84de13064e252aa8271e113fecef11d25e42fb4bfc283e5b35ff16b"
+    },
+    {
+      "file": "dc1-8.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "I will gather what we need.",
+      "translation_pt": null,
+      "frames": 35163,
+      "duration": 1.5946938775510204,
+      "bytes": 35208,
+      "sha256": "d47f17ba322a028f305dc24aad9697a7dc0a886a173fceea5446fae32dc2ee24"
+    },
+    {
+      "file": "dc1-9.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "Another task awaits.",
+      "translation_pt": null,
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "19d7c0b2de7cb506a934cc5a605e15f096c613d46825c0b8be279409adb2d507"
+    },
+    {
+      "file": "dc1-10.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "Let us build something lasting.",
+      "translation_pt": null,
+      "frames": 32811,
+      "duration": 1.4880272108843537,
+      "bytes": 32856,
+      "sha256": "6080392569de7acd8666eab3ffb12073a43cf4cf2d6b5c84a8c03ef2583a19ee"
+    },
+    {
+      "file": "dc1-11.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "The fields need tending.",
+      "translation_pt": null,
+      "frames": 32811,
+      "duration": 1.4880272108843537,
+      "bytes": 32856,
+      "sha256": "d8e8ead1909e947c9dfaa3cb0bc281e5eef26f977284293f29dd0d8a9c3f5c77"
+    },
+    {
+      "file": "dc1-12.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "I am ready to begin.",
+      "translation_pt": null,
+      "frames": 28107,
+      "duration": 1.2746938775510204,
+      "bytes": 28152,
+      "sha256": "9be296426581151cf0eacd15d6adc4982cedee5696ac6721231bbd9e11281fde"
+    },
+    {
+      "file": "dc1-13.wav",
+      "profile": "dc1",
+      "language": "en",
+      "text": "For the good of our people.",
+      "translation_pt": null,
+      "frames": 31400,
+      "duration": 1.4240362811791383,
+      "bytes": 31444,
+      "sha256": "72731a88bae018f6ab2b64b3ea95cf0487f022a347176baa65c1448173d2e3b4"
+    },
+    {
+      "file": "nc1-6.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "I am here to lend a hand.",
+      "translation_pt": null,
+      "frames": 40808,
+      "duration": 1.850702947845805,
+      "bytes": 40852,
+      "sha256": "da8304cf80b10826c23fd7a58fcdbbc4fe2cc74508c8ca162e959e9021988a0b"
+    },
+    {
+      "file": "nc1-7.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "Our village must prosper.",
+      "translation_pt": null,
+      "frames": 37044,
+      "duration": 1.68,
+      "bytes": 37088,
+      "sha256": "4f2f01f55bdbefc3a10001cc668ee74b9038c0c2ea2364bb5846a14192212f6b"
+    },
+    {
+      "file": "nc1-8.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "I will see to the supplies.",
+      "translation_pt": null,
+      "frames": 36574,
+      "duration": 1.658684807256236,
+      "bytes": 36618,
+      "sha256": "7b416b9689a6d484ebac0beb9a9f9c3a057317db13b5b8074fced055c4fd039e"
+    },
+    {
+      "file": "nc1-9.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "There is always more to do.",
+      "translation_pt": null,
+      "frames": 38926,
+      "duration": 1.7653514739229026,
+      "bytes": 38970,
+      "sha256": "1f439e0402aa7184de6636229979e3870fd4323e004ef7f87816e9fe896a20fa"
+    },
+    {
+      "file": "nc1-10.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "We shall raise a strong home.",
+      "translation_pt": null,
+      "frames": 47393,
+      "duration": 2.149342403628118,
+      "bytes": 47438,
+      "sha256": "ecd99ea8ca512e6b5543babc4e23dc65dba5d6eefde67519df7c891c4c9a5eee"
+    },
+    {
+      "file": "nc1-11.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "The harvest will sustain us.",
+      "translation_pt": null,
+      "frames": 35163,
+      "duration": 1.5946938775510204,
+      "bytes": 35208,
+      "sha256": "5da8894dd55d4337f1826fe51657807fd56240738e541e5175928f05734b6cda"
+    },
+    {
+      "file": "nc1-12.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "Tell me where I am needed.",
+      "translation_pt": null,
+      "frames": 33281,
+      "duration": 1.509342403628118,
+      "bytes": 33326,
+      "sha256": "e9a2dcf72eb6f3c32a0ab49812b776c8ba5573e25c2a7a7d3ad6217098c82a3f"
+    },
+    {
+      "file": "nc1-13.wav",
+      "profile": "nc1",
+      "language": "en",
+      "text": "Our people are counting on us.",
+      "translation_pt": null,
+      "frames": 42219,
+      "duration": 1.9146938775510205,
+      "bytes": 42264,
+      "sha256": "873c440f177e1447e149a7ca48f89bdae0ca1e73162c70971638733428b7cee2"
+    },
+    {
+      "file": "dc2-6.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "Ready for another day's work.",
+      "translation_pt": null,
+      "frames": 33281,
+      "duration": 1.509342403628118,
+      "bytes": 33326,
+      "sha256": "78948ecc9b126f77e51f37835d0b1fb827a9ee44b3ac7e6aef8590ce7dd5bd3f"
+    },
+    {
+      "file": "dc2-7.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "Point me toward the next job.",
+      "translation_pt": null,
+      "frames": 40337,
+      "duration": 1.8293424036281178,
+      "bytes": 40382,
+      "sha256": "d181f186150c9a7d8dc1a57aa46796c9485bc7af8f8c28c1227bfabf705e3d31"
+    },
+    {
+      "file": "dc2-8.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "I will keep the supplies coming.",
+      "translation_pt": null,
+      "frames": 33281,
+      "duration": 1.509342403628118,
+      "bytes": 33326,
+      "sha256": "8254811cc3885ba7ad23341f592a9bc95be419e3dec4f34a324ad63106e749dd"
+    },
+    {
+      "file": "dc2-9.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "We can put this land to use.",
+      "translation_pt": null,
+      "frames": 34692,
+      "duration": 1.5733333333333333,
+      "bytes": 34736,
+      "sha256": "6ada5e1c185b1e1c7975d76d00942536883659ee027533be0da42b020042c6cf"
+    },
+    {
+      "file": "dc2-10.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "I can handle that.",
+      "translation_pt": null,
+      "frames": 21992,
+      "duration": 0.9973696145124716,
+      "bytes": 22036,
+      "sha256": "bcc097aecd281d2055bf2942f6ed36244356169671d462b2d8b09d4e9f8c8f4d"
+    },
+    {
+      "file": "dc2-11.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "There is progress to be made.",
+      "translation_pt": null,
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "321093077cfdf93eaa6f3ab53e9151e482bd6885e8b76d0e54dc7539c9fab0c2"
+    },
+    {
+      "file": "dc2-12.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "Every load makes a difference.",
+      "translation_pt": null,
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "0c0b6cc9fc793153bd2cc6dc49bfc2a678a60189b7cf4354f3969419e2720cde"
+    },
+    {
+      "file": "dc2-13.wav",
+      "profile": "dc2",
+      "language": "en",
+      "text": "Let's get this done.",
+      "translation_pt": null,
+      "frames": 21992,
+      "duration": 0.9973696145124716,
+      "bytes": 22036,
+      "sha256": "80b9f45ac6946442c43a50a0749452a18be2677f29618d5fef3b918013d1b2d6"
+    },
+    {
+      "file": "nc2-6.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "What needs doing next?",
+      "translation_pt": null,
+      "frames": 29988,
+      "duration": 1.36,
+      "bytes": 30032,
+      "sha256": "fe05bcc853833a0796e24e9781eaa704aae7ac9301c4956f2172b53163ed34c0"
+    },
+    {
+      "file": "nc2-7.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "I will make myself useful.",
+      "translation_pt": null,
+      "frames": 37044,
+      "duration": 1.68,
+      "bytes": 37088,
+      "sha256": "83dc1021ffa5c4c2ccac7f295dec88b375e006bac420544dd018a9b5d72e8e89"
+    },
+    {
+      "file": "nc2-8.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "We have a community to build.",
+      "translation_pt": null,
+      "frames": 32811,
+      "duration": 1.4880272108843537,
+      "bytes": 32856,
+      "sha256": "c7b425a6256dd774dbc961bf6a0c636433820efac012c7dc7f68ca06cce01031"
+    },
+    {
+      "file": "nc2-9.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "The next delivery is on its way.",
+      "translation_pt": null,
+      "frames": 38926,
+      "duration": 1.7653514739229026,
+      "bytes": 38970,
+      "sha256": "75d26ddbbf9af51862fc08d69f77d7df11b9ca41adce9741f3d27a03c7bac74a"
+    },
+    {
+      "file": "nc2-10.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "You can leave that job to me.",
+      "translation_pt": null,
+      "frames": 30459,
+      "duration": 1.381360544217687,
+      "bytes": 30504,
+      "sha256": "843902d7d4a7993aa8f3cd05b5a4893f5cfd9d672b7b31921fa2999f59fe8942"
+    },
+    {
+      "file": "nc2-11.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "A little hard work goes a long way.",
+      "translation_pt": null,
+      "frames": 47864,
+      "duration": 2.170702947845805,
+      "bytes": 47908,
+      "sha256": "82d70358ae032de163a79f48d7fd16b0d81cad46f13c79aaed3482a036343ab8"
+    },
+    {
+      "file": "nc2-12.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "I am ready for something new.",
+      "translation_pt": null,
+      "frames": 36104,
+      "duration": 1.6373696145124716,
+      "bytes": 36148,
+      "sha256": "eafde78f768e1ce269b7ac9fdbfcb78c47eac0a736cc690659ef7e3d14c8deef"
+    },
+    {
+      "file": "nc2-13.wav",
+      "profile": "nc2",
+      "language": "en",
+      "text": "We will keep this place running.",
+      "translation_pt": null,
+      "frames": 33281,
+      "duration": 1.509342403628118,
+      "bytes": 33326,
+      "sha256": "1146b91a0fa9e12ec033d77cbd13942b67ef1d8e68a788fb4aa6b7a497ca2d64"
+    },
+    {
+      "file": "dc3-6.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "Standing by for the next assignment.",
+      "translation_pt": null,
+      "frames": 37044,
+      "duration": 1.68,
+      "bytes": 37088,
+      "sha256": "90791f7f00420c76d3e923d0e7255d746f70bb9d372278553ca24071f3fc3de1"
+    },
+    {
+      "file": "dc3-7.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "The work crew is ready.",
+      "translation_pt": null,
+      "frames": 24814,
+      "duration": 1.1253514739229025,
+      "bytes": 24858,
+      "sha256": "4880492d402176add6c72ce77492164dd0d0594d3c9b919533a5d01fba118c82"
+    },
+    {
+      "file": "dc3-8.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "I will keep production moving.",
+      "translation_pt": null,
+      "frames": 27636,
+      "duration": 1.2533333333333334,
+      "bytes": 27680,
+      "sha256": "6395915627906b77e9e48e9f02287df942d7b105b6e5df3462e5406ef9abfcd8"
+    },
+    {
+      "file": "dc3-9.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "Send me the coordinates.",
+      "translation_pt": null,
+      "frames": 26225,
+      "duration": 1.189342403628118,
+      "bytes": 26270,
+      "sha256": "0abdab7a2378764c22c61d6e78e8a52f9f1edb316274e2917ec9cfbab051d272"
+    },
+    {
+      "file": "dc3-10.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "We can improve this place.",
+      "translation_pt": null,
+      "frames": 29048,
+      "duration": 1.3173696145124716,
+      "bytes": 29092,
+      "sha256": "4c9b9032ee8aa764ca2c5884b780344979bf8e50e12fa944743188dcbf5cda97"
+    },
+    {
+      "file": "dc3-11.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "Materials are our first priority.",
+      "translation_pt": null,
+      "frames": 41278,
+      "duration": 1.872018140589569,
+      "bytes": 41322,
+      "sha256": "20f0bd3d14144c18b67a79e35469761bce2344c32f01b894a8e9b309c75904d6"
+    },
+    {
+      "file": "dc3-12.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "One more job, one more step forward.",
+      "translation_pt": null,
+      "frames": 46452,
+      "duration": 2.1066666666666665,
+      "bytes": 46496,
+      "sha256": "e22300f53cf62b291fc7ebb3dfc4b57c22a06745cef07cfd3e86630203e48891"
+    },
+    {
+      "file": "dc3-13.wav",
+      "profile": "dc3",
+      "language": "en",
+      "text": "Ready to support the colony.",
+      "translation_pt": null,
+      "frames": 31870,
+      "duration": 1.4453514739229025,
+      "bytes": 31914,
+      "sha256": "8a113b2a3224da8d90d56320935cee0f4b8e0776b4e8380248d1be7532e25bbe"
+    },
+    {
+      "file": "nc3-6.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "Ready to take on the next assignment.",
+      "translation_pt": null,
+      "frames": 44571,
+      "duration": 2.021360544217687,
+      "bytes": 44616,
+      "sha256": "e9fec948f40cacfbab6c8e3ae7c89ac851bf0c99b1617ae207082df7c34bc458"
+    },
+    {
+      "file": "nc3-7.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "I will keep the operation running.",
+      "translation_pt": null,
+      "frames": 35633,
+      "duration": 1.6160090702947847,
+      "bytes": 35678,
+      "sha256": "900942941b56611fa658cc200290c5c9f57de5e9fc07445a4c7018ab43c5fb9f"
+    },
+    {
+      "file": "nc3-8.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "Our colony needs steady supplies.",
+      "translation_pt": null,
+      "frames": 48334,
+      "duration": 2.1920181405895693,
+      "bytes": 48378,
+      "sha256": "bce5da192c40e8d3af4ee2e0a94bbf48af7f8b93566fb75d35494af280e5d883"
+    },
+    {
+      "file": "nc3-9.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "Tell me the plan and I will begin.",
+      "translation_pt": null,
+      "frames": 42689,
+      "duration": 1.9360090702947845,
+      "bytes": 42734,
+      "sha256": "4324da6a24a48a1e190abdc96c64060191227dde33069d641a6b32cc93cf00bb"
+    },
+    {
+      "file": "nc3-10.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "There is a better future to build.",
+      "translation_pt": null,
+      "frames": 39867,
+      "duration": 1.8080272108843538,
+      "bytes": 39912,
+      "sha256": "767ed96714b2363dc3a9113afddf8e8cfaf8bc267f5d7ba4ef1aea4a2765e9dc"
+    },
+    {
+      "file": "nc3-11.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "The next project is in good hands.",
+      "translation_pt": null,
+      "frames": 46452,
+      "duration": 2.1066666666666665,
+      "bytes": 46496,
+      "sha256": "904de134de3c8b74643314447d9bd2d5a60dbfba8882bfb264aab108d07d4e72"
+    },
+    {
+      "file": "nc3-12.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "I can help wherever I am needed.",
+      "translation_pt": null,
+      "frames": 43630,
+      "duration": 1.9786848072562357,
+      "bytes": 43674,
+      "sha256": "4f1937966b37a5e3eab38bf02a2dce9cb0c09e1f7a8bf583662340f0ad0c2b2e"
+    },
+    {
+      "file": "nc3-13.wav",
+      "profile": "nc3",
+      "language": "en",
+      "text": "We will turn these resources into progress.",
+      "translation_pt": null,
+      "frames": 56801,
+      "duration": 2.5760090702947847,
+      "bytes": 56846,
+      "sha256": "82f75737bf6967d65de7e5f573a3f6e5cc461bd2399508b2b191d9c16c8c4224"
+    },
+    {
+      "file": "dc4-1.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "Surface crew reporting.",
+      "translation_pt": null,
+      "frames": 28577,
+      "duration": 1.2960090702947846,
+      "bytes": 28622,
+      "sha256": "66d6597e3120b7058dc57245be63d7330f9574f601e849a6b1b2164eecd12649"
+    },
+    {
+      "file": "dc4-2.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "Ready to develop the colony.",
+      "translation_pt": null,
+      "frames": 29988,
+      "duration": 1.36,
+      "bytes": 30032,
+      "sha256": "6d9dd346d8a0b7421db1d0aa88e3acefb40d11dc455322b91098dc2b8b616bd0"
+    },
+    {
+      "file": "dc4-3.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "The next mineral deposit is ours.",
+      "translation_pt": null,
+      "frames": 41278,
+      "duration": 1.872018140589569,
+      "bytes": 41322,
+      "sha256": "c5a8392d3a674faaacbba787ba3862a96a4a13596a830f678258ec156a8f8df7"
+    },
+    {
+      "file": "dc4-4.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "We can build a home on this world.",
+      "translation_pt": null,
+      "frames": 35163,
+      "duration": 1.5946938775510204,
+      "bytes": 35208,
+      "sha256": "19e33cba22baaf777067ec80844fddf200be2040c6118479e34ae0fdc20f5d19"
+    },
+    {
+      "file": "dc4-5.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "I will secure the next shipment.",
+      "translation_pt": null,
+      "frames": 32811,
+      "duration": 1.4880272108843537,
+      "bytes": 32856,
+      "sha256": "1b67ffc5ca9fa3ca8415b3abf9cf4b9cc2be9ff8b6dd880faecef6b2733b7be0"
+    },
+    {
+      "file": "dc4-6.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "The frontier needs skilled hands.",
+      "translation_pt": null,
+      "frames": 37044,
+      "duration": 1.68,
+      "bytes": 37088,
+      "sha256": "5a89771b079ba995068389df1f5689457ca2a95c61cb712f08ff78e549ffa6fd"
+    },
+    {
+      "file": "dc4-7.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "New worlds, new work.",
+      "translation_pt": null,
+      "frames": 32340,
+      "duration": 1.4666666666666666,
+      "bytes": 32384,
+      "sha256": "fa59633bde53c5387e8244fbadbc7917eb4649b3fb00e329d21abda6983f7341"
+    },
+    {
+      "file": "dc4-8.wav",
+      "profile": "dc4",
+      "language": "en",
+      "text": "Ready for the next construction site.",
+      "translation_pt": null,
+      "frames": 37044,
+      "duration": 1.68,
+      "bytes": 37088,
+      "sha256": "95a4e38c205bcf16baedd131c6c7bc94ad63f64c4a86858dc4eebe532a2a2aa7"
+    },
+    {
+      "file": "nc4-1.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "Colony support is standing by.",
+      "translation_pt": null,
+      "frames": 42689,
+      "duration": 1.9360090702947845,
+      "bytes": 42734,
+      "sha256": "e8f368fbea3c04325337cc0ff43fcf39607eef1ca9213d4e2f2027cc544866a2"
+    },
+    {
+      "file": "nc4-2.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "We have another world to build.",
+      "translation_pt": null,
+      "frames": 39396,
+      "duration": 1.7866666666666666,
+      "bytes": 39440,
+      "sha256": "9a887d80831f7c4bef7570e4eb05a22d5b71d4c436c4d14e043b15814ea9f43b"
+    },
+    {
+      "file": "nc4-3.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "I will prepare the next supply run.",
+      "translation_pt": null,
+      "frames": 38926,
+      "duration": 1.7653514739229026,
+      "bytes": 38970,
+      "sha256": "03e0bd78235a7d8fd51644aff3e22491a306b7f5d2e1ba0b41f72b72e207f06d"
+    },
+    {
+      "file": "nc4-4.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "Our settlement will keep growing.",
+      "translation_pt": null,
+      "frames": 43160,
+      "duration": 1.9573696145124717,
+      "bytes": 43204,
+      "sha256": "2d9889a52adc3a61788d06d512269ddfbf3aea19af1cdf376381ce788aa94379"
+    },
+    {
+      "file": "nc4-5.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "Point me toward the next deposit.",
+      "translation_pt": null,
+      "frames": 35633,
+      "duration": 1.6160090702947847,
+      "bytes": 35678,
+      "sha256": "1daf8e1e0b65314f07871bf925e36cb3223cb7185a41eb9ab63848b48a4d5394"
+    },
+    {
+      "file": "nc4-6.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "There is a future beyond this horizon.",
+      "translation_pt": null,
+      "frames": 46923,
+      "duration": 2.128027210884354,
+      "bytes": 46968,
+      "sha256": "b534c2aecc3313b2a1181b638a5bfcbe5893dfa2551fe0b1b2312150fda55ec9"
+    },
+    {
+      "file": "nc4-7.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "The surface team is ready.",
+      "translation_pt": null,
+      "frames": 30459,
+      "duration": 1.381360544217687,
+      "bytes": 30504,
+      "sha256": "1d4d170828823189873a328f11ffd8745a74e1a8bd27507446b4ed34d478f0bd"
+    },
+    {
+      "file": "nc4-8.wav",
+      "profile": "nc4",
+      "language": "en",
+      "text": "I will put these materials to good use.",
+      "translation_pt": null,
+      "frames": 47864,
+      "duration": 2.170702947845805,
+      "bytes": 47908,
+      "sha256": "6c024de51daf83a623cd7bfb5925dda2966044f9d5b66cbbedb4324ccc4b3084"
+    }
+  ]
+}

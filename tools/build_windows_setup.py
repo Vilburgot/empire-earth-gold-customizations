@@ -200,12 +200,12 @@ def main():
     count = sum(len(info['patches']) for info in manifest['games'].values())
     print('Prepared', count, 'patches,', len(runtime), 'runtime files,', len(manifest['audio']), 'WAVs', flush=True)
     subprocess.run([sys.executable, '-m', 'PyInstaller', '--noconfirm', '--clean', '--onefile', '--windowed',
-                    '--name', 'EmpireEarthGoldCustomizations-Setup-' + package_version, '--noupx',
+                    '--name', 'EmpireEarthNewHorizons-Setup-' + package_version, '--noupx',
                     '--paths', str(r / 'installer'), '--paths', str(r / 'setup'),
                     '--add-data', str(payload) + ';payload', '--distpath', str(w / 'outputs/windows-setup'),
                     '--workpath', str(stage / 'pyinstaller'), '--specpath', str(stage),
                     str(r / 'setup/launcher.py')], check=True)
-    exe = w / ('outputs/windows-setup/EmpireEarthGoldCustomizations-Setup-' + package_version + '.exe')
+    exe = w / ('outputs/windows-setup/EmpireEarthNewHorizons-Setup-' + package_version + '.exe')
     report = dict(version=package_version, file=exe.name, bytes=exe.stat().st_size, sha256=sha(exe.read_bytes()),
                   patches=count, voices=220, circular_icon_files=len(icons), runtime_files=len(runtime), offline=True, python_required_on_target=False,
                   corresponding_source_embedded=True, unsigned=True, supports_manual_updates=True, state_format=2,

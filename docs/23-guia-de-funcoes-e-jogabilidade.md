@@ -2,9 +2,9 @@
 
 Empire Earth: New Horizons, anteriormente Gold Customizations, é uma expansão comunitária para Empire Earth Gold, que reúne Empire Earth e The Art of Conquest, abreviado aqui como AoC. Funciona junto ao Age of AI, projeto de Grille e colaboradores que fornece a base de integração usada pelo complemento. O instalador completo inclui essa base com a extensão Gold; não é necessário instalar o Age of AI separado.
 
-O complemento amplia as opções de início de partida, libera transportes e unidades especiais e reduz parte do trabalho repetitivo de mineração. Também acrescenta falas e controles para o jogador decidir quanto os aldeões podem agir por conta própria. As regras abaixo descrevem a versão 2.3.0.
+O complemento amplia as opções de início de partida, libera transportes e unidades especiais e reduz parte do trabalho repetitivo de mineração. Também acrescenta falas e controles para o jogador decidir quanto os aldeões podem agir por conta própria. As regras abaixo descrevem a versão 2.4.0.
 
-As mudanças da integração em desenvolvimento com o Age of AI mais recente estão em [New Horizons e atualização do Age of AI](24-new-horizons-e-atualizacao-ageofai.md), com a finalidade e o efeito das novas decisões militares e diplomáticas da IA.
+As mudanças da integração com o Age of AI 7e6164b estão em [New Horizons e atualização do Age of AI](24-new-horizons-e-atualizacao-ageofai.md), com a finalidade e o efeito das novas decisões militares e diplomáticas da IA.
 
 ## Initiative: iniciativa do aldeão
 

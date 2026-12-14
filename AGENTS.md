@@ -29,3 +29,5 @@
 ## Controles circulares
 
 A versão 2.3.0 reúne os controles circulares de Initiative/Search Range, os 27 SSTs e as demais personalizações. A autorização para publicar foi dada após a conferência final. O capítulo 22 e os relatórios registram os testes; preservar também o histórico do desenvolvimento local.
+
+A versão 2.4.0 mantém esses controles e integra o Age of AI 7e6164b. O nome do EXE passa a ser EmpireEarthNewHorizons-Setup; os EXEs 2.0/2.1/2.2/2.3 usam o prefixo anterior. Preservar essa distinção ao testar atualizações futuras.
