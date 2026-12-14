@@ -1,5 +1,7 @@
 # HANDOFF atual —2.1.0, atualização manual
 
+Release publicada: setup-v2.1.0, código dbe33c7. EXE30.689.475bytes, SHA-2564046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a. Os quatro assets foram baixados e comparados aos locais. GitHub reconhece GPL-3.0; forks/issues habilitados. Comprovante em reports/windows-setup-release.json.
+
 Instalador com estadoformato2 em setup/maintenance.py; migra registros da2.0.0, mantém os backups originais, salva snapshots por update, preserva preferências INI e permite rollback/recover explícitos. Sem consultas de versão ou downloads automáticos. Versão centralizada em setup/version.py. Manifesto anterior em setup/compatibility/2.0.0.json.
 
 README apresenta o projeto diretamente, sem narrativa de conversa. GPL-3.0 na raiz; NOTICE preserva licenças/recursos de terceiros, CONTRIBUTING orienta forks e contribuições. A seção de licença fecha a apresentação. Capítulo20 e INSTALL descrevem o novo fluxo. Relatórios2.0 preservados com nome versionado. Build/testes/release atuais devem coincidir em SHA-256.
