@@ -8,3 +8,11 @@
 - Não publicar se algum caminho suportado depender de uma atualização intermediária. Manter manifestos e mecanismos de migração para as versões suportadas. Limitações legadas devem ser explícitas; nunca contornar verificações de integridade para forçar instalação.
 - Atualizações continuam manuais: o jogador baixa o EXE no GitHub e o executa. A detecção e aplicação pelo instalador são automáticas; não acrescentar busca de versões, downloads ou updates silenciosos em segundo plano.
 - Consultar [o contrato de updates](docs/20-atualizacoes-manuais.md) e [as orientações de contribuição](CONTRIBUTING.md). Aplicar as mesmas regras a correções pequenas e releases maiores.
+
+## Textos para o GitHub
+
+- Usar sempre a habilidade `humanizer:humanizer` ao redigir ou revisar textos deste projeto destinados ao GitHub. Isso inclui README, guias, documentação técnica, changelog, notas de release e descrições de atualizações ou pull requests.
+- Ler as instruções da habilidade antes de aplicá-la. Se ela não estiver no caminho informado, procurar a instalação disponível e avisar caso não seja encontrada; não tratar a revisão como concluída sem aplicá-la.
+- Escrever em português brasileiro natural e direto, mantendo a precisão técnica. Explicar o que mudou, por que mudou e como foi testado, sem depender do histórico da conversa.
+- Preservar comandos, código, caminhos, links, nomes, IDs, números, hashes, atribuições, citações e limites dos testes. Não reescrever textos oficiais de licença nem alterar dados gerados para ajustar o estilo.
+- Fazer a revisão antes de publicar e conferir se a edição manteve o sentido e os detalhes necessários para instalar, usar ou modificar o projeto.
