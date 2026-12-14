@@ -16,6 +16,8 @@
 - Escrever em português brasileiro natural e direto, mantendo a precisão técnica. Explicar o que mudou, por que mudou e como foi testado, sem depender do histórico da conversa.
 - Preservar comandos, código, caminhos, links, nomes, IDs, números, hashes, atribuições, citações e limites dos testes. Não reescrever textos oficiais de licença nem alterar dados gerados para ajustar o estilo.
 - Fazer a revisão antes de publicar e conferir se a edição manteve o sentido e os detalhes necessários para instalar, usar ou modificar o projeto.
+- Escrever para quem nunca teve contato com o projeto. Toda função nova ou alterada precisa de uma explicação: o que é, por que existe, como acessar e usar, valores padrão, requisitos, limites e efeito na jogabilidade. Traduzir ou explicar nomes em inglês na primeira menção e incluir um exemplo quando ajudar.
+- Manter o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md) atualizado junto de cada mudança. O changelog e as notas de release devem explicar o comportamento e apontar para o guia; uma lista de nomes técnicos ou arquivos alterados não basta. Diferenciar recursos exclusivos do AoC, comportamento automático e ordens manuais, além de testes feitos e resultados ainda não demonstrados.
 
 ## Controles circulares
 

@@ -1,5 +1,7 @@
 # Initiative e Search Range — 2.2.0
 
+Para aprender a usar os controles, comece pelo [guia de funções e jogabilidade](23-guia-de-funcoes-e-jogabilidade.md). Este capítulo registra as regras e a implementação da 2.2.0; na 2.3.0, os botões passaram para os círculos acima e à direita de Stop, conforme o [capítulo 22](22-controles-circulares-locais.md). As imagens do painel abaixo são históricas.
+
 ## Controles por aldeão
 
 Os aldeões homens têm dois botões nativos no painel de informações, abaixo dos atributos e acima das cartas de seleção. Estão disponíveis em todas as épocas dos dois jogos, sem tecnologia ou custo adicional.

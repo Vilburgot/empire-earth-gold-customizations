@@ -4,6 +4,8 @@ Gold Customizations é um mod para **Empire Earth e The Art of Conquest** que fu
 
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 
+**Começando agora? Leia o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md).** Ele explica o que cada recurso faz, onde encontrá-lo, por que foi acrescentado e como muda a partida, incluindo Initiative, alcance de busca, mineração, transportes e unidades especiais.
+
 ## Instalar e atualizar
 
 **[Baixar o instalador Windows 2.3.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.3.0)** · **[Guia de instalação e updates](INSTALL.md)**
@@ -36,7 +38,7 @@ O Rock Thrower continua sendo um soldado, mas também pode minerar. A ideia é a
 
 As vozes acrescentam respostas aos perfis mais comuns e oito novas alternativas por perfil masculino e feminino de cidadãos. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
 
-Os aldeões homens começam com **Initiative ON** e **Search Range 20%**. Os botões circulares, acima e à direita de Stop, permitem desligar a procura automática por minérios ou mudar o raio de busca. Cada aldeão guarda sua escolha, que é salva com o estado do mod. [Regras de iniciativa](docs/21-initiative-search-range.md) e [interface circular e testes](docs/22-controles-circulares-locais.md).
+**Initiative** significa iniciativa: permite que um aldeão homem sem tarefa e sem carga procure uma mina descoberta de pedra, ouro ou ferro após 30 segundos ocioso. Começa ligado (**ON**). **Search Range** é o raio dessa procura; começa em **20% do lado do mapa**, medidos a partir do aldeão. Os botões circulares ficam acima e à direita de Stop. Desligar a iniciativa impede novas atribuições automáticas, preservando trabalhos em andamento e ordens diretas. Cada aldeão guarda sua escolha, que é salva com o estado do mod. Veja [como usar e quando ajustar](docs/23-guia-de-funcoes-e-jogabilidade.md#initiative-iniciativa-do-aldeão), as [regras completas](docs/21-initiative-search-range.md) e a [interface circular e seus testes](docs/22-controles-circulares-locais.md).
 
 ## Compatibilidade e limites
 

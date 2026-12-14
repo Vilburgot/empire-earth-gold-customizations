@@ -11,6 +11,8 @@ Você pode contribuir com correções, unidades, balanceamento, falas, traduçõ
 
 Ao descrever uma mudança, explique o problema, o que o código faz e como foi testado. A documentação deve fazer sentido para quem não acompanhou as conversas do desenvolvimento.
 
+Para funções que afetam a partida, atualize também o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md). Explique o nome, a finalidade, como acessar e usar, o padrão inicial, os requisitos e os limites. Descreva o efeito nas decisões do jogador e dê um exemplo quando necessário. Changelog e notas de release devem apontar para essa explicação, sem exigir que o leitor conheça os nomes internos do código.
+
 ## Arquivos aceitos
 
 Inclua código, documentação, manifestos, relatórios sanitizados, deltas e novos recursos cuja distribuição seja permitida. Não envie executáveis originais do jogo, SSA, bancos completos, saves pessoais, credenciais, pesos de modelos ou gravações originais usadas como referência.
