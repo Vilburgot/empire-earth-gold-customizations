@@ -4,6 +4,8 @@ DLL final2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Botõ
 
 Release pública [setup-v2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0), código 98067f9. EXE de 30.749.402 bytes, SHA-256 532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af. Quatro assets públicos baixados e comparados byte a byte. Migração real 2.1.0 → 2.2.0, rollback, re-update, desinstalação e recuperação de interrupção aprovados. Comprovante em reports/windows-setup-release.json; README público conferido contra o blob do commit publicado.
 
+Política permanente para todas as releases futuras: instalador completo e cumulativo, instalação limpa ou atualização direta das versões gerenciadas suportadas, sem intermediárias. Atualizações continuam manuais pelo GitHub. Regras em AGENTS.md, CONTRIBUTING.md e docs/20-atualizacoes-manuais.md.
+
 As seções abaixo são históricas.
 
 ---

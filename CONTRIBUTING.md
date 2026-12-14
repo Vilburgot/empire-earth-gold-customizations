@@ -21,7 +21,9 @@ O instalador é publicado nos assets de release; o histórico Git mantém fontes
 
 O instalador atual usa os arquivos ingleses GOG identificados no manifesto. Para suportar outro build, acrescente identificação e deltas próprios e apresente testes; não remova as verificações de hash para forçar compatibilidade.
 
-Alterações no instalador devem testar instalação limpa, atualização da release anterior, preservação das preferências do INI, retorno da versão, desinstalação ao estado original e falhas de gravação/interrupção. Os updates são sempre manuais, por EXEs baixados do GitHub. Não acrescente verificação de versões em segundo plano ou download automático.
+Cada release deve ser completa e cumulativa: o mesmo EXE instala em um jogo vanilla compatível ou detecta e atualiza diretamente uma instalação gerenciada anterior suportada, sem exigir versões intermediárias, Age of AI separado ou pacotes de áudio adicionais. Essa regra vale para todas as publicações futuras.
+
+Antes de publicar, teste instalação limpa e atualização direta de cada versão gerenciada suportada, incluindo a mais antiga, além de preservação das preferências do INI, retorno da versão, desinstalação ao estado original e falhas de gravação/interrupção. Não publique um pacote que dependa de instalar uma release intermediária. Os updates são sempre manuais, por EXEs baixados do GitHub. Não acrescente verificação de versões em segundo plano ou download automático.
 
 ```powershell
 py tests/test_installer.py
