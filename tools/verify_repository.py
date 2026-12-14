@@ -47,6 +47,17 @@ def main():
         assert sum(p.endswith('.wav') for p in package_new.namelist()) == 80
         for row in expansion:
             assert hashlib.sha256(package_new.read('Data/Sounds/eevox/' + row['file'])).hexdigest() == row['sha256']
+    setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
+    setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
+    setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
+    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.0.0'
+    assert len(setup_manifest['audio']) == 220
+    assert sum(len(game['patches']) for game in setup_manifest['games'].values()) == 27
+    assert setup_tests['passed'] and setup_tests['native_fixture_tested']
+    assert setup_tests['exe_sha256'] == setup_build['sha256']
+    for game in ['ee', 'aoc']:
+        report = json.loads((root / f'reports/windows-setup-native-{game}.json').read_text())
+        assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == 220
 
     catalog = json.loads((root / 'catalogs/Elite-Units-Department.json').read_text(encoding='utf8'))
     assert len(catalog['units']) == 100

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "version": "2.0.0",
+  "exe_sha256": "90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482",
+  "isolated_fixture": "${TEMP}/eegc-setup-c__ylkiu",
+  "cases": [
+    "Frozen GUI constructed; button bindings and busy states checked",
+    "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
+    "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Freshly installed fixture launched in both engines: 220 media samples and all 14/15 epochs passed",
+    "Vanilla install and idempotent repeat: all 27 patch outputs equal tested game byte-for-byte",
+    "220 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
+    "Later edits protected; uninstall dry-run and full restore preserve all original bytes",
+    "Individual EE/AoC selection and optional performance profile install/restore correctly",
+    "Injected mid-install write failure restores originals and leaves no active installation",
+    "Known Age of AI 0.2 upgraded and restored with original DLL/INI intact"
+  ],
+  "actual_game_written": false,
+  "patched_files": 27,
+  "voices_per_game": 220,
+  "gui_visual_review": false,
+  "native_fixture_tested": true,
+  "target_has_python_requirement": false
+}

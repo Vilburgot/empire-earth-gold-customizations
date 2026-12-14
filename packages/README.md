@@ -13,3 +13,8 @@ São as falas sintéticas adicionais, sem gravações originais, EXE, banco DAT 
 ## Oitenta novas falas de cidadãos — somente mídia
 
 [empire-earth-citizen-voices-80.zip](empire-earth-citizen-voices-80.zip) contém os 80 WAVs novos completos e manifesto. Não registra os sons nem instala o seletor. A integração local está documentada no [capítulo 18](../docs/18-vozes-dos-aldeoes.md), com oito deltas dependentes da base 6ced707. Os pacotes anteriores continuam congelados; nenhuma release nova foi publicada nesta etapa.
+
+
+## Instalador Windows2.0.0
+
+O [EXE2.0.0 e seus hashes](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.0.0) instalam o pacote atual completo, incluindo Age of AI com extensão Gold,27patches e220vozes. O EXE é publicado como asset de release, em vez de incluir binários no histórico Git. [Guia](../INSTALL.md) e [build/testes](../docs/19-instalador-windows.md).

@@ -1,110 +1,61 @@
-# Instalar o Gold Customizations como complemento do Age of AI
+# Instalar Gold Customizations no Windows
 
-**Nota da instalação local em desenvolvimento:** a etapa de [mineração animada e recuperação](docs/17-mineracao-animada-e-recuperacao.md) usa uma DLL estendida e dois bancos de gráficos adicionais. Ela não está contida no ZIP 1.1.0 descrito neste guia. Não reaplique o pacote anterior sobre essa instalação; o usuário confirmou seu funcionamento, mas a distribuição da etapa nova ainda exige preparar e testar o instalador correspondente e receber uma ordem de publicação.
+O instalador **2.0.0** instala o Age of AI com a extensão do projeto e todas as personalizações atuais sobre uma cópia inglesa GOG compatível de Empire Earth Gold. É um único EXE: **não precisa instalar Python nem o Age of AI separadamente**. Funciona offline.
 
-Este pacote aplica as personalizações **em paralelo ao Age of AI**. Ele não instala nem substitui a DLL do mod principal. Inclui 24 patches diferenciais, os 140 WAVs completos e um instalador em Python com backup e desinstalação.
+## Instalação pela janela
 
-## Requisitos e compatibilidade
+1. Tenha o jogo legítimo instalado e feche Empire Earth e Art of Conquest.
+2. Baixe `EmpireEarthGoldCustomizations-Setup-2.0.0.exe` da [release 2.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.0.0).
+3. Abra o arquivo e confira a pasta detectada. Se necessário, clique em **Procurar…** e selecione a coleção Gold ou a pasta de um dos jogos.
+4. Clique em **Conferir compatibilidade**. Esse passo não altera o jogo.
+5. Clique em **Instalar** e aguarde a confirmação de conclusão.
+6. Abra o jogo pelo seu atalho habitual.
 
-- Windows e Python **3.10 ou superior**. Não precisa instalar pacotes com pip.
-- Cópia legítima do jogo com os arquivos originais correspondentes aos builds listados em `installer/manifest.json`.
-- Age of AI completo junto ao executável de cada jogo que receberá o complemento.
-- DLLs verificadas: release oficial **0.2** ou a build local **0.3-dev do commit 772db66**, identificadas por SHA-256.
-- Espaço e permissão de escrita na pasta do jogo para os backups.
+O menu permite instalar nos jogos encontrados ou escolher somente Empire Earth ou somente Art of Conquest. O perfil de efeitos reduzidos é opcional. A pasta precisa permitir gravação e ter espaço para os arquivos e o backup.
 
-Os testes utilizaram os executáveis ingleses GOG. Outros lançamentos só são aceitos se seus bytes corresponderem às assinaturas suportadas. O instalador também reconhece a diferença isolada da flag LAA no EXE original, normalizando-a em memória antes do patch. Uma tradução ou outro patch desconhecido faz a operação parar antes de alterar arquivos.
+## Conteúdo
 
-| Arquivo original canônico | SHA-256 |
-|---|---|
-| Empire Earth.exe | `957e35d75ba80309d094cbfb7367f7c6d61c5fd19fc5f7ca3f2e1cf636a065ab` |
-| EE-AOC.exe | `632246d25f0d7ab9729581a77b62de389422f3cdb638355ce59ad6deee9f9e0d` |
+- Age of AI 0.3-dev fixado em 772db66, com a extensão de mineração deste projeto.
+- Até 250 cidadãos iniciais nos mapas originais ampliados e 1.000 pontos de civilização.
+- Rock Thrower minerador animado, minas com cota normal de 12 e Advanced Mining com 16 no AoC.
+- Recuperação de mineração parada e busca de minérios por aldeões homens ociosos.
+- Cargo Truck e Staff Car na Siege Factory desde WW1; capacidade de 12 no caminhão e velocidade 18–21 no carro.
+- Elite Units Department no AoC, com uma sede construível por jogador.
+- 220 falas sintéticas adicionais, incluindo as novas vozes de aldeões e aldeãs.
+- Backup, desinstalação, licenças e fontes correspondentes.
 
-O complemento não oferece compatibilidade geral com todas as traduções, NeoEE ou outros mods de banco de dados. Arquivos soltos desconhecidos não são sobrescritos. Para AoC, pode ser necessária a pasta base do Empire Earth para os recursos herdados do SSA.
+O pacote não inclui o jogo original, suas gravações originais ou modelos de IA. Nenhum modelo precisa continuar aberto durante as partidas.
 
-## 1. Instalar o Age of AI
+## Compatibilidade
 
-Baixe o mod principal de [Grille/Empire-Earth-Age-of-AI](https://github.com/Grille/Empire-Earth-Age-of-AI/releases). Coloque seus arquivos completos junto a `Empire Earth.exe` e/ou `EE-AOC.exe`, conforme o jogo utilizado. O complemento não baixa DLLs nem instala uma versão de desenvolvimento automaticamente.
+O alvo é **Windows de 64 bits** com os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Outros builds, traduções ou modificações desconhecidas são recusados antes de gravar. O instalador não torna qualquer edição do jogo compatível automaticamente.
 
-## 2. Baixar e extrair o complemento
+O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.0.0. Não use o instalador antigo sobre esta nova instalação.
 
-Baixe o arquivo ZIP do complemento (`empire-earth-gold-customizations-addon-1.1.0.zip` na árvore local atualizada, ou `empire-earth-gold-customizations-addon-1.0.0.zip` na [última release já publicada no GitHub](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)). Extraia em uma pasta separada do jogo. Preserve a estrutura com `installer/` e `audio/generated/`.
+Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of AI continua com teto de 100. Os jogos continuam x86; LAA permite até 4 GiB de espaço virtual em Windows de 64 bits. O instalador não remove esse limite do motor.
 
-O ZIP antigo `empire-earth-additional-voices.zip` contém apenas áudio. **Use o ZIP com “addon” no nome para instalar o conjunto completo.**
+## Conferir ou desinstalar
 
-## 3. Conferir sem alterar nada
+Abra novamente o mesmo EXE e selecione a **mesma pasta usada na instalação**.
 
-Feche o jogo. No PowerShell aberto na pasta extraída:
+- **Verificar instalação** confere os componentes e áudios por SHA-256.
+- **Desinstalar** restaura o backup e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação para para você preservar sua edição.
 
-```powershell
-py -3 installer/install.py install --root "C:\Games\GOG\Empire Earth Gold" --dry-run
-```
+O estado e os backups ficam em `.ee-gold-customizations` dentro da pasta escolhida. Guarde essa pasta enquanto quiser manter a opção de restauração. Logs criados pelo próprio jogo e pastas vazias podem permanecer.
 
-O instalador verifica a DLL do Age of AI, os arquivos de origem, todos os patches e WAVs, e calcula os resultados antes da primeira escrita. `--dry-run` não cria backup nem altera o jogo.
+O EXE não tem assinatura digital. O Windows pode exibir “editor desconhecido”; compare o SHA-256 com o arquivo de hashes da release para conferir se o download corresponde ao publicado.
 
-Se as pastas tiverem nomes diferentes:
+## Automação opcional
 
-```powershell
-py -3 installer/install.py install --root "D:\MeusJogos\EEGold" --ee-dir "D:\MeusJogos\EE1" --aoc-dir "D:\MeusJogos\EEAOC" --dry-run
-```
-
-Use o mesmo `--root` para instalar e desinstalar, pois ele determina onde fica o registro de recuperação. `--ee-dir` e `--aoc-dir` definem os destinos dos jogos.
-
-## 4. Aplicar
+O mesmo executável aceita argumentos, sem Python:
 
 ```powershell
-py -3 installer/install.py install --root "C:\Games\GOG\Empire Earth Gold"
+.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
+.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
+.\EmpireEarthGoldCustomizations-Setup-2.0.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
 ```
 
-Para aplicar também o perfil de efeitos reduzidos:
+O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Automação deve aguardar o processo terminar e conferir seu código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.
 
-```powershell
-py -3 installer/install.py install --root "C:\Games\GOG\Empire Earth Gold" --performance-profile
-```
-
-As chaves mínimas necessárias são ajustadas, preservando os demais valores do INI. O perfil de desempenho é opcional e não altera a preferência de GPU do Windows; essa preferência foi uma configuração local da instalação documentada.
-
-Também existem os atalhos `Install.ps1` e `Uninstall.ps1` para ambientes que permitem executar scripts PowerShell:
-
-```powershell
-.\Install.ps1 -GameRoot "C:\Games\GOG\Empire Earth Gold" -DryRun
-.\Install.ps1 -GameRoot "C:\Games\GOG\Empire Earth Gold" -PerformanceProfile
-```
-
-`--game ee` ou `--game aoc` limita a instalação a uma versão. O padrão `both` processa as versões encontradas. Nenhuma delas precisa estar em execução.
-
-## 5. Verificar e jogar
-
-```powershell
-py -3 installer/install.py verify --root "C:\Games\GOG\Empire Earth Gold"
-```
-
-Abra o executável usual do jogo. Para testar 250 cidadãos, escolha um mapa original: o gerador próprio do Age of AI conserva sua limitação interna de 100. As minas de ouro, pedra e ferro aceitam até 12 aldeões simultâneos por mina (e o bônus Advanced Mining do AoC foi alinhado a 12 para não reduzir esse teto). Para a sede, escolha o bônus Elite Units Department no AoC e comece na Idade Média ou depois. O Staff Car está na Siege Factory desde WW1, com velocidade-base 18 e três melhorias até 21.
-
-As novas vozes entram na mistura com as originais. Não é necessário deixar Python, Chatterbox ou um modelo de IA aberto durante a partida.
-
-## Desinstalar
-
-```powershell
-py -3 installer/install.py uninstall --root "C:\Games\GOG\Empire Earth Gold" --dry-run
-py -3 installer/install.py uninstall --root "C:\Games\GOG\Empire Earth Gold"
-```
-
-O registro fica em `.ee-gold-customizations/installation.json` e os backups em `.ee-gold-customizations/backups/`. Arquivos que já existiam são restaurados; arquivos acrescentados pelo instalador são retirados. Os backups permanecem disponíveis.
-
-Se um arquivo gerenciado mudou depois da instalação, a desinstalação normal recusa sobrescrevê-lo. Preserve sua cópia antes de considerar `--force`. O instalador não remove a DLL do Age of AI e não desinstala o mod principal.
-
-## Idempotência e instalações manuais
-
-Executar o instalador novamente sobre o mesmo estado não reaplica os patches. Arquivos já iguais ao destino são apenas reconhecidos. Alterações manuais anteriores não são automaticamente adotadas como propriedade do instalador; a desinstalação recupera somente o que essa instalação gerenciada efetivamente mudou.
-
-Os backups são específicos de cada máquina. Não copie o estado de instalação ou o backup de outra pessoa para tentar restaurar o seu jogo.
-
-## O que o pacote distribui
-
-Patches BSDIFF40 que derivam os novos arquivos de uma origem verificada, código-fonte do instalador, licenças e as 140 falas sintéticas. Não contém EXEs, DLLs, bancos completos, SSAs, gravações originais ou pesos de IA. O descompactador lê apenas os recursos necessários dos arquivos SSA locais.
-
-O código do instalador está sob GPL versão 3, com os avisos de terceiros em `installer/THIRD_PARTY.md`. Isso não atribui direitos sobre os recursos originais do jogo ou as vozes dos atores.
-
-## Desenvolvimento local posterior: vozes dos cidadãos
-
-A etapa de 80 falas, descrita no [capítulo 18](docs/18-vozes-dos-aldeoes.md), já está instalada no computador de desenvolvimento e tem commit local. O ZIP 1.1.0 não contém esta etapa nem a DLL de mineração estendida. Não o reaplique nessa instalação. O novo ZIP de 80 WAVs contém somente mídia; os arquivos precisam também do registro nos bancos e do seletor nos EXEs. Os deltas arquivados exigem a base exata 6ced707 e não são um instalador universal. Uma atualização do pacote distribuível requer uma etapa própria de compatibilidade e testes.
+Os antigos ZIPs 1.1.0 e de áudio permanecem como snapshots históricos. O ZIP de áudio contém somente mídia e não instala o mod. Consulte [arquitetura, recuperação, fontes e testes do novo instalador](docs/19-instalador-windows.md).

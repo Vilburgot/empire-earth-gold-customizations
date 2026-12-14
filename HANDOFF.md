@@ -1,3 +1,15 @@
+# HANDOFF atual — instalador Windows2.0.0
+
+13/12/2026. O usuário pediu um executável para facilitar a instalação por quem tem o jogo vanilla. Implementado em setup/launcher.py e setup/engine.py, usando os leitores delta/SSA do instalador legado sem alterar o snapshot1.1.0. Build por tools/build_windows_setup.py. Testes por tests/test_windows_setup_integration.py.
+
+O EXE inclui Age of AI772db66 com a DLL de mineração68ba50..., configurações upstream, ferramentas,27deltas,220WAVs, licenças e fontes correspondentes. Sem Python/internet no destino. Restrito aos bytes ingleses GOG e Windows64bits. SHA e tamanho finais estão em reports/windows-setup-build.json; os testes devem ter o mesmo SHA. Não reutilizar um relatório de build anterior após recompilar.
+
+O instalador faz backup e restauração em .ee-gold-customizations na raiz selecionada. Valida tudo antes de gravar, protege arquivos desconhecidos e edições posteriores. Pacotes antigos1.0/1.1 devem ser desinstalados antes; instalações manuais prontas são reconhecidas mas arquivos apenas ignorados não são adotados para desinstalação. O EXE não tem assinatura digital. O jogo atual não foi reinstalado; fixtures isoladas receberam os testes.
+
+O guia INSTALL.md agora descreve o EXE. Capítulo19 documenta fontes, recuperação, build e limites. Os handoffs abaixo são históricos, incluindo avisos de publicação que foram superados por autorizações posteriores do usuário. A autorização de envio ao GitHub foi dada após o commitd8307f2 e esse commit, com6ced707, já está em origin/main.
+
+---
+
 # HANDOFF atual — 80 novas falas de cidadãos
 
 13/12/2026. O usuário autorizou gerar as falas e um commit local. Sem push/release; origin/main permanece 57bc4b8. Esta seção é o estado atual; as seções seguintes são históricas.

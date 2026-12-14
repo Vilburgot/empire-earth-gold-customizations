@@ -1,5 +1,12 @@
 # Registro resumido
 
+## 2026-12-13 — instalador Windows completo 2.0.0
+
+- Um único EXE com janela, runtime Python incorporado, Age of AI fixado com extensão Gold,27patches e220WAVs; instalação vanilla sem downloads adicionais.
+- Conferência antes da escrita, backup transacional, verificação e restauração; proteção de arquivos desconhecidos e edições posteriores.
+- Fontes correspondentes completas e licenças incorporadas. O pacote não distribui o jogo original.
+- Testes com o EXE empacotado em fixtures separadas e PATH sem Python, falha de escrita simulada e teste nativo dos dois motores. [Detalhes](docs/19-instalador-windows.md).
+
 ## 2026-12-13 — 80 falas adicionais para cidadãos, commit local
 
 - Oito falas por perfil masculino e feminino: latim artístico nas três primeiras épocas; inglês nas demais gerações, incluindo Nano/Space do AoC. Total: 220 WAVs sintéticos, contando os 140 anteriores.

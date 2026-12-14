@@ -6,15 +6,19 @@ Registro técnico das alterações feitas para **Vilburgot**, entre **11 e 13 de
 
 Projeto independente: o Age of AI é desenvolvido em [Grille/Empire-Earth-Age-of-AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Este repositório não é o jogo completo nem uma edição oficial do mod.
 
-**Atualização local validada pelo usuário, sem publicação:** mineração animada do Rock Thrower, cota de 16 com Advanced Mining no AoC e recuperação de mineração/coleta automática por aldeões homens. Essa etapa usa uma DLL local estendida do Age of AI. Consulte o [capítulo 17](docs/17-mineracao-animada-e-recuperacao.md) para a justificativa de design, os testes e os limites. O ZIP 1.1.0 abaixo registra a etapa anterior e não instala estes recursos; não o reaplique sobre essa instalação.
+**Atualização validada pelo usuário e publicada no código:** mineração animada do Rock Thrower, cota de 16 com Advanced Mining no AoC e recuperação de mineração/coleta automática por aldeões homens. Essa etapa usa uma DLL local estendida do Age of AI. Consulte o [capítulo 17](docs/17-mineracao-animada-e-recuperacao.md) para a justificativa de design, os testes e os limites. O ZIP 1.1.0 abaixo registra a etapa anterior e não instala estes recursos; não o reaplique sobre essa instalação.
 
 O papel de soldado e minerador reaproveita a força física e as habilidades de caça atribuídas ao Rock Thrower para manter sua utilidade na economia da colônia. Já a busca de minérios por aldeões homens ociosos representa uma iniciativa local de subsistência, respeitando as tarefas do jogador, a proximidade dos recursos e as vagas disponíveis.
 
-**Vozes ampliadas localmente:** mais 80 falas de cidadãos, totalizando 220 WAVs sintéticos. Aldeões e aldeãs recebem oito alternativas em cada perfil de época, com latim artístico nas primeiras eras e inglês nas seguintes. Integração instalada e testada nos dois motores; [documentação, testes e limites](docs/18-vozes-dos-aldeoes.md). O commit desta etapa é local, sem publicação remota. O instalador 1.1.0 continua sendo um snapshot anterior.
+**Vozes ampliadas localmente:** mais 80 falas de cidadãos, totalizando 220 WAVs sintéticos. Aldeões e aldeãs recebem oito alternativas em cada perfil de época, com latim artístico nas primeiras eras e inglês nas seguintes. Integração instalada e testada nos dois motores; [documentação, testes e limites](docs/18-vozes-dos-aldeoes.md). O código e os áudios desta etapa foram publicados em main por autorização do usuário. O instalador 1.1.0 continua sendo um snapshot anterior.
 
-## Instalar junto ao Age of AI
+## Instalar com um único EXE
 
-O pacote instalável local está atualizado na versão **1.1.0** ([cópia local do ZIP](packages/empire-earth-gold-customizations-addon-1.1.0.zip), aguardando autorização para publicação; a última release publicada no GitHub permanece a **[1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0)**). Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
+**[Baixar o instalador Windows 2.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.0.0)**. Instala o Age of AI com a extensão Gold e todas as personalizações atuais, incluindo mineração e 220 vozes, sobre o jogo inglês GOG compatível. Não precisa de Python nem do Age of AI previamente instalado. Tem janela, conferência, backup e desinstalação. [Guia de instalação](INSTALL.md) e [arquitetura/testes](docs/19-instalador-windows.md).
+
+## Instalador Python anterior — histórico
+
+O pacote Python anterior é a versão **1.1.0** ([snapshot preservado do ZIP](packages/empire-earth-gold-customizations-addon-1.1.0.zip); a [release 1.0.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0) também permanece como histórico). Inclui os 24 patches diferenciais, as 140 vozes completas, verificação de compatibilidade, backup e desinstalação. O Age of AI deve ser instalado separadamente e sua DLL é preservada.
 
 Siga o **[guia de instalação passo a passo](INSTALL.md)**. Requer Windows, Python 3.10+ e os arquivos GOG ingleses compatíveis. O instalador aceita o Age of AI oficial 0.2 e a build 772db66 documentada; outras versões são recusadas até validação. Não precisa de pip nem de um modelo de IA em execução.
 
@@ -70,6 +74,8 @@ Os comandos são executados na pasta extraída do ZIP. Os arquivos originais do 
 17. [Mineração animada, Advanced Mining 16 e recuperação de trabalhadores](docs/17-mineracao-animada-e-recuperacao.md).
 
 18. [Oitenta falas adicionais de aldeões e aldeãs](docs/18-vozes-dos-aldeoes.md).
+
+19. [Instalador Windows completo 2.0.0](docs/19-instalador-windows.md).
 
 ## Arquivos de voz completos
 
