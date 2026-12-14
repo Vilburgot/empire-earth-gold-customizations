@@ -1,15 +1,17 @@
-# Registro resumido
+# Registro de mudanças
 
-## 2026-12-14 —2.2.0: Initiative e Search Range
+As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
-- Dois botões nativos no painel dos cidadãos homens: Initiative ON/OFF, padrão ON, e Search Range10/15/20/30/40%, padrão20%.
+## 2026-12-14 — 2.2.0: Initiative e Search Range
+
+- Dois botões nativos no painel dos cidadãos homens: Initiative ON/OFF, padrão ON, e Search Range 10/15/20/30/40%, padrão 20%.
 - Preferências individuais, seleção múltipla e persistência no estado do mod. Mulheres e outros tipos de unidade não são alterados.
-- Desligar iniciativa preserva ordens atuais e recuperação de mineração manual. Cotas12/16 e demais personalizações mantidas.
+- Desligar iniciativa preserva ordens atuais e recuperação de mineração manual. Cotas 12/16 e demais personalizações mantidas.
 - Cliques, busca real, fronteira de raio, ociosidade, ordens manuais, save/reload e todas as épocas testados nos dois jogos. [Detalhes](docs/21-initiative-search-range.md).
 
 ## 2026-12-13 — 2.1.0: updates manuais e colaboração aberta
 
-- Instalação e atualização no mesmo EXE, sem busca de versões ou downloads em segundo plano; migração de2.0.0 sem desinstalar.
+- Instalação e atualização no mesmo EXE, sem busca de versões ou downloads em segundo plano; migração de 2.0.0 sem desinstalar.
 - Backups originais preservados entre versões, preferências do INI mantidas, retirada de componentes, retorno da versão e diário de recuperação de interrupções.
 - Interface com versão instalada/pacote e comandos de retorno/recuperação; versão do build centralizada.
 - Apresentação reescrita como projeto comunitário, com guia de contribuição, GPL-3.0 na raiz e avisos de terceiros; licença e liberdade de edição ao fim do README.
@@ -17,7 +19,7 @@
 
 ## 2026-12-13 — instalador Windows completo 2.0.0
 
-- Um único EXE com janela, runtime Python incorporado, Age of AI fixado com extensão Gold,27patches e220WAVs; instalação vanilla sem downloads adicionais.
+- Um único EXE com janela, runtime Python incorporado, Age of AI fixado com extensão Gold,27 patches e220 WAVs; instalação vanilla sem downloads adicionais.
 - Conferência antes da escrita, backup transacional, verificação e restauração; proteção de arquivos desconhecidos e edições posteriores.
 - Fontes correspondentes completas e licenças incorporadas. O pacote não distribui o jogo original.
 - Testes com o EXE empacotado em fixtures separadas e PATH sem Python, falha de escrita simulada e teste nativo dos dois motores. [Detalhes](docs/19-instalador-windows.md).
@@ -28,7 +30,7 @@
 - eSpeak NG Latin seguido de conversão Chatterbox S3Gen para as 16 falas antigas; Chatterbox Nano para 64 falas inglesas. Referências originais e modelos permanecem locais.
 - Seletor variável com 32 grupos e 341 associações; referências e efeitos de época restritos aos cidadãos 32/480. Preservados combate, mineração, DLL estendida e demais personalizações.
 - 12.987 casos de seletor por jogo; 220 amostras carregadas em cada motor; 14 épocas no base e 15 no AoC conferidas. ASR das 64 falas inglesas aprovado; latim registrado como diagnóstico, sem certificação auditiva.
-- Oito deltas reconstruídos e verificados, fontes, roteiro, hashes, backup e ZIP dos 80 novos WAVs. Sem push ou release. [Detalhes](docs/18-vozes-dos-aldeoes.md).
+- Oito deltas reconstruídos e verificados, fontes, roteiro, hashes, backup e ZIP dos 80 novos WAVs. Ainda sem push ou release nessa etapa. [Detalhes](docs/18-vozes-dos-aldeoes.md).
 
 ## 2026-12-13 — mineração animada e recuperação de trabalhadores, somente local
 
@@ -37,7 +39,7 @@
 - Advanced Mining em 16; rotina de contagem de vagas do AoC ajustada somente para minerais com essa cota. Minas mantêm tamanho e colisão originais; tentativas de ampliar sua área foram revertidas após falharem nos testes.
 - Recuperação de mineração sem progresso por 12 segundos; coleta automática após 30 segundos para aldeões homens, num raio de 20% do lado do mapa.
 - Backup, script de retorno, fontes C, patch sobre 772db66 e testes nativos documentados no capítulo 17.
-- Funcionamento confirmado pelo usuário; todas as mudanças locais consolidadas em commit autorizado, com as justificativas de design do soldado minerador e do abastecimento local. Sem push, release ou atualização remota.
+- Funcionamento confirmado pelo usuário; todas as mudanças locais consolidadas em commit autorizado, com as justificativas de design do soldado minerador e do abastecimento local. Ainda sem push, release ou atualização remota nessa etapa.
 
 ## 2026-12-13 — Rock Thrower minerador (local, aguardando teste em jogo)
 
@@ -50,7 +52,7 @@
 - Poder `Advanced Mining` (`dbcivpowers.dat`, índice 9, ID 47, offset 1492) alinhado de 7 para 12 no AoC para impedir redução do teto ao escolher o bônus.
 - Snapshot de backup `backup-limite-minas-12-20261213-153414` e script de restauração testável.
 - Validação nativa *headless* nas duas versões confirmando `cap=12` e 12 coletores ativos simultâneos na mesma mina.
-- Pacote instalável local e 24 patches diferenciais atualizados para `1.1.0` (sem publicação no GitHub até ordem do usuário).
+- Pacote instalável local e 24 patches diferenciais atualizados para `1.1.0` (ainda sem publicação no GitHub nessa etapa).
 
 ## 2026-12-13 — complemento distribuível 1.0.0
 
@@ -75,7 +77,7 @@
 - 140 falas novas em 28 perfis ingleses.
 - Integração na base e AoC, preservando as originais.
 - Carga sob demanda, retorno em falha e testes nativos de mídia.
-- Publicação solicitada de documentação e WAVs completos.
+- Publicação da documentação e dos WAVs completos.
 
 ## 2026-12-12
 

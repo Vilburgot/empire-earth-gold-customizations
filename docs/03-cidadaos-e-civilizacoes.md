@@ -50,7 +50,7 @@ offset = 4 + 76 * 28 + 16 = 2148
 int32 little-endian = 1000
 ```
 
-O usuário confirmou 105 pontos gastos e 895 restantes. Isso aumenta o orçamento, sem selecionar bônus automaticamente nem uniformizar seus custos.
+A conferência feita por Vilburgot na interface mostrou 105 pontos gastos e 895 restantes, confirmando o orçamento de 1.000. Os bônus continuam sendo escolhidos pelo jogador e mantêm seus próprios custos.
 
 Ao finalizar as vozes, foram novamente conferidos o inteiro 1000 e a assinatura de 250 nos dois jogos. As alterações de áudio não substituíram esses ajustes. Em etapa posterior, o mesmo `dbworld.dat` também recebeu o limite de 12 coletores no registro 22 (offset `636`), preservando integralmente o orçamento de 1.000 pontos ([detalhes](15-limite-12-aldeoes-por-mina.md)).
 

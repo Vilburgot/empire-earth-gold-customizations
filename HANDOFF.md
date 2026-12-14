@@ -1,6 +1,6 @@
-# HANDOFF atual —2.2.0, Initiative e Search Range
+# Estado atual: 2.2.0, Initiative e Search Range
 
-DLL final2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Botões por cidadão homem no painel, padrãoON/20%, faixas10/15/20/30/40. Seleção múltipla, persistência g_gold_policy e escala nativa da interface. Relatórios initiative-native-ee/aoc aprovados, incluindo save/reload e14/15épocas. Bancos e EXEs do jogo mantidos. Fontes em archive/source/gold-initiative; capítulo21. Aplicação local com backup registrado em reports/initiative-installation.json.
+A DLL da 2.2.0 tem SHA-256 2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f. Cada cidadão homem tem os botões Initiative e Search Range no painel, com padrão ON / 20% e faixas de 10, 15, 20, 30 e 40%. A interface acompanha a escala do jogo e aceita seleção múltipla. As preferências são salvas em g_gold_policy. Os relatórios initiative-native-ee/aoc cobrem gravação e carregamento de saves e as 14/15 épocas. Bancos e EXEs foram preservados. Fontes em archive/source/gold-initiative, documentação no capítulo 21 e backup local em reports/initiative-installation.json.
 
 Release pública [setup-v2.2.0](https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0), código 98067f9. EXE de 30.749.402 bytes, SHA-256 532ef8d4b41c85e196ab2e2e7e7328954314ed921875fd69c6ba5f623b4e82af. Quatro assets públicos baixados e comparados byte a byte. Migração real 2.1.0 → 2.2.0, rollback, re-update, desinstalação e recuperação de interrupção aprovados. Comprovante em reports/windows-setup-release.json; README público conferido contra o blob do commit publicado.
 
@@ -10,59 +10,59 @@ As seções abaixo são históricas.
 
 ---
 
-# HANDOFF atual —2.1.0, atualização manual
+## Histórico: 2.1.0, atualização manual
 
-Release publicada: setup-v2.1.0, código dbe33c7. EXE30.689.475bytes, SHA-2564046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a. Os quatro assets foram baixados e comparados aos locais. GitHub reconhece GPL-3.0; forks/issues habilitados. Comprovante em reports/windows-setup-release.json.
+Release publicada: setup-v2.1.0, código dbe33c7. EXE 30.689.475 bytes, SHA-256 4046d8e8133535f831b36809639edcd334ce62d58dbf66b2cae4afd9f338bb5a. Os quatro assets foram baixados e comparados aos locais. GitHub reconhece GPL-3.0; forks/issues habilitados. Comprovante em reports/windows-setup-release.json.
 
-Instalador com estadoformato2 em setup/maintenance.py; migra registros da2.0.0, mantém os backups originais, salva snapshots por update, preserva preferências INI e permite rollback/recover explícitos. Sem consultas de versão ou downloads automáticos. Versão centralizada em setup/version.py. Manifesto anterior em setup/compatibility/2.0.0.json.
+Instalador com estado no formato 2 em setup/maintenance.py; migra registros da 2.0.0, mantém os backups originais, salva snapshots por update, preserva preferências INI e permite rollback/recover explícitos. Sem consultas de versão ou downloads automáticos. Versão centralizada em setup/version.py. Manifesto anterior em setup/compatibility/2.0.0.json.
 
-README apresenta o projeto diretamente, sem narrativa de conversa. GPL-3.0 na raiz; NOTICE preserva licenças/recursos de terceiros, CONTRIBUTING orienta forks e contribuições. A seção de licença fecha a apresentação. Capítulo20 e INSTALL descrevem o novo fluxo. Relatórios2.0 preservados com nome versionado. Build/testes/release atuais devem coincidir em SHA-256.
+O README passou a apresentar o projeto sem relatos de conversa. GPL-3.0 na raiz; NOTICE preserva licenças/recursos de terceiros, CONTRIBUTING orienta forks e contribuições. A seção de licença fecha a apresentação. Capítulo 20 e INSTALL descrevem o novo fluxo. Relatórios 2.0 preservados com nome versionado. Build/testes/release atuais devem coincidir em SHA-256.
 
 As seções abaixo são registros históricos e não substituem o estado atual.
 
 ---
 
-# HANDOFF atual — instalador Windows2.0.0
+## Histórico: instalador Windows 2.0.0
 
-Publicação concluída: release setup-v2.0.0, código-base9218c13. EXE30.596.410bytes, SHA-25690b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482. Os quatro assets foram baixados novamente e comparados byte a byte. Comprovante: reports/windows-setup-release.json.
+Publicação concluída: release setup-v2.0.0, código-base 9218c13. EXE 30.596.410 bytes, SHA-256 90b166b71d3dc6cc2b66ae4f38963ce32c75a574838996814981e9269b721482. Os quatro assets foram baixados novamente e comparados byte a byte. Comprovante: reports/windows-setup-release.json.
 
-13/12/2026. O usuário pediu um executável para facilitar a instalação por quem tem o jogo vanilla. Implementado em setup/launcher.py e setup/engine.py, usando os leitores delta/SSA do instalador legado sem alterar o snapshot1.1.0. Build por tools/build_windows_setup.py. Testes por tests/test_windows_setup_integration.py.
+Em 13/12/2026, o instalador para o jogo vanilla passou a ter um EXE próprio. A implementação fica em setup/launcher.py e setup/engine.py e usa os leitores delta/SSA do instalador legado, preservando o snapshot 1.1.0. Build por tools/build_windows_setup.py. Testes por tests/test_windows_setup_integration.py.
 
-O EXE inclui Age of AI772db66 com a DLL de mineração68ba50..., configurações upstream, ferramentas,27deltas,220WAVs, licenças e fontes correspondentes. Sem Python/internet no destino. Restrito aos bytes ingleses GOG e Windows64bits. SHA e tamanho finais estão em reports/windows-setup-build.json; os testes devem ter o mesmo SHA. Não reutilizar um relatório de build anterior após recompilar.
+O EXE inclui Age of AI 772db66 com a DLL de mineração 68ba50..., configurações upstream, ferramentas, 27 deltas, 220 WAVs, licenças e fontes correspondentes. Sem Python/internet no destino. Restrito aos bytes ingleses GOG e Windows de 64 bits. SHA e tamanho finais estão em reports/windows-setup-build.json; os testes devem ter o mesmo SHA. Não reutilizar um relatório de build anterior após recompilar.
 
-O instalador faz backup e restauração em .ee-gold-customizations na raiz selecionada. Valida tudo antes de gravar, protege arquivos desconhecidos e edições posteriores. Pacotes antigos1.0/1.1 devem ser desinstalados antes; instalações manuais prontas são reconhecidas mas arquivos apenas ignorados não são adotados para desinstalação. O EXE não tem assinatura digital. O jogo atual não foi reinstalado; fixtures isoladas receberam os testes.
+O instalador faz backup e restauração em .ee-gold-customizations na raiz selecionada. Valida tudo antes de gravar, protege arquivos desconhecidos e edições posteriores. Pacotes antigos 1.0/1.1 devem ser desinstalados antes; instalações manuais prontas são reconhecidas mas arquivos apenas ignorados não são adotados para desinstalação. O EXE não tem assinatura digital. O jogo atual não foi reinstalado; fixtures isoladas receberam os testes.
 
-O guia INSTALL.md agora descreve o EXE. Capítulo19 documenta fontes, recuperação, build e limites. Os handoffs abaixo são históricos, incluindo avisos de publicação que foram superados por autorizações posteriores do usuário. A autorização de envio ao GitHub foi dada após o commitd8307f2 e esse commit, com6ced707, já está em origin/main.
+O guia INSTALL.md agora descreve o EXE. Capítulo 19 documenta fontes, recuperação, build e limites. Os handoffs abaixo são históricos, incluindo avisos de publicação que foram superados por autorizações posteriores do usuário. A autorização de envio ao GitHub foi dada após o commit d8307f2 e esse commit, com 6ced707, já está em origin/main.
 
 ---
 
-# HANDOFF atual — 80 novas falas de cidadãos
+## Histórico: 80 novas falas de cidadãos
 
-13/12/2026. O usuário autorizou gerar as falas e um commit local. Sem push/release; origin/main permanece 57bc4b8. Esta seção é o estado atual; as seções seguintes são históricas.
+Registro de 13/12/2026, quando as falas estavam prontas para commit local e ainda não havia push ou release. Naquele momento, origin/main estava em 57bc4b8. A publicação ocorreu depois, conforme o estado atual no início deste arquivo.
 
-- Instalados 80 WAVs adicionais nas duas versões, total 220. Dez perfis com oito falas: dc0/nc0 em latim aproximado (épocas0–2), dc1..3/nc1..3 em inglês, dc4/nc4 nas épocas13–14 do AoC. Os perfis ingleses anteriores preservam cinco variantes além das oito novas.
+- Instalados 80 WAVs adicionais nas duas versões, total 220. Dez perfis com oito falas: dc0/nc0 em latim aproximado (épocas 0–2), dc1..3/nc1..3 em inglês, dc4/nc4 nas épocas 13–14 do AoC. Os perfis ingleses anteriores preservam cinco variantes além das oito novas.
 - 64 falas inglesas geradas com Chatterbox Nano; 16 latinas com eSpeak NG Latin e conversão Chatterbox S3Gen. Referências originais/modelos ficam fora do Git. ASR latino é diagnóstico; não alegar revisão auditiva ou pronúncia histórica certificada.
-- dbsounds1185/1307; somente oito campos de sons dos objetos32/480 por jogo; efeitos de época8/16 nos respectivos bancos. Seletor.eevox223B,32grupos,341associações; último argumento não é um identificador de unidade. EXE base b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a; AoC36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e.
-- DLL de mineração inalterada: 68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb. Preservadas as demais personalizações. Snapshot atualizado para36arquivos.
-- Testes:12.987casos de seletor por jogo;220amostras distintas carregadas;14/15épocas verificadas;4.332/4.295checks nativos;encerramento0;saves intactos. Não houve reprodução de áudio/alteração de volume no teste nativo.
-- Backup: backup-citizen-voices-80-20261213-222641 na raiz do jogo,168entradas. Script operacional em outputs/vozes-aldeoes/Restaurar-antes-vozes-aldeoes-80.ps1; cópia arquivada parametrizada. Retorna exatamente à etapa6ced707, removendo os novos arquivos quando não existiam.
-- Documentação:docs/18-vozes-dos-aldeoes.md;reports/citizen-voices-*;audio/citizens-expansion-manifest.json. Oito deltas sobre a base6ced707, reconstruídos e verificados. Scripts em archive/scripts/citizen-voices são fontes históricas de desenvolvimento, dependentes do workspace e dos modelos locais; não são instalador portátil.
-- ZIP de80WAVs somente mídia. O instalador1.1.0 permanece congelado e não deve ser reaplicado nesta instalação. Publicação remota e pacote universal futuro dependem de nova autorização/validação.
+- dbsounds: 1185/1307; somente oito campos de sons dos objetos 32/480 por jogo; efeitos de época 8/16 nos respectivos bancos. Seletor .eevox: 223 B, 32 grupos, 341 associações; último argumento não é um identificador de unidade. EXE base b5e60e572ff0c703941306203e0f8bce98be88a838da91539cc7501f5b2d108a; AoC 36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e.
+- DLL de mineração inalterada: 68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb. Preservadas as demais personalizações. Snapshot atualizado para 36 arquivos.
+- Testes: 12.987 casos de seletor por jogo; 220 amostras distintas carregadas; 14/15 épocas verificadas; 4.332/4.295 verificações nativas; encerramento com código 0; saves intactos. Não houve reprodução de áudio/alteração de volume no teste nativo.
+- Backup: backup-citizen-voices-80-20261213-222641 na raiz do jogo, 168 entradas. Script operacional em outputs/vozes-aldeoes/Restaurar-antes-vozes-aldeoes-80.ps1; cópia arquivada parametrizada. Retorna exatamente à etapa 6ced707, removendo os novos arquivos quando não existiam.
+- Documentação: docs/18-vozes-dos-aldeoes.md; reports/citizen-voices-*; audio/citizens-expansion-manifest.json. Oito deltas sobre a base 6ced707, reconstruídos e verificados. Scripts em archive/scripts/citizen-voices são fontes históricas de desenvolvimento, dependentes do workspace e dos modelos locais; não são instalador portátil.
+- ZIP de 80 WAVs somente mídia. O instalador 1.1.0 permanece congelado e não deve ser reaplicado nesta instalação. Publicação remota e pacote universal futuro dependem de nova autorização/validação.
 
 ---
 
-# HANDOFF atual — mineração animada, Advanced Mining 16 e recuperação
+## Histórico: mineração animada, Advanced Mining 16 e recuperação
 
-Atualizado pelo Codex em 13/12/2026. Esta atualização substitui o estado técnico do handoff histórico do Antigravity, preservado abaixo. **Não publicar, não fazer commit/push/release sem ordem explícita do usuário.** O usuário confirmou o funcionamento e autorizou o commit local de todas as mudanças. A publicação remota continua sem autorização; origin/main permanece em 57bc4b8. Consulte git log -1 para o commit local.
+Registro do Codex de 13/12/2026. A implementação substituiu o estado técnico descrito pelo Antigravity, preservado abaixo. As restrições de publicação deste registro valiam naquela etapa. **Não publicar, não fazer commit/push/release sem ordem explícita do usuário.** O usuário confirmou o funcionamento e autorizou o commit local de todas as mudanças. A publicação remota continua sem autorização; origin/main permanece em 57bc4b8. Consulte git log -1 para o commit local.
 
-- **Concluído no jogo instalado:** animação nativa de mineração e transporte do Rock Thrower nas duas versões, mantendo combate; 12 coletores normais e 16 com Advanced Mining no AoC; recuperação de mineração parada por 12 segundos; coleta automática para homens ID32 ociosos por 30 segundos, em raio de 20% do lado do mapa. Mulheres e Rock Throwers não recebem atribuição automática.
+- **Concluído no jogo instalado:** animação nativa de mineração e transporte do Rock Thrower nas duas versões, mantendo combate; 12 coletores normais e 16 com Advanced Mining no AoC; recuperação de mineração parada por 12 segundos; coleta automática para homens ID 32 ociosos por 30 segundos, em raio de 20% do lado do mapa. Mulheres e Rock Throwers não recebem atribuição automática.
 - **Implementação:** DLL local do Age of AI estendida a partir de 772db66. SHA-256 instalado nas três pastas: 68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb. Arquivos novos dll/game/api/gold_mining.c e dll/engine/gold_mining.c; chamadas e cotas ajustadas em eeaimod.c, api.c, control.c, sites.c e work.c. Os fontes e o patch revisável estão em archive/source/gold-mining/. Não substituir a DLL por uma oficial sem reconstruir esta extensão.
-- **Bancos:** dbgraphics.dat solto nos dois jogos, gráfico509 completado com animações auxiliares do cidadão54; dbcivpowers.dat AoC com Set amount16. dbobjects.dat permaneceu igual ao recebido. Tentativas de aumentar a área das minas foram revertidas; a solução modifica em memória o peso das posições diagonais em 0x6237F6 somente para minerais e cota16+, conferindo os bytes originais. Nenhum EXE foi alterado.
-- **Testado na DLL otimizada final:** build.sh completo; 4332/4295 verificações nativas; mineração animada, transporte de10, entrega, combate com dano, retomada de ordem parada, quota12 e quota16 pelo caminho nativo do bônus; 625 casos do gancho x86 em Unicorn. Partidas adicionais com250 cidadãos encerraram normalmente, sem ultrapassar12 trabalhadores por mina sem bônus. Saves usados como entrada preservados.
-- **Documentação principal:** docs/17-mineracao-animada-e-recuperacao.md, relatórios gold-mining-*.json e manifesto atual de35 arquivos. tools/verify_installation.py exige AdvancedMining16. README foi corrigido de uma dupla codificação de caracteres herdada.
-- **Retorno:** backup-mining-animation-recovery-20261213-172130 na raiz do jogo, com state.json. Script operacional em outputs/Restaurar-antes-mineracao-animacao.ps1; arquivo parametrizado em archive/restoration/. Restaura a etapa recebida: Rock Thrower coletor sem animação e AdvancedMining12. Executar com o jogo fechado.
+- **Bancos:** dbgraphics.dat solto nos dois jogos, gráfico 509 completado com animações auxiliares do cidadão 54; dbcivpowers.dat AoC com Set amount 16. dbobjects.dat permaneceu igual ao recebido. Tentativas de aumentar a área das minas foram revertidas; a solução modifica em memória o peso das posições diagonais em 0x6237F6 somente para minerais e cota 16+, conferindo os bytes originais. Nenhum EXE foi alterado.
+- **Testado na DLL otimizada final:** build.sh completo; 4332/4295 verificações nativas; mineração animada, transporte de 10, entrega, combate com dano, retomada de ordem parada, cota 12 e cota 16 pelo caminho nativo do bônus; 625 casos do gancho x86 em Unicorn. Partidas adicionais com 250 cidadãos encerraram normalmente, sem ultrapassar 12 trabalhadores por mina sem bônus. Saves usados como entrada preservados.
+- **Documentação principal:** docs/17-mineracao-animada-e-recuperacao.md, relatórios gold-mining-*.json e manifesto atual de 35 arquivos. tools/verify_installation.py exige Advanced Mining 16. README foi corrigido de uma dupla codificação de caracteres herdada.
+- **Retorno:** backup-mining-animation-recovery-20261213-172130 na raiz do jogo, com state.json. Script operacional em outputs/Restaurar-antes-mineracao-animacao.ps1; arquivo parametrizado em archive/restoration/. Restaura a etapa recebida: Rock Thrower coletor sem animação e Advanced Mining 12. Executar com o jogo fechado.
 - **Aceitação e pendências:** o usuário confirmou que deu tudo certo e autorizou o commit local. Permanecem observação prolongada em suas partidas/saves; não alegar teste de multiplayer ou campanhas completas. Rock Thrower ainda pode aceitar comida/madeira com taxa zero, limitação herdada. Automação não resolve impossibilidade física de acesso ou mina sem vaga/recurso.
-- **Pacote:** o ZIP local1.1.0 continua sendo o da etapa15; não contém Rock Thrower nem esta DLL. O instalador recusa a nova DLL porque seu manifesto é daquela etapa; isso não indica defeito no jogo atual. Não executar rebuild_addon_1_1_0.py cegamente: uma distribuição futura precisa incorporar a DLL estendida, novos deltas de gráficos, compatibilidade, fontes/licenças e testes de instalação/retorno. Nada desta etapa foi enviado ao GitHub.
+- **Pacote:** o ZIP local 1.1.0 continua sendo o da etapa 15; não contém Rock Thrower nem esta DLL. O instalador recusa a nova DLL porque seu manifesto é daquela etapa; isso não indica defeito no jogo atual. Não executar rebuild_addon_1_1_0.py cegamente: uma distribuição futura precisa incorporar a DLL estendida, novos deltas de gráficos, compatibilidade, fontes/licenças e testes de instalação/retorno. Na data desse registro, a etapa ainda não havia sido enviada ao GitHub.
 
 ---
 

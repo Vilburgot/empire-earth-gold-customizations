@@ -1,6 +1,6 @@
 # Instalador distribuível do complemento (1.0.0 publicado / 1.1.0 local)
 
-O [guia de uso](../INSTALL.md) substitui a necessidade de repetir manualmente os scripts históricos. O pacote instala as personalizações junto ao Age of AI e preserva a DLL do mod principal. Seu código está em [installer/](../installer/), com atalhos PowerShell na raiz.
+Este capítulo descreve o instalador Python antigo. Para instalar a versão atual pelo EXE, siga o [guia de uso](../INSTALL.md). O instalador antigo já dispensava a execução manual dos scripts históricos. O pacote instala as personalizações junto ao Age of AI e preserva a DLL do mod principal. Seu código está em [installer/](../installer/), com atalhos PowerShell na raiz.
 
 ## Conteúdo e reconstrução
 

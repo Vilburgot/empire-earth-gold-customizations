@@ -2,7 +2,7 @@
 
 ## Escopo e cobertura
 
-O usuário pediu cerca de cinco falas extras para unidades comuns, com suas vozes, e escolheu manter o idioma original. O levantamento reuniu **211 unidades normais** e seus sons de seleção e ação.
+O primeiro pacote acrescenta cerca de cinco falas às vozes das unidades comuns, mantendo o idioma original. O levantamento cobriu **211 unidades normais** e seus sons de seleção e ação.
 
 O lote instalado tem **28 perfis ingleses, cinco WAVs por perfil: 140 arquivos completos**. O mapeamento alcança **142 registros de unidades**, incluindo variantes de época. Cidadãos e cidadãs têm três perfis históricos cada, usados conforme a mudança de voz do próprio jogo.
 
@@ -31,7 +31,7 @@ As gravações extraídas não são publicadas. O inventário mantém nomes e as
 
 Foi preparado um ambiente Python 3.11 separado do Python principal. [Chatterbox Nano](https://github.com/resemble-ai/chatterbox), PyTorch CPU e as dependências ficaram nesse ambiente. A geração usou quatro threads de CPU. O modelo não precisa permanecer aberto na partida.
 
-As referências foram concatenadas por perfil, repetidas quando muito curtas para satisfazer o condicionamento e limitadas a 12 segundos. Repetir uma amostra aumenta a duração, mas não acrescenta informação de ator. As novas falas são reproduções sintéticas; não há promessa de voz perceptivamente idêntica em todos os perfis.
+As referências foram concatenadas por perfil, repetidas quando muito curtas para satisfazer o condicionamento e limitadas a 12 segundos. Repetir uma amostra aumenta a duração, mas não acrescenta informação de ator. As novas falas são reproduções sintéticas; o timbre pode variar em relação ao ator original.
 
 Houve condicionamento por locutor, semente por perfil/frase, remoção de silêncio excessivo, pequenas margens de silêncio e ajuste de nível com base nas referências. O formato final é:
 
@@ -45,7 +45,7 @@ Os 140 arquivos somam **4.034.834 bytes**, aproximadamente 4,03 MB decimais por 
 
 O piloto foi transcrito como `Ready to carry out your orders!`. Todas as 140 falas foram verificadas quanto a formato, duração e texto com faster-whisper tiny.en. `Our destiny awaits.` teve reconhecimento ambíguo no modelo menor e foi confirmada por base.en; o relatório preserva ambos os resultados.
 
-Diagnósticos de embedding ajudam a comparar locutores, mas não são porcentagens de fidelidade perceptiva. A revisão humana da atuação e da semelhança das 140 falas é uma avaliação diferente da conferência automática.
+As medidas de embedding ajudam a comparar locutores, mas não medem a semelhança percebida como uma porcentagem. Avaliar a atuação e o timbre das 140 falas exige ouvi-las; a conferência automática não cobre essa avaliação.
 
 ## Novos registros de som
 
@@ -73,7 +73,7 @@ flowchart LR
 
 A intervenção ocorre na rotina de respostas locais, depois da verificação nativa do jogador local. O objeto de som é comparado às 309 entradas conhecidas. Cada grupo aponta para suas cinco variantes.
 
-O sorteio tem sete posições: duas mantêm a resposta original e cinco escolhem as novas. A última posição por perfil é registrada para reduzir repetições imediatas de variantes; as duas posições originais ainda podem levar ao mesmo áudio. O estado cosmético é próprio e não consome o RNG da simulação. Isso não demonstra compatibilidade multiplayer.
+O sorteio tem sete posições: duas mantêm a resposta original e cinco escolhem as novas. A última posição por perfil é registrada para reduzir repetições imediatas de variantes; as duas posições originais ainda podem levar ao mesmo áudio. O estado cosmético é próprio e não consome o RNG da simulação. A compatibilidade multiplayer não foi testada.
 
 ## Correção da mídia não carregada
 
@@ -85,4 +85,4 @@ O teste real abriu uma instância de cada versão e acionou o carregador nativo 
 
 ## Continuação: cidadãos em todas as épocas
 
-Os números de 140 WAVs e cinco variantes acima descrevem a primeira etapa. A expansão local acrescenta 80 WAVs, oito por dez perfis de cidadãos, totalizando 220. Os seis perfis ingleses anteriores passam a treze variantes sintéticas. Os novos perfis primitivos e finais têm oito. Consulte o [capítulo 18](18-vozes-dos-aldeoes.md) para os roteiros latinos, as correções de efeitos de época e a validação final.
+Os números de 140 WAVs e cinco variantes acima descrevem a primeira etapa. A etapa seguinte acrescenta 80 WAVs, oito por dez perfis de cidadãos, totalizando 220. Os seis perfis ingleses anteriores passam a treze variantes sintéticas. Os novos perfis primitivos e finais têm oito. Consulte o [capítulo 18](18-vozes-dos-aldeoes.md) para os roteiros latinos, as correções de efeitos de época e a validação final.

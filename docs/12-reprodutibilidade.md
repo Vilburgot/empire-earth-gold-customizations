@@ -1,6 +1,6 @@
 # Versões e referências de reprodução
 
-## Identificadores do trabalho
+## Versões usadas no desenvolvimento
 
 | Componente | Identificador registrado |
 |---|---|
@@ -27,7 +27,7 @@
 | faster-whisper | 1.2.1 |
 | ctranslate2 | 4.9.3 |
 
-Essa tabela registra o ambiente que produziu os arquivos; não é um lockfile transitivo universal. As dependências e os binários de terceiros permanecem nos próprios projetos. O repositório não inclui a máquina virtual, o ambiente Python completo ou pesos de modelos.
+Essas versões registram o ambiente que produziu os arquivos. As dependências indiretas não estão todas fixadas em um lockfile. As dependências e os binários de terceiros permanecem nos próprios projetos. O repositório não inclui a máquina virtual, o ambiente Python completo ou pesos de modelos.
 
 ## Parâmetros do lote
 
@@ -50,4 +50,4 @@ Os textos, a ordem dos perfis e as referências nominais estão no [plano](../ca
 
 ## Arquivos antigos não equivalem a um pipeline novo
 
-Os scripts em `archive/` preservam a lógica histórica, inclusive etapas corrigidas depois. Seu layout de caminhos é o do workspace original. Para transformar a pesquisa em um instalador geral, ainda seria necessário identificar builds suportados, parametrizar diretórios, compor a sequência final de alterações e testar a instalação desde uma cópia limpa. Esse produto não foi desenvolvido nesta tarefa de documentação.
+Os scripts em `archive/` preservam a lógica histórica, inclusive etapas corrigidas depois. Seu layout de caminhos é o do workspace original. Na etapa inicial, esses scripts ainda precisavam de identificação dos builds, diretórios parametrizados, sequência final de alterações e testes a partir de uma cópia limpa. O instalador foi desenvolvido depois; o [guia atual](../INSTALL.md) descreve seu uso.

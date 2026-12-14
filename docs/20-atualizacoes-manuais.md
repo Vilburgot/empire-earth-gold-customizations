@@ -10,9 +10,9 @@ A migração a partir da release 2.0.0 é suportada sem desinstalar. Os instalad
 
 ## Backups e reconstrução
 
-O registro ativo fica em `.ee-gold-customizations/installation.json`. Cada arquivo gerenciado aponta para os bytes anteriores à sua primeira alteração pelo instalador. Uma atualização conserva esses apontadores, em vez de trocar o backup original pelo arquivo já modificado da versão anterior.
+O registro ativo fica em `.ee-gold-customizations/installation.json`. Para cada arquivo que altera, o instalador registra onde guardou a cópia original. As atualizações mantêm essa referência; o backup não é substituído pelo arquivo já modificado da versão anterior.
 
-Os patches de EXE e de outros arquivos são reconstruídos a partir desses originais conferidos. Recursos de SSA continuam sendo lidos dos arquivos legítimos do jogo. Isso evita encadear deltas dependentes de todas as versões intermediárias. Cada pacote futuro ainda precisa ser testado e identificar os arquivos de origem aceitos; o formato não promete compatibilidade automática com qualquer mod ou build.
+Os patches de EXE e de outros arquivos são reconstruídos a partir desses originais conferidos. Recursos de SSA continuam sendo lidos dos arquivos legítimos do jogo. Isso evita encadear deltas dependentes de todas as versões intermediárias. Cada pacote futuro ainda precisa ser testado e identificar os arquivos de origem aceitos; o formato não torna outros mods ou builds compatíveis por conta própria.
 
 Antes de atualizar, o instalador confere os arquivos gerenciados e os backups. Alterações externas em EXEs, DLLs, bancos, scripts ou áudios são protegidas. O INI é a exceção prevista: preferências e comentários são preservados, e somente as chaves exigidas pela nova versão ou pelo perfil opcional são ajustadas. Arquivos pessoais, saves e componentes fora da gestão do instalador não são removidos.
 

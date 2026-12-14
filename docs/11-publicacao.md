@@ -1,4 +1,6 @@
-# Publicação, proveniência e dados locais
+# Publicação, origens e arquivos locais
+
+Este capítulo registra a primeira publicação, com 140 falas, e o complemento 1.0.0. Para instalar o pacote atual, use o [guia de instalação](../INSTALL.md).
 
 ## Conteúdo publicado
 
@@ -13,7 +15,7 @@
 
 ## Conteúdo local não publicado
 
-EXEs, DLLs, SSAs, bancos DAT completos, SSTs, modelos gráficos, saves, gravações extraídas, pesos de IA e checkouts integrais de terceiros permanecem locais. O usuário acrescentou expressamente os novos arquivos de voz ao escopo público.
+EXEs, DLLs, SSAs, bancos DAT completos, SSTs, modelos gráficos, saves, gravações extraídas, pesos de IA e checkouts integrais de terceiros permanecem locais. As falas sintéticas adicionais foram incluídas integralmente na publicação.
 
 Nos relatórios, a raiz da instalação foi substituída por `${GAME_ROOT}`, o workspace por `${WORKSPACE}` e o perfil pessoal por `${USERPROFILE}`. Tokens, credenciais, arquivos de ambiente e inventário de contas não são incluídos.
 
@@ -27,7 +29,7 @@ Nos relatórios, a raiz da instalação foi substituída por `${GAME_ROOT}`, o w
 | Síntese | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox), Nano local |
 | Transcrição | [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper), tiny.en e uma revisão base.en |
 | Inspeção e testes | pefile, Capstone, Keystone e Unicorn |
-| Documentos, roteiros e scripts de personalização | produzidos durante esta colaboração |
+| Documentos, roteiros e scripts de personalização | desenvolvimento do Gold Customizations |
 
 As licenças de terceiros continuam próprias de cada projeto. Não se atribui aqui licença sobre o jogo, atores, personagens, recursos ou código de terceiros. A publicação não representa endosso dos desenvolvedores ou intérpretes.
 
@@ -38,5 +40,5 @@ Os WAVs novos são síntese condicionada por amostras da instalação; não são
 O ZIP permite baixar integralmente as falas sem obter pesos do sintetizador. Ele não inclui EXE nem banco do jogo e, sozinho, não habilita a alternância de uma instalação limpa.
 # Atualização: complemento instalável
 
-A release addon-v1.0.0 acrescenta o [instalador distribuível](../INSTALL.md), seus fontes, licenças e 24 patches diferenciais. Os deltas reconstroem os arquivos personalizados somente a partir de originais locais verificados; os arquivos completos do jogo continuam fora da distribuição. A DLL do Age of AI não acompanha o ZIP e deve ser instalada separadamente. As descrições do snapshot anterior abaixo correspondem à publicação inicial.
+A release addon-v1.0.0 acrescenta o [instalador distribuível](../INSTALL.md), seus fontes, licenças e 24 patches diferenciais. Os deltas reconstroem os arquivos personalizados somente a partir de originais locais verificados; os arquivos completos do jogo continuam fora da distribuição. A DLL do Age of AI não acompanha o ZIP e deve ser instalada separadamente. As seções anteriores descrevem a publicação inicial.
 

@@ -31,7 +31,7 @@ O latim foi escolhido como ambientação artística. Suas primeiras inscrições
 | Lapides colligo. | Recolho pedras. |
 | Pro vico laboro. | Trabalho pelo povoado. |
 
-São frases curtas compostas para o mod. Formas como adsum e paratus/parata podem ser conferidas no [vocabulário de Imperium, livro 3](https://media.kellenberg.org/Latin/Imperium%20Book%203%20Amended.pdf). A pronúncia final é uma aproximação sintética, sujeita à avaliação auditiva do usuário.
+São frases curtas compostas para o mod. Formas como adsum e paratus/parata podem ser conferidas no [vocabulário de Imperium, livro 3](https://media.kellenberg.org/Latin/Imperium%20Book%203%20Amended.pdf). A pronúncia final é uma aproximação sintética, que ainda precisa de avaliação por quem ouvir as falas.
 
 As falas inglesas foram sintetizadas localmente com Chatterbox Nano. As primeiras tentativas de gerar latim diretamente no modelo inglês foram substituídas: o texto latino passou pelo pronunciador Latin do **eSpeak NG 1.52.0**, seguido de conversão de voz com **Chatterbox S3Gen**, condicionada pelas referências locais de cidadãos. O [eSpeak NG foi obtido do projeto oficial](https://github.com/espeak-ng/espeak-ng/releases/tag/1.52.0) e extraído em uma pasta de ferramentas do workspace.
 
@@ -57,10 +57,10 @@ As 64 falas inglesas passaram pela conferência de texto com faster-whisper. O r
 
 O seletor preparado passou por **12.987 casos em emulação em cada jogo**, cobrindo os 32 grupos e todas as variantes, a preservação de registradores/pilha, som nulo, vetor incompleto, falha de carga e manutenção dos grunhidos de não cidadãos. O teste nativo carrega as 220 gravações geradas e verifica os quatro sons de ação/seleção dos dois cidadãos ao avançar por todas as épocas. Os resultados finais ficam nos relatórios desta etapa.
 
-Os testes nativos de mídia e referências não reproduzem som nem alteram o volume do sistema. A revisão auditiva da atuação, das transições entre respostas e da pronúncia latina continua sendo uma avaliação humana distinta. Não se declara validação de multiplayer ou de partidas prolongadas a partir desses testes.
+Os testes nativos de mídia e referências não reproduzem som nem alteram o volume do sistema. A revisão auditiva da atuação, das transições entre respostas e da pronúncia latina continua sendo uma avaliação humana distinta. Multiplayer e partidas prolongadas não foram testados nessa etapa.
 
 ## Recuperação e distribuição
 
 O backup e o script de restauração são gerados antes da escrita, preservando a etapa de mineração validada do commit 6ced707. A restauração deve ser feita com os dois jogos fechados. Ela repõe os arquivos que existiam e remove apenas os arquivos novos desta etapa, incluindo o banco solto de efeitos do jogo base quando ele não existia.
 
-O commit contém os 80 WAVs completos, roteiro, manifesto, fontes dos scripts, relatórios, deltas e um ZIP de mídia. Os ZIPs anteriores são snapshots de etapas anteriores e não instalam esta integração. A publicação remota e uma nova release não fazem parte da autorização de commit local.
+O commit contém os 80 WAVs completos, roteiro, manifesto, fontes dos scripts, relatórios, deltas e um ZIP de mídia. Os ZIPs anteriores são snapshots de etapas anteriores e não instalam esta integração. O commit local dessa etapa precedeu a publicação remota e o instalador completo.

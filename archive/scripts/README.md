@@ -22,7 +22,7 @@ Os arquivos preservam operações do workspace original. **Não execute toda a p
 | `test_voice_media_cache.py`, `test_bonus_label.py` | emulação de voz e atributos |
 | `test_native_voice_loading.py` | teste no carregador nativo, em processo de teste identificado |
 
-Os instaladores iniciais de voz não incluem isoladamente a correção final de mídia; ela está no complemento. Os scripts são transparência histórica, não uma promessa de reexecução direta. Muitos exigem o estado anterior e recusam reaplicação.
+Os instaladores iniciais de voz não incluem isoladamente a correção final de mídia; ela está no complemento. Os scripts documentam como as alterações foram feitas. Muitos exigem o estado anterior dos arquivos e recusam reaplicação.
 
 Parsers do Age of AI e esquemas do DB Editor vieram de checkouts locais. Eles não foram copiados para cá. Dependências devem ser obtidas dos respectivos projetos e seguir suas licenças.
 
@@ -31,6 +31,6 @@ Para conferência sem alterações, use `tools/verify_repository.py` e `tools/ve
 ## Atualização posterior de 13/12
 
 `update_staff_car_speed.py` registra a velocidade 18 e as tabelas de três melhorias. `install_ageofai_772db66.py` documenta a migração da build compilada e dos INIs. `test_updated_game_native.py` confere WAVs e progressão pelas funções do motor. `smoke_updated_game.py` registra os testes curtos de mapa; depende de uma instalação de teste e de um save local apenas para entrar no caminho nativo de geração. `update_mine_gatherer_limit.py` e `test_mine_limit_native.py` registram o aumento de 6 para 12 coletores por mina (`dbworld.dat` e `dbcivpowers.dat`) e sua validação nativa nos dois jogos. Esses arquivos também são históricos, com o layout do workspace original.
-# Continuação local de mineração
+## Mineração animada e recuperação
 
 Os scripts apply_mining_animation.py, inspect_mining.py, test_gold_mining_native.py, test_gold_room_thunk.py e test_gold_mining_stress.py registram a etapa do [capítulo 17](../../docs/17-mineracao-animada-e-recuperacao.md). São ferramentas de desenvolvimento ligadas ao workspace e aos backups descritos; não substituem o instalador. A implementação C e o patch revisável estão em [archive/source/gold-mining](../source/gold-mining/README.md). O pacote 1.1.0 permanece no estado anterior a essa extensão da DLL.

@@ -1,8 +1,8 @@
 # Transportes de cenário na Siege Factory
 
-## Decisão final
+## Produção na Siege Factory
 
-Uma concessionária própria chegou a ser preparada, mas o usuário escolheu **Cargo Truck e Staff Car na Siege Factory desde a Primeira Guerra**, para todos os jogadores. A concessionária separada foi retirada.
+**Cargo Truck e Staff Car são produzidos na Siege Factory desde a Primeira Guerra**, para todos os jogadores. A primeira implementação usava uma concessionária separada, retirada quando a produção passou para a fábrica de cerco.
 
 | Elemento | Identificador |
 |---|---:|
@@ -27,7 +27,7 @@ O nó tecnológico precisa indicar o construtor correto, mas o produtor também 
 4. Compactação das listas dos produtores antigos.
 5. Posições livres 9 e 10 para os botões.
 
-A lista passou de 34 para 36 entradas no jogo base e de 35 para 37 em AoC. As tecnologias foram retiradas dos produtores antigos, incluindo Tank Factory e Single Player Settlement. O usuário confirmou os dois veículos ao lado das três unidades de cerco disponíveis na imagem da partida.
+A lista passou de 34 para 36 entradas no jogo base e de 35 para 37 em AoC. As tecnologias foram retiradas dos produtores antigos, incluindo Tank Factory e Single Player Settlement. Vilburgot confirmou os dois veículos em partida ao lado das três unidades de cerco disponíveis.
 
 ## Ícones nativos
 
@@ -46,7 +46,7 @@ O campo `Transport capacity` do objeto 215 passou de quatro para **12**, nas dua
 
 ## Alcance para a IA
 
-As tecnologias estão disponíveis nos dados para todos os jogadores. Isso não demonstra que o planejador do Age of AI decidirá produzir esses veículos espontaneamente. Não foi acrescentada uma estratégia específica para treiná-los; disponibilidade e decisão estratégica são aspectos diferentes.
+As tecnologias estão disponíveis nos dados para todos os jogadores. O planejador do Age of AI não recebeu uma estratégia específica para produzi-los. Eles estão liberados nos dados, mas isso não garante que a IA vá treiná-los por conta própria.
 
 ## Atualização posterior da velocidade
 

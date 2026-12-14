@@ -1,6 +1,6 @@
 # Instalar Gold Customizations no Windows
 
-O instalador **2.2.0** instala o Age of AI com a extensão do projeto e todas as personalizações atuais sobre uma cópia inglesa GOG compatível de Empire Earth Gold. É um único EXE: **não precisa instalar Python nem o Age of AI separadamente**. Funciona offline.
+O instalador **2.2.0** reúne o Age of AI, a extensão Gold e todas as personalizações atuais em um único EXE. Ele funciona offline sobre uma cópia inglesa GOG compatível de Empire Earth Gold. **Não é preciso instalar Python nem o Age of AI separadamente**.
 
 ## Instalação pela janela
 
@@ -28,7 +28,7 @@ O pacote não inclui o jogo original, suas gravações originais ou modelos de I
 
 ## Compatibilidade
 
-O alvo é **Windows de 64 bits** com os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Outros builds, traduções ou modificações desconhecidas são recusados antes de gravar. O instalador não torna qualquer edição do jogo compatível automaticamente.
+O instalador foi preparado para **Windows de 64 bits** e os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Se encontrar outro build, tradução ou modificação desconhecida, ele para antes de gravar. Outras edições precisam de patches e testes próprios.
 
 O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.2.0. Não use o instalador antigo sobre esta nova instalação.
 
@@ -53,7 +53,7 @@ Abra novamente o mesmo EXE e selecione a **mesma pasta usada na instalação**.
 - **Verificar instalação** confere os componentes e áudios por SHA-256.
 - **Voltar versão** desfaz o último update e restaura os arquivos e o estado anterior.
 - **Recuperar operação** desfaz uma operação interrompida, quando houver um diário pendente.
-- **Desinstalar** restaura o backup original da primeira instalação e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação para para você preservar sua edição.
+- **Desinstalar** restaura o backup original da primeira instalação e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação é interrompida para preservar a edição.
 
 A verificação usa a versão instalada, inclusive depois de um retorno. O estado e os backups ficam em `.ee-gold-customizations` dentro da pasta escolhida. Guarde essa pasta enquanto quiser manter a opção de restauração. Logs criados pelo próprio jogo e pastas vazias podem permanecer.
 
@@ -73,7 +73,7 @@ O mesmo executável aceita argumentos, sem Python:
 .\EmpireEarthGoldCustomizations-Setup-2.2.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
 ```
 
-O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Automação deve aguardar o processo terminar e conferir seu código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.
+O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Ao automatizar a instalação, aguarde o processo terminar e confira o código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.
 
 Os antigos ZIPs 1.1.0 e de áudio permanecem como snapshots históricos. O ZIP de áudio contém somente mídia e não instala o mod. Consulte [arquitetura, recuperação, fontes e testes do novo instalador](docs/19-instalador-windows.md).
 

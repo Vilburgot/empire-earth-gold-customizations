@@ -37,7 +37,7 @@ a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d
 
 O checkout de pesquisa consultado estava no commit `294da535444088b37c7a498ff1f6c20534f0ebc0`. Isso não identifica a DLL instalada: a release informa o commit de build `8d02648a5abdd3125960c59b0f96c41cfd347b43`. Não foi compilada uma DLL substituta a partir do checkout de pesquisa.
 
-Esta é uma verificação histórica, não uma promessa de que 0.2 será a versão mais recente quando alguém ler a documentação.
+A versão 0.2 era a release disponível nessa verificação. As atualizações posteriores estão registradas no histórico do projeto.
 
 ## Limite de memória
 
@@ -49,4 +49,4 @@ O OpenEE64 foi considerado como uma arquitetura diferente, mas não houve migra�
 
 ## Conversação com IA local
 
-A conversa com uma IA local foi mencionada no histórico, mas não foi configurada uma integração de conversação nesta tarefa. Isso é diferente das respostas sonoras das unidades: o pacote de WAVs usa arquivos prontos e não consulta um modelo de linguagem ou sintetizador durante a partida.
+O projeto não inclui conversa com uma IA local. As respostas das unidades são arquivos WAV prontos; durante a partida, o jogo não consulta um modelo de linguagem nem um sintetizador de voz.

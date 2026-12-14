@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "84d57ba1ac1c4d343e266d1f35bc22e5b83fae80",
+  "scope": "Project documentation and public release descriptions",
+  "markdown_documents_reviewed": 36,
+  "markdown_sections_reviewed": 217,
+  "markdown_documents_changed": 28,
+  "release_descriptions_reviewed": 5,
+  "release_sections_reviewed": 9,
+  "changed_documents": [
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "HANDOFF.md",
+    "INSTALL.md",
+    "README.md",
+    "archive/scripts/README.md",
+    "archive/source/gold-initiative/README.md",
+    "archive/source/gold-mining/README.md",
+    "docs/01-historico.md",
+    "docs/02-desempenho-e-memoria.md",
+    "docs/03-cidadaos-e-civilizacoes.md",
+    "docs/04-transportes.md",
+    "docs/05-elite-units-department.md",
+    "docs/07-vozes.md",
+    "docs/09-validacao.md",
+    "docs/10-restauracao.md",
+    "docs/11-publicacao.md",
+    "docs/12-reprodutibilidade.md",
+    "docs/13-atualizacao-772db66-e-staff-car.md",
+    "docs/14-instalador-distribuivel.md",
+    "docs/15-limite-12-aldeoes-por-mina.md",
+    "docs/16-rock-thrower-minerador.md",
+    "docs/17-mineracao-animada-e-recuperacao.md",
+    "docs/18-vozes-dos-aldeoes.md",
+    "docs/19-instalador-windows.md",
+    "docs/20-atualizacoes-manuais.md",
+    "docs/21-initiative-search-range.md",
+    "packages/README.md"
+  ],
+  "releases": [
+    "setup-v2.2.0",
+    "setup-v2.1.0",
+    "setup-v2.0.0",
+    "snapshot-2026-12-13",
+    "addon-v1.0.0"
+  ],
+  "preserved": [
+    "fenced_code",
+    "inline_code",
+    "link_targets",
+    "direct_quotes"
+  ],
+  "unchanged": [
+    "game files",
+    "source code",
+    "generated test data",
+    "published installer assets",
+    "canonical license texts"
+  ],
+  "repository_verifier_passed": true,
+  "issues_found": 0,
+  "wiki_enabled": false,
+  "published_release_texts": [
+    {
+      "tag": "setup-v2.2.0",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.2.0",
+      "body_sha256": "3e2b9e034b12d06d28910a48d41c76008f9f2d79f5d7d5121473c058d54fe559",
+      "assets_unchanged": true,
+      "public_text_verified": true
+    },
+    {
+      "tag": "setup-v2.1.0",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.1.0",
+      "body_sha256": "16c302b949897e15f3be33908981c0cea2e012680fbaa92aa4f1d02a7a91808c",
+      "assets_unchanged": true,
+      "public_text_verified": true
+    },
+    {
+      "tag": "setup-v2.0.0",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/setup-v2.0.0",
+      "body_sha256": "5e36efd129ae352dfb2a25d938e46d78b3278a771c11008e6910f50ba3598f0d",
+      "assets_unchanged": true,
+      "public_text_verified": true
+    },
+    {
+      "tag": "snapshot-2026-12-13",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/snapshot-2026-12-13",
+      "body_sha256": "c43393908a29346c8c4e525ad3198b87ae14d5a176a26d55e490c847c63713ec",
+      "assets_unchanged": true,
+      "public_text_verified": true
+    },
+    {
+      "tag": "addon-v1.0.0",
+      "url": "https://github.com/Vilburgot/empire-earth-gold-customizations/releases/tag/addon-v1.0.0",
+      "body_sha256": "5e32215ce46ed49f6e463a05c5a93b0826f9dc1de88a242c3f4c80c1190386a6",
+      "assets_unchanged": true,
+      "public_text_verified": true
+    }
+  ]
+}

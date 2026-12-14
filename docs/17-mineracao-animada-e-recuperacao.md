@@ -1,22 +1,22 @@
-# Mineração animada e recuperação de trabalhadores — desenvolvimento local
+# Mineração animada e recuperação de trabalhadores
 
-Esta etapa continua o handoff do Antigravity de 13/12/2026. O usuário confirmou que as alterações funcionaram e autorizou sua consolidação em um commit local. Não está publicada nem incluída na release pública addon-v1.0.0. Os testes, a confirmação do usuário e os limites estão registrados abaixo.
+Esta etapa deu continuidade ao trabalho do Antigravity em 13/12/2026. A mineração animada e a recuperação de trabalhadores passaram pelos testes e pela avaliação em partida antes do commit local. Não faziam parte da release addon-v1.0.0; foram incorporadas depois ao instalador completo. Os resultados e limites dessa etapa estão registrados aqui.
 
-## Pedidos e estado herdado
+## Ponto de partida
 
-O Rock Thrower, objeto 170, já havia recebido classe de cidadão, script Citizen, capacidade de carga 10 e taxas de coleta de pedra, ouro e ferro. O usuário confirmou a coleta, mas relatou ausência de animação. A etapa anterior aumentou o limite normal de mineração para 12 e deixou o Advanced Mining também em 12.
+O Rock Thrower, objeto 170, já havia recebido classe de cidadão, script Citizen, capacidade de carga 10 e taxas de coleta de pedra, ouro e ferro. Vilburgot confirmou a coleta em partida e relatou que faltava a animação. A etapa anterior aumentou o limite normal de mineração para 12 e deixou o Advanced Mining também em 12.
 
-O pedido atual é manter o combate do atirador, completar a animação de mineração, separar o limite normal 12 do bônus 16 e recuperar aldeões que não executam suas ordens de coleta. Aldeões homens ociosos por bastante tempo devem procurar minerais num raio aproximado de 20% do mapa.
+A implementação precisava manter o combate do atirador, completar a animação de mineração, separar o limite normal 12 do bônus 16 e recuperar aldeões que não executam suas ordens de coleta. Também foi acrescentada a procura de minerais por aldeões homens ociosos num raio aproximado de 20% do mapa.
 
 ## Justificativa de design
 
-O Rock Thrower recebe um papel duplo de combatente e coletor de minerais. Na proposta narrativa desta modificação, sua força física, desenvolvida no manejo e arremesso de pedras, também serve à extração e ao transporte de pedra, ouro e ferro. Suas habilidades aguçadas de caça representam coordenação, atenção ao terreno e capacidade de reconhecer e aproveitar materiais do ambiente. Assim, sua experiência pode ser reaproveitada em trabalho produtivo quando a colônia precisa de recursos, preservando sua utilidade depois que unidades militares mais avançadas chegam ao campo de batalha.
+O Rock Thrower continua sendo combatente e também pode coletar minerais. A justificativa é aproveitar a força que ele já usa para manejar e arremessar pedras na extração e no transporte de pedra, ouro e ferro. A caça também exige coordenação e atenção ao terreno, habilidades que combinam com a procura de materiais. Esse segundo papel mantém a unidade útil à colônia depois que tropas mais avançadas passam a ocupar seu lugar no combate.
 
-Essa versatilidade depende da decisão do jogador: o atirador continua disponível para combate e recebe uma ordem explícita para minerar. O trabalho usa as taxas de coleta e a carga de 10 documentadas nesta etapa. As referências à força e à caça são uma justificativa de design para esse reaproveitamento, sem acrescentar uma nova rotina automática de caça ou de coleta de alimentos.
+O jogador decide quando usar o atirador para minerar, por meio de uma ordem direta. Ele mantém o combate, as taxas de coleta e a carga de 10 documentadas aqui. A referência à caça explica a escolha de design; não foi criada uma rotina automática de caça ou coleta de alimentos.
 
-A busca automática dos aldeões homens representa uma iniciativa de abastecimento voltada à subsistência de sua localidade. Durante períodos sem tarefa, eles podem contribuir com pedra para construções, ouro para a economia e ferro para ferramentas e defesa, sustentando a continuidade da colônia. O intervalo de 30 segundos evita reagir a pausas curtas, enquanto o raio de 20% do mapa mantém essa iniciativa próxima da comunidade. A preferência por minas descobertas, acessíveis no mesmo continente e com vagas liga a intenção de ajudar às condições reais de trabalho.
+Os aldeões homens ociosos procuram minérios para ajudar na subsistência da colônia: pedra para construir, ouro para a economia e ferro para ferramentas e defesa. Eles esperam 30 segundos, para não reagir a pausas curtas, e procuram num raio de 20% do mapa. Só consideram minas descobertas, com vagas e acesso pelo mesmo continente.
 
-O papel automático masculino é uma escolha de design solicitada para este mod. As aldeãs continuam disponíveis para as tarefas atribuídas pelo jogador; suas ordens de mineração também se beneficiam da recuperação de trabalho parado. Ordens existentes e cotas por mina têm prioridade sobre a iniciativa automática.
+A automação restrita aos homens é uma escolha de design deste mod. As aldeãs continuam disponíveis para as tarefas atribuídas pelo jogador; suas ordens de mineração também se beneficiam da recuperação de trabalho parado. Ordens existentes e cotas por mina têm prioridade sobre a iniciativa automática.
 
 ## Animação
 
@@ -36,7 +36,7 @@ Foi experimentado aumentar Square occupied dos minerais do AoC para 2 e depois 3
 
 A solução validada altera em memória a contagem de posições no AoC: na instrução 0x6237F6, somente para minerais 4/5/6 e jogador com cota de pelo menos 16, o cálculo passa de 2 × laterais + diagonais para 2 × (laterais + diagonais). A comparação posterior com a cota e o desconto dos obstáculos permanecem nativos. O instalador do gancho verifica os seis bytes originais antes de ativá-lo. O tamanho, a área ocupada, a colisão e o gráfico das minas permanecem originais. O jogo base e a mineração normal de 12 não recebem esse cálculo ampliado.
 
-## Recuperação em desenvolvimento
+## Recuperação de ordens de mineração
 
 O código local acrescenta uma rotina executada no ponto seguro da simulação, sem thread externa alterando o estado. Uma passagem por segundo acompanha mudanças de posição, carga e ordem. Repete uma mineração sem progresso por 12 segundos, com intervalo mínimo de 10 segundos entre tentativas, se a mina ainda tiver recursos e vaga.
 
@@ -82,6 +82,6 @@ Uma verificação adicional iniciou 250 cidadãos, 125 homens e 125 mulheres, na
 
 O manifesto local foi atualizado para 35 arquivos e o verificador também confere as 140 vozes em cada jogo. O pacote 1.1.0 continua registrando a etapa anterior; não foi regenerado nem publicado para esta extensão da DLL. Os [fontes e o patch local sobre 772db66](../archive/source/gold-mining/README.md) permitem revisar a implementação.
 
-Em 13/12/2026, o usuário confirmou o funcionamento com “deu tudo certo” e autorizou o commit de todas as mudanças locais. Essa confirmação encerra a pendência de avaliação visual pelo usuário registrada no desenvolvimento. A [confirmação registrada](../reports/user-validation-mining.json) distingue essa aceitação dos resultados automatizados.
+Em 13/12/2026, Vilburgot confirmou o funcionamento com “deu tudo certo” e aprovou o commit das mudanças locais. A confirmação encerrou a avaliação visual pendente nessa etapa. A [confirmação registrada](../reports/user-validation-mining.json) distingue essa aceitação dos resultados automatizados.
 
-Observação prolongada em partidas e saves continua sendo útil. Não foram validados multiplayer, campanhas inteiras ou compatibilidade com outras revisões do Age of AI. Caminhos bloqueados, minas esgotadas e ausência de vagas não podem ser convertidos em trabalho garantido por esta rotina. A restrição herdada do Rock Thrower aceitar comida/madeira com taxa zero permanece; somente os três minerais têm rendimento configurado. O commit local autorizado não publica uma release nem atualiza o pacote distribuível.
+Observação prolongada em partidas e saves continua sendo útil. Não foram validados multiplayer, campanhas inteiras ou compatibilidade com outras revisões do Age of AI. Caminhos bloqueados, minas esgotadas e ausência de vagas não podem ser convertidos em trabalho garantido por esta rotina. A restrição herdada do Rock Thrower aceitar comida/madeira com taxa zero permanece; somente os três minerais têm rendimento configurado. O commit dessa etapa ainda não alterava a release nem o pacote distribuível.

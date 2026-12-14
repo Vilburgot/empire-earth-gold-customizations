@@ -1,6 +1,6 @@
 # Contribuir com Gold Customizations
 
-O projeto aceita correções, novas unidades, ajustes de balanceamento, falas, traduções, documentação e melhorias de instalação. É permitido criar forks e incrementar o código conforme a [GPL-3.0](LICENSE), preservando as licenças e os créditos dos componentes incorporados.
+Você pode contribuir com correções, unidades, balanceamento, falas, traduções, documentação ou melhorias no instalador. Também pode criar um fork e modificar o código conforme a [GPL-3.0](LICENSE), mantendo as licenças e os créditos dos componentes usados.
 
 ## Fluxo de contribuição
 
@@ -9,13 +9,13 @@ O projeto aceita correções, novas unidades, ajustes de balanceamento, falas, t
 3. Documente o comportamento, a compatibilidade e os limites da mudança.
 4. Teste em uma cópia separada do jogo e envie um pull request com os resultados.
 
-Descreva o projeto e as alterações diretamente: o que mudou, como foi implementado e como foi testado. Evite relatos de conversa, pedidos individuais ou autorizações como apresentação técnica.
+Ao descrever uma mudança, explique o problema, o que o código faz e como foi testado. A documentação deve fazer sentido para quem não acompanhou as conversas do desenvolvimento.
 
 ## Arquivos aceitos
 
 Inclua código, documentação, manifestos, relatórios sanitizados, deltas e novos recursos cuja distribuição seja permitida. Não envie executáveis originais do jogo, SSA, bancos completos, saves pessoais, credenciais, pesos de modelos ou gravações originais usadas como referência.
 
-O instalador é publicado nos assets de release; o histórico Git mantém fontes, ferramentas e evidências. Os recursos de terceiros conservam seus próprios avisos. Contribuições de código original devem estar sob a licença do projeto; declare a origem e a licença de qualquer novo componente externo.
+O instalador fica nos arquivos anexos de cada release. O repositório guarda as fontes, ferramentas e os resultados dos testes. Os recursos de terceiros conservam seus próprios avisos. Contribuições de código original devem estar sob a licença do projeto; declare a origem e a licença de qualquer novo componente externo.
 
 ## Compatibilidade e testes
 

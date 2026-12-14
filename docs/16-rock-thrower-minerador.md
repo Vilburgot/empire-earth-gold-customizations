@@ -1,8 +1,8 @@
 # Rock Thrower com coleta de pedra, ouro e ferro
 
-## Pedido
+## Primeira implementação
 
-Em 13/12/2026 o usuário pediu que o soldado atirador de pedras da Idade da Pedra, que fica fraco com o tempo, ganhasse uma função extra: coletar pedra, ouro e ferro. A alteração é local e **não foi publicada**.
+A primeira implementação, em 13/12/2026, deu ao Rock Thrower da Idade da Pedra uma segunda função: coletar pedra, ouro e ferro. Isso permite aproveitá-lo depois que perde espaço no combate. Este capítulo registra o estado inicial, ainda local e sem animação de mineração.
 
 ## Unidade e causa técnica
 
@@ -33,9 +33,9 @@ Arquivos: `work/update_rock_thrower_miner.py`, `outputs/Rock-Thrower-minerador.j
 
 Snapshot: `backup-rock-thrower-miner-20261213-155510` (EXEs e `dbobjects.dat` das duas versões). Restauração: `outputs/Restaurar-antes-do-Rock-Thrower-minerador.ps1`, que confere os hashes. Os EXEs não foram modificados nesta etapa.
 
-## Validação — o que foi e o que não foi provado
+## Validação da primeira implementação
 
-Provado (`outputs/Validacao-Rock-Thrower-minerador.json`): nas duas versões, o jogo abre com o banco novo, passa nas 4332 (base) e 4295 (AoC) verificações nativas, aceita criar 5 unidades do tipo 170 e encerra com código 0, com o save de origem intacto.
+O teste inicial (`outputs/Validacao-Rock-Thrower-minerador.json`) confirmou que, nas duas versões, o jogo abre com o banco novo, passa nas 4332 (base) e 4295 (AoC) verificações nativas, aceita criar 5 unidades do tipo 170 e encerra com código 0, com o save de origem intacto.
 
 **Não provado:** a coleta em si. Não existe comando de teste que ordene `EEUGGather`, e a contagem lida logo após a criação ainda não mostrava as unidades. É preciso testar em partida.
 
@@ -51,9 +51,9 @@ Provado (`outputs/Validacao-Rock-Thrower-minerador.json`): nas duas versões, o 
 
 Crie uma partida em Idade da Pedra, treine Rock Throwers, selecione um grupo e clique com o botão direito numa mina de pedra, ouro ou ferro. Confira se carregam e entregam no Town Center, se a quantidade por mina respeita o limite de 12 e se ainda atacam quando atacados.
 
-## Atualização: teste do usuário
+## Teste em partida
 
-O usuário confirmou que a coleta funciona (carga de 10), mas **não há animação ao minerar**: a unidade fica parada diante da mina. Causa provável e opções de correção em [HANDOFF.md](../HANDOFF.md), seção 3.
+Vilburgot confirmou em partida a coleta com carga de 10, mas **sem animação de mineração**: a unidade ficava parada diante da mina. Causa provável e opções de correção em [HANDOFF.md](../HANDOFF.md), seção 3.
 
 ## Continuação local
 

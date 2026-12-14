@@ -1,8 +1,8 @@
 # Limite de 12 aldeões por mina de ouro, pedra e ferro
 
-## Solicitação e diagnóstico do motor
+## Diagnóstico do motor
 
-Em 13/12/2026, o usuário solicitou aumentar de **6 para 12** o limite de aldeões simultâneos por mina na coleta de **ouro, pedra e ferro**, mantendo toda a documentação sincronizada localmente sem publicação imediata no GitHub.
+Em 13/12/2026, o limite de aldeões simultâneos por mina de **ouro, pedra e ferro** passou de **6 para 12**. A alteração e os testes foram documentados localmente antes da publicação.
 
 A inspeção dos bancos `dbobjects.dat` e `dbworld.dat`, dos executáveis (`Empire Earth.exe` e `EE-AOC.exe`) e do código-fonte do Age of AI (`0.3-dev`, commit `772db66`) demonstrou que o teto original de 6 coletores **não é um atributo individual de cada objeto de mina** em `dbobjects.dat`:
 
@@ -28,7 +28,7 @@ A desmontagem do aplicador de poderes de civilização do AoC (`0x6832A3`, despa
 
 No `dbcivpowers.dat` original do AoC, o registro **Advanced Mining** (`índice 9`, `ID = 47`, string `32827`) possuía `Set amount = 7` (pensado para subir o padrão antigo de `6` para `7`). Com o novo padrão global de `12` e orçamento de 1.000 pontos de civilização, escolher **Advanced Mining** reduziria o limite do jogador de **12 para 7** caso `Set amount` permanecesse em `7`.
 
-Para impedir essa regressão, `Set amount` de `Advanced Mining` em `Data/db/dbcivpowers.dat` do AoC também foi alinhado para **`12`**. Como o teto geométrico físico de uma mina `1×1` desimpedida em `HasOpenGatherSlot` já é `12`, o valor `12` preserva exatamente o limite máximo sem criar promessa superior às vagas físicas do perímetro.
+Para impedir essa regressão, `Set amount` de `Advanced Mining` em `Data/db/dbcivpowers.dat` do AoC também foi alinhado para **`12`**. Como o teto geométrico físico de uma mina `1×1` desimpedida em `HasOpenGatherSlot` já é `12`, o valor `12` preserva exatamente o limite máximo sem exceder as vagas físicas do perímetro.
 
 ## Alterações binárias aplicadas
 
@@ -74,4 +74,4 @@ Foram executadas partidas *headless* reais nos dois motores (`Empire Earth.exe` 
 
 - [Alterações binárias e hashes dos bancos](../reports/mine-gatherer-limit-12.json).
 - [Validação nativa em partida real (EE e AoC)](../reports/mine-limit-12-native-validation.json).
-- O instalador distribuível local e seus 24 deltas BSDIFF40 foram atualizados para a versão **`1.1.0`** (`packages/empire-earth-gold-customizations-addon-1.1.0.zip`), aceitando tanto arquivos limpos quanto atualização sobre a `1.0.0`, sem envio ao GitHub até autorização explícita do usuário.
+- O instalador distribuível local e seus 24 deltas BSDIFF40 foram atualizados para a versão **`1.1.0`** (`packages/empire-earth-gold-customizations-addon-1.1.0.zip`), aceitando tanto arquivos limpos quanto atualização sobre a `1.0.0`, ainda sem publicação no GitHub naquela etapa.

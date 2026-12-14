@@ -4,7 +4,7 @@
 
 Implementado na instalação de **Art of Conquest**. A civilização precisa escolher o bônus em **Available Bonuses**. O prédio fica disponível da Idade Média à Era Espacial e produz unidades especiais mediante recursos, respeitando suas épocas.
 
-A aparência inicial de fábrica foi substituída, a pedido do usuário, pela **Tower of London**, objeto especial de cenário normalmente indisponível para construção. O objeto novo mantém sua própria identidade, produção e condições de desbloqueio.
+A aparência inicial de fábrica foi substituída pela **Tower of London**, objeto especial de cenário normalmente indisponível para construção. O objeto novo mantém sua própria identidade, produção e condições de desbloqueio.
 
 | Elemento | Valor final |
 |---|---|
@@ -39,9 +39,9 @@ Foram clonados 100 nós de produção, preservando os originais:
 | Dock | 6 |
 | Space Dock | 2 |
 
-O [catálogo completo](../catalogs/unidades-especiais.md) lista IDs, nomes internos, épocas, tecnologias, produtores e custos. Unidades aéreas, navais e espaciais continuam em produtores adequados; o mesmo bônus não implica colocar um navio em terreno terrestre.
+O [catálogo completo](../catalogs/unidades-especiais.md) lista IDs, nomes internos, épocas, tecnologias, produtores e custos. Unidades aéreas, navais e espaciais continuam em produtores adequados; navios, por exemplo, são produzidos no Dock, e não no prédio terrestre.
 
-A seleção procurou unidades ligadas a cenário ou poderes, com saúde, movimento, propriedade e tipo compatíveis com unidades. Objetos estáticos, bandeiras, câmeras, artefatos e construções foram excluídos. Também foi exigido um botão nativo reutilizável. **As 100 entradas não são uma garantia de expor todo objeto oculto possível do jogo.**
+A seleção procurou unidades ligadas a cenário ou poderes, com saúde, movimento, propriedade e tipo compatíveis com unidades. Objetos estáticos, bandeiras, câmeras, artefatos e construções foram excluídos. Também foi exigido um botão nativo reutilizável. O catálogo reúne 100 entradas selecionadas; outros objetos ocultos podem ter ficado de fora.
 
 Cada clone recebe a tecnologia 1929 como requisito e perde a restrição de cenário. A primeira época é no mínimo a Idade Média e respeita as limitações práticas do produtor. Custos originais não nulos foram preservados. Quando não havia custo aproveitável, foram aplicados os valores-base definidos no script histórico. O tempo de produção foi limitado a 30–120 s na clonagem.
 
@@ -63,4 +63,4 @@ O atributo 36 era tratado como um percentual e usava `Placeholder9`. Duas rotina
 
 Um campo vazio na linha serializada fez o menu perder a leitura de opções seguintes. Um espaço restabeleceu a leitura, mas causou recuo no nome. O resultado final restaura a serialização nativa e usa o caminho visual de poderes especiais para limpar o prefixo **depois de ler a linha**. O identificador salvo não é simplesmente trocado por 61 para mudar a aparência.
 
-O usuário confirmou o funcionamento do prédio e, depois, a grafia sem espaço adicional. O limite de uma sede é descrito separadamente.
+Vilburgot confirmou em partida o funcionamento do prédio e, depois, o nome sem espaço adicional. A regra de uma sede por jogador está no capítulo seguinte.

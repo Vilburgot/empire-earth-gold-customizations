@@ -1,12 +1,12 @@
 # Instalador Windows completo
 
-A versão atual é 2.1.0, com [atualização manual, retorno de versão e recuperação](20-atualizacoes-manuais.md). A arquitetura abaixo registra a base de instalação introduzida em 2.0.0; a política anterior de desinstalar antes de trocar versão foi substituída para instalações gerenciadas2.0+ pelo novo fluxo.
+A versão 2.1.0 acrescentou [atualização manual, retorno de versão e recuperação](20-atualizacoes-manuais.md). A arquitetura abaixo registra a base de instalação introduzida em 2.0.0; a política anterior de desinstalar antes de trocar versão foi substituída para instalações gerenciadas 2.0+ pelo novo fluxo.
 
 ## Resultado e origem
 
 O instalador anterior exigia Python e o Age of AI já instalado. Também não incluía mineração animada nem as 80 novas falas. O novo EXE reúne o runtime Python, a janela de instalação, a build fixada do Age of AI com a extensão Gold, 27 patches diferenciais e 220 WAVs. Não precisa de internet nem de modelos de IA no computador de destino.
 
-O usuário fornece a instalação legítima do jogo. Não são distribuídos EXEs originais, bancos completos, SSA, saves, referências de voz ou pesos de modelos. O fluxo e a compatibilidade estão no [guia atual](../INSTALL.md). Os snapshots antigos continuam preservados e não devem ser reaplicados sobre a etapa atual.
+É preciso ter uma instalação legítima do jogo. Não são distribuídos EXEs originais, bancos completos, SSA, saves, referências de voz ou pesos de modelos. O fluxo e a compatibilidade estão no [guia atual](../INSTALL.md). Os snapshots antigos continuam preservados e não devem ser reaplicados sobre a etapa atual.
 
 ## Compatibilidade e componentes
 
@@ -16,11 +16,11 @@ O Age of AI incluído é 772db66 mais a extensão Gold de mineração. SHA-256 d
 
 O AoC herda alguns recursos do jogo base; mesmo escolhendo somente AoC, a pasta base deve estar acessível quando contiver o recurso original necessário. Uma versão anterior do complemento com EXEs diferentes exige desinstalação antes da nova instalação. Uma instalação manual já no estado final é reconhecida, mas arquivos apenas encontrados prontos não são adotados como se tivessem backup.
 
-Os limites dos capítulos próprios continuam válidos: 250 cidadãos nos mapas originais ampliados, teto100 no gerador próprio do Age of AI, até4GiB de espaço virtual nos EXEs x86 com LAA e diferenças de conteúdo entre base/AoC. O empacotamento de64bits não converte o jogo em64bits.
+Os limites dos capítulos próprios continuam válidos: 250 cidadãos nos mapas originais ampliados, teto 100 no gerador próprio do Age of AI, até 4 GiB de espaço virtual nos EXEs x86 com LAA e diferenças de conteúdo entre base/AoC. O empacotamento de 64 bits não converte o jogo em 64 bits.
 
 ## Interface e execução
 
-A janela tenta localizar a coleção Gold em caminhos comuns e entradas de desinstalação do Windows. O usuário também pode escolher a pasta. Oferece seleção dos jogos, perfil opcional de efeitos reduzidos, conferência sem gravação, instalação, verificação e desinstalação. Uma thread de trabalho mantém a janela responsiva; os controles e o fechamento são bloqueados durante uma operação.
+A janela tenta localizar a coleção Gold em caminhos comuns e entradas de desinstalação do Windows. Também é possível escolher a pasta manualmente. Oferece seleção dos jogos, perfil opcional de efeitos reduzidos, conferência sem gravação, instalação, verificação e desinstalação. Uma thread de trabalho mantém a janela responsiva; os controles e o fechamento são bloqueados durante uma operação.
 
 Os argumentos CLI permitem automação e relatório JSON no mesmo EXE. Não há execução de Python externo. O instalador chama tasklist para conferir os processos e usa os leitores BSDIFF40/SSA existentes do projeto. Não muda volume, resolução, preferência de GPU ou arquivos pessoais do mantenedor.
 
@@ -42,12 +42,12 @@ As 220 falas são sintéticas. As referências originais e os modelos permanecem
 
 ## Build e testes
 
-Ferramenta de build: `tools/build_windows_setup.py`. Ambiente: Python3.15.1 x64, PyInstaller6.22.3 e bsdiff4 1.4.4. O script usa o workspace documentado, os backups vanilla e a árvore modificada do Age of AI. Não escreve no jogo. Empacota a DLL já compilada e validada, conferida por hash; não recompila C silenciosamente.
+Ferramenta de build: `tools/build_windows_setup.py`. Ambiente: Python 3.15.1 x64, PyInstaller 6.22.3 e bsdiff4 1.4.4. O script usa o workspace documentado, os backups vanilla e a árvore modificada do Age of AI. Não escreve no jogo. Empacota a DLL já compilada e validada, conferida por hash; não recompila C silenciosamente.
 
 O EXE resultante é executado em fixtures separadas, com PATH sem Python. São verificados instalação vanilla sem Age of AI, conferência sem escrita, arquivos desconhecidos, repetição idempotente, hashes de todos os componentes, proteção de edição posterior, desinstalação exata, seleção individual dos jogos, perfil opcional e atualização/restauração do Age of AI0.2. Uma falha de gravação simulada testa o rollback do mesmo motor-fonte.
 
 O teste nativo inicia a fixture instalada pelo EXE nos dois motores, adicionando os pré-requisitos originais do jogo legítimo, sem substituir arquivos gerenciados. As primeiras fixtures estavam incompletas: faltavam scripts e plugins originais do Miles em redist/win32. Sem esses drivers de áudio, o mixer do jogo encerrava antes da partida. Os pré-requisitos foram completados antes da validação final; a DLL e os patches do mod não precisaram de correção para essa falha. Não se distribuem esses originais no instalador.
 
-Os relatórios finais registram [build](../reports/windows-setup-build.json), [testes do EXE](../reports/windows-setup-tests.json), [jogo base](../reports/windows-setup-native-ee.json) e [AoC](../reports/windows-setup-native-aoc.json). O hash do EXE testado deve coincidir com o da build. Os testes de interface verificam construção, comandos e estados dos controles; não equivalem a revisão visual. Não se declara validação de atuação/pronúncia por ouvido, campanhas longas ou multiplayer.
+Os relatórios finais registram [build](../reports/windows-setup-build.json), [testes do EXE](../reports/windows-setup-tests.json), [jogo base](../reports/windows-setup-native-ee.json) e [AoC](../reports/windows-setup-native-aoc.json). O hash do EXE testado deve coincidir com o da build. Os testes de interface verificam construção, comandos e estados dos controles; não equivalem a revisão visual. A atuação e a pronúncia não foram avaliadas por ouvido nesses testes; campanhas longas e multiplayer também não foram testados.
 
 O EXE não tem assinatura digital e o Windows pode indicar editor desconhecido. SHA-256 permite comparar o download com o publicado, mas não equivale a assinatura digital. O pacote não solicita privilégios de administrador automaticamente; escolha uma pasta com permissão de gravação.

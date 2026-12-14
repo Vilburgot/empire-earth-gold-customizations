@@ -23,7 +23,7 @@ Desligar Initiative não cancela um trabalho em andamento, não impede ordens di
 
 ## Regras de trabalho preservadas
 
-A procura automática continua restrita aos homens do jogador humano, no modo já suportado de um único jogador humano. Conserva a espera de 30 segundos de ociosidade, a ausência de ordens e de carga, o intervalo entre tentativas, a exploração prévia do recurso, a conectividade do terreno e a disponibilidade de vaga na mina. O raio maior não revela recursos desconhecidos nem ignora água ou cotas.
+A procura automática funciona para os aldeões homens em partidas com um único jogador humano. Conserva a espera de 30 segundos de ociosidade, a ausência de ordens e de carga, o intervalo entre tentativas, a exploração prévia do recurso, a conectividade do terreno e a disponibilidade de vaga na mina. O raio maior não revela recursos desconhecidos nem ignora água ou cotas.
 
 A cota normal de 12 trabalhadores e o Advanced Mining de 16 no AoC permanecem iguais. A recuperação de uma ordem manual sem progresso continua usando a regra de 12 segundos. O Rock Thrower mantém mineração animada e combate; as 220 falas, os transportes, o Elite Units Department e os demais bancos não foram alterados nesta etapa.
 
@@ -55,7 +55,7 @@ Os testes utilizaram cópias isoladas e a DLL final. Os eventos dos botões fora
 - Interface e preferências mantidas nas 14 épocas do base e 15 do AoC.
 - Save sem o novo bloco carregando com ON / 20%.
 
-Relatórios: [Empire Earth](../reports/initiative-native-ee.json) e [Art of Conquest](../reports/initiative-native-aoc.json). Foram aprovadas 4.332/4.295 verificações do código nativo. A inspeção visual confirmou os textos e o posicionamento sem encobrir os atributos. Não se declara teste de multiplayer ou de partidas prolongadas a partir destes resultados.
+Relatórios: [Empire Earth](../reports/initiative-native-ee.json) e [Art of Conquest](../reports/initiative-native-aoc.json). Foram aprovadas 4.332/4.295 verificações do código nativo. A inspeção visual confirmou os textos e o posicionamento sem encobrir os atributos. Multiplayer e partidas prolongadas não foram testados.
 
 Exemplos após desligar Initiative pelo botão; o alcance permanece no padrão de 20%:
 

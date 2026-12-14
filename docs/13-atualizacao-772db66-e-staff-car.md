@@ -1,12 +1,12 @@
 # Atualização para o código 772db66 e Staff Car 18–21
 
-## Solicitação e versão disponível
+## Versão adotada
 
-Em 13/12/2026, o usuário pediu a atualização do Age of AI preservando as personalizações e, durante o trabalho, acrescentou a alteração da velocidade do Staff Car.
+Em 13/12/2026, o Age of AI foi atualizado sem substituir as personalizações existentes. A mesma etapa aumentou a velocidade do Staff Car e acrescentou suas melhorias.
 
 A consulta à página de releases e à API do GitHub mostrou que a release publicada continuava sendo **0.2**, com arquivos de 09/12/2026. Entretanto havia alterações posteriores no ramo principal. O changelog desse código identifica a próxima versão como **0.3, ainda não lançada**.
 
-Por isso a atualização instalada é uma **compilação local de desenvolvimento**, não uma suposta release oficial 0.3:
+Por isso a atualização instalada é uma **compilação local de desenvolvimento**, anterior à release oficial 0.3:
 
 ```text
 commit: 772db66e123b97fc28ab66b9117756e6898ca398
@@ -26,7 +26,7 @@ Foi criado um snapshot de **434 arquivos, aproximadamente 90,35 MB**, incluindo 
 backup-update-0.3-dev-20261213-132651
 ```
 
-O manifesto e a lista dos arquivos acrescentados permitem recuperar o conjunto anterior. O procedimento de restauração também desfaz o novo ajuste de velocidade do carro, retornando ao estado anterior a esta tarefa. Uma referência sanitizada está em `archive/restoration/Restaurar-antes-da-atualizacao-0.3.ps1`; o script operacional e os backups permanecem locais.
+O manifesto e a lista dos arquivos acrescentados permitem recuperar o conjunto anterior. O procedimento de restauração também desfaz o novo ajuste de velocidade do carro, retornando ao estado anterior à atualização. Uma referência sanitizada está em `archive/restoration/Restaurar-antes-da-atualizacao-0.3.ps1`; o script operacional e os backups permanecem locais.
 
 ## Instalação e migração da configuração
 
@@ -77,7 +77,7 @@ O Cargo Truck não recebeu essa mudança de velocidade. Sua capacidade de 12 foi
 | Cidadãos no teste de partida | 125 + 125 | 125 + 125 |
 | Encerramento programado do teste | código 0 | código 0 |
 
-A progressão foi executada com as funções nativas de estatísticas em uma instância de teste, não apenas calculada em Python. Foram criadas estatísticas privadas temporárias para o tipo do carro e aplicados três incrementos; nenhuma unidade de uma partida do usuário foi modificada pelo teste.
+A progressão foi executada com as funções nativas de estatísticas em uma instância de teste, não apenas calculada em Python. Foram criadas estatísticas privadas temporárias para o tipo do carro e aplicados três incrementos; o teste não alterou unidades de partidas pessoais.
 
 Os testes curtos geraram mapas Continental com um jogador humano e uma IA, 250 cidadãos pedidos, limite total 4000 e encerramento em dois minutos de simulação. A contagem humana foi `32:125 480:125`, além do centro inicial. Os intervalos de autosave existentes eram dez minutos, acima da duração dos testes. Os arquivos de save usados somente para entrar no caminho de geração de mapa tiveram seus hashes preservados.
 
