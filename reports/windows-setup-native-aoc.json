@@ -1,9 +1,9 @@
 {
   "game": "Empire Earth - The Art of Conquest",
   "passed": true,
-  "sound_records": 1307,
-  "complete_generated_voice_set_loaded": 220,
-  "distinct_samples": 220,
+  "sound_records": 1313,
+  "complete_generated_voice_set_loaded": 226,
+  "distinct_samples": 226,
   "new_expansion_clips": 80,
   "all_epochs_covered": true,
   "epochs": [
@@ -414,16 +414,16 @@
       "epoch": 13,
       "sound_ids": {
         "32": [
-          1291,
-          1292,
-          1293,
-          1294
+          1307,
+          1308,
+          1309,
+          1307
         ],
         "480": [
-          1299,
-          1300,
-          1301,
-          1302
+          1310,
+          1311,
+          1312,
+          1310
         ]
       },
       "profiles": {
@@ -445,16 +445,16 @@
       "epoch": 14,
       "sound_ids": {
         "32": [
-          1291,
-          1292,
-          1293,
-          1294
+          1307,
+          1308,
+          1309,
+          1307
         ],
         "480": [
-          1299,
-          1300,
-          1301,
-          1302
+          1310,
+          1311,
+          1312,
+          1310
         ]
       },
       "profiles": {
@@ -478,5 +478,5 @@
   "save_unchanged": true,
   "playback_performed": false,
   "system_volume_changed": false,
-  "exe_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
+  "exe_sha256": "1c9cf604772aa87b6a3539751e70a7a3df711b126acc984fa424af6d9bbc42c1"
 }

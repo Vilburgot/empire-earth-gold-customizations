@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "files": 41,
+  "changed_files_protected": true,
+  "exact_original_files_restored": true,
+  "new_files_removed": true,
+  "repeated_restore_idempotent": true,
+  "installed_game_modified_by_test": false,
+  "fixture": "${WORKSPACE}\\work\\new-horizons-2.5\\restore-test-1797298640457896400"
+}

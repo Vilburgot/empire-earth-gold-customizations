@@ -188,6 +188,8 @@ def build_plan(args, manifest, games, owned=None, baseline=None):
                 raise RuntimeError('Resultado de patch inesperado: ' + item['target'])
             plan.append((key, item['target'], target, output))
         for item in manifest['audio']:
+            if key not in item.get('games', ['ee', 'aoc']):
+                continue
             source = inside(BUNDLE, 'audio/generated/' + item['file'])
             data = source.read_bytes()
             if digest(data) != item['sha256']:
@@ -249,6 +251,8 @@ def verify(args, manifest, games):
                 raise RuntimeError('Componente ausente ou diferente: ' + str(path))
             count += 1
         for item in manifest['audio']:
+            if key not in item.get('games', ['ee', 'aoc']):
+                continue
             path = inside(game, 'Data/Sounds/eevox/' + item['file'])
             if not path.is_file() or digest(path.read_bytes()) != item['sha256']:
                 raise RuntimeError('Voz ausente ou diferente: ' + str(path))

@@ -72,7 +72,7 @@ def desired(manifest, keys):
     for key in keys:
         result.update((key, row['target']) for row in manifest['games'][key]['patches'])
         result.update((key, row['target']) for row in manifest['runtime'])
-        result.update((key, 'Data/Sounds/eevox/' + row['file']) for row in manifest['audio'])
+        result.update((key, 'Data/Sounds/eevox/' + row['file']) for row in manifest['audio'] if key in row.get('games', ['ee', 'aoc']))
         result.add((key, INI))
     return result
 

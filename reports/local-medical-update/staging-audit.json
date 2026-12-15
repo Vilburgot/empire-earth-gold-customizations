@@ -1,0 +1,98 @@
+[
+  {
+    "game": "ee",
+    "passed": true,
+    "object_changes": {
+      "62": {
+        "Num techs it can build": {
+          "before": 18,
+          "after": 19
+        },
+        "dbtechtree.dat:0 #20": {
+          "before": -1,
+          "after": 10202
+        }
+      },
+      "67": {
+        "Area of effect": {
+          "before": 3.5,
+          "after": 7.0
+        }
+      },
+      "225": {
+        "Area of effect": {
+          "before": 3.5,
+          "after": 7.0
+        },
+        "Speed": {
+          "before": 4.699999809265137,
+          "after": 5.639999866485596
+        },
+        "Acceleration/Deceleration": {
+          "before": 0.20000000298023224,
+          "after": 0.24000000953674316
+        }
+      }
+    },
+    "new_unit": 630,
+    "other_original_objects_byte_identical": true,
+    "nuclear_bomber_unchanged": true,
+    "cargo_and_staff_car_preserved": true
+  },
+  {
+    "game": "aoc",
+    "passed": true,
+    "object_changes": {
+      "62": {
+        "Num techs it can build": {
+          "before": 19,
+          "after": 20
+        },
+        "dbtechtree.dat:0 #21": {
+          "before": -1,
+          "after": 10219
+        }
+      },
+      "67": {
+        "Area of effect": {
+          "before": 3.5,
+          "after": 7.0
+        }
+      },
+      "225": {
+        "Area of effect": {
+          "before": 3.5,
+          "after": 7.0
+        },
+        "Speed": {
+          "before": 4.699999809265137,
+          "after": 5.639999866485596
+        },
+        "Acceleration/Deceleration": {
+          "before": 0.20000000298023224,
+          "after": 0.24000000953674316
+        }
+      },
+      "749": {
+        "Area of effect": {
+          "before": 3.5,
+          "after": 7.0
+        }
+      },
+      "750": {
+        "Speed": {
+          "before": 2.200000047683716,
+          "after": 2.640000104904175
+        },
+        "Acceleration/Deceleration": {
+          "before": 50.0,
+          "after": 60.0
+        }
+      }
+    },
+    "new_unit": 630,
+    "other_original_objects_byte_identical": true,
+    "nuclear_bomber_unchanged": true,
+    "cargo_and_staff_car_preserved": true
+  }
+]

@@ -1,0 +1,806 @@
+--- a/dll/ai/sites.c
++++ b/dll/ai/sites.c
+@@ -171,7 +171,7 @@
+     drops_cached(pl);
+     int nd = g_drops[p].n;
+     const struct drop *d = g_drops[p].d;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     ee_zone **zb = player_get_zones_begin(pl); ee_zone **ze = player_get_zones_end(pl);
+     REPLY("P%d type %d, %d drop sites:", p, type, nd);
+     for (int i = 0; i < nd; i++) REPLY(" %d,%d%s", d[i].p.x, d[i].p.y, d[i].food ? "g" : "");
+@@ -202,7 +202,7 @@
+     drops_cached(pl);
+     aim_count(pl, pi);
+     const struct drop *d = g_drops[pi].d;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     short ref_region = unit ? (short)map_area(unit_get_tile(unit), 2) : 0;
+     ee_unit *best = NULL;
+     int best_d = 0x7FFFFFFF;
+@@ -251,6 +251,7 @@
+         int over[2] = { 0 }, sites[2] = { 0 }, most[2] = { 0 };   // [0] mines, [1] bushes
+         for (int k = 0; k < g_aim[pi].n; k++) {
+             int b = unit_get_resource(g_aim[pi].s[k]) == 2;
++            cap = b ? table_value(0x16) : gold_mining_cap(pl);
+             if (g_aim[pi].c[k] > cap) { over[b] += (int)(g_aim[pi].c[k] - cap); sites[b]++; if ((int)g_aim[pi].c[k] > most[b]) most[b] = g_aim[pi].c[k]; }
+         }
+         fprintf(g_log, "# mine crowds: P%u at %.1f min: %d citizens beyond the cap at %d mines (at most %d at one), %d at %d bushes (at most %d at one)\n", pi, now / 60000.0,
+@@ -263,6 +264,7 @@
+     unsigned cap = table_value(0x16);
+     int moved = 0;
+     for (int k = 0; k < g_aim[pi].n && moved < 20; k++) {
++        cap = unit_get_resource(g_aim[pi].s[k]) == 2 ? table_value(0x16) : gold_mining_cap(pl);
+         if (g_aim[pi].c[k] <= cap) continue;
+         ee_unit *s = g_aim[pi].s[k];
+         int type = unit_get_resource(s), over = (int)g_aim[pi].c[k] - (int)cap;
+--- a/dll/ai/work.c
++++ b/dll/ai/work.c
+@@ -882,7 +882,7 @@
+     if (!size) return;
+     memset(w->have, 0, sizeof w->have); memset(w->places, 0, sizeof w->places);
+     w->idle = w->busy = 0;
+-    unsigned cap = table_value(0x16);
++    unsigned cap = gold_mining_cap(pl);
+     if (cap < 1 || cap > 32) cap = 6;
+     g_wks.cap = cap;
+     for (int k = 0; k < g_ter.nsite; k++) {   // what the worked territories offer: the mines and the bushes of the map's sites
+--- a/dll/eeaimod.c
++++ b/dll/eeaimod.c
+@@ -48,6 +48,7 @@
+ 
+ 
+ internal void autotest_tick(uint32_t now);
++internal void gold_mining_reset(void);
+ internal volatile int g_rm_seen;   // an AI resource manager has ticked (else the sim loop drives autotest_tick)
+ internal void execute(const char *cmd, char *out);
+ internal char g_setup_path[MAX_PATH];
+@@ -516,6 +517,7 @@
+     teleporter_new_game();
+     early_new_game();
+     site_forts_new_game();
++    gold_mining_reset();
+     food_new_game();
+     mines_new_game();
+     cz_new_game();
+@@ -577,8 +579,13 @@
+ 
+ #include "game/unitnames.c"
+ #include "game/roles.c"
++internal void gold_mining_tick(void);
++internal void cmd_goldmine(char *out, const char *args);
++internal void cmd_newh(char *out, const char *args);
+ #include "test/control.c"
+ #include "game/grid.c"
++#include "engine/gold_mining.c"
++#include "engine/ambulance.c"
+ #include "game/reachmap.c"   // the terrain as a coarse graph: who can walk from where to where (fronts)
+ #include "game/packing.c"    // the rules a packed building keeps, over a view of the ground (the AI's, the town start's)
+ #include "game/territory.c"  // the map split into territories: the ground an AI reasons on (read only so far)
+@@ -694,6 +701,7 @@
+ #include "engine/music_guard.c"   // the music thread's segment lookup checked: a freed segment state is left alone
+ #include "engine/stat_graphs.c"
+ #include "engine/select.c"
++#include "engine/gold_initiative_ui.c"
+ #include "engine/cards.c"
+ #include "engine/shiproute.c"
+ #include "engine/turns.c"
+@@ -1157,6 +1165,8 @@
+     if (!g_set.vanilla_compatible) neutral_install(g_log);
+     diplomacy_screen_install();
+     map_sizes_install();
++    if (!g_set.vanilla_compatible) gold_mining_install();
++    if (!g_set.vanilla_compatible) nh_medical_install();
+     llm_install();
+     ctl_start(g_autotest || g_set.control_pipe);
+     g_chat_console = chat_console;   // '>' lines of the chat: the pipe's commands (diplo.c -> test/control.c)
+--- /dev/null
++++ b/dll/engine/ambulance.c
+@@ -0,0 +1,78 @@
++// New Horizons: an ambulance uses the hospital's native healing effect, only after standing for two seconds.
++#define NH_AMBULANCE 630
++internal struct nh_medical_stop { uint32_t serial, moved; } g_nh_medical_stop[65536];
++typedef void (__thiscall *nh_heal_tick_fn)(void *, ee_unit *, float);
++typedef uint8_t (__thiscall *nh_heal_covers_fn)(void *, unsigned, ee_unit *, const void *);
++internal nh_heal_tick_fn g_nh_heal_tick;
++internal nh_heal_covers_fn g_nh_heal_covers;
++internal int g_nh_medical_hooks;
++
++internal int nh_ambulance_ready(void *effect) {
++    ee_unit *source = *(ee_unit **)((uint8_t *)effect + 0x14);
++    if (!source || unit_type_id(source) != NH_AMBULANCE) return 1;
++    unsigned serial = (unsigned)unit_get_serial(source), now = game_time();
++    struct nh_medical_stop *stop = &g_nh_medical_stop[serial & 65535];
++    if (stop->serial != serial || now < stop->moved) { stop->serial = serial; stop->moved = now; }
++    if (unit_get_speed(source) > 0.01f) { stop->moved = now; return 0; }
++    return now - stop->moved >= 2000;
++}
++internal void __thiscall nh_heal_tick(void *effect, ee_unit *target, float elapsed) {
++    if (nh_ambulance_ready(effect)) g_nh_heal_tick(effect, target, elapsed);
++}
++internal uint8_t __thiscall nh_heal_covers(void *effect, unsigned player, ee_unit *target, const void *point) {
++    return nh_ambulance_ready(effect) ? g_nh_heal_covers(effect, player, target, point) : 0;
++}
++internal void nh_medical_install(void) {
++    uintptr_t table = build_is("aoc") ? 0x84BAEC : 0x835A40;
++    uintptr_t tick = build_is("aoc") ? 0x67AD56 : 0x6636AD;
++    uintptr_t covers = build_is("aoc") ? 0x67AD20 : 0x663677;
++    if (*(uintptr_t *)(table + 18 * 4) != tick || *(uintptr_t *)(table + 2 * 4) != covers) return;
++    g_nh_heal_tick = (nh_heal_tick_fn)tick;
++    g_nh_heal_covers = (nh_heal_covers_fn)covers;
++    g_nh_medical_hooks = patch_vtable(table, 18, tick, nh_heal_tick) && patch_vtable(table, 2, covers, nh_heal_covers);
++}
++
++// Observations and explicit injuries in the existing test pipe; no orders are changed by inspection.
++internal void cmd_newh(char *out, const char *args) {
++    char mode[16] = ""; unsigned id = 0, amount = 0;
++    sscanf(args, "%15s %u %u", mode, &id, &amount);
++    if (!strcmp(mode, "give")) {
++        ee_player *pl = id < game_player_count() ? game_players()[id] : NULL;
++        if (pl) for (int r=2;r<7;r++) player_set_stock(pl,r,player_get_stock(pl,r)+(int)amount);
++        REPLY("given=%d\n", pl != NULL); return;
++    }
++    if (!strcmp(mode, "hooks")) { REPLY("ambulance_hooks=%d\n", g_nh_medical_hooks); return; }
++    ee_unit *u = unit_by_id(id);
++    if (!strcmp(mode, "queue")) {
++        if (!u || !type_data(amount)) { REPLY("missing\n"); return; }
++        ee_player *pl = unit_get_owner(u);
++        ee_tech *tech = tech_tree_lookup(player_get_tech_tree(pl), unit_type_get_tech(type_data(amount)));
++        REPLY("available=%d queueable=%d stock=%d,%d", tech ? tech_available(tech) : -1, tech ? tech_get_queueable(tech) : -1, player_get_stock(pl,5), player_get_stock(pl,6));
++        unit_enqueue(u,unit_type_get_tech(type_data(amount)),0);
++        REPLY(" after=%d,%d\n",player_get_stock(pl,5),player_get_stock(pl,6)); return;
++    }
++    if (!strcmp(mode, "hurt")) {
++        if (u && amount) unit_set_hp(u, (int)amount);
++        REPLY("hp=%d\n", u ? unit_get_hp(u) : -1); return;
++    }
++    if (!strcmp(mode, "stop")) {
++        if (u) unit_halt(u);
++        REPLY("stopped=%d\n", u != NULL); return;
++    }
++    if (!strcmp(mode, "info")) {
++        if (!u) { REPLY("missing\n"); return; }
++        ee_unit_stats *s = unit_get_stats(u);
++        REPLY("unit=%u type=%d hp=%d speed=%.4f maxspeed=%.4f area=%.4f gfx=%08x model=%d anim=%d frame=%d state=%u\n",
++              id, unit_type_id(u), unit_get_hp(u), (double)unit_get_speed(u), (double)unit_stats_get_speed(s),
++              (double)unit_stats_get_area(s), (unsigned)(uintptr_t)unit_stats_get_gfx(s), unit_get_model(u) != NULL,
++              unit_get_anim(u), unit_get_anim_frame(u), unit_ai_state_id(u));
++        return;
++    }
++    if (!strcmp(mode, "list")) {
++        ee_player *pl = id < game_player_count() ? game_players()[id] : NULL;
++        if (!pl) return;
++        FOR_PLAYER_UNITS(v, pl) {
++            REPLY("unit=%u type=%d hp=%d x=%d y=%d speed=%.3f\n", (unsigned)unit_get_serial(v), unit_type_id(v), unit_get_hp(v), unit_get_x(v), unit_get_y(v), (double)unit_get_speed(v));
++        }
++    }
++}
+--- a/dll/engine/cards.c
++++ b/dll/engine/cards.c
+@@ -45,6 +45,7 @@
+ 
+ internal void __thiscall cards_refresh(ee_icon_bar *bar) {
+     g_cards.refresh(bar);
++    gold_ui_refresh(bar);
+     g_cards.n = 0;
+     if (!g_set.selection_cards_by_kind || icon_bar_get_inside(bar)) return;
+     void *grp = cards_group();
+--- /dev/null
++++ b/dll/engine/gold_initiative_ui.c
+@@ -0,0 +1,195 @@
++// Native buttons in the selected citizen's information pane. Only policy words change on the UI thread;
++// the simulation reads those atomically and continues to own all gathering orders and unit goals.
++internal struct {
++    ee_ui_form *form;
++    ee_ui_control *bar, *button[2];
++    void *vt[2][UI_EVENT_SLOTS], *control_vt[2][UI_VT_ROOM];
++    ee_bitmap *pictures[9][3];
++    ui_control_draw_text_fn original_draw_text;
++    int enabled, range;
++} g_gold_ui;
++
++internal int gold_ui_allowed(ee_unit *u) {
++    return u && unit_type_id(u) == 32 && unit_alive(u) && unit_get_owner(u) == local_player();
++}
++internal int gold_ui_selection(unsigned *ids, int max, int *enabled, int *range) {
++    ee_player *pl = local_player();
++    if (!pl || g_mp || g_set.vanilla_compatible || !player_is_human(pl)) return 0;
++    void *group = player_get_ui_group(pl);
++    unsigned n = group ? group_count(group) : 0;
++    ee_unit *single = player_get_ui_unit(pl);
++    int count = 0;
++    *enabled = *range = -1;
++    for (unsigned i = 0; i < n + (single != NULL); i++) {
++        ee_unit *u = i < n ? group_get(group, i) : single;
++        if (!gold_ui_allowed(u)) continue;
++        unsigned id = (unsigned)unit_get_serial(u);
++        int duplicate = 0;
++        for (int j = 0; j < count; j++) if (ids[j] == id) { duplicate = 1; break; }
++        if (duplicate || count == max) continue;
++        unsigned bits = gold_policy_bits(u);
++        int on = !(bits & 1), r = (int)(bits >> 1);
++        if (!count) { *enabled = on; *range = r; }
++        else { if (*enabled != on) *enabled = -2; if (*range != r) *range = -2; }
++        ids[count++] = id;
++    }
++    return count;
++}
++internal int gold_ui_still(ee_ui_form *form) {
++    if (g_gold_ui.form != form || !g_gold_ui.button[0] || !g_gold_ui.button[1]) return 0;
++    int found = 0;
++    for (unsigned i = 0, n = ui_form_control_count(form); i < n; i++) {
++        ee_ui_control *c = ui_form_control_at(form, i);
++        if (c == g_gold_ui.button[0] || c == g_gold_ui.button[1]) found++;
++    }
++    return found == 2;
++}
++// Original medallions are loaded by the game's texture manager. The cache owns the constructor's
++// reference; UIButton's native setters retain their own references and release replaced pictures.
++internal ee_bitmap *gold_ui_picture(int state, int appearance, ee_ui_control *control) {
++    static const char *names[] = { "initiative-on", "initiative-off", "initiative-mixed", "range-10", "range-15", "range-20", "range-30", "range-40", "range-mixed" };
++    static const char *looks[] = { "normal", "hover", "pressed" };
++    ee_bitmap *pic = g_gold_ui.pictures[state][appearance];
++    uint32_t screen = ui_control_get_screen_index(control);
++    if (!pic) {
++        ee_ui_form *form = ui_control_get_form(control);
++        struct { uint32_t kind, zero, value, zero2; uint8_t flag[4]; } desc = { 1, 0, uim_get_texture_desc_value(ui_form_get_manager(form)), 0, { 0, 0, 1, 1 } };
++        char path[120];
++        snprintf(path, sizeof path, "textures\\eegc\\%s-%s", names[state], looks[appearance]);
++        __attribute__((aligned(8))) uint8_t name[GAME_STRING_ROOM];
++        ustring_init(name); ustring_set(name, path);
++        ee_texture_mgr *manager = rasterizer_get_texture_manager(ui_control_get_rasterizer(control), screen);
++        ee_texture *texture = manager ? texture_mgr_load_texture(manager, name, &desc) : NULL;
++        ustring_free(name);
++        if (!texture) return NULL;
++        ui_texture_for_button(texture);
++        pic = game_new(0x30);
++        if (!pic) return NULL;
++        bitmap_init(pic); bitmap_set_texture(pic, texture, screen);
++        g_gold_ui.pictures[state][appearance] = pic;
++    }
++    float rect[4] = { ui_control_get_bottom(control), ui_control_get_left(control), ui_control_get_right(control), ui_control_get_top(control) };
++    float part[4] = { 127, 0, 127, 0 };
++    bitmap_compute_stretched_coords_and_scale(pic, rect, rect, part, screen);
++    ui_bitmap_location(pic, rect[1], rect[3]);
++    return pic;
++}
++internal int gold_ui_label(int which, int value) {
++    static void (__thiscall *set[3])(void *, void *);
++    if (!set[0]) {
++        HMODULE dll = GetModuleHandleA("Low-Level Engine.dll");
++        set[0] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetNormalBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++        set[1] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetFocusedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++        set[2] = (void (__thiscall *)(void *, void *))(void *)GetProcAddress(dll, "?SetPressedBitmap@UIButton@@QAEXPAVGEBitmap@@@Z");
++    }
++    int state = which ? (value < 0 ? 8 : 3 + value) : (value == -2 ? 2 : value ? 0 : 1), ok = 0;
++    for (int i = 0; i < 3; i++) {
++        ee_bitmap *pic = gold_ui_picture(state, i, g_gold_ui.button[which]);
++        if (set[i] && pic) { set[i](g_gold_ui.button[which], pic); ok++; }
++    }
++    return ok == 3;
++}
++internal uint8_t __thiscall gold_ui_help(ee_ui_control *control, void *text) {
++    char tip[512];
++    if (control == g_gold_ui.button[0]) {
++        const char *state = g_gold_ui.enabled == -2 ? "Mixed" : g_gold_ui.enabled ? "ON" : "OFF";
++        snprintf(tip, sizeof tip, "Initiative %s: after 30 idle seconds, seek known stone/gold/iron mines. Click ON/OFF; orders stay.", state);
++    } else {
++        char range[32];
++        if (g_gold_ui.range < 0) snprintf(range, sizeof range, "Mixed");
++        else snprintf(range, sizeof range, "%u%%", g_gold_ranges[g_gold_ui.range]);
++        snprintf(tip, sizeof tip, "Search Range %s of map side. Click: 10%%, 15%%, 20%% (default), 30%%, 40%%. Next search only.", range);
++    }
++    wstring_set(text, tip);
++    return 1;
++}
++// MainGame paints parts of its own command background and 3D world viewport every frame. Keep these shown
++// medallions always-dirty and draw them in the overlay/text pass so no native panel or terrain pass erases them.
++internal int __thiscall gold_ui_draw(ee_ui_control *control) {
++    int result = g_gold_ui.original_draw_text ? g_gold_ui.original_draw_text(control) : 0;
++    ee_bitmap *pic = ui_button_picture_now(control);
++    if (pic) {
++        uint32_t screen = ui_control_get_screen_index(control);
++        float rect[4] = { ui_control_get_bottom(control), ui_control_get_left(control), ui_control_get_right(control), ui_control_get_top(control) };
++        float part[4] = { 127, 0, 127, 0 };
++        bitmap_compute_stretched_coords_and_scale(pic, rect, rect, part, screen);
++        ui_bitmap_location(pic, rect[1], rect[3]);
++        rasterizer_draw_bitmap(ui_control_get_rasterizer(control), pic, screen);
++    }
++    return result;
++}
++internal ee_ui_control *gold_ui_anchor(ee_ui_form *form, int which) {
++    unsigned id = which ? 325 : 327;
++    for (unsigned j = 0, n = ui_form_control_count(form); j < n; j++) {
++        ee_ui_control *c = ui_form_control_at(form, j);
++        if (c && ui_control_get_id(c) == id) return c;
++    }
++    return NULL;
++}
++internal uint32_t __thiscall gold_ui_click(void *ev, ee_ui_form *form, uint32_t arg) {
++    (void)arg;
++    if (!gold_ui_still(form)) return 0;
++    int which = *(void **)ev == (void *)g_gold_ui.vt[1];
++    unsigned ids[4096]; int enabled, range;
++    int n = gold_ui_selection(ids, 4096, &enabled, &range);
++    for (int i = 0; i < n; i++) {
++        ee_unit *u = unit_by_id(ids[i]);
++        if (!gold_ui_allowed(u)) continue;
++        unsigned bits = gold_policy_bits(u);
++        if (which) bits = (bits & 1) | ((unsigned)(range < 0 ? 2 : (range + 1) % 5) << 1);
++        else bits = (bits & ~1u) | (enabled == 1 ? 1u : 0u);
++        gold_policy_set(u, bits);
++    }
++    if (n) {
++        gold_ui_selection(ids, 4096, &enabled, &range);
++        if (gold_ui_label(0, enabled)) g_gold_ui.enabled = enabled;
++        if (gold_ui_label(1, range)) g_gold_ui.range = range;
++    }
++    return 0;
++}
++internal void gold_ui_refresh(ee_icon_bar *bar) {
++    ee_ui_control *anchor = (ee_ui_control *)bar;
++    ee_ui_form *form = ui_control_get_form(anchor);
++    if (!ui_form_is_game(form)) return;
++    if (!gold_ui_still(form)) {
++        ee_ui_control *slot = gold_ui_anchor(form, 0);
++        int group = slot ? ui_form_group_of(form, slot) : -1;
++        if (group < 0) return;
++        g_gold_ui.form = form; g_gold_ui.bar = anchor;
++        for (int i = 0; i < 2; i++) {
++            slot = gold_ui_anchor(form, i);
++            if (!slot) return;
++            float rect[4] = { ui_control_get_bottom(slot), ui_control_get_left(slot), ui_control_get_right(slot), ui_control_get_top(slot) };
++            ee_ui_control *b = button_new(47000u + (unsigned)i, NULL, NULL, NULL, rect, form, ui_form_control_count(form), 0);
++            void *ev = b ? ui_event_own(g_gold_ui.vt[i], (void *)gold_ui_click) : NULL;
++            if (!b || !ev || ui_form_grow(form, b) < 0) return;
++            ui_control_vtable_copy(g_gold_ui.control_vt[i], b);
++            *ui_vt_help_string(g_gold_ui.control_vt[i]) = (void *)gold_ui_help;
++            g_gold_ui.original_draw_text = (ui_control_draw_text_fn)*ui_vt_draw_text(g_gold_ui.control_vt[i]);
++            *ui_vt_draw_text(g_gold_ui.control_vt[i]) = (void *)gold_ui_draw;
++            *(void ***)b = g_gold_ui.control_vt[i] + 1;
++            ui_control_set_bg_opacity(b, 0.0f);
++            ui_control_set_always_dirty(b, 1);
++            ui_button_on_click(b, ev); action_release(ev);
++            ui_form_add_control(form, b, (unsigned long)group);
++            g_gold_ui.button[i] = b;
++        }
++        g_gold_ui.enabled = g_gold_ui.range = -99;
++        log_line("# gold initiative: circular command buttons created\n");
++    }
++    unsigned ids[4096]; int enabled, range;
++    int n = gold_ui_selection(ids, 4096, &enabled, &range);
++    for (int i = 0; i < 2; i++) {
++        ee_ui_control *slot = gold_ui_anchor(form, i), *b = g_gold_ui.button[i];
++        if (slot && (ui_control_get_left(b) != ui_control_get_left(slot) || ui_control_get_top(b) != ui_control_get_top(slot) ||
++                     ui_control_get_right(b) != ui_control_get_right(slot) || ui_control_get_bottom(b) != ui_control_get_bottom(slot))) {
++            float rect[4] = { ui_control_get_bottom(slot), ui_control_get_left(slot), ui_control_get_right(slot), ui_control_get_top(slot) };
++            ui_control_set_rectangle(b, rect);
++        }
++        ui_control_set_display_mode(b, n ? 1 : 0);
++        ui_control_set_dirty(b, 1);
++    }
++    if (!n) return;
++    if (enabled != g_gold_ui.enabled && gold_ui_label(0, enabled)) g_gold_ui.enabled = enabled;
++    if (range != g_gold_ui.range && gold_ui_label(1, range)) g_gold_ui.range = range;
++}
+--- /dev/null
++++ b/dll/engine/gold_mining.c
+@@ -0,0 +1,224 @@
++// Gold Customizations: single-player human mining recovery; never takes a soldier's idle time as work permission.
++#define GOLD_TRACK 65536
++// Zero/unmatched entries mean the default: initiative on, range index 2 (20% of map width).
++internal struct gold_policy { uint32_t serial, bits; } g_gold_policy[GOLD_TRACK];
++internal const unsigned g_gold_ranges[5] = { 10, 15, 20, 30, 40 };
++internal unsigned gold_policy_bits(ee_unit *u) {
++    if (!u || unit_type_id(u) != 32) return 4;
++    unsigned id = (unsigned)unit_get_serial(u);
++    struct gold_policy *p = &g_gold_policy[id & (GOLD_TRACK - 1)];
++    unsigned tag = (unsigned)os_atomic_cas((volatile LONG *)&p->serial, 0, 0);
++    unsigned bits = (unsigned)os_atomic_cas((volatile LONG *)&p->bits, 0, 0);
++    return tag == id && id && tag == (unsigned)os_atomic_cas((volatile LONG *)&p->serial, 0, 0) && (bits >> 1) < 5 ? bits : 4;
++}
++internal int gold_policy_set(ee_unit *u, unsigned bits) {
++    if (!u || unit_type_id(u) != 32 || !unit_alive(u) || (bits >> 1) >= 5) return 0;
++    unsigned id = (unsigned)unit_get_serial(u);
++    struct gold_policy *p = &g_gold_policy[id & (GOLD_TRACK - 1)];
++    os_atomic_xchg((volatile LONG *)&p->serial, 0);
++    os_atomic_xchg((volatile LONG *)&p->bits, (LONG)bits);
++    os_atomic_xchg((volatile LONG *)&p->serial, (LONG)id);
++    return 1;
++}
++internal struct gold_worker {
++    ee_unit *u;
++    ee_goal *goal;
++    int serial, amount, x, y;
++    uint32_t progress, attempt;
++} g_gold_worker[GOLD_TRACK];
++internal uint32_t g_gold_time;
++internal unsigned g_gold_auto, g_gold_retry;
++internal struct { ee_unit *site; unsigned n; } g_gold_aim[GOLD_TRACK];
++internal struct { ee_unit *site; unsigned serial; } g_gold_mines[8192];
++internal int g_gold_mines_n;
++internal uint32_t g_gold_mines_time;
++internal void gold_mining_reset(void) {
++    memset(g_gold_policy, 0, sizeof g_gold_policy);
++    memset(g_gold_worker, 0, sizeof g_gold_worker);
++    g_gold_time = g_gold_mines_time = 0; g_gold_mines_n = 0;
++    g_gold_auto = g_gold_retry = 0;
++}
++
++internal int gold_mine_site(ee_unit *s) {
++    ee_unit_type *td = s ? unit_get_type_data(s) : NULL;
++    int r = td ? unit_type_get_resource_type(td) : 0;
++    return r >= 4 && r <= 6 && unit_get_amount(s) > 0;
++}
++// Mineral objects are in tile lists, not the grid of moving units. Refresh once per ten simulated seconds.
++internal void gold_mines_refresh(void) {
++    uint32_t now = game_time();
++    if (g_gold_mines_n && now >= g_gold_mines_time && now - g_gold_mines_time < 10000) return;
++    g_gold_mines_time = now; g_gold_mines_n = 0;
++    ee_map *map = game_map();
++    int size = map ? (int)map_get_size(map) : 0;
++    for (int y = 0; y < size; y++) for (int x = 0; x < size; x++) {
++        ee_tile *tile = map_tile_of(map, x, y);
++        for (void *node = tile ? tile_get_objects(tile) : NULL; node; node = tilenode_get_next(node)) {
++            ee_unit *s = tilenode_get_object(node);
++            if (!gold_mine_site(s) || unit_get_x(s) != x || unit_get_y(s) != y || g_gold_mines_n == 8192) continue;
++            g_gold_mines[g_gold_mines_n].site = s;
++            g_gold_mines[g_gold_mines_n++].serial = (unsigned)unit_get_serial(s);
++        }
++    }
++}
++// Count active workers of every owner and pending orders too; reserve a place as soon as an order is issued.
++internal void gold_mine_count(void) {
++    memset(g_gold_aim, 0, sizeof g_gold_aim);
++    for (unsigned p = 1; p < game_player_count(); p++) {
++        ee_player *pl = game_players()[p];
++        FOR_PLAYER_UNITS(u, pl) {
++            if (!unit_alive(u) || !unit_on_map(u)) continue;
++            int type = unit_type_id(u);
++            if (type != 32 && type != 480 && type != 170) continue;
++            ee_goal *g = unit_get_goal(u);
++            ee_unit *s = g && goal_is_gather(g) ? goal_get_site(g) : NULL;
++            if (!gold_mine_site(s)) continue;
++            unsigned k = (unsigned)unit_get_serial(s) & (GOLD_TRACK - 1);
++            g_gold_aim[k].site = s; g_gold_aim[k].n++;
++        }
++    }
++}
++internal unsigned gold_mine_aim(ee_unit *s, ee_unit *except) {
++    unsigned k = (unsigned)unit_get_serial(s) & (GOLD_TRACK - 1);
++    unsigned n = g_gold_aim[k].site == s ? g_gold_aim[k].n : 0;
++    ee_goal *g = except ? unit_get_goal(except) : NULL;
++    if (n && g && goal_is_gather(g) && goal_get_site(g) == s) n--;
++    unsigned busy = site_gatherers(s);
++    return busy > n ? busy : n;
++}
++internal ee_unit *gold_mine_near(ee_unit *u, unsigned cap) {
++    ee_player *pl = unit_get_owner(u);
++    ivec2 from = unit_get_tile(u);
++    int radius = (int)(map_get_size(game_map()) * g_gold_ranges[gold_policy_bits(u) >> 1] / 100), best = radius * radius + 1;
++    unsigned land = map_area(from, 2);
++    ee_unit *pick = NULL;
++    for (int i = 0; i < g_gold_mines_n; i++) {
++        ee_unit *s = object_by_id(g_gold_mines[i].serial);
++        if (s != g_gold_mines[i].site) continue;
++        if (!gold_mine_site(s) || !explored_by(s, pl)) continue;
++        ivec2 at = unit_get_tile(s);
++        int dx = at.x - from.x, dy = at.y - from.y, d = dx * dx + dy * dy;
++        if (d >= best || d > radius * radius || gold_mine_aim(s, u) >= cap) continue;
++        // A mine occupies blocked tiles: at least one adjacent tile must be on the citizen's land.
++        int reach = 0;
++        for (int y = -2; y <= 2 && !reach; y++)
++            for (int x = -2; x <= 2; x++)
++                if (land && map_area(iv2(at.x + x, at.y + y), 2) == land) { reach = 1; break; }
++        if (!reach) continue;
++        pick = s; best = d;
++    }
++    return pick;
++}
++internal void gold_mining_tick(void) {
++    uint32_t now = game_time();
++    if (!now || now == g_gold_time || (now > g_gold_time && now - g_gold_time < 1000)) return;
++    if (now < g_gold_time) { memset(g_gold_worker, 0, sizeof g_gold_worker); g_gold_auto = g_gold_retry = 0; }
++    g_gold_time = now;
++    int humans = 0;
++    for (unsigned p = 1; p < game_player_count(); p++) if (game_players()[p] && player_is_human(game_players()[p])) humans++;
++    if (humans != 1 || g_set.vanilla_compatible) return;
++    gold_mines_refresh();
++    gold_mine_count();
++    for (unsigned p = 1; p < game_player_count(); p++) {
++        ee_player *pl = game_players()[p];
++        if (!pl || !player_is_human(pl)) continue;
++        unsigned cap = gold_mining_cap(pl);
++        FOR_PLAYER_UNITS(u, pl) {
++            int type = unit_type_id(u);
++            if ((type != 32 && type != 480 && type != 170) || !unit_alive(u) || !unit_on_map(u)) continue;
++            unsigned id = (unsigned)unit_get_serial(u);
++            struct gold_worker *w = &g_gold_worker[id & (GOLD_TRACK - 1)];
++            ee_goal *g = unit_get_goal(u);
++            int x = unit_get_x(u), y = unit_get_y(u), amount = unit_get_amount(u);
++            if (w->u != u || w->serial != (int)id || w->goal != g || w->x != x || w->y != y || w->amount != amount) {
++                w->u = u; w->serial = (int)id; w->goal = g; w->x = x; w->y = y; w->amount = amount; w->progress = now;
++                continue;
++            }
++            if (unit_get_frozen(u) || unit_get_busy(u)) continue;
++            if (now - w->attempt < 10000) continue;
++            if (g && goal_is_gather(g) && unit_orders(u) <= 1 && now - w->progress >= 12000) {
++                ee_unit *s = goal_get_site(g);
++                if (!gold_mine_site(s)) continue;
++                unsigned working = site_gatherers(s);
++                if (working && eeug_gather_get_gathering((eeug_gather *)g)) working--;
++                // A pending manual order already owns its intent; other pending orders must not hide a real vacancy.
++                if (working >= cap) continue;
++                // A full carrier needs its storage, not another mining order.
++                if (amount >= 10 && unit_drop_off(u)) { w->attempt = now; continue; }
++                if (gold_gather_order(u, s)) { g_gold_retry++; w->attempt = now; w->progress = now; }
++            } else if (!g && type == 32 && !(gold_policy_bits(u) & 1) && !amount && !unit_orders(u) && now - w->progress >= 30000) {
++                ee_unit *s = gold_mine_near(u, cap);
++                w->attempt = now;
++                if (s && gold_gather_order(u, s)) {
++                    unsigned k = (unsigned)unit_get_serial(s) & (GOLD_TRACK - 1);
++                    g_gold_aim[k].site = s; g_gold_aim[k].n++;
++                    g_gold_auto++; w->progress = now;
++                }
++            }
++        }
++    }
++}
++
++// Test pipe only: observations and explicit test orders, executed at the simulation's safe point.
++internal void cmd_goldmine(char *out, const char *args) {
++    char mode[16] = ""; unsigned id = 0, other = 0;
++    sscanf(args, "%15s %u %u", mode, &id, &other);
++    if (!strcmp(mode, "cap")) {
++        ee_player *pl = id < game_player_count() ? game_players()[id] : NULL;
++        if (pl && other >= 1 && other <= 64) gold_test_cap(pl, other);
++        REPLY("cap=%u\n", pl ? gold_mining_cap(pl) : 0); return;
++    }
++    ee_unit *u = unit_by_id(id);
++    if (!strcmp(mode, "select")) { REPLY("selected=%d\n", u ? select_unit_msg_send((int)id) : 0); return; }
++    if (!strcmp(mode, "pair")) { uint32_t ids[2] = { id, other }; REPLY("selected=%d\n", select_these_send(ids, 2)); return; }
++    if (!strcmp(mode, "probe")) {
++        if (!u || unit_type_id(u) != 32) { REPLY("error: male citizen required\n"); return; }
++        gold_mines_refresh(); gold_mine_count();
++        unsigned percent = g_gold_ranges[gold_policy_bits(u) >> 1];
++        ee_unit *s = gold_mine_near(u, gold_mining_cap(unit_get_owner(u)));
++        REPLY("range=%u map=%u radius=%u pick=%u\n", percent, (unsigned)map_get_size(game_map()), (unsigned)map_get_size(game_map()) * percent / 100, s ? (unsigned)unit_get_serial(s) : 0); return;
++    }
++    if (!strcmp(mode, "initiative")) {
++        int ok = gold_policy_set(u, (gold_policy_bits(u) & ~1u) | (other ? 0u : 1u));
++        REPLY("policy=%d enabled=%u range=%u\n", ok, !(gold_policy_bits(u) & 1), g_gold_ranges[gold_policy_bits(u) >> 1]); return;
++    }
++    if (!strcmp(mode, "range")) {
++        unsigned index = 0;
++        while (index < 5 && g_gold_ranges[index] != other) index++;
++        int ok = index < 5 ? gold_policy_set(u, (gold_policy_bits(u) & 1) | (index << 1)) : 0;
++        REPLY("policy=%d enabled=%u range=%u\n", ok, !(gold_policy_bits(u) & 1), g_gold_ranges[gold_policy_bits(u) >> 1]); return;
++    }
++    if (!strcmp(mode, "stall")) {
++        int ok = gold_stall_worker(u);
++        REPLY("stalled=%d\n", ok); return;
++    }
++    if (!strcmp(mode, "attack")) {
++        ee_unit *target = unit_by_id(other);
++        int ok = gold_test_attack(u, target);
++        REPLY("attack=%d hp=%.1f\n", ok, target ? (double)unit_get_hp(target) : 0); return;
++    }
++    if (!strcmp(mode, "order")) {
++        ee_unit *s = object_by_id(other);
++        REPLY("ordered=%d\n", u && gold_mine_site(s) ? gold_gather_order(u, s) : 0); return;
++    }
++    if (!strcmp(mode, "halt")) { if (u) unit_halt(u); REPLY("halted=%d\n", u != NULL); return; }
++    REPLY("time=%u auto=%u retry=%u\n", game_time(), g_gold_auto, g_gold_retry);
++    if (!strcmp(mode, "sites")) {
++        gold_mines_refresh();
++        for (int i = 0; i < g_gold_mines_n; i++) {
++            ee_unit *s = object_by_id(g_gold_mines[i].serial);
++            if (s == g_gold_mines[i].site && gold_mine_site(s)) REPLY("site=%u res=%d x=%d y=%d amount=%d workers=%u\n", (unsigned)unit_get_serial(s), unit_type_get_resource_type(unit_get_type_data(s)), unit_get_x(s), unit_get_y(s), unit_get_amount(s), site_gatherers(s));
++        }
++        return;
++    }
++    ee_player *pl = id < game_player_count() ? game_players()[id] : NULL;
++    if (!pl) return;
++    REPLY("P%u cap=%u human=%d stock=%d,%d,%d\n", id, gold_mining_cap(pl), player_is_human(pl), player_get_stock(pl, 4), player_get_stock(pl, 5), player_get_stock(pl, 6));
++    FOR_PLAYER_UNITS(v, pl) {
++        int t = unit_type_id(v);
++        if (t != 32 && t != 480 && t != 170) continue;
++        ee_goal *g = unit_get_goal(v);
++        ee_unit *s = g && goal_is_gather(g) ? goal_get_site(g) : NULL;
++        REPLY("unit=%u type=%d hp=%.1f x=%d y=%d load=%d state=%u goal=%s site=%u anim=%d frame=%d model=%d mine_model=%d initiative=%u range=%u\n", (unsigned)unit_get_serial(v), t, (double)unit_get_hp(v), unit_get_x(v), unit_get_y(v), unit_get_amount(v), unit_ai_state_id(v), g ? rtti_name(g) : "none", s ? (unsigned)unit_get_serial(s) : 0, unit_get_anim(v), unit_get_anim_frame(v), unit_get_model(v) != NULL, gold_anim_model(v, 9), !(gold_policy_bits(v) & 1), g_gold_ranges[gold_policy_bits(v) >> 1]);
++    }
++}
+--- a/dll/game/api/api.c
++++ b/dll/game/api/api.c
+@@ -62,6 +62,7 @@
+ #include "game/api/engine_display.c"
+ #include "game/api/engine_sound.c"
+ #include "game/api/graph.c"
++#include "game/api/gold_mining.c"
+ #include "game/api/hooks.c"        // the game's code patched where no object is concerned
+ #include "game/api/files.c"        // the data files' search (Low-Level Engine.dll's FSPath)
+ #endif
+--- /dev/null
++++ b/dll/game/api/gold_mining.c
+@@ -0,0 +1,67 @@
++// Gold Customizations: the native gather constructor and the AoC player's mining limit.
++internal int gold_mining_install(void) {
++    if (!build_is("aoc")) return 1;
++    // EEUGGather's free-room count: 2 * straight + diagonal. With the 16-worker bonus, use two per diagonal too.
++    // EAX diagonal, ECX straight, EBX site, [EBP+8] worker. Preserve EDX and flags; resume after the six replaced bytes.
++    const uint8_t code[] = {
++        0x9c, 0x52, 0x8b, 0x55, 0x08, 0x8b, 0x52, 0x18, 0x83, 0xba, 0xe4, 0x0a, 0x00, 0x00, 0x10,
++        0x72, 0x14, 0x8b, 0x53, 0x38, 0x83, 0xfa, 0x04, 0x72, 0x0c, 0x83, 0xfa, 0x06, 0x77, 0x07,
++        0x8d, 0x04, 0x08, 0x01, 0xc0, 0xeb, 0x03, 0x8d, 0x04, 0x48, 0x5a, 0x9d, 0x89, 0x45, 0x0c,
++        0x68, 0xfc, 0x37, 0x62, 0x00, 0xc3
++    };
++    const uint8_t expected[] = { 0x8d, 0x04, 0x48, 0x89, 0x45, 0x0c };
++    void *hook = VirtualAlloc(NULL, sizeof code, MEM_COMMIT | MEM_RESERVE, PAGE_EXECUTE_READWRITE), *orig = NULL;
++    if (!hook) return 0;
++    memcpy(hook, code, sizeof code);
++    FlushInstructionCache(GetCurrentProcess(), hook, sizeof code);
++    int ok = patch_entry(0x6237F6, expected, sizeof expected, hook, &orig);
++    if (!ok) VirtualFree(hook, 0, MEM_RELEASE);
++    log_line("# gold mining: AoC diagonal work places %s\n", ok ? "expanded" : "PATCH FAILED");
++    return ok;
++}
++internal unsigned gold_mining_cap(ee_player *pl) {
++    unsigned cap = build_is("aoc") && pl ? FIELD(pl, 0xAE4, unsigned) : table_value(0x16);
++    return cap >= 1 && cap <= 64 ? cap : table_value(0x16);
++}
++internal int gold_gather_order(ee_unit *u, ee_unit *site) {
++    void *mem = game_new(0x44);
++    if (!mem) return 0;
++    uintptr_t ctor = build_is("aoc") ? 0x621E95 : 0x60F6A4;
++    ee_goal *g = ((ee_goal *(__thiscall *)(void *, ee_unit *, ee_unit *, int))ctor)(mem, site, NULL, 1);
++    unit_halt(u);
++    unit_assign_goal(u, g, 0, 0);
++    unit_set_resource(u, unit_type_get_resource_type(unit_get_type_data(site)));
++    unit_set_state(u, 0xFB7);
++    unit_type_goal_assigned(unit_get_type_data(u), u);
++    return 1;
++}
++internal void gold_test_cap(ee_player *pl, unsigned cap) {
++    if (build_is("aoc")) {
++        if (cap == 16) apply_civ_attribute((void *)(uintptr_t)0x92F660, 47, player_get_index(pl));
++        else FIELD(pl, 0xAE4, unsigned) = cap;
++    }
++}
++internal int gold_anim_model(ee_unit *u, int slot) {
++    ee_dmg_model *gfx = unit_graphics(u);
++    return gfx && FIELD(gfx, (build_is("aoc") ? 0x244 : 0x234) + slot * 4, void *) != NULL;
++}
++internal int gold_stall_worker(ee_unit *u) {
++    ee_goal *g = u ? unit_get_goal(u) : NULL;
++    if (!g || !goal_is_gather(g)) return 0;
++    unit_set_gathered(u, NULL);
++    eeug_gather_set_gathering((eeug_gather *)g, 0);
++    eeug_gather_set_waiting((eeug_gather *)g, 1);
++    unit_set_state(u, (int)value_unit_state_idle);
++    return 1;
++}
++internal int gold_test_attack(ee_unit *u, ee_unit *target) {
++    if (!u || !target) return 0;
++    void *mem = game_new(value_goal_size_goal_attack);
++    if (!mem) return 0;
++    unit_halt(u);
++    ee_goal *g = goal_attack_init(mem, u, target);
++    unit_assign_goal(u, g, 0, 0);
++    unit_set_state(u, 2013);
++    unit_type_goal_assigned(unit_get_type_data(u), u);
++    return 1;
++}
+--- a/dll/game/api/ui.c
++++ b/dll/game/api/ui.c
+@@ -463,6 +463,29 @@
+ internal inline void ui_control_vtable_copy(void **vt, const ee_ui_control *c) { memcpy(vt, *(void ***)c - 1, UI_VT_ROOM * sizeof *vt); }
+ internal inline void **ui_vt_draw_polygons(void **vt) { return &vt[1 + slot_ui_control_draw_polygons]; }
+ internal inline void **ui_vt_draw_text(void **vt) { return &vt[1 + slot_ui_control_draw_text]; }
++internal inline void **ui_vt_help_string(void **vt) { return &vt[1 + slot_ui_control_get_help_string]; }
++// A GEBitmap given to a button after construction needs its drawing origin as well as its UV/scale.
++internal inline void ui_bitmap_location(ee_bitmap *b, float x, float y) {
++    static void (__thiscall *set)(void *, const float *);
++    if (!set) set = (void (__thiscall *)(void *, const float *))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), "?SetLocation@GEBitmap@@QAEXABVGE2DPoint@@@Z");
++    float at[2] = { x, y };
++    if (set) set(b, at);
++}
++
++// Match UIControlsTable::CreateBitmap's texture setup for runtime-created command pictures.
++internal inline void ui_texture_for_button(ee_texture *texture) {
++    static void (__thiscall *set[5])(void *, uint32_t, uint32_t);
++    static const char *names[] = { "?SetStageAlphaMode@GETexture@@QAEXKK@Z", "?SetStageColorMode@GETexture@@QAEXKK@Z", "?SetStageMagFilterMode@GETexture@@QAEXKK@Z", "?SetStageMinFilterMode@GETexture@@QAEXKK@Z", "?SetStageMipFilterMode@GETexture@@QAEXKK@Z" };
++    for (int i = 0; i < 5; i++) {
++        if (!set[i]) set[i] = (void (__thiscall *)(void *, uint32_t, uint32_t))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), names[i]);
++        if (set[i]) set[i](texture, i < 2 ? 2 : 1, UINT32_MAX);
++    }
++}
++internal inline ee_bitmap *ui_button_picture_now(ee_ui_control *button) {
++    static ee_bitmap *(__thiscall *get)(void *);
++    if (!get) get = (ee_bitmap *(__thiscall *)(void *))(void *)GetProcAddress(GetModuleHandleA("Low-Level Engine.dll"), "?GetCurrentBitmap@UIButton@@QBEPAVGEBitmap@@XZ");
++    return get ? get(button) : NULL;
++}
+ // THE SCENARIO EDITOR'S UNDO (engine/editor_undo.c): a unit taken off as the editor's Delete takes one (the action's vf1, of an
+ // action on the stack: not queued, nothing but the id read), made as EESEAPlaceUnit makes one; the ground's corner colour by its slot
+ #define UI_DELETE_ROOM 0x20      // for an EESEADeleteUnit
+--- a/dll/persist.c
++++ b/dll/persist.c
+@@ -46,6 +46,7 @@
+     B(g_found), B(g_found_town), B(g_found_ntown),   // ai/founding.c: the search for the first town, its parties and what it gave up - pointers found again by id
+     B(g_neutral),   // game/neutral.c: the neutral stances (the game's array holds 0 for them)
+     B(g_tr_pend), B(g_tr_threat), B(g_tr_made), B(g_tr_share),   // ai/treaty.c: the proposals waiting for a human, the threats
++    B(g_gold_policy),   // male citizens' Initiative and Search Range; serials and flags only, no pointers
+ #undef B
+ };
+ internal uint8_t *llm_mem_save(uint32_t *size);              // llm.c: the language model's memories (variable size)
+--- a/dll/persist_layout.h
++++ b/dll/persist_layout.h
+@@ -62,4 +62,5 @@
+     { "g_tr_threat", 0xB5ACA930U },
+     { "g_tr_made", 0x8D24DAFDU },
+     { "g_tr_share", 0xAB5DC47AU },
++    { "g_gold_policy", 0x0EB72062U },
+ };
+--- a/dll/test/cmd_verbs.h
++++ b/dll/test/cmd_verbs.h
+@@ -5,14 +5,14 @@
+     "behind", "board", "bqadd", "bqueue", "build", "bunker", "calloff", "camera", "camtrace", "canbuild", "cast",
+     "charge", "chat", "chatme", "continent", "controls", "costs", "count", "daynight", "ddinfo", "ddpoke",
+     "defence", "diplo", "drawcount", "drops", "dscreen", "edmap", "enqueue", "epochup", "explored", "firerate",
+-    "fmove", "fogwatch", "foodcheck", "form", "found", "gate", "give", "godmode", "godview", "gridcheck",
+-    "handover", "herds", "huntcheck", "hunter", "hurt", "intel", "landing", "lands", "lineup", "llm", "lob",
+-    "mapkeep", "mapoptions", "minecheck", "modmsg", "move", "mptake", "navy", "neutral", "nullmember", "objs",
+-    "offmap", "overlay", "palette", "pause", "persona", "picture", "ping", "placemap", "plan", "playas", "quit",
+-    "record", "resume", "ringmap", "rlist", "rprobe", "save", "say", "scentarget", "script", "scrolltest", "seaop",
+-    "selected", "seltest", "shadows", "sightcount", "sitecheck", "sites", "sndchan", "sndstate", "spawn",
+-    "spawnline", "speed", "stats", "status", "stepload", "targets", "tech", "techs", "teleporter", "terrain",
+-    "territories", "textlog", "texts", "textstate", "threat", "tinfo", "topbar", "train", "transports", "treaty",
+-    "trig", "turbo", "uifire", "uinfo", "units", "vis", "vistrack", "wall", "wallfit", "wallghost", "wallplace",
+-    "watch", "watchtech", "watchtype", "water", "wave", "wmclose", "wreck",
++    "fmove", "fogwatch", "foodcheck", "form", "found", "gate", "give", "godmode", "godview", "goldmine",
++    "gridcheck", "handover", "herds", "huntcheck", "hunter", "hurt", "intel", "landing", "lands", "lineup", "llm",
++    "lob", "mapkeep", "mapoptions", "minecheck", "modmsg", "move", "mptake", "navy", "neutral", "newh",
++    "nullmember", "objs", "offmap", "overlay", "palette", "pause", "persona", "picture", "ping", "placemap", "plan",
++    "playas", "quit", "record", "resume", "ringmap", "rlist", "rprobe", "save", "say", "scentarget", "script",
++    "scrolltest", "seaop", "selected", "seltest", "shadows", "sightcount", "sitecheck", "sites", "sndchan",
++    "sndstate", "spawn", "spawnline", "speed", "stats", "status", "stepload", "targets", "tech", "techs",
++    "teleporter", "terrain", "territories", "textlog", "texts", "textstate", "threat", "tinfo", "topbar", "train",
++    "transports", "treaty", "trig", "turbo", "uifire", "uinfo", "units", "vis", "vistrack", "wall", "wallfit",
++    "wallghost", "wallplace", "watch", "watchtech", "watchtype", "water", "wave", "wmclose", "wreck",
+ };
+--- a/dll/test/control.c
++++ b/dll/test/control.c
+@@ -523,6 +523,8 @@
+     else if (!strcmp(verb, "palette")) cmd_palette(out, args);
+     else if (!strcmp(verb, "record")) cmd_record(out, args);
+     else if (!strcmp(verb, "sites")) cmd_sites(out, args);
++    else if (!strcmp(verb, "goldmine")) cmd_goldmine(out, args);
++    else if (!strcmp(verb, "newh")) cmd_newh(out, args);
+     else if (!strcmp(verb, "minecheck")) cmd_minecheck(out, args);
+     else if (!strcmp(verb, "texts")) cmd_texts(out, args);
+     else if (!strcmp(verb, "units")) cmd_units(out, args);
+@@ -802,6 +804,7 @@
+ internal void god_orders_step(void);   // engine/editor_orders.c
+ internal void safe_point(void) {
+     if (sim_started()) {
++        gold_mining_tick();
+         neutral_safe_point();   // the simulation's thread noted: the neutral stance's flips (game/neutral.c)
+         god_orders_step();   // IN GODVIEW TOO: the one selected unit's orders drawn - paused too
+         diplo_safe_point();
+@@ -1269,6 +1272,17 @@
+     void *uim = ui_manager();
+     ee_ui_form *form = uim ? ui_current_form(uim) : NULL;
+     if (!form) { REPLY("form 0 none\n"); return; }
++
++    if (!strncmp(args, "help ", 5)) {
++        unsigned i = (unsigned)atoi(args + 5);
++        ee_ui_control *c = i < ui_form_control_count(form) ? ui_form_control_at(form, i) : NULL;
++        __attribute__((aligned(8))) uint8_t text[GAME_STRING_ROOM];
++        wstring_init(text);
++        int ok = c ? ui_control_get_help_string(c, text) : 0;
++        REPLY("help=%d text=%s\n", ok, ok ? wstring_text(text) : "");
++        wstring_free(text);
++        return;
++    }
+     unsigned n = ui_form_control_count(form), from = (unsigned)atoi(args);
+     REPLY("form %d %s: %u controls, %u groups\n", (int)ui_form_get_id(form), rtti_name(form), n, ui_form_get_groups_n(form));
+     for (unsigned i = from; i < n && strlen(out) < REPLY_CAP - 200; i++) {

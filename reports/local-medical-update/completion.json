@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "status": "installed-local-development",
+  "project_name": "Empire Earth: New Horizons",
+  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "dll_sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb",
+  "files_installed": 41,
+  "backup": "C:\\Games\\GOG\\Empire Earth Gold\\backup-new-horizons-medical-20261214-223538",
+  "build_exit_code": 0,
+  "source_patch_reproduces_clean_upstream": true,
+  "source_files": 14,
+  "installed_snapshot_mismatches": 0,
+  "original_game_customizations_preserved": true,
+  "original_220_audio_files_preserved_per_game": true,
+  "new_robot_audio_files_aoc": 6,
+  "stored_audio_counts": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "native_smoke_installed_games_passed": true,
+  "ambulance_production_cost_healing_movement_overlap_epochs_save_passed": true,
+  "native_icbm_225_radius_comparison_passed": true,
+  "nuclear_cp_750_attributes_passed": true,
+  "nuclear_cp_750_flight_demonstrated": false,
+  "remaining_validation": [
+    "Regular production, storage and firing of the AoC 749/750 missile through its normal interface",
+    "Migration of technology additions into saves predating this unit",
+    "Long campaigns, multiplayer and every bonus combination"
+  ],
+  "release_published": false,
+  "commit_created": false,
+  "installer_rebuilt": false,
+  "public_installer_version": "2.4.0",
+  "automatic_updates_added": false
+}

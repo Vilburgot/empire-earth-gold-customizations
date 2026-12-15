@@ -1,0 +1,72 @@
+{
+  "game": "aoc",
+  "old_sound_count": 1307,
+  "new_sound_count": 1313,
+  "male_group": 30,
+  "female_group": 31,
+  "male_choices": [
+    1307,
+    1308,
+    1309
+  ],
+  "female_choices": [
+    1310,
+    1311,
+    1312
+  ],
+  "sound_mapping_entries": 347,
+  "original_voice_slots": false,
+  "epoch_effect_changes": [
+    {
+      "effect": 1555,
+      "unit": 32,
+      "before": 1293,
+      "after": 1309
+    },
+    {
+      "effect": 1556,
+      "unit": 32,
+      "before": 1294,
+      "after": 1307
+    },
+    {
+      "effect": 1557,
+      "unit": 480,
+      "before": 1301,
+      "after": 1312
+    },
+    {
+      "effect": 1558,
+      "unit": 480,
+      "before": 1302,
+      "after": 1310
+    },
+    {
+      "effect": 1559,
+      "unit": 32,
+      "before": 1291,
+      "after": 1307
+    },
+    {
+      "effect": 1560,
+      "unit": 32,
+      "before": 1292,
+      "after": 1308
+    },
+    {
+      "effect": 1561,
+      "unit": 480,
+      "before": 1299,
+      "after": 1310
+    },
+    {
+      "effect": 1562,
+      "unit": 480,
+      "before": 1300,
+      "after": 1311
+    }
+  ],
+  "other_voice_groups_unchanged": true,
+  "original_sound_records_unchanged": true,
+  "actual_game_written": false
+}

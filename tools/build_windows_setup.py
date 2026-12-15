@@ -60,6 +60,8 @@ def main():
                     supported_ageofai_sha256=dict(old['supported_ageofai_sha256']), games={}, runtime=[],
                     audio=json.loads((r / 'audio/manifest.json').read_text()) +
                           json.loads((r / 'audio/citizens-expansion-manifest.json').read_text()))
+    robot_audio = json.loads((r / 'audio/robot-citizens-manifest.json').read_text())
+    manifest['audio'] += [dict(row, games=['aoc']) for row in robot_audio]
     dll = (source / 'dll/ageofai.dll').read_bytes()
     installed_dlls = {row['sha256'] for row in snapshot['files'] if row['path'].endswith('/ageofai.dll')}
     assert len(installed_dlls) == 1 and sha(dll) in installed_dlls, 'Source DLL differs from the validated installation snapshot'
@@ -87,6 +89,8 @@ def main():
                 item['normalize_laa'] = True
             patches.append(item)
         add(exe, menus[exe].read_bytes(), 'file', laa=True)
+        if key == 'ee':
+            add('Language.dll', (g / 'backup-new-horizons-medical-20261214-223538/files' / folder / 'Language.dll').read_bytes(), 'file')
         if key == 'aoc':
             add('Language.dll', (g / 'backup-elite-department-20261212-123303' / folder / 'Language.dll').read_bytes(), 'file')
         for path, backup in starts.items():
@@ -114,6 +118,10 @@ def main():
         data = (r / 'assets/ui/citizen-initiative' / icon['file']).read_bytes()
         assert sha(data) == icon['sha256'] and len(data) == icon['bytes']
         runtime['Data/Textures/eegc/' + icon['file']] = data
+    for target in ['Data/Models/nh_ambulance_classic.cem', 'Data/Models/nh_ambulance_future.cem', 'Data/Textures/nh_ambulance_palette.sst', 'Data/Textures/but_nh_ambulance_classic.sst', 'Data/Textures/but_nh_ambulance_future.sst']:
+        data = (g / 'Empire Earth' / target).read_bytes()
+        assert data == (g / 'Empire Earth - The Art of Conquest' / target).read_bytes()
+        runtime[target] = data
     runtime['ageofai/changelog.md'] = (source / 'docs/changelog.md').read_bytes()
     runtime['ageofai/LICENSE.txt'] = (source / 'LICENSE').read_bytes()
     runtime['ageofai/LICENSE-EXCEPTION.txt'] = (source / 'LICENSE-EXCEPTION').read_bytes()
@@ -155,14 +163,14 @@ def main():
     runtime['ageofai/source/ageofai-corresponding-source.zip'] = source_zip.read_bytes()
     custom_zip = stage / 'customizations-installer-source.zip'
     with zipfile.ZipFile(custom_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'assets/ui/citizen-initiative']:
+        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'assets/ui/citizen-initiative', 'assets/ambulance', 'archive/source/new-horizons-medical-7e6164b', 'archive/development/medical-update']:
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
         for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
                          'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md',
                          'docs/21-initiative-search-range.md', 'docs/22-controles-circulares-locais.md',
-                         'docs/23-guia-de-funcoes-e-jogabilidade.md', 'docs/24-new-horizons-e-atualizacao-ageofai.md',
+                         'docs/23-guia-de-funcoes-e-jogabilidade.md', 'docs/24-new-horizons-e-atualizacao-ageofai.md', 'docs/25-ambulancias-misseis-e-vozes-robotizadas.md',
                          'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()
@@ -207,7 +215,7 @@ def main():
                     str(r / 'setup/launcher.py')], check=True)
     exe = w / ('outputs/windows-setup/EmpireEarthNewHorizons-Setup-' + package_version + '.exe')
     report = dict(version=package_version, file=exe.name, bytes=exe.stat().st_size, sha256=sha(exe.read_bytes()),
-                  patches=count, voices=220, circular_icon_files=len(icons), runtime_files=len(runtime), offline=True, python_required_on_target=False,
+                  patches=count, voices=len(manifest['audio']), voices_per_game={key: sum(key in row.get('games', ['ee', 'aoc']) for row in manifest['audio']) for key in ['ee', 'aoc']}, circular_icon_files=len(icons), runtime_files=len(runtime), offline=True, python_required_on_target=False,
                   corresponding_source_embedded=True, unsigned=True, supports_manual_updates=True, state_format=2,
                   network_update_checks=False)
     (r / 'reports/windows-setup-build.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf8')

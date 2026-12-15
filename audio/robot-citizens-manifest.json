@@ -1,0 +1,68 @@
+[
+  {
+    "file": "robot-male-1.wav",
+    "profile": "robot-male",
+    "text": "Awaiting your command.",
+    "language": "en",
+    "duration": 1.2318367346938774,
+    "generation_seconds": 4.627833366394043,
+    "sha256": "b4ab3f6511e45b1fa5736c78e43212de99e9977505a40ffb85e45910a1ff675a",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  },
+  {
+    "file": "robot-male-2.wav",
+    "profile": "robot-male",
+    "text": "Coordinates received.",
+    "language": "en",
+    "duration": 1.295827664399093,
+    "generation_seconds": 4.645356178283691,
+    "sha256": "f3d0254bada2be341dd8efb176b6c91d60f030521adc487121781d8eb478b963",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  },
+  {
+    "file": "robot-male-3.wav",
+    "profile": "robot-male",
+    "text": "Work sequence engaged.",
+    "language": "en",
+    "duration": 1.2531519274376417,
+    "generation_seconds": 3.9998064041137695,
+    "sha256": "c659b3a3d9a016fb1ab491b1e41fc7a20e2b0d8c304aba5e69fee4ede7cb4d37",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  },
+  {
+    "file": "robot-female-1.wav",
+    "profile": "robot-female",
+    "text": "Systems ready for your command.",
+    "language": "en",
+    "duration": 1.7864852607709751,
+    "generation_seconds": 5.565854549407959,
+    "sha256": "43f35d6b4d23971f73c5db5b2ae0a6fe5c888c84dd99589667f8580989c3313a",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  },
+  {
+    "file": "robot-female-2.wav",
+    "profile": "robot-female",
+    "text": "Coordinates confirmed.",
+    "language": "en",
+    "duration": 1.5091609977324263,
+    "generation_seconds": 5.541976451873779,
+    "sha256": "8d32c1cc2802471435a01b8682a5b0321fc4abcbd05667565f8985d243f59562",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  },
+  {
+    "file": "robot-female-3.wav",
+    "profile": "robot-female",
+    "text": "Beginning the assigned task.",
+    "language": "en",
+    "duration": 1.5305215419501135,
+    "generation_seconds": 6.0317487716674805,
+    "sha256": "c922a4eb6add7f56beb692cceae9fe4229d196544d1b67550014793145564113",
+    "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+    "processing": "160\u20134300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation"
+  }
+]

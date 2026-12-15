@@ -1,16 +1,17 @@
 {
   "passed": true,
-  "version": "2.4.0",
-  "exe_sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
-  "isolated_fixture": "${TEMP}/eegc-setup-mrjh8igs",
+  "version": "2.5.0",
+  "exe_sha256": "588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214",
+  "isolated_fixture": "${TEMP}/eegc-setup-rdn9vckn",
   "cases": [
     "Frozen GUI constructed; button bindings and busy states checked",
     "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
     "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Installed ambulance: native hospital production/cost, healing and Digital model change in both games",
     "Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games",
-    "Freshly installed fixture launched in both engines: 220 media samples and all 14/15 epochs passed",
-    "Vanilla install and idempotent repeat: all 27 patch outputs equal tested game byte-for-byte",
-    "220 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
+    "Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed",
+    "Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte",
+    "220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
     "Later edits protected; uninstall dry-run and full restore preserve all original bytes",
     "Individual EE/AoC selection and optional performance profile install/restore correctly",
     "Injected mid-install write failure restores originals and leaves no active installation",
@@ -18,12 +19,15 @@
     "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
   ],
   "actual_game_written": false,
-  "patched_files": 27,
-  "voices_per_game": 220,
+  "patched_files": 29,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
   "gui_visual_review": false,
   "native_fixture_tested": true,
   "target_has_python_requirement": false,
   "previous_release_upgrade_tested": true,
-  "previous_exe_sha256": "d9f1ae377b57791556d44e185a17c79aa2f353e4d40d9f0ab09871f367286b88",
-  "previous_exe_name": "EmpireEarthGoldCustomizations-Setup-2.3.0.exe"
+  "previous_exe_sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
+  "previous_exe_name": "EmpireEarthNewHorizons-Setup-2.4.0.exe"
 }

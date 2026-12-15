@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exact_staged_git_export_verified": true,
+  "source_snapshot_line_endings_preserved": true,
+  "own_sst_files_in_git": 30,
+  "frozen_zip_checks_normalize_text_line_endings_only": true,
+  "original_zip_sha256_checks_preserved": true
+}

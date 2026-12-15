@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "native_checks": {
+    "ee": 4344,
+    "aoc": 4306
+  },
+  "installed_game_smoke_exit_codes": [
+    0,
+    0
+  ],
+  "installed_snapshot_mismatches": 0,
+  "snapshot_file_count": 128,
+  "audio_integrity_verified": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "language_integrity": [
+    {
+      "game": "Empire Earth",
+      "changed_strings": [
+        60010,
+        70010
+      ],
+      "elite_and_all_other_strings_preserved": true
+    },
+    {
+      "game": "Empire Earth - The Art of Conquest",
+      "changed_strings": [
+        60010,
+        70010
+      ],
+      "elite_and_all_other_strings_preserved": true
+    }
+  ],
+  "repository_verifier_passed": true,
+  "git_diff_check_passed": true,
+  "automatic_github_publication": false
+}

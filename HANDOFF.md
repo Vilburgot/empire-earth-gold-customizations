@@ -1,4 +1,30 @@
-# Estado atual: Empire Earth: New Horizons 2.4.0 publicada
+# Pacote completo 2.5.0 validado para publicação
+
+A versão 2.5.0 reúne as ambulâncias, os ajustes nucleares e as vozes robotizadas com todas as personalizações anteriores. A publicação desta etapa foi autorizada. Os avisos de não publicar nas seções históricas abaixo descrevem etapas anteriores; não impedem esta publicação.
+
+O EXE `EmpireEarthNewHorizons-Setup-2.5.0.exe` tem 35.261.787 bytes e SHA-256 `588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214`. Inclui 29 patches, 66 arquivos de runtime, os dois modelos e suas texturas, 27 ícones circulares, 220 WAVs no base e 226 no AoC. Os seis WAVs novos são instalados somente no AoC. A DLL permanece `4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb`.
+
+Passaram instalação limpa, saltos diretos de 2.0.0/2.1.0/2.2.0/2.3.0/2.4.0, retorno exato, nova atualização, desinstalação aos originais e recuperação de interrupção. O pacote instalou os jogos usados nos testes nativos de áudios, eras, controles e ambulâncias, sem copiar componentes do mod por fora. Evidências em [resumo da 2.5.0](reports/windows-setup-2.5.0-completion.json). Os comprovantes da 2.4.0 foram preservados com nomes versionados; `setup/compatibility/2.4.0.json` mantém o manifesto anterior.
+
+A limitação do míssil 750 permanece explícita no capítulo 25 e nas notas: atributos conferidos, voo/impacto pela sequência normal ainda não demonstrados. A autorização de publicação inclui o conjunto apresentado com essa limitação; não converter as tentativas artificiais em aprovação. Multiplayer, campanhas longas e migração das tecnologias novas para saves anteriores também não estão demonstrados.
+
+Depois da publicação, conferir o recibo em `reports/windows-setup-release.json`. Releases futuras continuam completas, cumulativas e offline, incluindo instalação limpa e todos os saltos diretos suportados. A próxima tarefa autorizada é criar e colocar no README a capa com o texto New Horizon, usando a referência do Empire Earth e uma composição das mudanças do projeto; ela deve ser feita depois da release.
+
+Os registros seguintes são históricos.
+
+# Estado local: ambulâncias, mísseis e vozes robotizadas
+
+Etapa aplicada em 14/12/2026, sobre a versão pública 2.4.0. Não houve commit, push, release nem novo instalador. A instalação local usa a DLL `4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb`, com as personalizações anteriores preservadas. Backup: `backup-new-horizons-medical-20261214-223538`, com script de restauração protegido por hashes e testado separadamente.
+
+Leia o [capítulo 25](docs/25-ambulancias-misseis-e-vozes-robotizadas.md), os [relatórios](reports/local-medical-update) e as [fontes correspondentes](archive/source/new-horizons-medical-7e6164b/README.md). Ambulance é a unidade 630, produzida no Hospital 62 desde WW1, por 500 de ouro e 800 de ferro. Dois modelos, troca automática na Era Digital e tratamento nativo somente após dois segundos parada. Mísseis com raio 7,0 e velocidade/aceleração 20% maiores. AoC com três falas robotizadas masculinas e três femininas para cidadãos Nano/Space.
+
+Produção, bloqueio antes de WW1, custo, cura parada/movimento, sobreposição com hospital, troca de gráfico, save/reload e eras futuras passaram nos dois jogos. O raio e a intensidade de tratamento carregados do save coincidem com o hospital. O ICBM 225 passou pela comparação nativa de impacto contra a configuração antiga. O segundo míssil, 750, teve os atributos conferidos, mas o roteiro de lançamento de um projétil criado separadamente não conseguiu reproduzir seu voo: testar a sequência normal pela interface antes de uma publicação. Não apresentar esse roteiro como aprovado.
+
+O manifesto ativo e os verificadores distinguem 1185/1313 registros de som e os seis WAVs adicionais somente no AoC. Os 220 arquivos anteriores continuam presentes; os 16 antigos dos perfis futuros ficam armazenados para retorno, mas os dois perfis sorteiam apenas três variantes novas por sexo. O instalador público continua congelado em 2.4.0. Uma release futura deve reconstruir um pacote completo e cumulativo, com instalação limpa e saltos diretos de todas as versões suportadas, conforme AGENTS.md. Não reaplicar o EXE 2.4.0 sobre este desenvolvimento local.
+
+As seções seguintes são históricas.
+
+# Empire Earth: New Horizons 2.4.0 publicada
 
 Em 14/12/2026, o nome público passou a ser **Empire Earth: New Horizons**. A instalação local foi atualizada para Age of AI `7e6164b6742c54399492eba0bfa12d35f53ae24a` com todas as extensões existentes. DLL SHA-256 `ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e`, nas três pastas da coleção. Backup `backup-new-horizons-20261214-171333`. Animais adicionais são pesquisa para o futuro e não entram nesta etapa.
 

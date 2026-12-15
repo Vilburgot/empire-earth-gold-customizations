@@ -101,8 +101,8 @@ def wizard(self_test=False):
               font=('Segoe UI', 10)).pack(anchor='w', pady=(6, 16))
     ttk.Label(frame, text='Instala tudo sobre uma cópia inglesa GOG compatível do jogo.\n'
               'Updates manuais: baixe o próximo EXE no GitHub e abra sobre esta instalação.', wraplength=740).pack(anchor='w')
-    features = ('250 cidadãos iniciais · 1.000 pontos de civilização · 220 falas adicionais\n'
-                'Transportes na Siege Factory · Elite Units Department no AoC\n'
+    features = ('250 cidadãos iniciais · 1.000 pontos de civilização · 220 falas no base · 226 arquivos no AoC\n'
+                'Ambulance no Hospital · transportes · Elite Units Department no AoC\n'
                 'Rock Thrower minerador animado · mineração 12/16 · Initiative e Search Range')
     ttk.Label(frame, text=features, wraplength=740).pack(anchor='w', pady=14)
     ttk.Label(frame, text='Pasta da coleção Gold ou de um dos jogos:').pack(anchor='w')

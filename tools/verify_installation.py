@@ -37,6 +37,7 @@ def main():
     signature = bytes.fromhex('4380fbfa76d583450804817d08380200007cc5')
     for folder, filename, sound_count in [('Empire Earth', 'Empire Earth.exe', 1185),
                                           ('Empire Earth - The Art of Conquest', 'EE-AOC.exe', 1307)]:
+        sound_count = manifest.get('sound_records', {}).get(folder, sound_count)
         game = args.game_root / folder
         exe = game / filename
         if not exe.exists():
@@ -56,6 +57,8 @@ def main():
         assert struct.unpack_from('<I', sounds)[0] == sound_count
         voices = json.loads((repo / 'audio/manifest.json').read_text(encoding='utf8'))
         voices += json.loads((repo / 'audio/citizens-expansion-manifest.json').read_text(encoding='utf8'))
+        for extra in manifest.get('extra_audio_manifests', {}).get(folder, []):
+            voices += json.loads((repo / extra).read_text(encoding='utf8'))
         for item in voices:
             path = game / 'Data/Sounds/eevox' / item['file']
             assert hashlib.sha256(path.read_bytes()).hexdigest() == item['sha256'], path

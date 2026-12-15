@@ -46,6 +46,8 @@ def main():
         struct.pack_into('<H', raw, pe + 22, flags & ~32)
         (game / info['exe']).write_bytes(raw)
         os.link(g / info['folder'] / 'Data/data.ssa', game / 'Data/data.ssa')
+        if key == 'ee':
+            (game / 'Language.dll').write_bytes((g / 'backup-new-horizons-medical-20261214-223538/files' / info['folder'] / 'Language.dll').read_bytes())
         if key == 'aoc':
             (game / 'Language.dll').write_bytes((g / 'backup-elite-department-20261212-123303' / info['folder'] / 'Language.dll').read_bytes())
     for row in starts:
@@ -152,6 +154,9 @@ def main():
         probe.run(False)
         for key in ['ee', 'aoc']:
             (r / 'reports' / ('windows-setup-native-' + key + '.json')).write_bytes((native_reports / ('native-' + key + '.json')).read_bytes())
+        import probe_installed_medical
+        assert all(row['passed'] for row in probe_installed_medical.run(w, root))
+        events.append('Installed ambulance: native hospital production/cost, healing and Digital model change in both games')
         import probe_installed_circular_ui
         assert all(row['passed'] for row in probe_installed_circular_ui.run(w, root))
         events.append('Installed circular icons: actual native clicks/help and 12 consecutive visible frames in both games')
@@ -165,7 +170,7 @@ def main():
                 rel = path.relative_to(root).as_posix()
                 if rel not in managed and rel not in initial and path.name != 'data.ssa':
                     path.unlink()
-        events.append('Freshly installed fixture launched in both engines: 220 media samples and all 14/15 epochs passed')
+        events.append('Freshly installed fixture launched in both engines: 220/226 media samples and all 14/15 epochs passed')
     installed = snap()
     for info in manifest['games'].values():
         for item in info['patches']:
@@ -173,8 +178,8 @@ def main():
         assert sha((root / info['folder'] / 'ageofai.dll').read_bytes()) == next(row['sha256'] for row in manifest['runtime'] if row['target'] == 'ageofai.dll')
     run('install')
     assert snap() == installed
-    events.append('Vanilla install and idempotent repeat: all 27 patch outputs equal tested game byte-for-byte')
-    events.append('220 WAVs and complete pinned runtime verified in each game; no Python needed by EXE')
+    events.append('Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte')
+    events.append('220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE')
     target = root / 'Empire Earth/ageofai/ageofai.ini'
     original = target.read_bytes()
     target.write_bytes(original + b'\n; user edit\n')
@@ -260,7 +265,7 @@ def main():
         events.append('Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed')
     report = dict(passed=True, version=manifest['version'], exe_sha256=sha(exe.read_bytes()),
                   isolated_fixture='${TEMP}/' + root.name, cases=events,
-                  actual_game_written=False, patched_files=27, voices_per_game=220,
+                  actual_game_written=False, patched_files=sum(len(v['patches']) for v in manifest['games'].values()), voices_per_game={key: sum(key in row.get('games', ['ee', 'aoc']) for row in manifest['audio']) for key in manifest['games']},
                   gui_visual_review=False, native_fixture_tested=args.native, target_has_python_requirement=False,
                   previous_release_upgrade_tested=bool(args.previous_exe),
                   previous_exe_sha256=sha(args.previous_exe.read_bytes()) if args.previous_exe else None,

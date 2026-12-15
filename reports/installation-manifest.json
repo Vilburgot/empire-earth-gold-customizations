@@ -5,6 +5,16 @@
   "paths_relative_to": "GAME_ROOT",
   "files": [
     {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_classic.cem",
+      "bytes": 1818351,
+      "sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_future.cem",
+      "bytes": 1818351,
+      "sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502"
+    },
+    {
       "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Common/Common Initial Units.rmv",
       "bytes": 15730,
       "sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801"
@@ -23,6 +33,46 @@
       "path": "Empire Earth - The Art of Conquest/Data/Random Map Scripts/Mars.rmv",
       "bytes": 16577,
       "sha256": "7fc237882a3a12d42d61a2dc08c71d7e4b82a38208e74e98e03804337abae633"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-1.wav",
+      "bytes": 39436,
+      "sha256": "43f35d6b4d23971f73c5db5b2ae0a6fe5c888c84dd99589667f8580989c3313a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-2.wav",
+      "bytes": 33322,
+      "sha256": "8d32c1cc2802471435a01b8682a5b0321fc4abcbd05667565f8985d243f59562"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-3.wav",
+      "bytes": 33792,
+      "sha256": "c922a4eb6add7f56beb692cceae9fe4229d196544d1b67550014793145564113"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-1.wav",
+      "bytes": 27206,
+      "sha256": "b4ab3f6511e45b1fa5736c78e43212de99e9977505a40ffb85e45910a1ff675a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-2.wav",
+      "bytes": 28618,
+      "sha256": "f3d0254bada2be341dd8efb176b6c91d60f030521adc487121781d8eb478b963"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-3.wav",
+      "bytes": 27676,
+      "sha256": "c659b3a3d9a016fb1ab491b1e41fc7a20e2b0d8c304aba5e69fee4ede7cb4d37"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_classic.sst",
+      "bytes": 16417,
+      "sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_future.sst",
+      "bytes": 16417,
+      "sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/Textures/eegc/initiative-mixed-hover.sst",
@@ -160,9 +210,14 @@
       "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
     },
     {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/nh_ambulance_palette.sst",
+      "bytes": 16417,
+      "sha256": "20f187e2d1f7fde25b1e179704164fdc928c5b4ee4814c0aba94fdd1384eaf10"
+    },
+    {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbbuttons.dat",
-      "bytes": 369604,
-      "sha256": "0f16b28d194f1d09191e0cd52a3ce2944280892c13b75689c4b8f0dbc83a6812"
+      "bytes": 370052,
+      "sha256": "dec99a60ed0b60d1c9fdd74827b5925d2b8302522242b4c60fac38a64007133b"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbcivpowers.dat",
@@ -172,32 +227,32 @@
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
       "bytes": 176000,
-      "sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3"
+      "sha256": "127c5156a0c0dfaaadff139edb7dff6e94902c1fe273979e90559155579c561d"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbevents.dat",
-      "bytes": 167084,
-      "sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae"
+      "bytes": 167108,
+      "sha256": "f4554751e5643ea8b27f5b10b9a582ff1dfd940b6cd4833ce49bab82dbad72ca"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
-      "bytes": 936470,
-      "sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae"
+      "bytes": 938464,
+      "sha256": "8a2bad28b9d0870c0ad4deee1af59236c3f08a136f6eaaca3246e06836e9a178"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
-      "bytes": 1664044,
-      "sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13"
+      "bytes": 1666004,
+      "sha256": "a4141d3b67088c5ee1a1ca7ececf471c930d58a110abc1ac325cedb5f147ae06"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
-      "bytes": 201533,
-      "sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9"
+      "bytes": 202529,
+      "sha256": "33c246912d3a2d80f3c6579a45179b96a2738abb473ab051fccd989205277ac2"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbtechtree.dat",
-      "bytes": 1255084,
-      "sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2"
+      "bytes": 1255360,
+      "sha256": "c53f263b679f8dd26f72bd2136ca75e09248a83f0a6afb6f2578e96b1d9da73f"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Data/db/dbupgrade.dat",
@@ -212,17 +267,17 @@
     {
       "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
       "bytes": 6279168,
-      "sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e"
+      "sha256": "1c9cf604772aa87b6a3539751e70a7a3df711b126acc984fa424af6d9bbc42c1"
     },
     {
       "path": "Empire Earth - The Art of Conquest/Language.dll",
       "bytes": 217154,
-      "sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d"
+      "sha256": "9f352523b8ae47b22515ad37a71798511e084f6f7b8b319d10f2cdeefec024c8"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13809664,
-      "sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e"
+      "bytes": 13813760,
+      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
@@ -276,13 +331,23 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 13910016,
-      "sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a"
+      "bytes": 13912576,
+      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
       "bytes": 497152,
       "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_classic.cem",
+      "bytes": 1818351,
+      "sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f"
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_future.cem",
+      "bytes": 1818351,
+      "sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502"
     },
     {
       "path": "Empire Earth/Data/Random Map Scripts/Common/Common Initial Units.rmv",
@@ -293,6 +358,16 @@
       "path": "Empire Earth/Data/Random Map Scripts/Common/Tourney Common Initial Units.rmv",
       "bytes": 15795,
       "sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_classic.sst",
+      "bytes": 16417,
+      "sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_future.sst",
+      "bytes": 16417,
+      "sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6"
     },
     {
       "path": "Empire Earth/Data/Textures/eegc/initiative-mixed-hover.sst",
@@ -430,24 +505,34 @@
       "sha256": "40a9a7861dfd45c078f9418d990ac8eac6ea5a3905e761b08d6d579c4a29e2b4"
     },
     {
+      "path": "Empire Earth/Data/Textures/nh_ambulance_palette.sst",
+      "bytes": 16417,
+      "sha256": "20f187e2d1f7fde25b1e179704164fdc928c5b4ee4814c0aba94fdd1384eaf10"
+    },
+    {
       "path": "Empire Earth/Data/db/dbbuttons.dat",
-      "bytes": 293220,
-      "sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1"
+      "bytes": 293668,
+      "sha256": "321faa4db70583d6e2b6e96c67f7cea52243d7c5291cf9a2b424a704558d662c"
     },
     {
       "path": "Empire Earth/Data/db/dbeffects.dat",
       "bytes": 136000,
-      "sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1"
+      "sha256": "e1a11a950dc8077f161f911336e23d34280a6e0941d694f8d425552798066a5c"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbevents.dat",
+      "bytes": 165928,
+      "sha256": "748ddd17d4fcc0e03075c7d4cf799a03758c12b867fbc8d94facd9c9693b37ee"
     },
     {
       "path": "Empire Earth/Data/db/dbgraphics.dat",
-      "bytes": 803457,
-      "sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0"
+      "bytes": 805443,
+      "sha256": "2745f33ded5e920d81fa9cb2015ca3b6fbd9994ed948e37d59d630d5e855ca54"
     },
     {
       "path": "Empire Earth/Data/db/dbobjects.dat",
-      "bytes": 1410356,
-      "sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36"
+      "bytes": 1412304,
+      "sha256": "a6f71cb26e7a25b444ec8beaea48bb2fde05bbab276aa371ff9fda9d0c5789d4"
     },
     {
       "path": "Empire Earth/Data/db/dbsounds.dat",
@@ -456,8 +541,8 @@
     },
     {
       "path": "Empire Earth/Data/db/dbtechtree.dat",
-      "bytes": 1190076,
-      "sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d"
+      "bytes": 1190348,
+      "sha256": "5983454bd743f228f09d61e598cc7fa71e236c96654da06e2c61de62bbf56d62"
     },
     {
       "path": "Empire Earth/Data/db/dbupgrade.dat",
@@ -477,12 +562,12 @@
     {
       "path": "Empire Earth/Language.dll",
       "bytes": 200783,
-      "sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456"
+      "sha256": "1a403e50d5c9dcf87cb5542a510b5e5fd3f21053501d8841caa2a64a9519779d"
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13809664,
-      "sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e"
+      "bytes": 13813760,
+      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
     },
     {
       "path": "Empire Earth/ageofai/ageofai.ini",
@@ -536,16 +621,40 @@
     },
     {
       "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 13910016,
-      "sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a"
+      "bytes": 13912576,
+      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
     },
     {
       "path": "Empire Earth/ageofai_config.exe",
       "bytes": 497152,
       "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "ageofai.dll",
+      "bytes": 13813760,
+      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+    },
+    {
+      "path": "ageofai_check.exe",
+      "bytes": 13912576,
+      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+    },
+    {
+      "path": "ageofai_config.exe",
+      "bytes": 497152,
+      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
     }
   ],
-  "customization_version": "2.4.0",
-  "local_development": "new-horizons-upstream-integration",
-  "project_name": "Empire Earth: New Horizons"
+  "customization_version": "2.4.0+local.medical",
+  "local_development": "ambulance-nuclear-robot-voices",
+  "project_name": "Empire Earth: New Horizons",
+  "sound_records": {
+    "Empire Earth": 1185,
+    "Empire Earth - The Art of Conquest": 1313
+  },
+  "extra_audio_manifests": {
+    "Empire Earth - The Art of Conquest": [
+      "audio/robot-citizens-manifest.json"
+    ]
+  }
 }

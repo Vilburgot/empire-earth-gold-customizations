@@ -1,0 +1,50 @@
+[
+  {
+    "game": "ee",
+    "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+    "healing_from_10": 40,
+    "moving_hp": [
+      10,
+      10
+    ],
+    "graphics": [
+      "212a2150",
+      "212a2150",
+      "212a2150",
+      "212a5db0"
+    ],
+    "save": "NHMedicalTest1797297712472078800",
+    "checks": [
+      "native hospital production completed",
+      "stationary healing",
+      "no healing during observed movement",
+      "Digital graphic transition"
+    ],
+    "queue_evidence": "work\\medical-behavior-ee\\events-1797297713273481400.json",
+    "before_ww1_unavailable": true
+  },
+  {
+    "game": "aoc",
+    "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+    "healing_from_10": 40,
+    "moving_hp": [
+      10,
+      10
+    ],
+    "graphics": [
+      "07c796a0",
+      "07c796a0",
+      "07c796a0",
+      "07c7a0b0"
+    ],
+    "save": "NHMedicalTest1797297761776029500",
+    "checks": [
+      "native hospital production completed",
+      "stationary healing",
+      "no healing during observed movement",
+      "Digital graphic transition"
+    ],
+    "queue_evidence": "work\\medical-behavior-aoc\\events-1797297762580889100.json",
+    "before_ww1_unavailable": true
+  }
+]

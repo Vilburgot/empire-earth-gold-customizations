@@ -1,0 +1,12 @@
+{
+  "game": "aoc",
+  "passed_attribute_validation": true,
+  "base_id": 749,
+  "radius": 7.0,
+  "missile_id": 750,
+  "maxspeed": 2.64,
+  "acceleration": 60.0,
+  "native_flight_demonstrated": false,
+  "reason": "The diagnostic launch of a separately spawned cargo missile remained idle; it does not reproduce the regular production/garrison/fire sequence.",
+  "failed_harness_runs_recorded": true
+}

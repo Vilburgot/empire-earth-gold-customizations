@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "state_format": 2,
   "update_policy": "manual-github-download",
   "format": "BSDIFF40",
@@ -146,10 +146,11 @@
   "supported_ageofai_sha256": {
     "a4c83187d9cca2944ab9b3235403f02fbf56eab4010ef286b937640c36a5a63d": "Official0.2",
     "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a": "Source0.3-dev772db66",
-    "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e": "7e6164b + New Horizons extension",
+    "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb": "7e6164b + New Horizons extension",
     "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb": "Gold Customizations 2.1.0",
     "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f": "Gold Customizations 2.2.0",
-    "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938": "Gold Customizations 2.3.0"
+    "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938": "Gold Customizations 2.3.0",
+    "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e": "Gold Customizations 2.4.0"
   },
   "games": {
     "ee": {
@@ -167,12 +168,21 @@
           "normalize_laa": true
         },
         {
+          "target": "Language.dll",
+          "source": "file",
+          "source_sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456",
+          "target_sha256": "1a403e50d5c9dcf87cb5542a510b5e5fd3f21053501d8841caa2a64a9519779d",
+          "target_size": 200783,
+          "patch": "patches/ee-01.bsdiff",
+          "patch_sha256": "a9d7c9654b15728c096393e7d04f138d94bcf755fe97c712f84f0e1c43ca97f4"
+        },
+        {
           "target": "Data/Random Map Scripts/Common/Common Initial Units.rmv",
           "source": "file",
           "source_sha256": "6a94c75a5ea4785caf454b75498c22ee54609fba60afe60ff7965f643ea66152",
           "target_sha256": "dd5b604f0a1a21c324fef02f8c1c05127c8092ab2d47908ceebadbe5a17c0801",
           "target_size": 15730,
-          "patch": "patches/ee-01.bsdiff",
+          "patch": "patches/ee-02.bsdiff",
           "patch_sha256": "6274f5b110354bc06eab8e003925a0010283fc50f28fae74946f7c013a5a013b"
         },
         {
@@ -181,47 +191,57 @@
           "source_sha256": "b16aca6acb9f9bce8d0c9e18af1d7d4156e2c757ee6f742d2ed65a1d9bec4e8a",
           "target_sha256": "52c165b2a54726b4743ef40fb42b0d786da6033a49080ba44ae87e59a76e9343",
           "target_size": 15795,
-          "patch": "patches/ee-02.bsdiff",
+          "patch": "patches/ee-03.bsdiff",
           "patch_sha256": "d4f590bd321344ccf057325a203d748438603c531beb68bc7851cf6cb8444c7e"
         },
         {
           "target": "Data/db/dbbuttons.dat",
           "source": "archive",
           "source_sha256": "129055010318a8eb216bd95d595aa1666c18d18fa33b78d26755ddbcaa274aba",
-          "target_sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1",
-          "target_size": 293220,
-          "patch": "patches/ee-03.bsdiff",
-          "patch_sha256": "b84c38fe5c9d155c7484dc58a3fb8b45ffe9caa646128595c419cf15796ff9e2",
+          "target_sha256": "321faa4db70583d6e2b6e96c67f7cea52243d7c5291cf9a2b424a704558d662c",
+          "target_size": 293668,
+          "patch": "patches/ee-04.bsdiff",
+          "patch_sha256": "7190762927e4e02df671df45ddcc7e59b53dfc2e70a6da1b84c0bac1a5062c1b",
           "resource": "db\\dbbuttons.dat"
         },
         {
           "target": "Data/db/dbeffects.dat",
           "source": "archive",
           "source_sha256": "82b575141024b1b8264965a4469bfce921e70b4d1471ff869f76dde2dfe0bc78",
-          "target_sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1",
+          "target_sha256": "e1a11a950dc8077f161f911336e23d34280a6e0941d694f8d425552798066a5c",
           "target_size": 136000,
-          "patch": "patches/ee-04.bsdiff",
-          "patch_sha256": "10582398760483ce553be4924e037e1fb2f05b36472a599c67c87e27ad6ac252",
+          "patch": "patches/ee-05.bsdiff",
+          "patch_sha256": "988afa17d5e9a538ef2d3bcd4857f3b4db6bf4ce653d63a0c3f48e49c6fc47fd",
           "resource": "db\\dbeffects.dat"
+        },
+        {
+          "target": "Data/db/dbevents.dat",
+          "source": "archive",
+          "source_sha256": "d8495627438e01d2aa85dcd373e83366109c825ff6f2c6cbee1293aa78cfb1f8",
+          "target_sha256": "748ddd17d4fcc0e03075c7d4cf799a03758c12b867fbc8d94facd9c9693b37ee",
+          "target_size": 165928,
+          "patch": "patches/ee-06.bsdiff",
+          "patch_sha256": "01dcc7fd6addebba4bd3221bca730e484faa2ea9e99a18475805bafde427f670",
+          "resource": "db\\dbevents.dat"
         },
         {
           "target": "Data/db/dbgraphics.dat",
           "source": "archive",
           "source_sha256": "d1c348d8b06d111f1f76a6eec18ec438e4f687f85c28c9bdf0ef099ca028174f",
-          "target_sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0",
-          "target_size": 803457,
-          "patch": "patches/ee-05.bsdiff",
-          "patch_sha256": "d3b8c4a7dcb06f3530fe572c877ec1214e357c5bb3f37afa2bcc6ff11e651c3d",
+          "target_sha256": "2745f33ded5e920d81fa9cb2015ca3b6fbd9994ed948e37d59d630d5e855ca54",
+          "target_size": 805443,
+          "patch": "patches/ee-07.bsdiff",
+          "patch_sha256": "0b2efd616ec254b7c2161d437ded7d7644784d25d02e81ba9d1089a835011096",
           "resource": "db\\dbgraphics.dat"
         },
         {
           "target": "Data/db/dbobjects.dat",
           "source": "archive",
           "source_sha256": "845e0185758e54f3a87f18abb227ad02154d866abef8fc7ff687226ddb8ae50d",
-          "target_sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36",
-          "target_size": 1410356,
-          "patch": "patches/ee-06.bsdiff",
-          "patch_sha256": "64bff8b033b79af2595fdc0e3985d6aa3c4d5cbfb63d50269eef4475a9911772",
+          "target_sha256": "a6f71cb26e7a25b444ec8beaea48bb2fde05bbab276aa371ff9fda9d0c5789d4",
+          "target_size": 1412304,
+          "patch": "patches/ee-08.bsdiff",
+          "patch_sha256": "25b6ece0419beb670659c08123cd9b1d7843bcc2d6e6b4c7c6f531775375fc44",
           "resource": "db\\dbobjects.dat"
         },
         {
@@ -230,7 +250,7 @@
           "source_sha256": "33b187d70b90e4790537a2b7be70d09274159be55ede691f21a2402e5af54033",
           "target_sha256": "4c1923c1c08ffd257b0e98be00837dfd06f177a2a35f8fcda6abb44c829959ca",
           "target_size": 182017,
-          "patch": "patches/ee-07.bsdiff",
+          "patch": "patches/ee-09.bsdiff",
           "patch_sha256": "8e757fd269716370492137f42b9318fe6c6c978178aaa9fdc37a6128720daa44",
           "resource": "db\\dbsounds.dat"
         },
@@ -238,10 +258,10 @@
           "target": "Data/db/dbtechtree.dat",
           "source": "archive",
           "source_sha256": "d8215f6941359670e8d9a9078d03d05fa1939b558eba82217cdcadabf768d57f",
-          "target_sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d",
-          "target_size": 1190076,
-          "patch": "patches/ee-08.bsdiff",
-          "patch_sha256": "53ceafbf1a0f80ab835541b212fbdaa7973f7eddaad198fe93d60e3b51234bc9",
+          "target_sha256": "5983454bd743f228f09d61e598cc7fa71e236c96654da06e2c61de62bbf56d62",
+          "target_size": 1190348,
+          "patch": "patches/ee-10.bsdiff",
+          "patch_sha256": "55e9993f20fe53d0a79036b242a53cf947f21139dacb0d97458c8f4ec31ad307",
           "resource": "db\\dbtechtree.dat"
         },
         {
@@ -250,7 +270,7 @@
           "source_sha256": "9af8bffc28ac12a9ede3c4125940121c50436b84a210ea6da89adb0acb7ddd02",
           "target_sha256": "cc85530b73b1979f93145722fe035cd29ec11db0732819f1b3487b5b3e3b21c8",
           "target_size": 16804,
-          "patch": "patches/ee-09.bsdiff",
+          "patch": "patches/ee-11.bsdiff",
           "patch_sha256": "1fb0acf19292fc502ea8c99e1a00bcf3b5925f6b791457a27771291814ce0cbe",
           "resource": "db\\dbupgrade.dat"
         },
@@ -260,7 +280,7 @@
           "source_sha256": "1a5c16f19b01468d8a376a7eb398db2cce408442a6a9a8b6b47c661091c8fb43",
           "target_sha256": "4ae1b00a3757aa3bc1e0f10c81bdfc6e1155bed3aca6a1bd757afb6b60a48434",
           "target_size": 2356,
-          "patch": "patches/ee-10.bsdiff",
+          "patch": "patches/ee-12.bsdiff",
           "patch_sha256": "84243b1356a7b111464f520d5c0b8110f829584a13eac904101a1ee30047fa13",
           "resource": "db\\dbworld.dat"
         }
@@ -274,20 +294,20 @@
           "target": "EE-AOC.exe",
           "source": "file",
           "source_sha256": "632246d25f0d7ab9729581a77b62de389422f3cdb638355ce59ad6deee9f9e0d",
-          "target_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e",
+          "target_sha256": "1c9cf604772aa87b6a3539751e70a7a3df711b126acc984fa424af6d9bbc42c1",
           "target_size": 6279168,
           "patch": "patches/aoc-00.bsdiff",
-          "patch_sha256": "83e9731b535295ac25fb2c6a45c90a8e41b2ce56973e50d8112cca3cba8cb93f",
+          "patch_sha256": "232d7f1892dbb79a25bacec9e06a0980acba0e33abec53af26d6abf61097c7c7",
           "normalize_laa": true
         },
         {
           "target": "Language.dll",
           "source": "file",
           "source_sha256": "4e7fc7c38caee97ac5e44dd3ba47a70add8c6ba14dfbca9f7c2b109411dbc6f0",
-          "target_sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d",
+          "target_sha256": "9f352523b8ae47b22515ad37a71798511e084f6f7b8b319d10f2cdeefec024c8",
           "target_size": 217154,
           "patch": "patches/aoc-01.bsdiff",
-          "patch_sha256": "face35aab6337ccf4448a5ef57d952bba298d66f29ff5d2905a23990647a5161"
+          "patch_sha256": "d1048a0487b1a79b04b68592dc6bdf990e04926374c5e1e69a1d5d4d349d2ed0"
         },
         {
           "target": "Data/Random Map Scripts/Mars.rmv",
@@ -329,10 +349,10 @@
           "target": "Data/db/dbbuttons.dat",
           "source": "archive",
           "source_sha256": "b60b1a1e2db7566fcc6c00e01aeccb016060540c9c5210e4bbdb6074a80489e8",
-          "target_sha256": "0f16b28d194f1d09191e0cd52a3ce2944280892c13b75689c4b8f0dbc83a6812",
-          "target_size": 369604,
+          "target_sha256": "dec99a60ed0b60d1c9fdd74827b5925d2b8302522242b4c60fac38a64007133b",
+          "target_size": 370052,
           "patch": "patches/aoc-06.bsdiff",
-          "patch_sha256": "135243db1297c972b7bcbcbf44e057a0a260184967c5a32c46f428bf986186bc",
+          "patch_sha256": "281d3d207ba1ea97d9ebcb811b7a1577790a98b12c0327c54e6ff66260865e35",
           "resource": "db\\dbbuttons.dat"
         },
         {
@@ -349,60 +369,60 @@
           "target": "Data/db/dbeffects.dat",
           "source": "archive",
           "source_sha256": "a389da1e1621693e1db822c47afb4f589feabb0366ac10fe143d627718b579fe",
-          "target_sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3",
+          "target_sha256": "127c5156a0c0dfaaadff139edb7dff6e94902c1fe273979e90559155579c561d",
           "target_size": 176000,
           "patch": "patches/aoc-08.bsdiff",
-          "patch_sha256": "895546f0cabc209103aaee28ec82706e1a02c5803c188949838dd734d25afb23",
+          "patch_sha256": "d50d076161694d57a4429c308dfe9db7dad7bc8e14792b1086e2704a01ff6fa0",
           "resource": "db\\dbeffects.dat"
         },
         {
           "target": "Data/db/dbevents.dat",
           "source": "archive",
           "source_sha256": "c9fffc58a59f140d76f851d61df3339c5657a1d01bfc04c8fefa626777ce713d",
-          "target_sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae",
-          "target_size": 167084,
+          "target_sha256": "f4554751e5643ea8b27f5b10b9a582ff1dfd940b6cd4833ce49bab82dbad72ca",
+          "target_size": 167108,
           "patch": "patches/aoc-09.bsdiff",
-          "patch_sha256": "3db063630ffeed9256251fe5687c8db8894e8ff9eb5047ee2003f6b10b0ae3ca",
+          "patch_sha256": "930e30cf9083cb7edfe7bb87701bbd8719f308f7166ce9d4fa9a53bbf0cda866",
           "resource": "db\\dbevents.dat"
         },
         {
           "target": "Data/db/dbgraphics.dat",
           "source": "archive",
           "source_sha256": "22a0213c282a93615beb24b4d261e4dd725c81386061c01573169b750158fce7",
-          "target_sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae",
-          "target_size": 936470,
+          "target_sha256": "8a2bad28b9d0870c0ad4deee1af59236c3f08a136f6eaaca3246e06836e9a178",
+          "target_size": 938464,
           "patch": "patches/aoc-10.bsdiff",
-          "patch_sha256": "a341abf31d5247c0dfbf5bae47705713c9f4abad04e6bb982ef0e4b2b5545513",
+          "patch_sha256": "551c69826dd7a371e0b7f24dc42d52ccb7740862cc839b77b016432e3741d2ca",
           "resource": "db\\dbgraphics.dat"
         },
         {
           "target": "Data/db/dbobjects.dat",
           "source": "archive",
           "source_sha256": "59cd217122cc2d7f749360eb9b52313653a3a8d9ee0438d9629dadd7018b4442",
-          "target_sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13",
-          "target_size": 1664044,
+          "target_sha256": "a4141d3b67088c5ee1a1ca7ececf471c930d58a110abc1ac325cedb5f147ae06",
+          "target_size": 1666004,
           "patch": "patches/aoc-11.bsdiff",
-          "patch_sha256": "c9d9eff2a6264e17438110a25e22e7f2d53f2ba1998a1ad2397cd971be3645cf",
+          "patch_sha256": "5bc0f17e27b9ffb532e7667528a2b770b5602ac9b2eda5ddb8c1e3b2215038ee",
           "resource": "db\\dbobjects.dat"
         },
         {
           "target": "Data/db/dbsounds.dat",
           "source": "archive",
           "source_sha256": "fa88dc1af5fc746d7317dbd92c4c14e86a4494a94043dc1b37f810e4ada16738",
-          "target_sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9",
-          "target_size": 201533,
+          "target_sha256": "33c246912d3a2d80f3c6579a45179b96a2738abb473ab051fccd989205277ac2",
+          "target_size": 202529,
           "patch": "patches/aoc-12.bsdiff",
-          "patch_sha256": "a2e1574692409ab4766ccb67c2358944075928e5592eb4a4b5147e7778618f5d",
+          "patch_sha256": "c30270ca1c999bab0eed5ed7ddbc658c13038639d3df5be5e6ad5d0ca9ce5075",
           "resource": "db\\dbsounds.dat"
         },
         {
           "target": "Data/db/dbtechtree.dat",
           "source": "archive",
           "source_sha256": "580e3a2d0e63094f5c45a36f2dc50d56c76bff035f170ea61bb4d3a864588b1d",
-          "target_sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2",
-          "target_size": 1255084,
+          "target_sha256": "c53f263b679f8dd26f72bd2136ca75e09248a83f0a6afb6f2578e96b1d9da73f",
+          "target_size": 1255360,
           "patch": "patches/aoc-13.bsdiff",
-          "patch_sha256": "0b960966c0e49f3700715e38d749fc3fae81ccdffc3c80f8b2feeb029930bbab",
+          "patch_sha256": "3f5c859e2bd96746d32605c7567372ce6ceff25a0e3241a9a8c61cafc5e9210e",
           "resource": "db\\dbtechtree.dat"
         },
         {
@@ -429,6 +449,34 @@
     }
   },
   "runtime": [
+    {
+      "target": "Data/Models/nh_ambulance_classic.cem",
+      "file": "runtime/Data/Models/nh_ambulance_classic.cem",
+      "sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f",
+      "bytes": 1818351,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Models/nh_ambulance_future.cem",
+      "file": "runtime/Data/Models/nh_ambulance_future.cem",
+      "sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502",
+      "bytes": 1818351,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/but_nh_ambulance_classic.sst",
+      "file": "runtime/Data/Textures/but_nh_ambulance_classic.sst",
+      "sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf",
+      "bytes": 16417,
+      "accepted_existing_sha256": []
+    },
+    {
+      "target": "Data/Textures/but_nh_ambulance_future.sst",
+      "file": "runtime/Data/Textures/but_nh_ambulance_future.sst",
+      "sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6",
+      "bytes": 16417,
+      "accepted_existing_sha256": []
+    },
     {
       "target": "Data/Textures/eegc/initiative-mixed-hover.sst",
       "file": "runtime/Data/Textures/eegc/initiative-mixed-hover.sst",
@@ -673,12 +721,20 @@
       ]
     },
     {
+      "target": "Data/Textures/nh_ambulance_palette.sst",
+      "file": "runtime/Data/Textures/nh_ambulance_palette.sst",
+      "sha256": "20f187e2d1f7fde25b1e179704164fdc928c5b4ee4814c0aba94fdd1384eaf10",
+      "bytes": 16417,
+      "accepted_existing_sha256": []
+    },
+    {
       "target": "ageofai.dll",
       "file": "runtime/ageofai.dll",
-      "sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
-      "bytes": 13809664,
+      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb",
+      "bytes": 13813760,
       "accepted_existing_sha256": [
         "2dfd247dbfd33dabd204beaf58f568b16edb5ee7e7f161f6e84c3430fbc96e6f",
+        "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb",
         "68ba50c2bd12ee487487902d28e04d9b1ab78b8803cc0e750f95ff9f5de88dfb",
         "762f7f33c21da679155bb4df7893899e9f490330a7b494f2716279f5137c077a",
         "9e791a9aff58c5e321045b96f083401a5370a20d60075fa0b1c65115815f6938",
@@ -721,6 +777,7 @@
       "bytes": 45878,
       "accepted_existing_sha256": [
         "888c68999d0763bb1584d7ddb748ca598bb76680e442a23b7ba069540ea2dc39",
+        "c47103a4ad7d396ac2550ca964a90692a0761aa3846bceb63a03b35f87c2a1a0",
         "d302b56f974733fce83b18303aeec9d6b40f3855baf0ccf70e4b23be031e375d"
       ]
     },
@@ -732,7 +789,8 @@
       "accepted_existing_sha256": [
         "6560f65977ee913bebb0079e9a41e25ddbe3a65ae73523f15ad64e131ce89878",
         "8acce4dc82224fbe17ced6d44e49788e90b187c8cebd183aacad73dc38fe9783",
-        "8f3a93adda8c890e73cc2344c5b84a119c2304a20b2a64de00c20c1781214f1b"
+        "8f3a93adda8c890e73cc2344c5b84a119c2304a20b2a64de00c20c1781214f1b",
+        "9e4f8ef816e9d63cde6ad0b93cfc9143891cfa5f857d7dff769022ac1250ad13"
       ]
     },
     {
@@ -765,10 +823,11 @@
     {
       "target": "ageofai/licenses/Gold-Customizations-NOTICE.md",
       "file": "runtime/ageofai/licenses/Gold-Customizations-NOTICE.md",
-      "sha256": "a0d8a017cfb9d4a40c9cd6c12448c2aa1141b6c5a5438eb305f07662ab0e9427",
-      "bytes": 1969,
+      "sha256": "b36db63a9b949bee55115bd547d4259bbc0eb376f995f5fa24ce57bacb43e15d",
+      "bytes": 2283,
       "accepted_existing_sha256": [
-        "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c"
+        "7a933df058bdfe5c41fddd0b350c38e0d5008dce9280aff0f8165947b270329c",
+        "a0d8a017cfb9d4a40c9cd6c12448c2aa1141b6c5a5438eb305f07662ab0e9427"
       ]
     },
     {
@@ -831,6 +890,7 @@
       "sha256": "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4",
       "bytes": 82064,
       "accepted_existing_sha256": [
+        "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4",
         "4256e559292a2dd5674f61d7f96b9995522e7c707b3fedea881ca506adf45238",
         "5218e3c797225cec55763f64b0316a1294c2ab259feb3c03f3ba32bca5b060e2"
       ]
@@ -841,6 +901,7 @@
       "sha256": "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873",
       "bytes": 15406,
       "accepted_existing_sha256": [
+        "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873",
         "5ba54d6ce541b787e6b7467dd1c2d02e5406c1d77ab0be424a0a5cc4d2e891a3",
         "b6cf5d4322a7f79e14156f196b91b592fa4f73ed4eb18dea2f7345b54f757546"
       ]
@@ -862,7 +923,8 @@
       "bytes": 15504,
       "accepted_existing_sha256": [
         "04342347f5f4166a9db831dc648b4d73d496ae3f4d64cdfe9580d9f69613eed2",
-        "13df30c7794fe14a495a0f07c62407ae5cf8cddaa05c1bc90850c4abe4607d7f"
+        "13df30c7794fe14a495a0f07c62407ae5cf8cddaa05c1bc90850c4abe4607d7f",
+        "79b1ca7c25b211618e6a3764463531a428a398ceafabad3c98222ea50a206d09"
       ]
     },
     {
@@ -872,7 +934,8 @@
       "bytes": 23863,
       "accepted_existing_sha256": [
         "0ab0e64ac62bb97cb9b2d7134c9d58cb8dcc9dcb1836e3adf3e7cf5a36d866f5",
-        "2e13b1be82397cac24e357e324ed53a08edfb5e2c776f62c537da0e15a720e5f"
+        "2e13b1be82397cac24e357e324ed53a08edfb5e2c776f62c537da0e15a720e5f",
+        "b806f31aabb428fbcc7ee4e528bbb541fcbeb685aa6c26765c36332e879f7b73"
       ]
     },
     {
@@ -902,6 +965,7 @@
       "bytes": 18639,
       "accepted_existing_sha256": [
         "625964cd6d2eacd0e08497c100a33b8e0bf6d05812282d13586f43269bd1d49a",
+        "978394a3c77bc635c79d5ee5accbb3e30e85ebe225bd9541622497ecd36f9fe4",
         "c696202eca9218e861b80197840ec489f30141422e35691b1bab17098b02157d"
       ]
     },
@@ -912,6 +976,7 @@
       "bytes": 30984,
       "accepted_existing_sha256": [
         "323b753517c60d9a7f680aa4296b26eda34cff799c7d4991629aaa675d3492c5",
+        "9f6b85027f84d343c30059fa6ada855cb286128e06a33523820e8dc297ff12b8",
         "c75b969ce8256eddb28a7fc896b915c1b73ca81fa6695a54cc02b3077c2dd9ef"
       ]
     },
@@ -921,6 +986,7 @@
       "sha256": "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c",
       "bytes": 6279,
       "accepted_existing_sha256": [
+        "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c",
         "53f98caa0da62f3b1f6b3d6b25fffa589a9445b2c41bb1d160c701aec8e860f2",
         "6a66c507ea96c515dca3ac93f5c768b97ab5ba87a69bfb162b474f70ace07ff5"
       ]
@@ -958,10 +1024,11 @@
     {
       "target": "ageofai/source/ageofai-corresponding-source.zip",
       "file": "runtime/ageofai/source/ageofai-corresponding-source.zip",
-      "sha256": "a0bf0cfab4d1fbc6f109fa3bd96237d4983f0689f8937584568c24bbb364e8d7",
-      "bytes": 6640142,
+      "sha256": "e95fe0c7557d414d952fe0a25586e5828cdc9e94bad820c42a000ff688d33a78",
+      "bytes": 6641853,
       "accepted_existing_sha256": [
         "325f5c00ac008744ec178b870c98cc0f7b410d24385f949b88d38eb38a29cbf4",
+        "a0bf0cfab4d1fbc6f109fa3bd96237d4983f0689f8937584568c24bbb364e8d7",
         "d925b01416e04aad62a9975b02779382dfbfa77b1d7aa97cc8133e8f7f97ac96",
         "e81dec757281b9a9d75a46d1de9795fdd032f61411e0519621a35976cd73f06a",
         "f1c4956317ca84f902deb1066f589ca1d3d7a717d64672f179a8b6a32e739668"
@@ -970,11 +1037,12 @@
     {
       "target": "ageofai/source/customizations-installer-source.zip",
       "file": "runtime/ageofai/source/customizations-installer-source.zip",
-      "sha256": "54a8640b189b4c0fea4af2ef109437f8f6b0bf96f885f0826fc965bca6dfcda6",
-      "bytes": 1217347,
+      "sha256": "6e66c3a7d7fa92ebfc6813ec9c4d2838b34a24d595710e4b87acfc8f8a85b61a",
+      "bytes": 3680635,
       "accepted_existing_sha256": [
         "4d6a43fc319527fd743e96136da4720df3c5a4d60645d5126c0de48d9623497c",
         "4e40544899f464ea8e5ebc99ab5cebf69421ad4801bb94d33bea1c474ccc37d6",
+        "54a8640b189b4c0fea4af2ef109437f8f6b0bf96f885f0826fc965bca6dfcda6",
         "7934c7b48672d7940ba3a16e8bf9faa7cf8d4a1680d5d6a9541bd0e694e4a108",
         "ff4cd78fdd053f7e301460af24ed19ae56b6c078dd23299f531534a559fa43b4"
       ]
@@ -991,9 +1059,10 @@
     {
       "target": "ageofai_check.exe",
       "file": "runtime/ageofai_check.exe",
-      "sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a",
-      "bytes": 13910016,
+      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac",
+      "bytes": 13912576,
       "accepted_existing_sha256": [
+        "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a",
         "23f174b64cc6c2fee7802dc04af0543597a064c50021a4bc48f2357e9d92711b",
         "54d64af2f35df96e49286ceff9a5f74d05aa6d6c1e3771259a593f44cb74dc57",
         "81e403c303676cd9a90f818649098bae99b28fe99a1b90d04bb5dd5d53cd019c"
@@ -1005,6 +1074,7 @@
       "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be",
       "bytes": 497152,
       "accepted_existing_sha256": [
+        "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be",
         "65c79ffa1d96cf0538104566fd31e0368d11630e709501e916cae5057500f2ed",
         "f85f1f4899c000125c6a0d2ddda33a8a5de980477f9121b4b3cc7906f525d328"
       ]
@@ -3290,6 +3360,90 @@
       "duration": 2.170702947845805,
       "bytes": 47908,
       "sha256": "6c024de51daf83a623cd7bfb5925dda2966044f9d5b66cbbedb4324ccc4b3084"
+    },
+    {
+      "file": "robot-male-1.wav",
+      "profile": "robot-male",
+      "text": "Awaiting your command.",
+      "language": "en",
+      "duration": 1.2318367346938774,
+      "generation_seconds": 4.627833366394043,
+      "sha256": "b4ab3f6511e45b1fa5736c78e43212de99e9977505a40ffb85e45910a1ff675a",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
+    },
+    {
+      "file": "robot-male-2.wav",
+      "profile": "robot-male",
+      "text": "Coordinates received.",
+      "language": "en",
+      "duration": 1.295827664399093,
+      "generation_seconds": 4.645356178283691,
+      "sha256": "f3d0254bada2be341dd8efb176b6c91d60f030521adc487121781d8eb478b963",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
+    },
+    {
+      "file": "robot-male-3.wav",
+      "profile": "robot-male",
+      "text": "Work sequence engaged.",
+      "language": "en",
+      "duration": 1.2531519274376417,
+      "generation_seconds": 3.9998064041137695,
+      "sha256": "c659b3a3d9a016fb1ab491b1e41fc7a20e2b0d8c304aba5e69fee4ede7cb4d37",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
+    },
+    {
+      "file": "robot-female-1.wav",
+      "profile": "robot-female",
+      "text": "Systems ready for your command.",
+      "language": "en",
+      "duration": 1.7864852607709751,
+      "generation_seconds": 5.565854549407959,
+      "sha256": "43f35d6b4d23971f73c5db5b2ae0a6fe5c888c84dd99589667f8580989c3313a",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
+    },
+    {
+      "file": "robot-female-2.wav",
+      "profile": "robot-female",
+      "text": "Coordinates confirmed.",
+      "language": "en",
+      "duration": 1.5091609977324263,
+      "generation_seconds": 5.541976451873779,
+      "sha256": "8d32c1cc2802471435a01b8682a5b0321fc4abcbd05667565f8985d243f59562",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
+    },
+    {
+      "file": "robot-female-3.wav",
+      "profile": "robot-female",
+      "text": "Beginning the assigned task.",
+      "language": "en",
+      "duration": 1.5305215419501135,
+      "generation_seconds": 6.0317487716674805,
+      "sha256": "c922a4eb6add7f56beb692cceae9fe4229d196544d1b67550014793145564113",
+      "synthesis": "Chatterbox Nano, existing human citizen conditioning",
+      "processing": "160–4300 Hz bandpass, 6 ms metallic comb, subtle 72 Hz modulation",
+      "games": [
+        "aoc"
+      ]
     }
   ]
 }

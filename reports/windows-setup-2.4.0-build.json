@@ -1,0 +1,17 @@
+{
+  "version": "2.4.0",
+  "file": "EmpireEarthNewHorizons-Setup-2.4.0.exe",
+  "bytes": 32519590,
+  "sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
+  "patches": 27,
+  "voices": 220,
+  "circular_icon_files": 27,
+  "runtime_files": 61,
+  "offline": true,
+  "python_required_on_target": false,
+  "corresponding_source_embedded": true,
+  "unsigned": true,
+  "supports_manual_updates": true,
+  "state_format": 2,
+  "network_update_checks": false
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "game": "ee",
+    "vtable": "0x835a40",
+    "tick": "0x6636ad",
+    "covers": "0x663677",
+    "disassembly": [
+      "006636ad push ebp",
+      "006636ae mov ebp, esp",
+      "006636b0 push esi",
+      "006636b1 mov esi, dword ptr [ebp + 8]",
+      "006636b4 mov eax, dword ptr [esi + 0x3c]",
+      "006636b7 test eax, eax",
+      "006636b9 jle 0x663702",
+      "006636bb cmp byte ptr [0x918ea0], 0",
+      "006636c2 jne 0x663702",
+      "006636c4 mov ecx, dword ptr [ecx + 0x10]",
+      "006636c7 fild dword ptr [ecx + 0x40]",
+      "006636ca fld dword ptr [ebp + 0xc]"
+    ]
+  },
+  {
+    "game": "aoc",
+    "vtable": "0x84baec",
+    "tick": "0x67ad56",
+    "covers": "0x67ad20",
+    "disassembly": [
+      "0067ad56 push ebp",
+      "0067ad57 mov ebp, esp",
+      "0067ad59 push esi",
+      "0067ad5a mov esi, dword ptr [ebp + 8]",
+      "0067ad5d mov eax, dword ptr [esi + 0x3c]",
+      "0067ad60 test eax, eax",
+      "0067ad62 jle 0x67adab",
+      "0067ad64 cmp byte ptr [0x9318e0], 0",
+      "0067ad6b jne 0x67adab",
+      "0067ad6d mov ecx, dword ptr [ecx + 0x10]",
+      "0067ad70 fild dword ptr [ecx + 0x40]",
+      "0067ad73 fld dword ptr [ebp + 0xc]"
+    ]
+  }
+]

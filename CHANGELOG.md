@@ -2,6 +2,14 @@
 
 As entradas seguem a ordem de desenvolvimento. As indicações de trabalho local ou publicação pendente descrevem o estado de cada etapa na data registrada; o instalador atual reúne as mudanças já publicadas.
 
+## 2026-12-14 — 2.5.0: ambulâncias, mísseis e vozes robotizadas
+
+- Ambulance produzida no hospital desde WW1: 500 de ouro, 800 de ferro, sem passageiros, tratamento automático após dois segundos parada. O apoio médico pode acompanhar as tropas, com alcance e pesquisas vinculados ao hospital.
+- Dois modelos 3D e ícones próprios. A ambulância militar clássica muda para a versão moderna/futurista ao entrar na Era Digital, inclusive nos veículos já construídos.
+- Raio destrutivo dos mísseis nucleares de 3,5 para 7,0, com velocidade e aceleração 20% maiores. A comparação de impacto do ICBM passou nos dois jogos; o voo do míssil especial 750 ainda precisa de conferência pela interface normal.
+- Três falas humanas robotizadas por sexo para os cidadãos Nano/Space do AoC, com seis WAVs novos e preservação dos arquivos anteriores para retorno.
+- Produção, custo, tratamento, movimento, sobreposição com hospital, troca de modelo, salvamento e eras futuras testados. Backup, restauração protegida, fontes e evidências locais preservados. Instalador completo e cumulativo para instalação limpa ou atualização direta das versões 2.0.0 a 2.4.0. [Funcionamento e limites dos testes](docs/25-ambulancias-misseis-e-vozes-robotizadas.md).
+
 ## 2026-12-14 — 2.4.0: New Horizons e Age of AI 7e6164b
 
 - O projeto passa a se chamar Empire Earth: New Horizons. A apresentação, o guia e as fontes da janela do instalador usam o novo nome; links históricos e identificadores de instalação são preservados.

@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-14",
+  "status": "local-development-not-published",
+  "game_root": "C:\\Games\\GOG\\Empire Earth Gold",
+  "backup": "C:\\Games\\GOG\\Empire Earth Gold\\backup-new-horizons-medical-20261214-223538",
+  "files": [
+    {
+      "path": "Empire Earth/Language.dll",
+      "existed": true,
+      "before_sha256": "2539f8b76ee3a6c6b6e03e5ce76d43e891c8b41533d058e249feea5ca8ca3456",
+      "after_sha256": "1a403e50d5c9dcf87cb5542a510b5e5fd3f21053501d8841caa2a64a9519779d"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbbuttons.dat",
+      "existed": true,
+      "before_sha256": "30ec61b5e76cc6e3c0de5a3fd264f72f2a6a8e4e91b4a62053a1535970f307c1",
+      "after_sha256": "321faa4db70583d6e2b6e96c67f7cea52243d7c5291cf9a2b424a704558d662c"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbeffects.dat",
+      "existed": true,
+      "before_sha256": "bb330d39c19f1d52301450403d6bbde5d8a9a354566bdda82efd8bf07d7a19d1",
+      "after_sha256": "e1a11a950dc8077f161f911336e23d34280a6e0941d694f8d425552798066a5c"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbevents.dat",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "748ddd17d4fcc0e03075c7d4cf799a03758c12b867fbc8d94facd9c9693b37ee"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbgraphics.dat",
+      "existed": true,
+      "before_sha256": "3181379bcd39cf9f619538c1fdae3a5e2449c73d9b6f277dea44a3b1df2e06c0",
+      "after_sha256": "2745f33ded5e920d81fa9cb2015ca3b6fbd9994ed948e37d59d630d5e855ca54"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbobjects.dat",
+      "existed": true,
+      "before_sha256": "ba56c43bfe0ce22e09bc987943f82ec204a2d36c8dd28378a99024f07c896a36",
+      "after_sha256": "a6f71cb26e7a25b444ec8beaea48bb2fde05bbab276aa371ff9fda9d0c5789d4"
+    },
+    {
+      "path": "Empire Earth/Data/db/dbtechtree.dat",
+      "existed": true,
+      "before_sha256": "b6de45dd300cba8ca6f62d420e021abed6ade66b6e4c828eb26d005b4f74ee1d",
+      "after_sha256": "5983454bd743f228f09d61e598cc7fa71e236c96654da06e2c61de62bbf56d62"
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_classic.cem",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f"
+    },
+    {
+      "path": "Empire Earth/Data/Models/nh_ambulance_future.cem",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_classic.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/but_nh_ambulance_future.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6"
+    },
+    {
+      "path": "Empire Earth/Data/Textures/nh_ambulance_palette.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "20f187e2d1f7fde25b1e179704164fdc928c5b4ee4814c0aba94fdd1384eaf10"
+    },
+    {
+      "path": "Empire Earth/ageofai.dll",
+      "existed": true,
+      "before_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+      "after_sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+    },
+    {
+      "path": "Empire Earth/ageofai_config.exe",
+      "existed": true,
+      "before_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be",
+      "after_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "Empire Earth/ageofai_check.exe",
+      "existed": true,
+      "before_sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a",
+      "after_sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/EE-AOC.exe",
+      "existed": true,
+      "before_sha256": "36ef3af81aa677429d5a7aab1d6f068ee8fdd91b58957e63aebf632d6a0e713e",
+      "after_sha256": "1c9cf604772aa87b6a3539751e70a7a3df711b126acc984fa424af6d9bbc42c1"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Language.dll",
+      "existed": true,
+      "before_sha256": "17226f59291e04174d4097aa59c76fe021e2f3beb1d490dd95a7f0f82083d54d",
+      "after_sha256": "9f352523b8ae47b22515ad37a71798511e084f6f7b8b319d10f2cdeefec024c8"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbbuttons.dat",
+      "existed": true,
+      "before_sha256": "0f16b28d194f1d09191e0cd52a3ce2944280892c13b75689c4b8f0dbc83a6812",
+      "after_sha256": "dec99a60ed0b60d1c9fdd74827b5925d2b8302522242b4c60fac38a64007133b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbeffects.dat",
+      "existed": true,
+      "before_sha256": "b85cf0ff97ee666548bf426b60fc37f44740e09aa6a60cec80303cc5fe3123d3",
+      "after_sha256": "127c5156a0c0dfaaadff139edb7dff6e94902c1fe273979e90559155579c561d"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbevents.dat",
+      "existed": true,
+      "before_sha256": "0feca92fb6cadf621ab57c080d5d925d19320981002ba5d42ba9903cedf498ae",
+      "after_sha256": "f4554751e5643ea8b27f5b10b9a582ff1dfd940b6cd4833ce49bab82dbad72ca"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbgraphics.dat",
+      "existed": true,
+      "before_sha256": "1a00fad6f95b7d1379dcb1bb343f1de017c54f890089d4fc6db513d69f81d8ae",
+      "after_sha256": "8a2bad28b9d0870c0ad4deee1af59236c3f08a136f6eaaca3246e06836e9a178"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbobjects.dat",
+      "existed": true,
+      "before_sha256": "5e1e0a33c2f0d03a0e2c6aa9248f816a3ba144fa29e4a5935d7983d9f226da13",
+      "after_sha256": "a4141d3b67088c5ee1a1ca7ececf471c930d58a110abc1ac325cedb5f147ae06"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbsounds.dat",
+      "existed": true,
+      "before_sha256": "c8428195fb99e016628848ed1ec9a1832f4664b601d8b13583bcc592965b6ca9",
+      "after_sha256": "33c246912d3a2d80f3c6579a45179b96a2738abb473ab051fccd989205277ac2"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/db/dbtechtree.dat",
+      "existed": true,
+      "before_sha256": "5ef127d9b46c48f1d616499a40c7a02681b5e1c5a49793d9b099ef55d57959b2",
+      "after_sha256": "c53f263b679f8dd26f72bd2136ca75e09248a83f0a6afb6f2578e96b1d9da73f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_classic.cem",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Models/nh_ambulance_future.cem",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_classic.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "14e59772d3443e264498b881b52bd26118901d20a812beacea53a30a8942b8cf"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/but_nh_ambulance_future.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "603d8d4c3a040c68807097373e33232d9c61f6525dd855f111bb62c2fd71d9c6"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Textures/nh_ambulance_palette.sst",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "20f187e2d1f7fde25b1e179704164fdc928c5b4ee4814c0aba94fdd1384eaf10"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-1.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "43f35d6b4d23971f73c5db5b2ae0a6fe5c888c84dd99589667f8580989c3313a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-2.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "8d32c1cc2802471435a01b8682a5b0321fc4abcbd05667565f8985d243f59562"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-female-3.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "c922a4eb6add7f56beb692cceae9fe4229d196544d1b67550014793145564113"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-1.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "b4ab3f6511e45b1fa5736c78e43212de99e9977505a40ffb85e45910a1ff675a"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-2.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "f3d0254bada2be341dd8efb176b6c91d60f030521adc487121781d8eb478b963"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/Data/Sounds/eevox/robot-male-3.wav",
+      "existed": false,
+      "before_sha256": null,
+      "after_sha256": "c659b3a3d9a016fb1ab491b1e41fc7a20e2b0d8c304aba5e69fee4ede7cb4d37"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai.dll",
+      "existed": true,
+      "before_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+      "after_sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
+      "existed": true,
+      "before_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be",
+      "after_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
+      "existed": true,
+      "before_sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a",
+      "after_sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+    },
+    {
+      "path": "ageofai.dll",
+      "existed": true,
+      "before_sha256": "ec98d3f5336b87b98a20df9f188ab056681ff2da938fa536c70c2b424c7a3a3e",
+      "after_sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+    },
+    {
+      "path": "ageofai_config.exe",
+      "existed": true,
+      "before_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be",
+      "after_sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+    },
+    {
+      "path": "ageofai_check.exe",
+      "existed": true,
+      "before_sha256": "0bd14e357bc4074db7231b0e144a9575a74291d815e6f73681b1c471cec5e11a",
+      "after_sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+    }
+  ]
+}

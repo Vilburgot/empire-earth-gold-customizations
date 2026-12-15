@@ -26,3 +26,7 @@ backups/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Original artwork required to reproduce the runtime assets
+!assets/ui/citizen-initiative/*.sst
+!assets/ambulance/*.sst

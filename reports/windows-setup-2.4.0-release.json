@@ -1,0 +1,33 @@
+{
+  "published": true,
+  "tag": "setup-v2.4.0",
+  "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.4.0",
+  "commit": "933b7c16900de868d05cdff8192ea9a02319bf8b",
+  "assets": [
+    {
+      "name": "EmpireEarthNewHorizons-Setup-2.4.0.exe",
+      "bytes": 32519590,
+      "sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.4.0/EmpireEarthNewHorizons-Setup-2.4.0.exe"
+    },
+    {
+      "name": "LEIA-ME.txt",
+      "bytes": 2870,
+      "sha256": "06bf98f8ed35e3a74dd60a8b3a47b7d3523a2ff06b0ab505499410f9b1306e54",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.4.0/LEIA-ME.txt"
+    },
+    {
+      "name": "NewHorizons-2.4.0-Corresponding-Source.zip",
+      "bytes": 10268596,
+      "sha256": "759c649b8f71d6628eeef8c846c145c46005782b200520c0ea43c84265888c63",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.4.0/NewHorizons-2.4.0-Corresponding-Source.zip"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 295,
+      "sha256": "8f511587103f77306010912a80ebcf85c0ddea76a67a23a53bc898be7a4a7065",
+      "url": "https://github.com/Vilburgot/empire-earth-new-horizons/releases/download/setup-v2.4.0/SHA256SUMS.txt"
+    }
+  ],
+  "downloads_verified": true
+}

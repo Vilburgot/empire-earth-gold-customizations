@@ -4,7 +4,7 @@ Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest**
 
 O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
 
-A versão 2.4.0 integra o Age of AI `7e6164b` às funções do New Horizons. A IA passa a planejar bombardeiros atômicos e escoltas, respeitar melhor o território aliado e usar novas regras diplomáticas. Veja [como essas mudanças afetam a partida](docs/24-new-horizons-e-atualizacao-ageofai.md). A base é uma revisão de desenvolvimento da 0.3 do Age of AI, incorporada e testada por este projeto.
+A versão 2.5.0 mantém a integração do Age of AI `7e6164b` às funções do New Horizons. Ela acrescenta ambulâncias, amplia o raio destrutivo dos mísseis e muda as vozes dos cidadãos robôs. A IA passa a planejar bombardeiros atômicos e escoltas, respeitar melhor o território aliado e usar novas regras diplomáticas. Veja [como essas mudanças afetam a partida](docs/24-new-horizons-e-atualizacao-ageofai.md). A base é uma revisão de desenvolvimento da 0.3 do Age of AI, incorporada e testada por este projeto.
 
 As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
 
@@ -12,11 +12,11 @@ As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáv
 
 ## Instalar e atualizar
 
-**[Baixar o instalador Windows 2.4.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.4.0)** · **[Guia de instalação e updates](INSTALL.md)**
+**[Baixar o instalador Windows 2.5.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.5.0)** · **[Guia de instalação e updates](INSTALL.md)**
 
-O EXE inclui o Age of AI com a extensão Gold, 27 patches diferenciais e 220 falas sintéticas. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
+O EXE inclui o Age of AI com a extensão Gold, 29 patches diferenciais, os dois modelos de ambulância e os áudios completos. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
 
-**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.4.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0, da 2.2.0 e da 2.3.0, sem passar por versões intermediárias.
+**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.5.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0, da 2.2.0, da 2.3.0 e da 2.4.0, sem passar por versões intermediárias.
 
 As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
 
@@ -35,12 +35,16 @@ As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a
 | Cargo Truck e Staff Car na Siege Factory desde WW1 | Sim | Sim |
 | Cargo Truck com 12 passageiros; Staff Car com velocidade 18–21 | Sim | Sim |
 | Elite Units Department, unidades especiais e uma sede por jogador | — | Sim |
-| 220 falas sintéticas adicionais | Sim | Sim |
+| Ambulance no Hospital desde WW1, com dois modelos por período | Sim | Sim |
+| Raio destrutivo dos mísseis nucleares dobrado; velocidade +20% | Sim | Sim |
+| Falas sintéticas adicionais para unidades e cidadãos | Sim | Sim, com novas vozes robotizadas |
 | Perfil opcional de efeitos reduzidos | Sim | Sim |
 
 O Rock Thrower continua sendo um soldado, mas também pode minerar. A ideia é aproveitar sua força no manejo de pedras e a atenção ao terreno desenvolvida na caça para mantê-lo útil quando surgem tropas mais avançadas. Já os aldeões homens ociosos procuram minérios para ajudar no abastecimento da colônia, respeitando as ordens do jogador, o alcance e as vagas nas minas.
 
-As vozes acrescentam respostas aos perfis mais comuns e oito novas alternativas por perfil masculino e feminino de cidadãos. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
+A **Ambulance** custa 500 de ouro e 800 de ferro. Depois de dois segundos parada, trata as unidades elegíveis no mesmo alcance do hospital. O modelo clássico serve de WW1 até a Era Moderna; o moderno entra na Era Digital. [Como usar, imagens e testes](docs/25-ambulancias-misseis-e-vozes-robotizadas.md).
+
+As vozes acrescentam respostas aos perfis mais comuns e oito alternativas adicionais nos perfis humanos de cidadãos e três variantes humanas robotizadas por sexo nos cidadãos Nano/Space do AoC. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
 
 **Initiative** significa iniciativa: permite que um aldeão homem sem tarefa e sem carga procure uma mina descoberta de pedra, ouro ou ferro após 30 segundos ocioso. Começa ligado (**ON**). **Search Range** é o raio dessa procura; começa em **20% do lado do mapa**, medidos a partir do aldeão. Os botões circulares ficam acima e à direita de Stop. Desligar a iniciativa impede novas atribuições automáticas, preservando trabalhos em andamento e ordens diretas. Cada aldeão guarda sua escolha, que é salva com o estado do mod. Veja [como usar e quando ajustar](docs/23-guia-de-funcoes-e-jogabilidade.md#initiative-iniciativa-do-aldeão), as [regras completas](docs/21-initiative-search-range.md) e a [interface circular e seus testes](docs/22-controles-circulares-locais.md).
 
@@ -63,11 +67,11 @@ Uma operação interrompida é identificada pelo diário de transação e pode s
 - [Desempenho e memória](docs/02-desempenho-e-memoria.md), [cidadãos e civilizações](docs/03-cidadaos-e-civilizacoes.md) e [transportes](docs/04-transportes.md).
 - [Elite Units Department](docs/05-elite-units-department.md), [sede única](docs/06-sede-unica.md) e [catálogo das 100 unidades especiais](catalogs/unidades-especiais.md).
 - [Mineração animada, Advanced Mining e recuperação](docs/17-mineracao-animada-e-recuperacao.md).
-- [Integração das vozes](docs/07-vozes.md), [expansão dos cidadãos](docs/18-vozes-dos-aldeoes.md), [220 WAVs completos](audio/generated/) e [amostra latina](audio/previews/cidadaos-latim-16.wav).
+- [Integração das vozes](docs/07-vozes.md), [expansão dos cidadãos](docs/18-vozes-dos-aldeoes.md), [WAVs completos](audio/generated/) e [amostra latina](audio/previews/cidadaos-latim-16.wav).
 - [Arquitetura binária](docs/08-arquitetura-tecnica.md), [reprodutibilidade](docs/12-reprodutibilidade.md), [matriz de testes](docs/09-validacao.md) e [relatórios](reports/).
 - [Histórico técnico](docs/01-historico.md) e [registro de mudanças](CHANGELOG.md).
 
-O EXE é testado em instalações separadas, com Python removido do PATH. Os testes cobrem instalação limpa, migração da release anterior, preservação de preferências, retorno de versão, desinstalação, arquivos desconhecidos e falhas simuladas. Os testes nativos conferem 220 amostras e as 14 épocas do base e 15 do AoC. Multiplayer, campanhas prolongadas e a qualidade de atuação e pronúncia das vozes não foram avaliados por esses testes.
+O EXE é testado em instalações separadas, com Python removido do PATH. Os testes cobrem instalação limpa, migração da release anterior, preservação de preferências, retorno de versão, desinstalação, arquivos desconhecidos e falhas simuladas. Os testes nativos conferem 220 amostras no base e 226 no AoC e as 14 épocas do base e 15 do AoC. Multiplayer, campanhas prolongadas e a qualidade de atuação e pronúncia das vozes não foram avaliados por esses testes.
 
 As ferramentas de conferência não alteram o jogo:
 

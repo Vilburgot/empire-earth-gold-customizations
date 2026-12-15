@@ -1,0 +1,68 @@
+[
+  {
+    "file": "robot-male-1.wav",
+    "expected": "Awaiting your command.",
+    "recognized": "awaiting your command.",
+    "lexical_similarity": 1.0,
+    "rms": 0.1016359397901231,
+    "peak": 0.8359375,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "b4ab3f6511e45b1fa5736c78e43212de99e9977505a40ffb85e45910a1ff675a"
+  },
+  {
+    "file": "robot-male-2.wav",
+    "expected": "Coordinates received.",
+    "recognized": "Coordinates received.",
+    "lexical_similarity": 1.0,
+    "rms": 0.09332254342064819,
+    "peak": 0.875,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "f3d0254bada2be341dd8efb176b6c91d60f030521adc487121781d8eb478b963"
+  },
+  {
+    "file": "robot-male-3.wav",
+    "expected": "Work sequence engaged.",
+    "recognized": "Work sequence engaged.",
+    "lexical_similarity": 1.0,
+    "rms": 0.08593197366192974,
+    "peak": 0.875,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "c659b3a3d9a016fb1ab491b1e41fc7a20e2b0d8c304aba5e69fee4ede7cb4d37"
+  },
+  {
+    "file": "robot-female-1.wav",
+    "expected": "Systems ready for your command.",
+    "recognized": "Systems ready for your command.",
+    "lexical_similarity": 1.0,
+    "rms": 0.07874753751054342,
+    "peak": 0.875,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "43f35d6b4d23971f73c5db5b2ae0a6fe5c888c84dd99589667f8580989c3313a"
+  },
+  {
+    "file": "robot-female-2.wav",
+    "expected": "Coordinates confirmed.",
+    "recognized": "Co-ordinates confirmed.",
+    "lexical_similarity": 0.9767441860465116,
+    "rms": 0.10227090925754041,
+    "peak": 0.625,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "8d32c1cc2802471435a01b8682a5b0321fc4abcbd05667565f8985d243f59562"
+  },
+  {
+    "file": "robot-female-3.wav",
+    "expected": "Beginning the assigned task.",
+    "recognized": "beginning the assigned task.",
+    "lexical_similarity": 1.0,
+    "rms": 0.10231085578428382,
+    "peak": 0.71875,
+    "format_pass": true,
+    "transcript_pass": true,
+    "sha256": "c922a4eb6add7f56beb692cceae9fe4229d196544d1b67550014793145564113"
+  }
+]

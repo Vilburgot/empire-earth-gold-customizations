@@ -11,3 +11,5 @@ Python, Tcl/Tk, PyInstaller e o leitor de compressão zlib mantêm suas própria
 Empire Earth, Art of Conquest, seus executáveis originais, bancos completos, gravações originais, modelos, marcas e demais recursos pertencem aos respectivos titulares. A licença deste projeto não os relicencia nem substitui a necessidade de uma cópia legítima do jogo. Os patches diferenciais são aplicados aos arquivos fornecidos pela própria instalação do jogador.
 
 As falas adicionais são arquivos sintéticos produzidos para o complemento; as gravações originais usadas como referência e os pesos dos modelos não são redistribuídos. A disponibilização das personalizações não concede direitos sobre as gravações de referência ou a identidade dos intérpretes originais.
+
+Os dois modelos de ambulância, sua textura de paleta e seus ícones foram criados para o New Horizons. O gerador acompanha as fontes; não incorpora malhas originais do jogo nem código do OpenEE. Ferramentas e referências de engenharia reversa usadas apenas na pesquisa local não fazem parte desses recursos.

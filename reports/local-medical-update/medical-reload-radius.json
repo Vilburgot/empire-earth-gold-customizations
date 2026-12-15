@@ -1,0 +1,90 @@
+[
+  {
+    "game": "ee",
+    "save_reload": true,
+    "all_future_epochs": true,
+    "radius_equal": true,
+    "units": [
+      {
+        "type": 62,
+        "unit": 16777221,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x835a40",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      },
+      {
+        "type": 630,
+        "unit": 16777222,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x835a40",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      },
+      {
+        "type": 630,
+        "unit": 16777223,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x835a40",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "game": "aoc",
+    "save_reload": true,
+    "all_future_epochs": true,
+    "radius_equal": true,
+    "units": [
+      {
+        "type": 62,
+        "unit": 16777221,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x84baec",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      },
+      {
+        "type": 630,
+        "unit": 16777222,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x84baec",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      },
+      {
+        "type": 630,
+        "unit": 16777223,
+        "scale": 1.0,
+        "effects": [
+          {
+            "vtable": "0x84baec",
+            "radius": 9.0,
+            "level": 7
+          }
+        ]
+      }
+    ]
+  }
+]

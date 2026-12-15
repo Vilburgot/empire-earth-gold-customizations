@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('outputs/empire-earth-gold-customizations/tools/verify_repository.py');s=p.read_text()
+s=s.replace("== '2.4.0'","== '2.5.0'")
+s=s.replace("len(setup_manifest['audio']) == 220","len(setup_manifest['audio']) == 226")
+s=s.replace("for game in setup_manifest['games'].values()) == 27","for game in setup_manifest['games'].values()) == 29")
+s=s.replace("for previous in ['2.0.0', '2.1.0', '2.2.0', '2.3.0']:","for previous in ['2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0']:")
+s=s.replace("f'reports/windows-setup-upgrade-{previous}-to-2.4.0.json'","f'reports/windows-setup-upgrade-{previous}-to-2.5.0.json'")
+s=s.replace("assert path_test['previous_exe_name'] == f'EmpireEarthGoldCustomizations-Setup-{previous}.exe'","prefix = 'EmpireEarthNewHorizons' if previous == '2.4.0' else 'EmpireEarthGoldCustomizations'\n        assert path_test['previous_exe_name'] == f'{prefix}-Setup-{previous}.exe'")
+s=s.replace("assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == 220", "assert report['passed'] and report['all_epochs_covered'] and report['complete_generated_voice_set_loaded'] == (220 if game == 'ee' else 226)\n        medical = json.loads((root / f'reports/windows-setup-medical-{game}.json').read_text())\n        assert medical['passed'] and medical['installed_by_frozen_exe'] and not medical['mod_files_copied_after_install']\n        assert medical['native_hospital_production'] and medical['exact_cost'] and medical['healing'] and medical['digital_model_change']")
+p.write_text(s)

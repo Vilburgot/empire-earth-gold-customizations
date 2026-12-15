@@ -1,0 +1,29 @@
+{
+  "version": "2.5.0",
+  "passed": true,
+  "exe": "EmpireEarthNewHorizons-Setup-2.5.0.exe",
+  "exe_sha256": "588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214",
+  "exe_bytes": 35261787,
+  "patches": 29,
+  "runtime_files": 66,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "clean_installation": true,
+  "direct_upgrade_paths": [
+    "2.0.0",
+    "2.1.0",
+    "2.2.0",
+    "2.3.0",
+    "2.4.0"
+  ],
+  "exact_rollback_and_reupdate": true,
+  "original_uninstall": true,
+  "interrupted_recovery": true,
+  "native_from_frozen_installer": true,
+  "ambulance_native_production_cost_healing_digital_model": true,
+  "nuclear_750_native_flight_demonstrated": false,
+  "network_update_checks": false,
+  "intermediate_versions_required": false
+}

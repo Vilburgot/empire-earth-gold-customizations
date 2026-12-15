@@ -31,3 +31,5 @@
 A versão 2.3.0 reúne os controles circulares de Initiative/Search Range, os 27 SSTs e as demais personalizações. A autorização para publicar foi dada após a conferência final. O capítulo 22 e os relatórios registram os testes; preservar também o histórico do desenvolvimento local.
 
 A versão 2.4.0 mantém esses controles e integra o Age of AI 7e6164b. O nome do EXE passa a ser EmpireEarthNewHorizons-Setup; os EXEs 2.0/2.1/2.2/2.3 usam o prefixo anterior. Preservar essa distinção ao testar atualizações futuras.
+
+A versão 2.5.0 usa o mesmo prefixo NewHorizons e inclui ambulâncias, ajustes nucleares e seis vozes robotizadas adicionais só no AoC. Preservar setup/compatibility/2.4.0.json. A matriz da 2.5.0 cobre instalação limpa e saltos diretos de 2.0.0 a 2.4.0; o míssil 750 tem atributos conferidos, mas seu voo normal ainda não está demonstrado. Manter essa limitação nas explicações até um teste conclusivo.

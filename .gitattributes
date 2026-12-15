@@ -9,3 +9,6 @@
 *.ps1 text eol=lf
 *.txt text eol=lf
 *.patch whitespace=-blank-at-eol
+# Source snapshots have byte-for-byte manifests; preserve their recorded line endings.
+archive/source/** -text whitespace=cr-at-eol
+archive/source/**/*.patch -text whitespace=-blank-at-eol,cr-at-eol

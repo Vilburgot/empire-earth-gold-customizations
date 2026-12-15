@@ -1,0 +1,18 @@
+[
+  {
+    "file": "nh_ambulance_classic.cem",
+    "frames": 18,
+    "vertices": 3132,
+    "triangles": 1044,
+    "bytes": 1818351,
+    "sha256": "522e7251ea02c41349e29f45000a1c26f0132d23f9e1d0eee4a8a5ae21c1ef4f"
+  },
+  {
+    "file": "nh_ambulance_future.cem",
+    "frames": 18,
+    "vertices": 3132,
+    "triangles": 1044,
+    "bytes": 1818351,
+    "sha256": "bb2b6101447e06b22f5a195699e62059471e1170de5fd8b52ff07b51bfa11502"
+  }
+]

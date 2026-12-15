@@ -2,9 +2,11 @@
 
 Empire Earth: New Horizons, anteriormente Gold Customizations, é uma expansão comunitária para Empire Earth Gold, que reúne Empire Earth e The Art of Conquest, abreviado aqui como AoC. Funciona junto ao Age of AI, projeto de Grille e colaboradores que fornece a base de integração usada pelo complemento. O instalador completo inclui essa base com a extensão Gold; não é necessário instalar o Age of AI separado.
 
-O complemento amplia as opções de início de partida, libera transportes e unidades especiais e reduz parte do trabalho repetitivo de mineração. Também acrescenta falas e controles para o jogador decidir quanto os aldeões podem agir por conta própria. As regras abaixo descrevem a versão 2.4.0.
+O complemento amplia as opções de início de partida, libera transportes e unidades especiais e reduz parte do trabalho repetitivo de mineração. Também acrescenta falas e controles para o jogador decidir quanto os aldeões podem agir por conta própria. As regras abaixo descrevem a versão 2.5.0.
 
 As mudanças da integração com o Age of AI 7e6164b estão em [New Horizons e atualização do Age of AI](24-new-horizons-e-atualizacao-ageofai.md), com a finalidade e o efeito das novas decisões militares e diplomáticas da IA.
+
+A versão 2.5.0 acrescenta [ambulâncias, maior raio destrutivo dos mísseis e vozes robotizadas](25-ambulancias-misseis-e-vozes-robotizadas.md). Esse capítulo explica a produção pelo hospital, o tratamento apenas com o veículo parado, os dois modelos por período e os novos conjuntos de voz. Esses recursos estão incluídos no instalador completo 2.5.0.
 
 ## Initiative: iniciativa do aldeão
 
@@ -92,7 +94,7 @@ A proposta é permitir novas composições de exército com unidades antes restr
 
 ## Falas, efeitos e limites do motor
 
-O pacote acrescenta **220 falas sintéticas** para variar as respostas das unidades, incluindo oito novas alternativas por perfil masculino e feminino de cidadãos. As primeiras épocas usam latim como escolha artística, com pronúncia aproximada; as seguintes mantêm o inglês. São WAVs prontos: não há conversa com IA nem geração de voz durante a partida. Os áudios não mudam os atributos das unidades.
+O pacote acrescenta **220 falas sintéticas** para variar as respostas das unidades, incluindo oito novas alternativas nos perfis humanos de cidadãos. No AoC, seis novos WAVs formam três variantes robotizadas por sexo nas eras Nano/Space. Os 16 arquivos futuros anteriores ficam armazenados para retorno, mas esses dois perfis passam a sortear apenas as três variantes novas. As primeiras épocas usam latim como escolha artística, com pronúncia aproximada; as seguintes mantêm o inglês. São WAVs prontos: não há conversa com IA nem geração de voz durante a partida. Os áudios não mudam os atributos das unidades.
 
 O perfil opcional de efeitos reduzidos diminui recursos visuais para aliviar a renderização. Não há um ganho de FPS medido que possa ser prometido. Batalhas maiores também exigem processamento de IA e caminhos.
 

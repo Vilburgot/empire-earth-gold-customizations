@@ -1,0 +1,14 @@
+[
+  {
+    "game": "ee",
+    "passed": true,
+    "overlapping_sources_hp_after_six_seconds": 40,
+    "hospital_still_heals_while_ambulance_moves_hp_after_three_seconds": 30
+  },
+  {
+    "game": "aoc",
+    "passed": true,
+    "overlapping_sources_hp_after_six_seconds": 40,
+    "hospital_still_heals_while_ambulance_moves_hp_after_three_seconds": 30
+  }
+]
