@@ -1,0 +1,27 @@
+{
+  "asset": "docs/assets/new-horizon-cover.png",
+  "purpose": "GitHub README promotional illustration",
+  "generated_with": "image_gen built-in tool",
+  "mode": "reference-image edit",
+  "reference": "Age of AI title image supplied for typography reference",
+  "text": [
+    "EMPIRE",
+    "EARTH",
+    "NEW HORIZON"
+  ],
+  "width": 1536,
+  "height": 1024,
+  "bytes": 3484288,
+  "sha256": "43de37811243fa5329e1686d9a0e8fc1e553847ea667f8f2b041636f9b36ed26",
+  "prompt_file": "docs/assets/new-horizon-cover-prompt.txt",
+  "implemented_features_depicted": [
+    "mineral gathering and Rock Thrower",
+    "cargo truck and staff car",
+    "two ambulance periods",
+    "elite department fortress and soldiers",
+    "future robot citizens and voice communication",
+    "nuclear missile and blast"
+  ],
+  "is_gameplay_screenshot": false,
+  "game_assets_changed": false
+}

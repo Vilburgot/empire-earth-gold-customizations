@@ -1,5 +1,9 @@
 # Empire Earth: New Horizons
 
+![Empire Earth: New Horizon — mineração, transportes, atendimento médico, unidades de elite e eras futuras](docs/assets/new-horizon-cover.png)
+
+*Arte de apresentação do projeto. [Modelos e imagens dentro do jogo](docs/25-ambulancias-misseis-e-vozes-robotizadas.md).*
+
 Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest** que funciona junto ao [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Ele libera unidades e edifícios de cenário para partidas normais, permite começar com mais cidadãos e acrescenta opções de mineração e novas falas, mantendo o visual e os sons no estilo do jogo.
 
 O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
