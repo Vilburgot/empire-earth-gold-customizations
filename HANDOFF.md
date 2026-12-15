@@ -1,4 +1,4 @@
-# Pacote completo 2.5.0 validado para publicação
+# Estado atual: New Horizons 2.5.0 publicada
 
 A versão 2.5.0 reúne as ambulâncias, os ajustes nucleares e as vozes robotizadas com todas as personalizações anteriores. A publicação desta etapa foi autorizada. Os avisos de não publicar nas seções históricas abaixo descrevem etapas anteriores; não impedem esta publicação.
 
@@ -8,7 +8,7 @@ Passaram instalação limpa, saltos diretos de 2.0.0/2.1.0/2.2.0/2.3.0/2.4.0, re
 
 A limitação do míssil 750 permanece explícita no capítulo 25 e nas notas: atributos conferidos, voo/impacto pela sequência normal ainda não demonstrados. A autorização de publicação inclui o conjunto apresentado com essa limitação; não converter as tentativas artificiais em aprovação. Multiplayer, campanhas longas e migração das tecnologias novas para saves anteriores também não estão demonstrados.
 
-Depois da publicação, conferir o recibo em `reports/windows-setup-release.json`. Releases futuras continuam completas, cumulativas e offline, incluindo instalação limpa e todos os saltos diretos suportados. A próxima tarefa autorizada é criar e colocar no README a capa com o texto New Horizon, usando a referência do Empire Earth e uma composição das mudanças do projeto; ela deve ser feita depois da release.
+Release [setup-v2.5.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.5.0), código `8404a98c44b1d719448e247b240dbff719f708cd`. Os quatro assets foram baixados sem autenticação e comparados byte a byte aos locais; recibo em [reports/windows-setup-release.json](reports/windows-setup-release.json). Releases futuras continuam completas, cumulativas e offline, incluindo instalação limpa e todos os saltos diretos suportados. A próxima tarefa autorizada é criar e colocar no README a capa com o texto New Horizon, usando a referência do Empire Earth e uma composição das mudanças do projeto; ela deve ser feita depois da release.
 
 Os registros seguintes são históricos.
 
