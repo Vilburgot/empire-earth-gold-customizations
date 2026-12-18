@@ -1,4 +1,4 @@
-# Preparação da publicação 2.6.0 — documentação bilíngue e Age of AI 00166b37
+# Estado publicado: New Horizons 2.6.0 — documentação bilíngue e Age of AI 00166b37
 
 18/12/2026. A publicação completa foi autorizada, incluindo a atualização local abaixo. O README padrão agora é inglês, com `README.pt-BR.md` e links de idioma em toda a documentação pública: 26 capítulos técnicos/históricos, guias, changelog, catálogos, notas e arquivos explicativos de fontes. `docs/languages.json` registra os pares; `tools/verify_documentation_languages.py` confere cobertura e navegação. AGENTS.md e este handoff são registros internos de manutenção; código, evidências estruturadas e textos oficiais de licença mantêm sua forma original.
 
@@ -6,7 +6,7 @@ O EXE 2.6.0 foi gerado com 45.841.208 bytes e SHA-256 `819d56dc2888eccb1377ece9d
 
 Os caminhos históricos de alguns backups deixaram de existir. Dez originais necessários ao build e às fixtures foram recuperados de cópias de teste anteriores, conferidos pelos SHA-256 de origem do manifesto 2.5.0 e guardados somente no workspace em `work/release-baseline`. Nenhum original foi publicado ou gravado sobre a instalação em uso. Os manifestos locais de consulta mantêm cópias anteriores com sufixo `.pre-baseline-recovery.json`.
 
-Os testes do EXE são executados em cópias isoladas: vanilla, saltos 2.0.0 a 2.5.0, preferências, retorno exato, nova atualização, desinstalação e recuperação. Os testes nativos usam somente os componentes instalados pelo EXE. A limitação do míssil 750 e os limites de multiplayer/campanhas continuam documentados. Consultar os relatórios atuais para o resultado final de cada caminho e o recibo de publicação depois do envio.
+Os testes do EXE são executados em cópias isoladas: vanilla, saltos 2.0.0 a 2.5.0, preferências, retorno exato, nova atualização, desinstalação e recuperação. Os testes nativos usam somente os componentes instalados pelo EXE. A limitação do míssil 750 e os limites de multiplayer/campanhas continuam documentados. A matriz completa passou, incluindo os seis saltos diretos e a recuperação. Release [setup-v2.6.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.6.0), código `458688c60ffa4a32698a85e21623110a2c82bf78`. Os quatro assets públicos foram baixados sem autenticação e comparados byte a byte aos locais; recibo em `reports/windows-setup-release.json` e conclusão em `reports/windows-setup-2.6.0-completion.json`.
 
 Os registros seguintes descrevem os estados anteriores nas datas originais.
 
