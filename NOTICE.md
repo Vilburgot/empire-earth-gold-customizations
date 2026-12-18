@@ -1,15 +1,17 @@
-# Licença e componentes
+# License and components
 
-Copyright © 2026 Vilburgot e colaboradores do Empire Earth: New Horizons, anteriormente Empire Earth Gold Customizations, respeitadas as autorias dos componentes incorporados.
+**English** | [Português (Brasil)](NOTICE.pt-BR.md)
 
-O código original deste projeto é disponibilizado sob **GNU General Public License, versão 3 (GPL-3.0-only)**. É permitido usar, estudar, copiar, modificar, incrementar e redistribuir o código, inclusive em forks. Ao distribuir versões modificadas do código coberto, preserve os avisos e forneça as fontes correspondentes sob a mesma licença. O texto completo está em [LICENSE](LICENSE).
+Copyright © 2026 Vilburgot and Empire Earth: New Horizons contributors, formerly Empire Earth Gold Customizations, subject to incorporated components' authorship.
 
-O Age of AI e as modificações derivadas dele conservam a GPL-3.0 e a permissão adicional de integração com Empire Earth descrita em [LICENSE-EXCEPTION](LICENSE-EXCEPTION). Os créditos do projeto de Paul Hirch/Grille e de seus colaboradores são preservados. Essa permissão é mantida nas partes derivadas incorporadas aqui.
+Original project code is provided under **GNU General Public License version 3 (GPL-3.0-only)**. You may use, study, copy, modify, extend and redistribute it, including forks. Distributing modified covered code requires preserving notices and supplying corresponding source under the same license. Full text: [LICENSE](LICENSE).
 
-Python, Tcl/Tk, PyInstaller e o leitor de compressão zlib mantêm suas próprias licenças e avisos. Os respectivos textos acompanham o instalador e são instalados em `ageofai/licenses`. As fontes correspondentes do Age of AI modificado e do instalador acompanham o pacote em `ageofai/source` e nos assets de fontes das releases.
+Age of AI and derived modifications retain GPL-3.0 and the additional Empire Earth integration permission in [LICENSE-EXCEPTION](LICENSE-EXCEPTION). Paul Hirch/Grille and contributors retain their credits. The permission is preserved in incorporated derived portions.
 
-Empire Earth, Art of Conquest, seus executáveis originais, bancos completos, gravações originais, modelos, marcas e demais recursos pertencem aos respectivos titulares. A licença deste projeto não os relicencia nem substitui a necessidade de uma cópia legítima do jogo. Os patches diferenciais são aplicados aos arquivos fornecidos pela própria instalação do jogador.
+Python, Tcl/Tk, PyInstaller and the zlib compression reader retain their licenses/notices. Texts accompany the installer and install into `ageofai/licenses`. Modified Age of AI and installer corresponding sources accompany packages under `ageofai/source` and release source assets.
 
-As falas adicionais são arquivos sintéticos produzidos para o complemento; as gravações originais usadas como referência e os pesos dos modelos não são redistribuídos. A disponibilização das personalizações não concede direitos sobre as gravações de referência ou a identidade dos intérpretes originais.
+Empire Earth, Art of Conquest, original executables, complete databases, original recordings, models, trademarks and other assets belong to their owners. This license neither relicenses them nor replaces a legitimate game copy. Differential patches apply to files supplied by the player's installation.
 
-Os dois modelos de ambulância, sua textura de paleta e seus ícones foram criados para o New Horizons. O gerador acompanha as fontes; não incorpora malhas originais do jogo nem código do OpenEE. Ferramentas e referências de engenharia reversa usadas apenas na pesquisa local não fazem parte desses recursos.
+Additional lines are synthetic files produced for the addon; original conditioning recordings and model weights are not redistributed. Publishing customizations grants no rights to reference recordings or original performers' identities.
+
+Both ambulance models, palette texture and icons were created for New Horizons. The generator accompanies sources and incorporates neither original game meshes nor OpenEE code. Tools and reverse-engineering references used only for local research are not part of these assets.

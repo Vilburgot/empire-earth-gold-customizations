@@ -1,5 +1,7 @@
 # Uma sede construível por jogador
 
+[English](en/06-sede-unica.md) | **Português (Brasil)**
+
 ## Regra
 
 Uma sede existente do Elite Units Department, inclusive como fundação, bloqueia uma segunda construção pelo mesmo jogador. Quando ela deixa a lista de unidades desse jogador, o requisito de unicidade deixa de bloquear. Os requisitos normais de bônus, época e recursos continuam necessários.

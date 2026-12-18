@@ -1,5 +1,7 @@
 # Versões e referências de reprodução
 
+[English](en/12-reprodutibilidade.md) | **Português (Brasil)**
+
 ## Versões usadas no desenvolvimento
 
 | Componente | Identificador registrado |
@@ -50,4 +52,4 @@ Os textos, a ordem dos perfis e as referências nominais estão no [plano](../ca
 
 ## Arquivos antigos não equivalem a um pipeline novo
 
-Os scripts em `archive/` preservam a lógica histórica, inclusive etapas corrigidas depois. Seu layout de caminhos é o do workspace original. Na etapa inicial, esses scripts ainda precisavam de identificação dos builds, diretórios parametrizados, sequência final de alterações e testes a partir de uma cópia limpa. O instalador foi desenvolvido depois; o [guia atual](../INSTALL.md) descreve seu uso.
+Os scripts em `archive/` preservam a lógica histórica, inclusive etapas corrigidas depois. Seu layout de caminhos é o do workspace original. Na etapa inicial, esses scripts ainda precisavam de identificação dos builds, diretórios parametrizados, sequência final de alterações e testes a partir de uma cópia limpa. O instalador foi desenvolvido depois; o [guia atual](../INSTALL.pt-BR.md) descreve seu uso.

@@ -16,7 +16,7 @@ def run(workspace, fixture):
     workspace, fixture = Path(workspace).resolve(), Path(fixture).resolve()
     assert fixture.is_relative_to(Path(tempfile.gettempdir()).resolve())
     repo = Path(__file__).resolve().parents[1]
-    source = workspace / 'work/ageofai-update-7e6164b'
+    source = workspace / 'work/ageofai-update-00166b37'
     sys.path.insert(0, str(source / 'scripts/test'))
     import eectl
     text = (repo / 'archive/scripts/validate_circle_ui.py').read_text(encoding='utf8')

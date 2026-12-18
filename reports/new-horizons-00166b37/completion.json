@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-12-18",
+  "project_name": "Empire Earth: New Horizons",
+  "upstream_commit": "00166b3715e0dd40fb9b91caa3e5bdd9b4685e69",
+  "previous_upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "dll_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+  "build_exit_code": 0,
+  "native_checks": {
+    "ee": 4344,
+    "aoc": 4306
+  },
+  "installed_snapshot_mismatches": 0,
+  "installed_configuration_mistakes": {
+    "ee": 0,
+    "aoc": 0
+  },
+  "voices_verified": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "old_save_policies_restored": true,
+  "ambulance_hospital_and_model_swap_verified": true,
+  "circular_controls_12_frame_persistence_verified": true,
+  "mining_12_and_16_verified": true,
+  "executables_databases_maps_preserved": true,
+  "backup": "backup-new-horizons-20261218-145816",
+  "installer_rebuilt": false,
+  "release_published": false,
+  "animals_added": false
+}

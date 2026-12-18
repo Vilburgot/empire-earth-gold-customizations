@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "backup": "backup-new-horizons-20261218-145816",
+  "real_game_dry_run": {
+    "passed": true,
+    "applied": false,
+    "files_to_restore": 51,
+    "backup_checked": true
+  },
+  "isolated_apply_restored_all_files": 51,
+  "isolated_idempotent_rerun_passed": true,
+  "isolated_tamper_protection_passed": true
+}

@@ -1,84 +1,86 @@
-# Instalar Empire Earth: New Horizons no Windows
+# Install Empire Earth: New Horizons on Windows
 
-Empire Earth: New Horizons é o novo nome do Gold Customizations. A versão 2.5.0 usa o novo nome na janela e no arquivo do instalador; a pasta de manutenção e os backups anteriores continuam válidos.
+**English** | [Português (Brasil)](INSTALL.pt-BR.md)
 
-O instalador **2.5.0** reúne o Age of AI, a extensão Gold e todas as personalizações atuais em um único EXE. Ele funciona offline sobre uma cópia inglesa GOG compatível de Empire Earth Gold. **Não é preciso instalar Python nem o Age of AI separadamente**.
+Empire Earth: New Horizons is the new name for Gold Customizations. Version 2.6.0 uses that name in the window and installer filename; the maintenance folder and existing backups remain valid.
 
-## Instalação pela janela
+The **2.6.0** installer combines Age of AI, the Gold extension and all current customizations in one EXE. It works offline over compatible English GOG Empire Earth Gold files. **Neither Python nor a separate Age of AI installation is required.**
 
-1. Tenha o jogo legítimo instalado e feche Empire Earth e Art of Conquest.
-2. Baixe `EmpireEarthNewHorizons-Setup-2.5.0.exe` da [release 2.5.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.5.0).
-3. Abra o arquivo e confira a pasta detectada. Se necessário, clique em **Procurar…** e selecione a coleção Gold ou a pasta de um dos jogos.
-4. Clique em **Conferir compatibilidade**. Esse passo não altera o jogo.
-5. Clique em **Instalar / atualizar** e aguarde a confirmação de conclusão.
-6. Abra o jogo pelo seu atalho habitual.
+## Install through the window
 
-O menu permite instalar nos jogos encontrados ou escolher somente Empire Earth ou somente Art of Conquest. O perfil de efeitos reduzidos é opcional. A pasta precisa permitir gravação e ter espaço para os arquivos e o backup.
+1. Install a legitimate game copy and close Empire Earth and Art of Conquest.
+2. Download `EmpireEarthNewHorizons-Setup-2.6.0.exe` from [release 2.6.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.6.0).
+3. Open it and check the detected folder. If needed, click **Procurar…** (browse) and select the Gold collection or either game's folder.
+4. Click **Conferir compatibilidade** (check compatibility). This does not alter the game.
+5. Click **Instalar / atualizar** (install/update) and wait for completion.
+6. Start the game using your usual shortcut.
 
-## Conteúdo
+You may install to detected games or choose only Empire Earth or Art of Conquest. Reduced effects are optional. The folder must be writable, with space for files and backups. Installer button labels remain Portuguese; this guide explains them in English.
 
-- Age of AI 0.3-dev fixado em 7e6164b, com a extensão de mineração deste projeto.
-- Até 250 cidadãos iniciais nos mapas originais ampliados e 1.000 pontos de civilização.
-- Rock Thrower minerador animado, minas com cota normal de 12 e Advanced Mining com 16 no AoC.
-- Recuperação de mineração parada e busca de minérios por aldeões homens ociosos, com botões Initiative e Search Range por cidadão.
-- Cargo Truck e Staff Car na Siege Factory desde WW1; capacidade de 12 no caminhão e velocidade 18–21 no carro.
-- Elite Units Department no AoC, com uma sede construível por jogador.
-- Ambulance no Hospital desde WW1, por 500 de ouro e 800 de ferro, com atendimento parada e dois modelos por período.
-- Mísseis nucleares com raio destrutivo dobrado e velocidade 20% maior.
-- 220 WAVs no base e 226 no AoC, incluindo três novas variantes robotizadas por sexo nas eras Nano/Space. Os arquivos legados são mantidos para retorno.
-- Backup, desinstalação, licenças e fontes correspondentes.
+## Contents
 
-O pacote não inclui o jogo original, suas gravações originais ou modelos de IA. Nenhum modelo precisa continuar aberto durante as partidas.
+- Age of AI 0.3-dev pinned to 00166b37, with this project's mining extension and new diplomacy/trade rules.
+- Up to 250 starting citizens on expanded original maps; 1,000 civilization points.
+- Animated Rock Thrower mining; normal mine quota 12 and AoC Advanced Mining 16.
+- Stalled-mining recovery and idle male villagers seeking minerals, with per-citizen Initiative/Search Range buttons.
+- Cargo Truck/Staff Car at Siege Factory from WW1: truck capacity 12, car speed 18–21.
+- AoC Elite Units Department, one buildable headquarters per player.
+- Hospital Ambulance from WW1, 500 gold/800 iron, stationary treatment and two period-specific models.
+- Doubled nuclear missile destruction radius and 20% higher speed.
+- 220 base-game/226 AoC WAVs, including three robotized variants per sex in Nano/Space. Legacy files remain for rollback.
+- Backups, uninstall, licenses and corresponding source.
 
-## Compatibilidade
+The package excludes the original game, original recordings and AI models. No model needs to run during matches.
 
-O instalador foi preparado para **Windows de 64 bits** e os arquivos **ingleses GOG** identificados no [manifesto](setup/manifest.json). Se encontrar outro build, tradução ou modificação desconhecida, ele para antes de gravar. Outras edições precisam de patches e testes próprios.
+## Compatibility
 
-O Age of AI oficial 0.2 conhecido pode ser usado como ponto de partida, mas não é necessário. Para quem instalou o complemento 1.0/1.1, desinstale essa versão com seu instalador original antes de aplicar a 2.5.0. Não use o instalador antigo sobre esta nova instalação.
+The installer targets **64-bit Windows** and **English GOG files** identified in the [manifest](setup/manifest.json). Other builds, translations or unknown changes cause a stop before writing. Other editions need their own patches and tests.
 
-Os 250 cidadãos usam os mapas originais ampliados: o gerador próprio do Age of AI continua com teto de 100. Os jogos continuam x86; LAA permite até 4 GiB de espaço virtual em Windows de 64 bits. O instalador não remove esse limite do motor.
+Known official Age of AI 0.2 may be a starting point, but is optional. Uninstall addon 1.0/1.1 through its original installer before applying 2.6.0. Do not use that old installer over this installation.
 
-## Atualizar manualmente
+The 250 citizens require expanded original maps; Age of AI's own generator retains a 100 cap. Games remain x86; LAA permits up to 4 GiB virtual address space on 64-bit Windows. The installer does not remove this engine limit.
 
-**Use somente o EXE mais recente. Cada versão reúne todo o conteúdo necessário:** Age of AI, extensão Gold, patches, áudios, ferramentas e licenças. Não é preciso baixar instaladores anteriores, pacotes de voz separados ou aplicar updates em sequência. A mesma release serve para a primeira instalação e para atualizar versões gerenciadas compatíveis.
+## Update manually
 
-Na 2.5.0, os caminhos são **vanilla → 2.5.0**, **2.0.0 → 2.5.0**, **2.1.0 → 2.5.0**, **2.2.0 → 2.5.0** e **2.3.0 → 2.5.0** e **2.4.0 → 2.5.0**. O salto da 2.0.0 não passa pela 2.1.0.
+**Use only the latest EXE. Every version contains everything needed:** Age of AI, Gold extension, patches, audio, tools and licenses. No earlier installers, separate voice packs or sequential updates are required. The same release handles first installation and supported managed updates.
 
-Baixe o novo EXE nas releases do GitHub, feche os jogos e selecione a **mesma pasta da instalação anterior**. Clique em **Conferir compatibilidade** e **Instalar / atualizar**. A janela mostra a versão encontrada e a versão do pacote.
+Version 2.6.0 supports **vanilla → 2.6.0** and direct updates from **2.0.0, 2.1.0, 2.2.0, 2.3.0, 2.4.0 or 2.5.0 → 2.6.0**. The 2.0.0 path does not pass through 2.1.0.
 
-A migração a partir dos instaladores 2.0.0, 2.1.0, 2.2.0, 2.3.0 e 2.4.0 não exige desinstalação. As preferências do INI são preservadas; as opções necessárias à nova versão são ajustadas. Os backups originais da primeira instalação permanecem intactos e uma cópia da versão anterior é guardada antes do update. Todos os jogos já gerenciados devem ser atualizados juntos.
+Download the new EXE from GitHub releases, close the games and select the **same installation folder**. Click **Conferir compatibilidade** and **Instalar / atualizar**. The window shows detected and package versions.
 
-Não há busca automática de versões nem download em segundo plano. Uma edição externa em arquivo gerenciado faz o processo parar para preservar a edição. Guarde `.ee-gold-customizations` e não mova a instalação ou seus backups durante o processo.
+Managed 2.0.0–2.5.0 migration needs no uninstall. INI preferences are retained; settings required by the new version are adjusted. First-install original backups remain intact, and the preceding version is saved before updating. All already-managed games must update together.
 
-## Conferir, voltar versão ou desinstalar
+No background version checking or download occurs. External edits to managed files stop the operation to protect them. Keep `.ee-gold-customizations` and do not move the installation/backups during the process.
 
-Abra novamente o mesmo EXE e selecione a **mesma pasta usada na instalação**.
+## Verify, roll back or uninstall
 
-- **Verificar instalação** confere os componentes e áudios por SHA-256.
-- **Voltar versão** desfaz o último update e restaura os arquivos e o estado anterior.
-- **Recuperar operação** desfaz uma operação interrompida, quando houver um diário pendente.
-- **Desinstalar** restaura o backup original da primeira instalação e remove os novos arquivos gerenciados. Se um arquivo foi editado depois, a operação é interrompida para preservar a edição.
+Reopen the same EXE and select the **same installation root**.
 
-A verificação usa a versão instalada, inclusive depois de um retorno. O estado e os backups ficam em `.ee-gold-customizations` dentro da pasta escolhida. Guarde essa pasta enquanto quiser manter a opção de restauração. Logs criados pelo próprio jogo e pastas vazias podem permanecer.
+- **Verificar instalação** (verify) checks components/audio by SHA-256.
+- **Voltar versão** (rollback) undoes the last update and restores prior files/state.
+- **Recuperar operação** (recover) undoes an interrupted operation when a pending journal exists.
+- **Desinstalar** (uninstall) restores the first-install originals and removes new managed files. Subsequent edits stop the operation to preserve them.
 
-O EXE não tem assinatura digital. O Windows pode exibir “editor desconhecido”; compare o SHA-256 com o arquivo de hashes da release para conferir se o download corresponde ao publicado.
+Verification follows the installed version, including after rollback. State/backups reside in `.ee-gold-customizations` inside the selected folder. Keep it while you want restoration available. Game-created logs and empty directories may remain.
 
-## Automação opcional
+The EXE is unsigned. Windows may show an unknown publisher. Compare its SHA-256 with the release hash file to confirm the downloaded bytes match publication.
 
-O mesmo executável aceita argumentos, sem Python:
+## Optional automation
+
+The same executable accepts arguments without Python:
 
 ```powershell
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action update --root "C:\Games\GOG\Empire Earth Gold" --report-json "atualizacao.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action rollback --root "C:\Games\GOG\Empire Earth Gold" --report-json "retorno.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action recover --root "C:\Games\GOG\Empire Earth Gold" --report-json "recuperacao.json"
-.\EmpireEarthNewHorizons-Setup-2.5.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --dry-run --report-json "compatibilidade.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action install --root "C:\Games\GOG\Empire Earth Gold" --report-json "instalacao.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action verify --root "C:\Games\GOG\Empire Earth Gold" --report-json "verificacao.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action update --root "C:\Games\GOG\Empire Earth Gold" --report-json "atualizacao.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action rollback --root "C:\Games\GOG\Empire Earth Gold" --report-json "retorno.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action recover --root "C:\Games\GOG\Empire Earth Gold" --report-json "recuperacao.json"
+.\EmpireEarthNewHorizons-Setup-2.6.0.exe --action uninstall --root "C:\Games\GOG\Empire Earth Gold" --report-json "restauracao.json"
 ```
 
-O executável usa janela gráfica e não abre um terminal; os comandos gravam o resultado no JSON solicitado. Ao automatizar a instalação, aguarde o processo terminar e confira o código de saída e o relatório. `--game ee` e `--game aoc` limitam o destino; `--performance-profile` aplica o perfil opcional.
+The EXE uses a graphical subsystem and opens no terminal. Commands write the requested JSON. Automation must wait for process completion and inspect exit code/report. `--game ee` and `--game aoc` limit destinations; `--performance-profile` enables optional reduced effects.
 
-Os antigos ZIPs 1.1.0 e de áudio permanecem como snapshots históricos. O ZIP de áudio contém somente mídia e não instala o mod. Consulte [arquitetura, recuperação, fontes e testes do novo instalador](docs/19-instalador-windows.md).
+Legacy 1.1.0/audio ZIPs remain historical snapshots. The audio ZIP contains only media and does not install the mod. See [installer architecture, recovery, source and tests](docs/en/19-instalador-windows.md).
 
-[Detalhes do formato e da recuperação de updates](docs/20-atualizacoes-manuais.md) · [Contribuir](CONTRIBUTING.md) · [Licença](LICENSE).
+[Update format and recovery](docs/en/20-atualizacoes-manuais.md) · [Contribute](CONTRIBUTING.md) · [License](LICENSE).

@@ -1,5 +1,7 @@
 # Transportes de cenário na Siege Factory
 
+[English](en/04-transportes.md) | **Português (Brasil)**
+
 ## Produção na Siege Factory
 
 **Cargo Truck e Staff Car são produzidos na Siege Factory desde a Primeira Guerra**, para todos os jogadores. A primeira implementação usava uma concessionária separada, retirada quando a produção passou para a fábrica de cerco.

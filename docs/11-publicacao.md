@@ -1,6 +1,8 @@
 # Publicação, origens e arquivos locais
 
-Este capítulo registra a primeira publicação, com 140 falas, e o complemento 1.0.0. Para instalar o pacote atual, use o [guia de instalação](../INSTALL.md).
+[English](en/11-publicacao.md) | **Português (Brasil)**
+
+Este capítulo registra a primeira publicação, com 140 falas, e o complemento 1.0.0. Para instalar o pacote atual, use o [guia de instalação](../INSTALL.pt-BR.md).
 
 ## Conteúdo publicado
 
@@ -40,5 +42,5 @@ Os WAVs novos são síntese condicionada por amostras da instalação; não são
 O ZIP permite baixar integralmente as falas sem obter pesos do sintetizador. Ele não inclui EXE nem banco do jogo e, sozinho, não habilita a alternância de uma instalação limpa.
 # Atualização: complemento instalável
 
-A release addon-v1.0.0 acrescenta o [instalador distribuível](../INSTALL.md), seus fontes, licenças e 24 patches diferenciais. Os deltas reconstroem os arquivos personalizados somente a partir de originais locais verificados; os arquivos completos do jogo continuam fora da distribuição. A DLL do Age of AI não acompanha o ZIP e deve ser instalada separadamente. As seções anteriores descrevem a publicação inicial.
+A release addon-v1.0.0 acrescenta o [instalador distribuível](../INSTALL.pt-BR.md), seus fontes, licenças e 24 patches diferenciais. Os deltas reconstroem os arquivos personalizados somente a partir de originais locais verificados; os arquivos completos do jogo continuam fora da distribuição. A DLL do Age of AI não acompanha o ZIP e deve ser instalada separadamente. As seções anteriores descrevem a publicação inicial.
 

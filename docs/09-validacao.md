@@ -1,5 +1,7 @@
 # Matriz de validação e limites
 
+[English](en/09-validacao.md) | **Português (Brasil)**
+
 Os resultados distinguem testes em partida, inspeção de arquivos, emulação e execução no motor real. Cada método confirma uma parte do comportamento; os limites estão indicados junto aos resultados.
 
 | Recurso | Evidência | Limite |

@@ -1,5 +1,7 @@
 # Catálogo das 100 unidades especiais
 
+[English](unidades-especiais.en.md) | **Português (Brasil)**
+
 Extraído do manifesto final. Índices de época são internos, começando em zero. Custos e tempos podem receber modificadores da civilização.
 
 | Objeto | Nome interno | Época | Produtor | Tecnologia clonada | Comida | Madeira | Pedra | Ouro | Ferro |

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "exact_staged_git_export_verified": true,
+  "source_snapshot_line_endings_preserved": true,
+  "bilingual_documentation_verified": true,
+  "pairs": 46,
+  "chapters": 26,
+  "game_patches_unchanged_from_2_5": true,
+  "original_game_files_excluded": true
+}

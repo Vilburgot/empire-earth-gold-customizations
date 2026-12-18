@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "version": "2.6.0",
+  "exe": "EmpireEarthNewHorizons-Setup-2.6.0.exe",
+  "exe_sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+  "exe_bytes": 45841208,
+  "upstream_commit": "00166b3715e0dd40fb9b91caa3e5bdd9b4685e69",
+  "complete_cumulative_offline": true,
+  "clean_install": true,
+  "direct_upgrade_paths": [
+    "2.0.0",
+    "2.1.0",
+    "2.2.0",
+    "2.3.0",
+    "2.4.0",
+    "2.5.0"
+  ],
+  "intermediate_installers_required": false,
+  "native_games_installed_by_frozen_exe": true,
+  "mod_files_copied_after_install": false,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "epochs_per_game": {
+    "ee": 14,
+    "aoc": 15
+  },
+  "circular_controls": true,
+  "ambulance_production_cost_healing_model_change": true,
+  "default_language": "en",
+  "language_pairs": 46,
+  "technical_and_historical_chapters": 26,
+  "limitations": [
+    "AoC missile 750 normal-interface flight and impact remain unvalidated",
+    "Multiplayer, long campaigns and every bonus combination unvalidated",
+    "New AI diplomacy/trade balance not established by regression tests",
+    "Original x86 engine address-space limits retained"
+  ]
+}

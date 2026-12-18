@@ -1,5 +1,7 @@
 # Fontes locais da rotina de mineração
 
+[English](README.en.md) | **Português (Brasil)**
+
 Esta pasta registra a extensão local do Age of AI para as personalizações de mineração. Na época, ainda não havia sido publicada e não fazia parte do pacote 1.1.0. Foi incorporada depois ao instalador completo. A base é Grille/Empire-Earth-Age-of-AI, commit 772db66e123b97fc28ab66b9117756e6898ca398.
 
 Para reconstruir em uma cópia dessa revisão: aplique gold-mining-772db66.patch na raiz do código-fonte, copie os dois arquivos C de dll/ para os mesmos caminhos e execute o build.sh original com a toolchain llvm-mingw 32 bits e Python. Os geradores devem produzir cmd_verbs.h e os demais arquivos; não copie arquivos gerados de uma revisão diferente.

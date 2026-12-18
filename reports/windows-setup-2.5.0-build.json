@@ -1,0 +1,21 @@
+{
+  "version": "2.5.0",
+  "file": "EmpireEarthNewHorizons-Setup-2.5.0.exe",
+  "bytes": 35261787,
+  "sha256": "588d7bd2b3ed6ce58c8730d60cb7ba52172489984bd933051a173e4629d10214",
+  "patches": 29,
+  "voices": 226,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "circular_icon_files": 27,
+  "runtime_files": 66,
+  "offline": true,
+  "python_required_on_target": false,
+  "corresponding_source_embedded": true,
+  "unsigned": true,
+  "supports_manual_updates": true,
+  "state_format": 2,
+  "network_update_checks": false
+}

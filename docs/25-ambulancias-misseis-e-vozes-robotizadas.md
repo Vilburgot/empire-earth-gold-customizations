@@ -1,5 +1,7 @@
 # Ambulâncias, mísseis e vozes robotizadas
 
+[English](en/25-ambulancias-misseis-e-vozes-robotizadas.md) | **Português (Brasil)**
+
 O New Horizons 2.5.0 acrescenta ambulâncias, ajusta os mísseis nucleares e muda as vozes dos cidadãos robôs. Mantém o Age of AI `7e6164b` e reúne as personalizações anteriores no mesmo instalador. Os relatórios distinguem os testes concluídos das verificações pendentes.
 
 ## Ambulance no hospital

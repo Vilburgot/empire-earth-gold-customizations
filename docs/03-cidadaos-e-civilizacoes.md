@@ -1,5 +1,7 @@
 # 250 cidadãos iniciais e 1.000 pontos de civilização
 
+[English](en/03-cidadaos-e-civilizacoes.md) | **Português (Brasil)**
+
 ## Menu e criação real são etapas diferentes
 
 O menu original oferecia até 20 cidadãos. Primeiro foi elevado a 100; após confirmação em partida, passou a 250. A solução final altera a lista nativa e as posições de colocação nos mapas originais. Aumentar apenas o número exibido pode deixar a partida com menos unidades do que o escolhido.

@@ -1,0 +1,212 @@
+{
+  "default": "en",
+  "languages": [
+    "en",
+    "pt-BR"
+  ],
+  "pairs": [
+    {
+      "en": "README.md",
+      "pt": "README.pt-BR.md"
+    },
+    {
+      "en": "INSTALL.md",
+      "pt": "INSTALL.pt-BR.md"
+    },
+    {
+      "en": "CONTRIBUTING.md",
+      "pt": "CONTRIBUTING.pt-BR.md"
+    },
+    {
+      "en": "NOTICE.md",
+      "pt": "NOTICE.pt-BR.md"
+    },
+    {
+      "en": "CHANGELOG.md",
+      "pt": "CHANGELOG.pt-BR.md"
+    },
+    {
+      "en": "docs/en/01-historico.md",
+      "pt": "docs/01-historico.md"
+    },
+    {
+      "en": "docs/en/02-desempenho-e-memoria.md",
+      "pt": "docs/02-desempenho-e-memoria.md"
+    },
+    {
+      "en": "docs/en/03-cidadaos-e-civilizacoes.md",
+      "pt": "docs/03-cidadaos-e-civilizacoes.md"
+    },
+    {
+      "en": "docs/en/04-transportes.md",
+      "pt": "docs/04-transportes.md"
+    },
+    {
+      "en": "docs/en/05-elite-units-department.md",
+      "pt": "docs/05-elite-units-department.md"
+    },
+    {
+      "en": "docs/en/06-sede-unica.md",
+      "pt": "docs/06-sede-unica.md"
+    },
+    {
+      "en": "docs/en/07-vozes.md",
+      "pt": "docs/07-vozes.md"
+    },
+    {
+      "en": "docs/en/08-arquitetura-tecnica.md",
+      "pt": "docs/08-arquitetura-tecnica.md"
+    },
+    {
+      "en": "docs/en/09-validacao.md",
+      "pt": "docs/09-validacao.md"
+    },
+    {
+      "en": "docs/en/10-restauracao.md",
+      "pt": "docs/10-restauracao.md"
+    },
+    {
+      "en": "docs/en/11-publicacao.md",
+      "pt": "docs/11-publicacao.md"
+    },
+    {
+      "en": "docs/en/12-reprodutibilidade.md",
+      "pt": "docs/12-reprodutibilidade.md"
+    },
+    {
+      "en": "docs/en/13-atualizacao-772db66-e-staff-car.md",
+      "pt": "docs/13-atualizacao-772db66-e-staff-car.md"
+    },
+    {
+      "en": "docs/en/14-instalador-distribuivel.md",
+      "pt": "docs/14-instalador-distribuivel.md"
+    },
+    {
+      "en": "docs/en/15-limite-12-aldeoes-por-mina.md",
+      "pt": "docs/15-limite-12-aldeoes-por-mina.md"
+    },
+    {
+      "en": "docs/en/16-rock-thrower-minerador.md",
+      "pt": "docs/16-rock-thrower-minerador.md"
+    },
+    {
+      "en": "docs/en/17-mineracao-animada-e-recuperacao.md",
+      "pt": "docs/17-mineracao-animada-e-recuperacao.md"
+    },
+    {
+      "en": "docs/en/18-vozes-dos-aldeoes.md",
+      "pt": "docs/18-vozes-dos-aldeoes.md"
+    },
+    {
+      "en": "docs/en/19-instalador-windows.md",
+      "pt": "docs/19-instalador-windows.md"
+    },
+    {
+      "en": "docs/en/20-atualizacoes-manuais.md",
+      "pt": "docs/20-atualizacoes-manuais.md"
+    },
+    {
+      "en": "docs/en/21-initiative-search-range.md",
+      "pt": "docs/21-initiative-search-range.md"
+    },
+    {
+      "en": "docs/en/22-controles-circulares-locais.md",
+      "pt": "docs/22-controles-circulares-locais.md"
+    },
+    {
+      "en": "docs/en/23-guia-de-funcoes-e-jogabilidade.md",
+      "pt": "docs/23-guia-de-funcoes-e-jogabilidade.md"
+    },
+    {
+      "en": "docs/en/24-new-horizons-e-atualizacao-ageofai.md",
+      "pt": "docs/24-new-horizons-e-atualizacao-ageofai.md"
+    },
+    {
+      "en": "docs/en/25-ambulancias-misseis-e-vozes-robotizadas.md",
+      "pt": "docs/25-ambulancias-misseis-e-vozes-robotizadas.md"
+    },
+    {
+      "en": "docs/en/26-atualizacao-ageofai-00166b37.md",
+      "pt": "docs/26-atualizacao-ageofai-00166b37.md"
+    },
+    {
+      "en": "archive/scripts/citizen-voices/README.en.md",
+      "pt": "archive/scripts/citizen-voices/README.md"
+    },
+    {
+      "en": "archive/scripts/README.en.md",
+      "pt": "archive/scripts/README.md"
+    },
+    {
+      "en": "archive/source/circular-initiative/README.en.md",
+      "pt": "archive/source/circular-initiative/README.md"
+    },
+    {
+      "en": "archive/source/gold-initiative/README.en.md",
+      "pt": "archive/source/gold-initiative/README.md"
+    },
+    {
+      "en": "archive/source/gold-mining/README.en.md",
+      "pt": "archive/source/gold-mining/README.md"
+    },
+    {
+      "en": "archive/source/new-horizons-00166b37/README.en.md",
+      "pt": "archive/source/new-horizons-00166b37/README.md"
+    },
+    {
+      "en": "archive/source/new-horizons-7e6164b/README.en.md",
+      "pt": "archive/source/new-horizons-7e6164b/README.md"
+    },
+    {
+      "en": "archive/source/new-horizons-medical-7e6164b/README.en.md",
+      "pt": "archive/source/new-horizons-medical-7e6164b/README.md"
+    },
+    {
+      "en": "catalogs/unidades-especiais.en.md",
+      "pt": "catalogs/unidades-especiais.md"
+    },
+    {
+      "en": "installer/THIRD_PARTY.en.md",
+      "pt": "installer/THIRD_PARTY.md"
+    },
+    {
+      "en": "packages/README.en.md",
+      "pt": "packages/README.md"
+    },
+    {
+      "en": "setup/licenses/README.en.md",
+      "pt": "setup/licenses/README.md"
+    },
+    {
+      "en": "docs/README.md",
+      "pt": "docs/README.pt-BR.md"
+    },
+    {
+      "en": "reports/release-2.5-notes.en.md",
+      "pt": "reports/release-2.5-notes.md"
+    },
+    {
+      "en": "reports/release-2.6-notes.md",
+      "pt": "reports/release-2.6-notes.pt-BR.md"
+    }
+  ],
+  "unchanged": [
+    "official license texts",
+    "machine-readable reports and manifests",
+    "source code",
+    "audio scripts and original-language utterances"
+  ],
+  "internal_maintenance": [
+    "AGENTS.md",
+    "HANDOFF.md"
+  ],
+  "official_licenses": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "LICENSE-EXCEPTION": "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd",
+    "installer/LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "installer/LICENSE-EXCEPTION.txt": "1edc16eea7762f55dbe03c98bb8cb3594d399d4f541629177f6d935b5a13c0dd",
+    "installer/vendor/ZLIB-LICENSE.txt": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+    "setup/licenses/Tcl-license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+    "setup/licenses/Tk-license.terms": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+  }
+}

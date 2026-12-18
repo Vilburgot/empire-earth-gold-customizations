@@ -1,5 +1,7 @@
 # Formatos binários e endereços do build analisado
 
+[English](en/08-arquitetura-tecnica.md) | **Português (Brasil)**
+
 Esses endereços pertencem aos arquivos identificados no manifesto. Não são universais para outras versões, traduções, edições ou atualizações.
 
 ## Bancos envolvidos

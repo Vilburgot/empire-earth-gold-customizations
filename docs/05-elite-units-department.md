@@ -1,5 +1,7 @@
 # Elite Units Department
 
+[English](en/05-elite-units-department.md) | **Português (Brasil)**
+
 ## Comportamento final
 
 Implementado na instalação de **Art of Conquest**. A civilização precisa escolher o bônus em **Available Bonuses**. O prédio fica disponível da Idade Média à Era Espacial e produz unidades especiais mediante recursos, respeitando suas épocas.

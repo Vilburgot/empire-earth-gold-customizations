@@ -1,5 +1,7 @@
 # Limite de 12 aldeões por mina de ouro, pedra e ferro
 
+[English](en/15-limite-12-aldeoes-por-mina.md) | **Português (Brasil)**
+
 ## Diagnóstico do motor
 
 Em 13/12/2026, o limite de aldeões simultâneos por mina de **ouro, pedra e ferro** passou de **6 para 12**. A alteração e os testes foram documentados localmente antes da publicação.

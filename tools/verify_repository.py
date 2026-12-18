@@ -78,6 +78,17 @@ def main():
     assert medical_manifest['patch_applied_to_clean_upstream'] and len(medical_manifest['files']) == 14
     for row in medical_manifest['files']:
         assert hashlib.sha256((medical_source / row['path']).read_bytes()).hexdigest() == row['sha256']
+    nh_00166b37 = root / 'reports/new-horizons-00166b37/completion.json'
+    if nh_00166b37.exists():
+        nh_comp = json.loads(nh_00166b37.read_text(encoding='utf8'))
+        assert nh_comp['passed'] and nh_comp['installed_snapshot_mismatches'] == 0
+        src_00166b37 = root / 'archive/source/new-horizons-00166b37'
+        man_00166b37 = json.loads((src_00166b37 / 'manifest.json').read_text(encoding='utf8'))
+        assert man_00166b37['upstream_commit'] == nh_comp['upstream_commit'] == '00166b3715e0dd40fb9b91caa3e5bdd9b4685e69'
+        assert man_00166b37['patch_applies_to_clean_upstream'] and len(man_00166b37['files']) == 14
+        assert hashlib.sha256((src_00166b37 / 'new-horizons.patch').read_bytes()).hexdigest() == man_00166b37['patch_sha256']
+        for row in man_00166b37['files']:
+            assert hashlib.sha256((src_00166b37 / row['path']).read_bytes()).hexdigest() == row['sha256']
     models = json.loads((root / 'assets/ambulance/models.json').read_text())
     assert len(models) == 2
     for row in models:
@@ -95,8 +106,8 @@ def main():
     setup_manifest = json.loads((root / 'setup/manifest.json').read_text(encoding='utf8'))
     setup_build = json.loads((root / 'reports/windows-setup-build.json').read_text())
     setup_tests = json.loads((root / 'reports/windows-setup-tests.json').read_text())
-    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.5.0'
-    assert setup_manifest['upstream_commit'] == new_horizons['upstream_commit']
+    assert setup_manifest['version'] == setup_build['version'] == setup_tests['version'] == '2.6.0'
+    assert setup_manifest['upstream_commit'] == nh_comp['upstream_commit']
     assert setup_manifest['update_policy'] == 'manual-github-download'
     assert setup_tests['previous_release_upgrade_tested']
     assert len(setup_manifest['audio']) == 226
@@ -110,7 +121,7 @@ def main():
     assert recovery['exe_sha256'] == setup_build['sha256']
     introduction = (root / 'README.md').read_text(encoding='utf8')
     assert all(phrase not in introduction.lower() for phrase in ['o usuário pediu', 'o usuário solicitou', 'por autorização do usuário'])
-    assert introduction.rsplit('\n## ', 1)[1].startswith('Licença')
+    assert introduction.rsplit('\n## ', 1)[1].startswith('License')
     assert (root / 'LICENSE').is_file() and (root / 'CONTRIBUTING.md').is_file()
     initiative = json.loads((root / 'reports/initiative-installation.json').read_text())
     direct = json.loads((root / 'reports/windows-setup-skip-2.0-to-2.2-tests.json').read_text())
@@ -125,11 +136,11 @@ def main():
     for icon in icons:
         assert hashlib.sha256((root / 'assets/ui/citizen-initiative' / icon['file']).read_bytes()).hexdigest() == icon['sha256']
         assert runtime_icons['Data/Textures/eegc/' + icon['file']]['sha256'] == icon['sha256']
-    for previous in ['2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0']:
-        path_test = json.loads((root / f'reports/windows-setup-upgrade-{previous}-to-2.5.0.json').read_text())
+    for previous in ['2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0', '2.5.0']:
+        path_test = json.loads((root / f'reports/windows-setup-upgrade-{previous}-to-2.6.0.json').read_text())
         assert path_test['passed'] and path_test['previous_release_upgrade_tested']
         assert path_test['exe_sha256'] == build['sha256'] and path_test['version'] == build['version']
-        prefix = 'EmpireEarthNewHorizons' if previous == '2.4.0' else 'EmpireEarthGoldCustomizations'
+        prefix = 'EmpireEarthNewHorizons' if previous in ['2.4.0', '2.5.0'] else 'EmpireEarthGoldCustomizations'
         assert path_test['previous_exe_name'] == f'{prefix}-Setup-{previous}.exe'
     for game in ['ee', 'aoc']:
         installed_ui = json.loads((root / f'reports/windows-setup-circular-ui-{game}.json').read_text())
@@ -190,6 +201,10 @@ def main():
                 continue
             frozen = archive.read(path)
             current = (root / path).read_bytes()
+            if path == 'installer/THIRD_PARTY.md':
+                # The historical notice text is unchanged; only current language navigation was added.
+                navigation = '\n\n[English](THIRD_PARTY.en.md) | **Português (Brasil)**'.encode('utf8')
+                current = current.replace(b'\r\n', b'\n').replace(navigation, b'', 1)
             if Path(path).suffix.lower() in {'.json', '.py', '.ps1', '.md', '.txt'}:
                 # Git normalizes these working files to LF; the frozen ZIP keeps its original bytes.
                 assert frozen.replace(b'\r\n', b'\n') == current.replace(b'\r\n', b'\n'), path

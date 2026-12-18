@@ -1,0 +1,66 @@
+{
+  "upstream_commit": "00166b3715e0dd40fb9b91caa3e5bdd9b4685e69",
+  "previous_upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "dll_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+  "patch_applies_to_clean_upstream": true,
+  "all_modified_sources_match_after_line_ending_normalization": true,
+  "patch_sha256": "18685957c30b07c83153fe0c18284129c10f4351d286f47743e7a437aae39859",
+  "files": [
+    {
+      "path": "dll/ai/sites.c",
+      "sha256": "ebb6292ae89f0e6d72c5f02b18ec325c089471314a7699ba5cb06cb0d3dda3b9"
+    },
+    {
+      "path": "dll/ai/work.c",
+      "sha256": "327e7fa2562dc87b6dbca77bd4645cfcfeaadc005f2c2fe851e5aeb4670400ac"
+    },
+    {
+      "path": "dll/eeaimod.c",
+      "sha256": "87383b7728465bf1dd13ab56b6c43f4971e8269452da2ee4a54ecd265b096980"
+    },
+    {
+      "path": "dll/engine/ambulance.c",
+      "sha256": "003ce7bfacf771bc58ddcc4702db4bfe61d72e3f2f3ff9608481bfcfcf71926e"
+    },
+    {
+      "path": "dll/engine/cards.c",
+      "sha256": "91c12ea981be68df08685f860075de13bdd9afe2ea5be9ab09bda2c75a5de8c7"
+    },
+    {
+      "path": "dll/engine/gold_initiative_ui.c",
+      "sha256": "397302ef3abac9a1991b60a7d28e3b62dbc1ab5ee3e4828c32e457a8efef6ab6"
+    },
+    {
+      "path": "dll/engine/gold_mining.c",
+      "sha256": "5d542486d7fd6a48755a79928396b6634c92ba6dfa559b21466aed8990178974"
+    },
+    {
+      "path": "dll/game/api/api.c",
+      "sha256": "ef71855d85b00c5162f1d34cdc88dfbd36b55c3d890c7dde34a0135000838026"
+    },
+    {
+      "path": "dll/game/api/gold_mining.c",
+      "sha256": "31cd0eeb04f7c370d103aa8c2bbd1d5bb5a8fb9616923b45c1db920f40c5b109"
+    },
+    {
+      "path": "dll/game/api/ui.c",
+      "sha256": "00b4a8b65f7cb71a7fe50571788848dceed044a33ba88866af4f0fd1ede6e72d"
+    },
+    {
+      "path": "dll/persist.c",
+      "sha256": "21b4ddc059ecf6901a8fabbf4ff6df76d9c46794dac35844acd91473a0a2e8d8"
+    },
+    {
+      "path": "dll/persist_layout.h",
+      "sha256": "ae975f9d094ab36cac76e09b8a6ec0d9a985d538c00782526320f1d140be6a69"
+    },
+    {
+      "path": "dll/test/cmd_verbs.h",
+      "sha256": "6018dbe746c18e8373957135d17249e580ca9e8d577317df5bf29b9bb2a6a821"
+    },
+    {
+      "path": "dll/test/control.c",
+      "sha256": "cad99cdad1a22c16e01ce27ff902cb830b13cddc59b97681a9c6a2a6bb0a6a4b"
+    }
+  ]
+}

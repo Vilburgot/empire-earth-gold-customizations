@@ -1,5 +1,7 @@
 # Controles circulares de iniciativa: alteração local
 
+[English](README.en.md) | **Português (Brasil)**
+
 Esta pasta contém a mudança da interface sobre a versão 2.2.0. Ainda não há release ou instalador novo. A publicação deve esperar a próxima série de melhorias.
 
 O patch altera três arquivos: os controles de iniciativa, os auxiliares da API de interface e o comando de inspeção usado nos testes. As cópias completas desses arquivos estão nas mesmas subpastas. Aplique o patch sobre a árvore modificada da 2.2.0, não diretamente sobre o upstream 772db66 sem as extensões Gold anteriores. Para o comportamento e a continuidade, consulte o [capítulo 22](../../../docs/22-controles-circulares-locais.md).

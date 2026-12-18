@@ -1,5 +1,7 @@
 ## Ambulâncias, mísseis e vozes robotizadas
 
+[English](release-2.5-notes.en.md) | **Português (Brasil)**
+
 A **Ambulance**, ambulância, passa a ser produzida no **Hospital desde a Primeira Guerra Mundial**, por **500 de ouro e 800 de ferro**, com tempo-base de 65 segundos. Depois de dois segundos parada, trata automaticamente as unidades elegíveis no alcance do hospital. Não transporta passageiros. O modelo militar clássico vale até a Era Moderna; na Era Digital, os veículos já existentes e os novos passam a usar o modelo moderno/futurista.
 
 Os mísseis nucleares recebem raio destrutivo de **3,5 para 7,0**, com velocidade e aceleração **20% maiores**. Dobrar o raio corresponde a aproximadamente quatro vezes a área geométrica. A bomba nuclear lançada por aviões não recebe essa alteração.

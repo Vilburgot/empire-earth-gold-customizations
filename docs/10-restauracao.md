@@ -1,5 +1,7 @@
 # Backups, restauração e atualizações
 
+[English](en/10-restauracao.md) | **Português (Brasil)**
+
 ## Snapshots locais
 
 Cada etapa importante guardou os arquivos anteriores na raiz local da coleção. Os manifestos registram destinos, backups e se o arquivo já existia.

@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-18",
   "mod_version": "0.3-dev",
-  "upstream_commit": "7e6164b6742c54399492eba0bfa12d35f53ae24a",
+  "upstream_commit": "00166b3715e0dd40fb9b91caa3e5bdd9b4685e69",
   "paths_relative_to": "GAME_ROOT",
   "files": [
     {
@@ -276,68 +276,88 @@
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai.dll",
-      "bytes": 13813760,
-      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+      "bytes": 13862912,
+      "sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/ageofai.ini",
-      "bytes": 123772,
-      "sha256": "b7b867805d883108ce09eb42e74c8e537609a68d583b5539f71001fa389f94a8"
+      "bytes": 124311,
+      "sha256": "34252d333b57879ebbf7dae745970b02d2659a462a31b30835d66df97cf3e5ce"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/changelog.md",
-      "bytes": 45878,
-      "sha256": "c47103a4ad7d396ac2550ca964a90692a0761aa3846bceb63a03b35f87c2a1a0"
+      "bytes": 55636,
+      "sha256": "8e6c7462ec61286219199f6f9d734ad53e6b443f4c5ca58b84bb4d40165af7b0"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/language.eeai",
-      "bytes": 86609,
-      "sha256": "9e4f8ef816e9d63cde6ad0b93cfc9143891cfa5f857d7dff769022ac1250ad13"
+      "bytes": 95023,
+      "sha256": "47d10e1133a49494d86e28fcdee7fe8c87813c34aebc6aa8b1872ea1430dbe34"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/README.md",
-      "bytes": 82064,
-      "sha256": "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4"
+      "bytes": 91339,
+      "sha256": "12307d3b8aad66070b28dfc646dead1ceb51cc417d3939576a8a0ad6fca99234"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/_template.eeai",
-      "bytes": 15406,
-      "sha256": "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873"
+      "bytes": 17214,
+      "sha256": "0fc6264c768e947393789c4d0805abe20422a537c90e8425d2f6beb47f6b7628"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/baumeister.eeai",
+      "bytes": 16436,
+      "sha256": "c6ee91bbbd050c12777bbcc96d747cdc63eace81b05803dfa012a18560313b65"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/eroberer.eeai",
-      "bytes": 15504,
-      "sha256": "79b1ca7c25b211618e6a3764463531a428a398ceafabad3c98222ea50a206d09"
+      "bytes": 15897,
+      "sha256": "bff5c43cebc84c2660423e23b9e3f5bb4d59a3c59d91cde40b06afc257126507"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/fuchs.eeai",
-      "bytes": 23863,
-      "sha256": "b806f31aabb428fbcc7ee4e528bbb541fcbeb685aa6c26765c36332e879f7b73"
+      "bytes": 24333,
+      "sha256": "bd6a8adba73dc3e15f6a5b5f71a900061c9092782f4ce793a3f12a246616710b"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/haendler.eeai",
+      "bytes": 17564,
+      "sha256": "92c4a93441ded11aeeb530e264097b6ddd48dcada6b580b2e8cc9349be8a7030"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/hitzkopf.eeai",
+      "bytes": 14199,
+      "sha256": "eab4e3b316a8eb07ad18cc376956e62763adfcab1bf47906716a0b50e43309c7"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/computer.eeai",
-      "bytes": 18639,
-      "sha256": "978394a3c77bc635c79d5ee5accbb3e30e85ebe225bd9541622497ecd36f9fe4"
+      "bytes": 25615,
+      "sha256": "51f03c7faede595c1fbcc8905eea53a1c0bf10f9e1c4716de84f0ce06cfa89ee"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/prompt.eeai",
-      "bytes": 30984,
-      "sha256": "9f6b85027f84d343c30059fa6ada855cb286128e06a33523820e8dc297ff12b8"
+      "bytes": 33651,
+      "sha256": "49f218bedd4a0a05b50e1575f38bfea3430a6d15505bd681b0126ccca8139e07"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai/personalities/mod/system.eeai",
-      "bytes": 6279,
-      "sha256": "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c"
+      "bytes": 7179,
+      "sha256": "d941b4643ce0bdccea0743c26f7d14cb37b4e8f98c47bb4d0d937009f42bb9cf"
+    },
+    {
+      "path": "Empire Earth - The Art of Conquest/ageofai/personalities/ritter.eeai",
+      "bytes": 16709,
+      "sha256": "6b016f2608646e025a6cc7cef5e8febf708afc591c6467475db2098b2bcd516d"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_check.exe",
-      "bytes": 13912576,
-      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+      "bytes": 13962752,
+      "sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86"
     },
     {
       "path": "Empire Earth - The Art of Conquest/ageofai_config.exe",
-      "bytes": 497152,
-      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+      "bytes": 497664,
+      "sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01"
     },
     {
       "path": "Empire Earth/Data/Models/nh_ambulance_classic.cem",
@@ -566,87 +586,107 @@
     },
     {
       "path": "Empire Earth/ageofai.dll",
-      "bytes": 13813760,
-      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+      "bytes": 13862912,
+      "sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e"
     },
     {
       "path": "Empire Earth/ageofai/ageofai.ini",
-      "bytes": 123818,
-      "sha256": "b7666b6e9712ab5d2eaf52670e26e81f462857fca2974fd33ad5374a36085a00"
+      "bytes": 124357,
+      "sha256": "0d3e6f5f5cb41554deb71da9d315b903c5804e0eaed633a3ca79f1395d182cf0"
     },
     {
       "path": "Empire Earth/ageofai/changelog.md",
-      "bytes": 45878,
-      "sha256": "c47103a4ad7d396ac2550ca964a90692a0761aa3846bceb63a03b35f87c2a1a0"
+      "bytes": 55636,
+      "sha256": "8e6c7462ec61286219199f6f9d734ad53e6b443f4c5ca58b84bb4d40165af7b0"
     },
     {
       "path": "Empire Earth/ageofai/language.eeai",
-      "bytes": 86609,
-      "sha256": "9e4f8ef816e9d63cde6ad0b93cfc9143891cfa5f857d7dff769022ac1250ad13"
+      "bytes": 95023,
+      "sha256": "47d10e1133a49494d86e28fcdee7fe8c87813c34aebc6aa8b1872ea1430dbe34"
     },
     {
       "path": "Empire Earth/ageofai/personalities/README.md",
-      "bytes": 82064,
-      "sha256": "0f8fececf1871561bf1e07814653d77139194b530173be01f0ff4d9f1bc400b4"
+      "bytes": 91339,
+      "sha256": "12307d3b8aad66070b28dfc646dead1ceb51cc417d3939576a8a0ad6fca99234"
     },
     {
       "path": "Empire Earth/ageofai/personalities/_template.eeai",
-      "bytes": 15406,
-      "sha256": "37dccf31ff7dcab92fde9c754afeade463086570871d77fed47f172de3e66873"
+      "bytes": 17214,
+      "sha256": "0fc6264c768e947393789c4d0805abe20422a537c90e8425d2f6beb47f6b7628"
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/baumeister.eeai",
+      "bytes": 16436,
+      "sha256": "c6ee91bbbd050c12777bbcc96d747cdc63eace81b05803dfa012a18560313b65"
     },
     {
       "path": "Empire Earth/ageofai/personalities/eroberer.eeai",
-      "bytes": 15504,
-      "sha256": "79b1ca7c25b211618e6a3764463531a428a398ceafabad3c98222ea50a206d09"
+      "bytes": 15897,
+      "sha256": "bff5c43cebc84c2660423e23b9e3f5bb4d59a3c59d91cde40b06afc257126507"
     },
     {
       "path": "Empire Earth/ageofai/personalities/fuchs.eeai",
-      "bytes": 23863,
-      "sha256": "b806f31aabb428fbcc7ee4e528bbb541fcbeb685aa6c26765c36332e879f7b73"
+      "bytes": 24333,
+      "sha256": "bd6a8adba73dc3e15f6a5b5f71a900061c9092782f4ce793a3f12a246616710b"
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/haendler.eeai",
+      "bytes": 17564,
+      "sha256": "92c4a93441ded11aeeb530e264097b6ddd48dcada6b580b2e8cc9349be8a7030"
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/hitzkopf.eeai",
+      "bytes": 14199,
+      "sha256": "eab4e3b316a8eb07ad18cc376956e62763adfcab1bf47906716a0b50e43309c7"
     },
     {
       "path": "Empire Earth/ageofai/personalities/mod/computer.eeai",
-      "bytes": 18639,
-      "sha256": "978394a3c77bc635c79d5ee5accbb3e30e85ebe225bd9541622497ecd36f9fe4"
+      "bytes": 25615,
+      "sha256": "51f03c7faede595c1fbcc8905eea53a1c0bf10f9e1c4716de84f0ce06cfa89ee"
     },
     {
       "path": "Empire Earth/ageofai/personalities/mod/prompt.eeai",
-      "bytes": 30984,
-      "sha256": "9f6b85027f84d343c30059fa6ada855cb286128e06a33523820e8dc297ff12b8"
+      "bytes": 33651,
+      "sha256": "49f218bedd4a0a05b50e1575f38bfea3430a6d15505bd681b0126ccca8139e07"
     },
     {
       "path": "Empire Earth/ageofai/personalities/mod/system.eeai",
-      "bytes": 6279,
-      "sha256": "008455ae57cc8fee2d5ce06cc959b47ff06dba32fe673095271a2b402822c76c"
+      "bytes": 7179,
+      "sha256": "d941b4643ce0bdccea0743c26f7d14cb37b4e8f98c47bb4d0d937009f42bb9cf"
+    },
+    {
+      "path": "Empire Earth/ageofai/personalities/ritter.eeai",
+      "bytes": 16709,
+      "sha256": "6b016f2608646e025a6cc7cef5e8febf708afc591c6467475db2098b2bcd516d"
     },
     {
       "path": "Empire Earth/ageofai_check.exe",
-      "bytes": 13912576,
-      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+      "bytes": 13962752,
+      "sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86"
     },
     {
       "path": "Empire Earth/ageofai_config.exe",
-      "bytes": 497152,
-      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+      "bytes": 497664,
+      "sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01"
     },
     {
       "path": "ageofai.dll",
-      "bytes": 13813760,
-      "sha256": "4653d73e7a1d4c604506aaf9dd4e17d454b45fe220b67071206f3689b0cc8dbb"
+      "bytes": 13862912,
+      "sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e"
     },
     {
       "path": "ageofai_check.exe",
-      "bytes": 13912576,
-      "sha256": "b9d894bfed35a8d3e5f7bfebc50d2498e7dd092cd8ed96dfd8c2f3d997c2baac"
+      "bytes": 13962752,
+      "sha256": "3a8471446d7ca656450316de70a9ba75c5ee036c65b8549fa57b15e82ace3f86"
     },
     {
       "path": "ageofai_config.exe",
-      "bytes": 497152,
-      "sha256": "49b30e63fdb0fac228e66976d4ba5f07fb8bf8f469de0a47bae37f331cd181be"
+      "bytes": 497664,
+      "sha256": "b98e05a6fcd1f3ae91be815b354b08a6d8dc895c17f463ec4fe3a6d059570b01"
     }
   ],
   "customization_version": "2.4.0+local.medical",
-  "local_development": "ambulance-nuclear-robot-voices",
+  "local_development": "new-horizons-upstream-integration",
   "project_name": "Empire Earth: New Horizons",
   "sound_records": {
     "Empire Earth": 1185,

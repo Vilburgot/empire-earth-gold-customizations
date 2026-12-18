@@ -1,5 +1,7 @@
 # Mineração animada e recuperação de trabalhadores
 
+[English](en/17-mineracao-animada-e-recuperacao.md) | **Português (Brasil)**
+
 Esta etapa deu continuidade ao trabalho do Antigravity em 13/12/2026. A mineração animada e a recuperação de trabalhadores passaram pelos testes e pela avaliação em partida antes do commit local. Não faziam parte da release addon-v1.0.0; foram incorporadas depois ao instalador completo. Os resultados e limites dessa etapa estão registrados aqui.
 
 ## Ponto de partida

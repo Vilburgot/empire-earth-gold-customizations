@@ -1,5 +1,7 @@
 # Atualizações manuais, retorno de versão e recuperação
 
+[English](en/20-atualizacoes-manuais.md) | **Português (Brasil)**
+
 ## Fluxo de atualização
 
 O instalador 2.1.0 introduz o formato de estado 2. As versões são baixadas manualmente nas releases do GitHub. Não há consulta de atualização em segundo plano, download automático ou atualização silenciosa.

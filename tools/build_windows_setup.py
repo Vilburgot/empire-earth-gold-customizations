@@ -36,9 +36,9 @@ def main():
             if not compatibility.exists():
                 compatibility.write_bytes(previous_path.read_bytes())
     g = args.game_root.resolve()
-    source = w / 'work/ageofai-update-7e6164b'
+    source = w / 'work/ageofai-update-00166b37'
     upstream_commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=source, text=True).strip()
-    assert upstream_commit == '7e6164b6742c54399492eba0bfa12d35f53ae24a', 'Unvalidated upstream revision'
+    assert upstream_commit == '00166b3715e0dd40fb9b91caa3e5bdd9b4685e69', 'Unvalidated upstream revision'
     stage = w / 'work/setup-build'
     payload = stage / 'payload'
     payload.mkdir(parents=True, exist_ok=True)
@@ -65,7 +65,7 @@ def main():
     dll = (source / 'dll/ageofai.dll').read_bytes()
     installed_dlls = {row['sha256'] for row in snapshot['files'] if row['path'].endswith('/ageofai.dll')}
     assert len(installed_dlls) == 1 and sha(dll) in installed_dlls, 'Source DLL differs from the validated installation snapshot'
-    manifest['supported_ageofai_sha256'][sha(dll)] = '7e6164b + New Horizons extension'
+    manifest['supported_ageofai_sha256'][sha(dll)] = '00166b37 + New Horizons extension'
     menus = {Path(x['path']).name: Path(x['backup']) for x in json.loads((w / 'work/menu-patch-manifest.json').read_text())}
     starts = {Path(x['path']): Path(x['backup']) for x in json.loads((w / 'work/start-units-manifest.json').read_text()) if x['path'].endswith('.rmv')}
     for key, folder, exe in [('ee', 'Empire Earth', 'Empire Earth.exe'),
@@ -90,9 +90,15 @@ def main():
             patches.append(item)
         add(exe, menus[exe].read_bytes(), 'file', laa=True)
         if key == 'ee':
-            add('Language.dll', (g / 'backup-new-horizons-medical-20261214-223538/files' / folder / 'Language.dll').read_bytes(), 'file')
+            original = g / 'backup-new-horizons-medical-20261214-223538/files' / folder / 'Language.dll'
+            if not original.exists():
+                original = w / 'work/release-baseline/ee/Language.dll'
+            add('Language.dll', original.read_bytes(), 'file')
         if key == 'aoc':
-            add('Language.dll', (g / 'backup-elite-department-20261212-123303' / folder / 'Language.dll').read_bytes(), 'file')
+            original = g / 'backup-elite-department-20261212-123303' / folder / 'Language.dll'
+            if not original.exists():
+                original = w / 'work/release-baseline/aoc/Language.dll'
+            add('Language.dll', original.read_bytes(), 'file')
         for path, backup in starts.items():
             if path.is_relative_to(game):
                 add(path.relative_to(game).as_posix(), backup.read_bytes(), 'file')
@@ -163,14 +169,12 @@ def main():
     runtime['ageofai/source/ageofai-corresponding-source.zip'] = source_zip.read_bytes()
     custom_zip = stage / 'customizations-installer-source.zip'
     with zipfile.ZipFile(custom_zip, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for directory in ['setup', 'installer', 'tools', 'tests', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'assets/ui/citizen-initiative', 'assets/ambulance', 'archive/source/new-horizons-medical-7e6164b', 'archive/development/medical-update']:
+        for directory in ['setup', 'installer', 'tools', 'tests', 'docs', 'catalogs', 'archive/source/gold-mining', 'archive/source/gold-initiative', 'archive/source/circular-initiative', 'archive/source/new-horizons-7e6164b', 'archive/source/new-horizons-00166b37', 'assets/ui/citizen-initiative', 'assets/ambulance', 'archive/source/new-horizons-medical-7e6164b', 'archive/development/medical-update']:
             for path in sorted((r / directory).rglob('*')):
                 if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc' and path != r / 'setup/manifest.json':
                     z.write(path, path.relative_to(r).as_posix())
-        for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md',
-                         'docs/18-vozes-dos-aldeoes.md', 'docs/19-instalador-windows.md', 'docs/20-atualizacoes-manuais.md',
-                         'docs/21-initiative-search-range.md', 'docs/22-controles-circulares-locais.md',
-                         'docs/23-guia-de-funcoes-e-jogabilidade.md', 'docs/24-new-horizons-e-atualizacao-ageofai.md', 'docs/25-ambulancias-misseis-e-vozes-robotizadas.md',
+        for relative in ['INSTALL.md', 'README.md', 'LICENSE', 'LICENSE-EXCEPTION', 'NOTICE.md', 'CONTRIBUTING.md', 'CHANGELOG.md',
+                         'README.pt-BR.md', 'INSTALL.pt-BR.md', 'CONTRIBUTING.pt-BR.md', 'NOTICE.pt-BR.md', 'CHANGELOG.pt-BR.md',
                          'archive/scripts/create_circle_icons.ps1', 'archive/scripts/package_circle_icons.ps1']:
             z.write(r / relative, relative)
     runtime['ageofai/source/customizations-installer-source.zip'] = custom_zip.read_bytes()

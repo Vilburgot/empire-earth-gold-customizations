@@ -1,5 +1,7 @@
 # Oitenta novas falas para aldeões e aldeãs
 
+[English](en/18-vozes-dos-aldeoes.md) | **Português (Brasil)**
+
 ## Implementação e resultado
 
 A expansão substitui os grunhidos iniciais por fala articulada, acrescenta oito alternativas antigas sem inglês e amplia os perfis masculinos e femininos das gerações seguintes. São **80 WAVs completos**, além dos 140 anteriores: **220 gravações sintéticas no total**.

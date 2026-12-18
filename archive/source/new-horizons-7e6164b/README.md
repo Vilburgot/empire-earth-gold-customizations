@@ -1,5 +1,7 @@
 # Integração New Horizons sobre Age of AI 7e6164b
 
+[English](README.en.md) | **Português (Brasil)**
+
 Esta pasta guarda os 13 arquivos modificados e o patch completo da integração. O manifesto registra os hashes. O patch foi aplicado a uma extração limpa do commit upstream; todos os arquivos resultantes correspondem às fontes usadas no build, após normalizar CRLF/LF.
 
 Base: [Age of AI 7e6164b6742c54399492eba0bfa12d35f53ae24a](https://github.com/Grille/Empire-Earth-Age-of-AI/tree/7e6164b6742c54399492eba0bfa12d35f53ae24a). As mudanças incluem mineração humana, cotas, rotina de trabalho, controles circulares, comandos de teste e persistência das escolhas individuais. Os novos blocos de diplomacia do upstream foram preservados.

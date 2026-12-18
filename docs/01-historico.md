@@ -1,5 +1,7 @@
 # Histórico, requisitos e decisões
 
+[English](en/01-historico.md) | **Português (Brasil)**
+
 ## Instalação e desempenho — 11/12/2026
 
 O Age of AI estava na raiz da coleção GOG. Os componentes foram colocados junto aos executáveis do jogo base e da expansão, e as configurações relevantes foram alinhadas. Foi aplicado um perfil de efeitos reduzidos, preservando IA, renderizador e otimizações estruturais do mod.

@@ -1,4 +1,32 @@
-# Estado atual: New Horizons 2.5.0 publicada
+# Preparação da publicação 2.6.0 — documentação bilíngue e Age of AI 00166b37
+
+18/12/2026. A publicação completa foi autorizada, incluindo a atualização local abaixo. O README padrão agora é inglês, com `README.pt-BR.md` e links de idioma em toda a documentação pública: 26 capítulos técnicos/históricos, guias, changelog, catálogos, notas e arquivos explicativos de fontes. `docs/languages.json` registra os pares; `tools/verify_documentation_languages.py` confere cobertura e navegação. AGENTS.md e este handoff são registros internos de manutenção; código, evidências estruturadas e textos oficiais de licença mantêm sua forma original.
+
+O EXE 2.6.0 foi gerado com 45.841.208 bytes e SHA-256 `819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790`, 29 patches, 67 arquivos de runtime, 27 ícones e 220/226 WAVs. Os 29 patches são idênticos aos da 2.5.0; a base do Age of AI passa à DLL `a35fd15d...`. Os comprovantes da 2.5.0 foram preservados como `reports/windows-setup-2.5.0-*.json`; seu manifesto está em `setup/compatibility/2.5.0.json`.
+
+Os caminhos históricos de alguns backups deixaram de existir. Dez originais necessários ao build e às fixtures foram recuperados de cópias de teste anteriores, conferidos pelos SHA-256 de origem do manifesto 2.5.0 e guardados somente no workspace em `work/release-baseline`. Nenhum original foi publicado ou gravado sobre a instalação em uso. Os manifestos locais de consulta mantêm cópias anteriores com sufixo `.pre-baseline-recovery.json`.
+
+Os testes do EXE são executados em cópias isoladas: vanilla, saltos 2.0.0 a 2.5.0, preferências, retorno exato, nova atualização, desinstalação e recuperação. Os testes nativos usam somente os componentes instalados pelo EXE. A limitação do míssil 750 e os limites de multiplayer/campanhas continuam documentados. Consultar os relatórios atuais para o resultado final de cada caminho e o recibo de publicação depois do envio.
+
+Os registros seguintes descrevem os estados anteriores nas datas originais.
+
+---
+
+# Estado local atual: Age of AI atualizado para 00166b37 (sem publicação)
+
+18/12/2026. A base do Age of AI foi atualizada localmente de `7e6164b6742c54399492eba0bfa12d35f53ae24a` para `00166b3715e0dd40fb9b91caa3e5bdd9b4685e69` (16 commits novos de diplomacia, primeiro contato e comércio), preservando todas as funções do New Horizons 2.5.0 (mineração 12/16, Rock Thrower animado, controles circulares, Ambulance nos dois períodos, mísseis e 220/226 vozes). **Ainda não houve commit, push, tag ou novo instalador EXE**; a release pública permanece `setup-v2.5.0` (`HEAD` em `ffe92a6`).
+
+- Árvore operacional atual: `work/ageofai-update-00166b37` (`work/ageofai-update-7e6164b` preservada intacta).
+- DLL instalada nas três pastas: `a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e` (`ageofai_check.exe` `3a847144...`, `ageofai_config.exe` `b98e05a6...`, 67 blocos em `persist_layout.h`).
+- Backup local na raiz do jogo: `backup-new-horizons-20261218-145816` (51 arquivos atualizados; os três `setup.eeai` personalizados e as preferências existentes do `ageofai.ini`, como `diplomacy_screen=0`, foram preservados). Restauração por `archive/restoration/restore_before_new_horizons.py` ou `outputs/Restore-before-new-horizons-00166b37.ps1` (testada em modo leitura real e em aplicação isolada com proteção contra adulteração e repetição idempotente).
+- Documentação, fontes e relatórios: [capítulo 26](docs/26-atualizacao-ageofai-00166b37.md), [guia de funções atualizado](docs/23-guia-de-funcoes-e-jogabilidade.md), [fontes e patch reproduzível](archive/source/new-horizons-00166b37/README.md), scripts em `archive/scripts/new-horizons-00166b37` e comprovantes em [reports/new-horizons-00166b37](reports/new-horizons-00166b37/).
+- Não reaplicar `EmpireEarthNewHorizons-Setup-2.5.0.exe` sobre a instalação local atualizada. Numa futura release autorizada, incorporar `00166b37` ao builder completo/cumulativo, preservar `setup/compatibility/2.5.0.json` e validar instalação limpa e saltos diretos `2.0.0` → `2.5.0`.
+
+Os registros seguintes descrevem a última release publicada (`2.5.0`) e o histórico anterior.
+
+---
+
+# Estado publicado: New Horizons 2.5.0 publicada
 
 A versão 2.5.0 reúne as ambulâncias, os ajustes nucleares e as vozes robotizadas com todas as personalizações anteriores. A publicação desta etapa foi autorizada. Os avisos de não publicar nas seções históricas abaixo descrevem etapas anteriores; não impedem esta publicação.
 

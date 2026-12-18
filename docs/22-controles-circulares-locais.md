@@ -1,5 +1,7 @@
 # Initiative e Search Range em botões circulares
 
+[English](en/22-controles-circulares-locais.md) | **Português (Brasil)**
+
 Os controles circulares fazem parte da versão 2.3.0. Este capítulo descreve a implementação, os testes e o histórico local que precedeu a publicação.
 
 ## O que mudou

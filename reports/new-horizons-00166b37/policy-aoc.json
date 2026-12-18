@@ -1,0 +1,57 @@
+{
+  "game": "Art of Conquest",
+  "passed": true,
+  "checks": [
+    "Default ON / 20% for both original men",
+    "Native Initiative button toggles only the selected male",
+    "Five Search Range choices cycle correctly and drive the native search radius",
+    "Women hide both buttons and reject policy writes",
+    "Mixed selection enables all selected men; a second click disables all",
+    "OFF citizen remains idle beyond 30 seconds; ON peer auto-mines; women remain idle",
+    "Manual mining still works while Initiative is OFF",
+    "A reachable mine outside 10% is rejected at 10% and accepted at the default 20%",
+    "Actual save/reload restores independent per-citizen policies",
+    "Both buttons and policies persist through all epochs",
+    "Save without the new sidecar block defaults to ON / 20%"
+  ],
+  "range_cycle": [
+    {
+      "range": 30,
+      "map": 116,
+      "radius": 34,
+      "pick": 208
+    },
+    {
+      "range": 40,
+      "map": 116,
+      "radius": 46,
+      "pick": 208
+    },
+    {
+      "range": 10,
+      "map": 116,
+      "radius": 11,
+      "pick": 208
+    },
+    {
+      "range": 15,
+      "map": 116,
+      "radius": 17,
+      "pick": 208
+    },
+    {
+      "range": 20,
+      "map": 116,
+      "radius": 23,
+      "pick": 208
+    }
+  ],
+  "radius_boundary": {
+    "unit": 16777221,
+    "small": "range=10 map=116 radius=11 pick=0",
+    "normal": "range=20 map=116 radius=23 pick=208"
+  },
+  "native_checks": 4306,
+  "dll_sha256": "a35fd15d55855e92c105864b227b2d0dedcccf7945ee44ccbc6892959f903e9e",
+  "actual_game_written": false
+}

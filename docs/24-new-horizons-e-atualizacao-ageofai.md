@@ -1,5 +1,7 @@
 # New Horizons e atualização do Age of AI
 
+[English](en/24-new-horizons-e-atualizacao-ageofai.md) | **Português (Brasil)**
+
 Em 14/12/2026, o projeto passou a se chamar **Empire Earth: New Horizons**. O nome anterior, Empire Earth Gold Customizations, continua em releases históricas, identificadores internos e arquivos de manutenção para preservar instalações e backups.
 
 Esta etapa integra o Age of AI do commit `7e6164b6742c54399492eba0bfa12d35f53ae24a`, em lugar de `772db66e123b97fc28ab66b9117756e6898ca398`. É uma compilação de desenvolvimento da **0.3, ainda não lançada pelo upstream como release**. A última release empacotada consultada foi a 0.2. O código foi fixado nesse commit para permitir reprodução e testes.
@@ -63,13 +65,13 @@ Backup local: `backup-new-horizons-20261214-171333`, na raiz da coleção. O pla
 
 O [script de restauração local](../archive/restoration/restore_before_new_horizons.py) opera em conferência por padrão. A conferência real aprovou os 39 arquivos e backups, sem restaurá-los. `--apply` executa o retorno com os jogos fechados; `--repository-root` permite restaurar também o manifesto local. Ele recusa arquivos editados depois e caminhos fora da coleção. O retorno efetivo não foi executado sobre a instalação em uso.
 
-Resultados em [reports/new-horizons-7e6164b](../reports/new-horizons-7e6164b/), especialmente [conferência final](../reports/new-horizons-7e6164b/completion.json) e [instalação](../reports/new-horizons-7e6164b/installation.json). [Fontes e patch](../archive/source/new-horizons-7e6164b/README.md). Os testes de regressão comprovam a preservação dessas funções; não são uma avaliação completa da estratégia nuclear, das novas negociações, de multiplayer ou de campanhas prolongadas.
+Resultados em [reports/new-horizons-7e6164b](../reports/new-horizons-7e6164b), especialmente [conferência final](../reports/new-horizons-7e6164b/completion.json) e [instalação](../reports/new-horizons-7e6164b/installation.json). [Fontes e patch](../archive/source/new-horizons-7e6164b/README.md). Os testes de regressão comprovam a preservação dessas funções; não são uma avaliação completa da estratégia nuclear, das novas negociações, de multiplayer ou de campanhas prolongadas.
 
 ## Distribuição
 
 A versão **2.4.0** reúne esta integração no instalador completo `EmpireEarthNewHorizons-Setup-2.4.0.exe`. A versão 2.3.0 permanece disponível como pacote anterior, com base 772db66. O mesmo EXE 2.4.0 atende instalação limpa e atualização direta de 2.0.0, 2.1.0, 2.2.0 ou 2.3.0, sem intermediárias.
 
-O EXE distribuído passou pela instalação limpa e pelos quatro caminhos de atualização, incluindo retorno exato, nova atualização e desinstalação aos originais. A recuperação de uma operação interrompida também passou. Os testes dos jogos instalados pelo pacote conferiram 220 amostras, 14/15 épocas e os botões circulares em 12 quadros consecutivos, sem copiar componentes do mod por fora. Veja [o teste do instalador](../reports/windows-setup-tests.json), [a recuperação](../reports/windows-setup-recovery-tests.json) e os relatórios `windows-setup-upgrade-*-to-2.4.0.json` em [reports](../reports/). Esses registros usam o SHA-256 do EXE 2.4.0; a evidência da 2.3.0 está arquivada com a versão no nome.
+O EXE distribuído passou pela instalação limpa e pelos quatro caminhos de atualização, incluindo retorno exato, nova atualização e desinstalação aos originais. A recuperação de uma operação interrompida também passou. Os testes dos jogos instalados pelo pacote conferiram 220 amostras, 14/15 épocas e os botões circulares em 12 quadros consecutivos, sem copiar componentes do mod por fora. Veja [o teste do instalador](../reports/windows-setup-tests.json), [a recuperação](../reports/windows-setup-recovery-tests.json) e os relatórios `windows-setup-upgrade-*-to-2.4.0.json` em [reports](../reports). Esses registros usam o SHA-256 do EXE 2.4.0; a evidência da 2.3.0 está arquivada com a versão no nome.
 
 Uma futura distribuição precisa incluir todos os componentes e passar pelos testes de instalação limpa, atualização direta de cada versão gerenciada suportada, retorno, recuperação e desinstalação. Os registros das versões anteriores não devem ser sobrescritos para sugerir testes do novo EXE. O repositório passou a se chamar `empire-earth-new-horizons`, com redirecionamento do endereço anterior. A pasta `.ee-gold-customizations` é mantida para compatibilidade.
 

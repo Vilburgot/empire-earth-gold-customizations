@@ -1,12 +1,14 @@
 # Instalador Windows completo
 
+[English](en/19-instalador-windows.md) | **Português (Brasil)**
+
 A versão 2.1.0 acrescentou [atualização manual, retorno de versão e recuperação](20-atualizacoes-manuais.md). A arquitetura abaixo registra a base de instalação introduzida em 2.0.0; a política anterior de desinstalar antes de trocar versão foi substituída para instalações gerenciadas 2.0+ pelo novo fluxo.
 
 ## Resultado e origem
 
 O instalador anterior exigia Python e o Age of AI já instalado. Também não incluía mineração animada nem as 80 novas falas. O novo EXE reúne o runtime Python, a janela de instalação, a build fixada do Age of AI com a extensão Gold, 27 patches diferenciais e 220 WAVs. Não precisa de internet nem de modelos de IA no computador de destino.
 
-É preciso ter uma instalação legítima do jogo. Não são distribuídos EXEs originais, bancos completos, SSA, saves, referências de voz ou pesos de modelos. O fluxo e a compatibilidade estão no [guia atual](../INSTALL.md). Os snapshots antigos continuam preservados e não devem ser reaplicados sobre a etapa atual.
+É preciso ter uma instalação legítima do jogo. Não são distribuídos EXEs originais, bancos completos, SSA, saves, referências de voz ou pesos de modelos. O fluxo e a compatibilidade estão no [guia atual](../INSTALL.pt-BR.md). Os snapshots antigos continuam preservados e não devem ser reaplicados sobre a etapa atual.
 
 ## Compatibilidade e componentes
 

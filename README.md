@@ -1,97 +1,100 @@
 # Empire Earth: New Horizons
 
-![Empire Earth: New Horizon — mineração, transportes, atendimento médico, unidades de elite e eras futuras](docs/assets/new-horizon-cover.png)
+**English** | [Português (Brasil)](README.pt-BR.md)
 
-*Arte de apresentação do projeto. [Modelos e imagens dentro do jogo](docs/25-ambulancias-misseis-e-vozes-robotizadas.md).*
+![Empire Earth: New Horizon — mining, transports, mobile medical support, elite units and future eras](docs/assets/new-horizon-cover.png)
 
-Empire Earth: New Horizons é um mod para **Empire Earth e The Art of Conquest** que funciona junto ao [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). Ele libera unidades e edifícios de cenário para partidas normais, permite começar com mais cidadãos e acrescenta opções de mineração e novas falas, mantendo o visual e os sons no estilo do jogo.
+*Project presentation artwork. [Actual in-game models and images](docs/en/25-ambulancias-misseis-e-vozes-robotizadas.md).*
 
-O projeto se chamava Empire Earth Gold Customizations. O repositório agora está em [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), com redirecionamento do endereço antigo. Releases antigas, nomes de arquivos e a pasta de manutenção `.ee-gold-customizations` preservam a identificação anterior para manter instalações e backups compatíveis.
+Empire Earth: New Horizons is a mod for **Empire Earth and The Art of Conquest** that works alongside [Age of AI](https://github.com/Grille/Empire-Earth-Age-of-AI). It brings scenario units and buildings into normal matches, allows more starting citizens and adds mining options and voice lines in the game's visual and audio style.
 
-A versão 2.5.0 mantém a integração do Age of AI `7e6164b` às funções do New Horizons. Ela acrescenta ambulâncias, amplia o raio destrutivo dos mísseis e muda as vozes dos cidadãos robôs. A IA passa a planejar bombardeiros atômicos e escoltas, respeitar melhor o território aliado e usar novas regras diplomáticas. Veja [como essas mudanças afetam a partida](docs/24-new-horizons-e-atualizacao-ageofai.md). A base é uma revisão de desenvolvimento da 0.3 do Age of AI, incorporada e testada por este projeto.
+The project was formerly Empire Earth Gold Customizations. Its repository is now [Vilburgot/empire-earth-new-horizons](https://github.com/Vilburgot/empire-earth-new-horizons), with redirection from the old URL. Historical releases, filenames and the `.ee-gold-customizations` maintenance folder retain the old identity for installation and backup compatibility.
 
-As mudanças usam os bancos de dados do jogo, patches diferenciais dos executáveis e uma extensão do Age of AI. O instalador aplica o conjunto, confere os arquivos e guarda os backups necessários para atualizar ou desfazer a instalação.
+Version **2.6.0** integrates Age of AI development revision `00166b37` while retaining New Horizons features. It adds first diplomatic contact, need-based resource trade and revised alliance/vassal rules. [How the update affects matches](docs/en/26-atualizacao-ageofai-00166b37.md). The preceding [military and diplomatic changes](docs/en/24-new-horizons-e-atualizacao-ageofai.md) remain included, as do ambulances, expanded missile radius and robot-citizen voices.
 
-**Começando agora? Leia o [guia de funções e jogabilidade](docs/23-guia-de-funcoes-e-jogabilidade.md).** Ele explica o que cada recurso faz, onde encontrá-lo, por que foi acrescentado e como muda a partida, incluindo Initiative, alcance de busca, mineração, transportes e unidades especiais.
+Changes use game databases, differential executable patches and an Age of AI extension. The installer checks files and keeps backups for updating or reversing installation.
 
-## Instalar e atualizar
+**New here? Read the [features and gameplay guide](docs/en/23-guia-de-funcoes-e-jogabilidade.md).** It explains what each feature does, where to find it, why it was added and how it changes a match, including Initiative, search radius, mining, transports and special units. [All documentation](docs/README.md), including technical and historical chapters, is available in English and Brazilian Portuguese through each page's language links.
 
-**[Baixar o instalador Windows 2.5.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.5.0)** · **[Guia de instalação e updates](INSTALL.md)**
+## Install and update
 
-O EXE inclui o Age of AI com a extensão Gold, 29 patches diferenciais, os dois modelos de ambulância e os áudios completos. Funciona offline e não exige Python, instalação prévia do Age of AI ou modelos de IA em execução. É necessário ter uma cópia legítima compatível do jogo.
+**[Download Windows installer 2.6.0](https://github.com/Vilburgot/empire-earth-new-horizons/releases/tag/setup-v2.6.0)** · **[Installation and update guide](INSTALL.md)**
 
-**Basta baixar o instalador mais recente.** Cada release contém o mod completo e serve tanto para quem tem o jogo sem modificações quanto para quem já usa uma versão gerenciada compatível. A 2.5.0 instala do zero ou atualiza diretamente da 2.0.0, da 2.1.0, da 2.2.0, da 2.3.0 e da 2.4.0, sem passar por versões intermediárias.
+The EXE includes Age of AI with the Gold extension, 29 differential patches, both ambulance models and complete audio. It works offline, without Python, a prior Age of AI installation or running AI models. A compatible legitimate game copy is required.
 
-As atualizações são **sempre manuais**: baixe o novo EXE no GitHub, escolha a mesma pasta e clique em **Instalar / atualizar**. O instalador reconhece versões gerenciadas a partir da 2.0.0, preserva preferências do INI e mantém o backup original. **Voltar versão** desfaz o último update; **Desinstalar** restaura o estado anterior à primeira instalação gerenciada. Não há busca de versões, downloads ou atualizações em segundo plano.
+**Download only the latest installer.** Every release contains the complete mod for both compatible vanilla games and supported managed installations. Version 2.6.0 installs cleanly or updates directly from 2.0.0, 2.1.0, 2.2.0, 2.3.0, 2.4.0 and 2.5.0, without intermediate installers.
 
-## Recursos
+Updates are **always manual**: download the new EXE from GitHub, choose the same folder and click **Instalar / atualizar** (install/update). Managed versions from 2.0.0 are recognized, INI preferences are retained and the original backup is preserved. **Voltar versão** rolls back the last update; **Desinstalar** restores the state before the first managed installation. There are no background version checks, downloads or updates.
 
-| Recurso | Empire Earth | Art of Conquest |
+## Features
+
+| Feature | Empire Earth | Art of Conquest |
 |---|---|---|
-| Age of AI 7e6164b com extensão New Horizons | Sim | Sim |
-| Até 250 cidadãos iniciais nos mapas originais ampliados | Sim | Sim |
-| 1.000 pontos para personalizar a civilização | Sim | Sim |
-| Até 12 coletores por mina de pedra, ouro ou ferro | Sim | Sim |
-| Advanced Mining com até 16 coletores | — | Sim |
-| Rock Thrower como combatente e minerador, com animações de trabalho | Sim | Sim |
-| Recuperação de mineração parada e busca de minérios por homens ociosos | Sim | Sim |
-| Initiative ON/OFF e Search Range por cidadão: 10%, 15%, 20%, 30%, 40% | Sim | Sim |
-| Cargo Truck e Staff Car na Siege Factory desde WW1 | Sim | Sim |
-| Cargo Truck com 12 passageiros; Staff Car com velocidade 18–21 | Sim | Sim |
-| Elite Units Department, unidades especiais e uma sede por jogador | — | Sim |
-| Ambulance no Hospital desde WW1, com dois modelos por período | Sim | Sim |
-| Raio destrutivo dos mísseis nucleares dobrado; velocidade +20% | Sim | Sim |
-| Falas sintéticas adicionais para unidades e cidadãos | Sim | Sim, com novas vozes robotizadas |
-| Perfil opcional de efeitos reduzidos | Sim | Sim |
+| Age of AI 00166b37 with New Horizons extension | Yes | Yes |
+| Up to 250 starting citizens on expanded original maps | Yes | Yes |
+| 1,000 civilization customization points | Yes | Yes |
+| Up to 12 gatherers per stone, gold or iron mine | Yes | Yes |
+| Advanced Mining with up to 16 gatherers | — | Yes |
+| Rock Thrower combat and mining, with work animations | Yes | Yes |
+| Stalled-mining recovery and idle male villagers seeking minerals | Yes | Yes |
+| Per-citizen Initiative ON/OFF and Search Range: 10%, 15%, 20%, 30%, 40% | Yes | Yes |
+| Cargo Truck and Staff Car at Siege Factory from WW1 | Yes | Yes |
+| Cargo Truck capacity 12; Staff Car speed 18–21 | Yes | Yes |
+| Elite Units Department, special units and one headquarters per player | — | Yes |
+| Hospital Ambulance from WW1, two period-specific models | Yes | Yes |
+| Doubled nuclear missile destruction radius; speed +20% | Yes | Yes |
+| Additional synthetic unit/citizen responses | Yes | Yes, including robotized voices |
+| Optional reduced-effects profile | Yes | Yes |
 
-O Rock Thrower continua sendo um soldado, mas também pode minerar. A ideia é aproveitar sua força no manejo de pedras e a atenção ao terreno desenvolvida na caça para mantê-lo útil quando surgem tropas mais avançadas. Já os aldeões homens ociosos procuram minérios para ajudar no abastecimento da colônia, respeitando as ordens do jogador, o alcance e as vagas nas minas.
+Rock Thrower remains a soldier and can also mine. Its strength in handling rocks and attention to terrain associated with hunting give it a useful economic role after newer troops arrive. Idle male villagers seek minerals to supply the colony while respecting player orders, range and mine slots.
 
-A **Ambulance** custa 500 de ouro e 800 de ferro. Depois de dois segundos parada, trata as unidades elegíveis no mesmo alcance do hospital. O modelo clássico serve de WW1 até a Era Moderna; o moderno entra na Era Digital. [Como usar, imagens e testes](docs/25-ambulancias-misseis-e-vozes-robotizadas.md).
+**Ambulance** costs 500 gold and 800 iron. After two stationary seconds, it treats eligible units within Hospital range. The classic model covers WW1 through Modern; the modern one begins in Digital. [Usage, images and tests](docs/en/25-ambulancias-misseis-e-vozes-robotizadas.md).
 
-As vozes acrescentam respostas aos perfis mais comuns e oito alternativas adicionais nos perfis humanos de cidadãos e três variantes humanas robotizadas por sexo nos cidadãos Nano/Space do AoC. As primeiras épocas usam latim como escolha artística; as seguintes mantêm o inglês. As gravações são sintéticas, com pronúncia latina aproximada, e as referências originais não são redistribuídas.
+Voices add responses to common profiles, eight extra alternatives for human citizen profiles and three robotized human variants per sex for AoC Nano/Space citizens. Early epochs use Latin as an artistic choice; later epochs retain English. Recordings are synthetic, Latin pronunciation is approximate and original references are not redistributed.
 
-**Initiative** significa iniciativa: permite que um aldeão homem sem tarefa e sem carga procure uma mina descoberta de pedra, ouro ou ferro após 30 segundos ocioso. Começa ligado (**ON**). **Search Range** é o raio dessa procura; começa em **20% do lado do mapa**, medidos a partir do aldeão. Os botões circulares ficam acima e à direita de Stop. Desligar a iniciativa impede novas atribuições automáticas, preservando trabalhos em andamento e ordens diretas. Cada aldeão guarda sua escolha, que é salva com o estado do mod. Veja [como usar e quando ajustar](docs/23-guia-de-funcoes-e-jogabilidade.md#initiative-iniciativa-do-aldeão), as [regras completas](docs/21-initiative-search-range.md) e a [interface circular e seus testes](docs/22-controles-circulares-locais.md).
+**Initiative** lets an idle male villager without orders/cargo seek a discovered stone, gold or iron mine after 30 seconds. It starts **ON**. **Search Range** defines that search radius, initially **20% of the map side**, measured from the villager. Circular buttons sit above and to the right of Stop. Disabling Initiative prevents new automatic assignments while preserving current work and direct orders. Each villager keeps a preference saved with mod state. See [usage and adjustment](docs/en/23-guia-de-funcoes-e-jogabilidade.md#initiative-villager-initiative), [full rules](docs/en/21-initiative-search-range.md) and [circular interface/testing](docs/en/22-controles-circulares-locais.md).
 
-## Compatibilidade e limites
+## Compatibility and limits
 
-O instalador é voltado a **Windows de 64 bits e aos arquivos ingleses GOG** identificados no [manifesto](setup/manifest.json). Builds, traduções e modificações desconhecidas são recusados antes da gravação. O suporte de outras edições depende de identificação e testes próprios.
+The installer targets **64-bit Windows and English GOG files** identified by the [manifest](setup/manifest.json). Unknown builds, translations and modifications are refused before writing. Other editions need separate identification and testing.
 
-Os jogos continuam x86: Large Address Aware permite até 4 GiB de espaço virtual em Windows de 64 bits. Os 250 cidadãos usam os mapas originais ampliados; o gerador próprio do Age of AI conserva o teto de 100. O projeto é independente e não constitui uma edição oficial do jogo ou do Age of AI.
+Games remain x86: Large Address Aware permits up to 4 GiB virtual address space on 64-bit Windows. The 250 citizens use expanded original maps; Age of AI's own generator retains its 100 cap. This independent project is not an official game or Age of AI edition.
 
-## Instalação reversível
+## Reversible installation
 
-O instalador confere as origens, os deltas e os resultados por SHA-256 antes de gravar. Os arquivos anteriores e o histórico de versões ficam em `.ee-gold-customizations`. Uma atualização preserva os originais da primeira instalação e guarda uma cópia da versão anterior. Edições externas são protegidas; preferências do INI são preservadas nas atualizações.
+Source files, deltas and results are SHA-256-checked before writing. Original files and version history stay in `.ee-gold-customizations`. Updating preserves first-install originals and saves the preceding version. External edits are protected; updates retain INI preferences.
 
-Uma operação interrompida é identificada pelo diário de transação e pode ser desfeita pelo botão **Recuperar operação**. O EXE não tem assinatura digital; os hashes e as fontes correspondentes acompanham as releases. [Funcionamento de updates, retorno e recuperação](docs/20-atualizacoes-manuais.md).
+Interrupted operations are identified by the transaction journal and can be undone with **Recuperar operação**. The EXE is unsigned; hashes and corresponding sources accompany releases. [Updates, rollback and recovery](docs/en/20-atualizacoes-manuais.md).
 
-## Documentação, fontes e validação
+## Documentation, source and validation
 
-- [Instalação, atualização e desinstalação](INSTALL.md).
-- [Arquitetura do instalador](docs/19-instalador-windows.md) e [contrato de atualizações manuais](docs/20-atualizacoes-manuais.md).
-- [Desempenho e memória](docs/02-desempenho-e-memoria.md), [cidadãos e civilizações](docs/03-cidadaos-e-civilizacoes.md) e [transportes](docs/04-transportes.md).
-- [Elite Units Department](docs/05-elite-units-department.md), [sede única](docs/06-sede-unica.md) e [catálogo das 100 unidades especiais](catalogs/unidades-especiais.md).
-- [Mineração animada, Advanced Mining e recuperação](docs/17-mineracao-animada-e-recuperacao.md).
-- [Integração das vozes](docs/07-vozes.md), [expansão dos cidadãos](docs/18-vozes-dos-aldeoes.md), [WAVs completos](audio/generated/) e [amostra latina](audio/previews/cidadaos-latim-16.wav).
-- [Arquitetura binária](docs/08-arquitetura-tecnica.md), [reprodutibilidade](docs/12-reprodutibilidade.md), [matriz de testes](docs/09-validacao.md) e [relatórios](reports/).
-- [Histórico técnico](docs/01-historico.md) e [registro de mudanças](CHANGELOG.md).
+- [Complete English/Portuguese documentation index](docs/README.md).
+- [Installation, update and uninstall](INSTALL.md).
+- [Installer architecture](docs/en/19-instalador-windows.md) and [manual-update contract](docs/en/20-atualizacoes-manuais.md).
+- [Performance and memory](docs/en/02-desempenho-e-memoria.md), [citizens/civilizations](docs/en/03-cidadaos-e-civilizacoes.md), [transports](docs/en/04-transportes.md).
+- [Elite Units Department](docs/en/05-elite-units-department.md), [single headquarters](docs/en/06-sede-unica.md), [100 special-unit catalog](catalogs/unidades-especiais.en.md).
+- [Animated mining, Advanced Mining and recovery](docs/en/17-mineracao-animada-e-recuperacao.md).
+- [Voice integration](docs/en/07-vozes.md), [citizen expansion](docs/en/18-vozes-dos-aldeoes.md), [complete WAVs](audio/generated), [Latin sample](audio/previews/cidadaos-latim-16.wav).
+- [Binary architecture](docs/en/08-arquitetura-tecnica.md), [reproducibility](docs/en/12-reprodutibilidade.md), [test matrix](docs/en/09-validacao.md), [reports](reports).
+- [Technical history](docs/en/01-historico.md) and [changelog](CHANGELOG.md).
 
-O EXE é testado em instalações separadas, com Python removido do PATH. Os testes cobrem instalação limpa, migração da release anterior, preservação de preferências, retorno de versão, desinstalação, arquivos desconhecidos e falhas simuladas. Os testes nativos conferem 220 amostras no base e 226 no AoC e as 14 épocas do base e 15 do AoC. Multiplayer, campanhas prolongadas e a qualidade de atuação e pronúncia das vozes não foram avaliados por esses testes.
+The EXE is tested in separate installations with Python removed from PATH. Tests cover clean installation, direct updates, preferences, rollback, uninstall, unknown files and simulated failures. Native tests check 220 base-game and 226 AoC samples across 14/15 epochs. Multiplayer, long campaigns and audible acting/pronunciation quality are outside these tests.
 
-As ferramentas de conferência não alteram o jogo:
+Verification tools do not modify the game:
 
 ```powershell
 py tools/verify_installation.py --game-root "C:\Games\GOG\Empire Earth Gold"
 py tools/verify_repository.py
 ```
 
-## Participar do projeto
+## Contribute
 
-Correções, novas unidades, ajustes de balanceamento, falas, traduções e melhorias de ferramentas são bem-vindos. É possível criar um fork, abrir issues e enviar pull requests. O [guia de contribuição](CONTRIBUTING.md) descreve os testes e os cuidados com recursos de terceiros.
+Fixes, units, balancing, voices, translations and tool improvements are welcome through forks, issues and pull requests. The [contribution guide](CONTRIBUTING.md) describes tests and care with third-party assets.
 
-O projeto é mantido por [Vilburgot](https://github.com/Vilburgot). O Age of AI é desenvolvido por [Grille e colaboradores](https://github.com/Grille/Empire-Earth-Age-of-AI); seus créditos e licenças são preservados.
+Maintained by [Vilburgot](https://github.com/Vilburgot). Age of AI is developed by [Grille and contributors](https://github.com/Grille/Empire-Earth-Age-of-AI), whose credits and licenses are preserved.
 
-## Licença e liberdade de edição
+## License and freedom to modify
 
-O código original do projeto é **software livre sob a [GNU GPL versão 3](LICENSE)**. Qualquer pessoa pode usar, estudar, copiar, modificar, incrementar e redistribuir o código, inclusive em forks, respeitando os avisos, a disponibilização das fontes correspondentes e as demais condições da licença.
+Original project code is **free software under [GNU GPL version 3](LICENSE)**. Anyone may use, study, copy, modify, extend and redistribute it, including forks, while retaining notices, providing corresponding source and following the license's other conditions.
 
-O Age of AI conserva sua GPL e a [permissão adicional de integração com o jogo](LICENSE-EXCEPTION). Componentes externos mantêm suas licenças. Os recursos originais de Empire Earth pertencem aos seus titulares e não são relicenciados por este projeto. Consulte [os avisos de componentes e autoria](NOTICE.md).
+Age of AI retains its GPL and [additional game-integration permission](LICENSE-EXCEPTION). External components retain their licenses. Original Empire Earth assets belong to their owners and are not relicensed here. See [component and authorship notices](NOTICE.md).

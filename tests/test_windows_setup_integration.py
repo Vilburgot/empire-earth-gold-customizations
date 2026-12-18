@@ -47,9 +47,15 @@ def main():
         (game / info['exe']).write_bytes(raw)
         os.link(g / info['folder'] / 'Data/data.ssa', game / 'Data/data.ssa')
         if key == 'ee':
-            (game / 'Language.dll').write_bytes((g / 'backup-new-horizons-medical-20261214-223538/files' / info['folder'] / 'Language.dll').read_bytes())
+            original = g / 'backup-new-horizons-medical-20261214-223538/files' / info['folder'] / 'Language.dll'
+            if not original.exists():
+                original = w / 'work/release-baseline/ee/Language.dll'
+            (game / 'Language.dll').write_bytes(original.read_bytes())
         if key == 'aoc':
-            (game / 'Language.dll').write_bytes((g / 'backup-elite-department-20261212-123303' / info['folder'] / 'Language.dll').read_bytes())
+            original = g / 'backup-elite-department-20261212-123303' / info['folder'] / 'Language.dll'
+            if not original.exists():
+                original = w / 'work/release-baseline/aoc/Language.dll'
+            (game / 'Language.dll').write_bytes(original.read_bytes())
     for row in starts:
         path = root / Path(row['path']).relative_to(g)
         path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,291 @@
+{
+  "passed": true,
+  "default": "en",
+  "pairs": 46,
+  "chapters": 26,
+  "documents": 92,
+  "links_checked": true,
+  "evidence": [
+    {
+      "en": "README.md",
+      "pt": "README.pt-BR.md",
+      "english_sha256": "8b20ea013f61362729df532565a02062927aedc718e88f8e575decfa958b1a1e",
+      "portuguese_sha256": "60c637c5f97fced3bfe1a6f9d1f5b378a562891a83f7c5e2e95e2ca618126106"
+    },
+    {
+      "en": "INSTALL.md",
+      "pt": "INSTALL.pt-BR.md",
+      "english_sha256": "139e26cf1eab620e29d32ba8312bf56d8ee5262c2c81802546fd322bf7b24fec",
+      "portuguese_sha256": "7343d12b90d1f1f173203bf552b735bbba8cd92b487b902fb3a3851a44e09b3d"
+    },
+    {
+      "en": "CONTRIBUTING.md",
+      "pt": "CONTRIBUTING.pt-BR.md",
+      "english_sha256": "70dfa82be2fadc457a8d5363acd0d63caba663e6450d375cd8f0d74e4750e1ff",
+      "portuguese_sha256": "91496a4be4157ec25eb6e69f4350aa0b9e40a8321d4f236b2e0ccf21af64b61e"
+    },
+    {
+      "en": "NOTICE.md",
+      "pt": "NOTICE.pt-BR.md",
+      "english_sha256": "ab5782687de0efc2f99238bd69e5632f490bfaa70e154058e2860d5a16c651cb",
+      "portuguese_sha256": "c784e2b80afa1259be199ac7c32043a19169e10b72ceac5fb2496edbc12f3973"
+    },
+    {
+      "en": "CHANGELOG.md",
+      "pt": "CHANGELOG.pt-BR.md",
+      "english_sha256": "c8a92fca1bfeb8e002951eac8e81b717e1c9a81188cb28f0da51d530149af74e",
+      "portuguese_sha256": "6ad20ede22889549d7bb5909c575f8e48e1091b9ed05e672c134cb96a6eb9676"
+    },
+    {
+      "en": "docs/en/01-historico.md",
+      "pt": "docs/01-historico.md",
+      "english_sha256": "77bfd93e645797a23f4117ac0daeed11d80bf35387b049111b648e1959ec00b5",
+      "portuguese_sha256": "0784ee906d030968ad19f03b7fd309a2992a6d7655b70e8291e731919a7ead71"
+    },
+    {
+      "en": "docs/en/02-desempenho-e-memoria.md",
+      "pt": "docs/02-desempenho-e-memoria.md",
+      "english_sha256": "e13f2160e4a21c2292456ba19519e0793253b63664613150c1a246b7e231562b",
+      "portuguese_sha256": "b76517bd59c3487ec65711fc395f1b1e6caf00edee51c688bb5dd4eb08ec4914"
+    },
+    {
+      "en": "docs/en/03-cidadaos-e-civilizacoes.md",
+      "pt": "docs/03-cidadaos-e-civilizacoes.md",
+      "english_sha256": "46db6b0071638b9b9848783c70da1a6a5e39c18b358c8d22ad1f7d129a65ab85",
+      "portuguese_sha256": "f54b2199d7f234b83a612d5988ba1883ff30c17ebc441154bea9ea75cd33d172"
+    },
+    {
+      "en": "docs/en/04-transportes.md",
+      "pt": "docs/04-transportes.md",
+      "english_sha256": "bf7210d97326f6279bd0ce08b1c7184bcefe46c2f21e1a2563df169326d85246",
+      "portuguese_sha256": "152b940b61ba3145453303493ccb6ee895754d07f370e1b8a219ce104e571dbf"
+    },
+    {
+      "en": "docs/en/05-elite-units-department.md",
+      "pt": "docs/05-elite-units-department.md",
+      "english_sha256": "1e5c7f55872324b6dd69ba6275133bb1f3054bc247f796e8e23e0aed9d03d6a7",
+      "portuguese_sha256": "107fb46a51f00ec499edd53548f32c86916d83e7ed75663dff1120e03e4efc1b"
+    },
+    {
+      "en": "docs/en/06-sede-unica.md",
+      "pt": "docs/06-sede-unica.md",
+      "english_sha256": "ec9e8f55eb3a15d8f58d329e690f60452ed9cee229cbd9eb1f474232eb60b0cd",
+      "portuguese_sha256": "6a94958d072749c81a03607b655f0826f0a57ef0843210bd9b003eb7b53ccae7"
+    },
+    {
+      "en": "docs/en/07-vozes.md",
+      "pt": "docs/07-vozes.md",
+      "english_sha256": "3334dbc0797a3f2843b7c6b048b19f47ec605d78ac8dee92448bc32635b42f68",
+      "portuguese_sha256": "eaf5f839a40161c5af90c29b14b348d5f8cddb62e20c7f7752a6995cd6c713c1"
+    },
+    {
+      "en": "docs/en/08-arquitetura-tecnica.md",
+      "pt": "docs/08-arquitetura-tecnica.md",
+      "english_sha256": "8b4a2026c03e0372ea9202805a598ce9bf0f67f3799307a112abf278d9a4a27a",
+      "portuguese_sha256": "b85bef293732f120d9eab5b46781510e25a5f388d4bb89b9e166743f0d16db18"
+    },
+    {
+      "en": "docs/en/09-validacao.md",
+      "pt": "docs/09-validacao.md",
+      "english_sha256": "21ed2cf274f1f84f6c98db17624c1d0a4e88ddeb2a5dcefe1123aa8ca15fdf58",
+      "portuguese_sha256": "3bde44dbf50403098957f89df21b79727bdec779dd744bc4c72362f59c7a798b"
+    },
+    {
+      "en": "docs/en/10-restauracao.md",
+      "pt": "docs/10-restauracao.md",
+      "english_sha256": "fd9d6f7cb8b0feba026baf21f7a0cf855fc8bb5516992af58192da730eb26d53",
+      "portuguese_sha256": "7db46bfe8d01c7548545b7bf53b9ae3ed7404c4695715aec80c24b2e5cecfd74"
+    },
+    {
+      "en": "docs/en/11-publicacao.md",
+      "pt": "docs/11-publicacao.md",
+      "english_sha256": "d08d44df7ad8c863f01d2ce005faa34cee75a6e6aa41c6428b751522d07e6246",
+      "portuguese_sha256": "4cbcb51f88f44dc60e582ee5db8593abe994cba2bcec251957b0e6cfa56f5436"
+    },
+    {
+      "en": "docs/en/12-reprodutibilidade.md",
+      "pt": "docs/12-reprodutibilidade.md",
+      "english_sha256": "dadbd00a9500af3d7eebeb966a9e4508318338a77a2c533381552643e87723c7",
+      "portuguese_sha256": "14bf697c54bf9653cf60f500c6de35f1b720e89acfe1b3d4f55ed6be2a4e5f73"
+    },
+    {
+      "en": "docs/en/13-atualizacao-772db66-e-staff-car.md",
+      "pt": "docs/13-atualizacao-772db66-e-staff-car.md",
+      "english_sha256": "8e73d27ded065857c5723ff08c346ed26e31a46bd8a8df38d3376bd14cc50f24",
+      "portuguese_sha256": "9df755471621e951d382d397a728fc1478c835661aa63b2035782eadf23fb208"
+    },
+    {
+      "en": "docs/en/14-instalador-distribuivel.md",
+      "pt": "docs/14-instalador-distribuivel.md",
+      "english_sha256": "dfa93d59af4fbf2a115a31052f960896ee98ae6acd02e148210cf95ba7967db1",
+      "portuguese_sha256": "ec236477d6c509d01dcf491309dc5d92066b8c83cb923a28b273efe119b8446c"
+    },
+    {
+      "en": "docs/en/15-limite-12-aldeoes-por-mina.md",
+      "pt": "docs/15-limite-12-aldeoes-por-mina.md",
+      "english_sha256": "0b62178e753ecfd94a37af5a4f0b5a34af7abc064d43dcce7b06ca57700fb7bd",
+      "portuguese_sha256": "34ef7c37350d438668b633c796d0ec34c56e251d9d53d84fcd42386bbeb01ab0"
+    },
+    {
+      "en": "docs/en/16-rock-thrower-minerador.md",
+      "pt": "docs/16-rock-thrower-minerador.md",
+      "english_sha256": "0bddef878a523cb4fb412d89164b0920669a0e0bc1f7dc6029f5abd881bd555d",
+      "portuguese_sha256": "a8bedb4517b8c141e0930cc63bbb17f6c64e730a9cc7ea230fee8dd73a2a02c2"
+    },
+    {
+      "en": "docs/en/17-mineracao-animada-e-recuperacao.md",
+      "pt": "docs/17-mineracao-animada-e-recuperacao.md",
+      "english_sha256": "11c4854c1c69939050fb37e14ec4340ad2fcd64cdab6c6c2fbb72ba5e1804ab0",
+      "portuguese_sha256": "cb8458a54e7e4caf01b80f22bffa87586e298b87fb915a677e088296f553894a"
+    },
+    {
+      "en": "docs/en/18-vozes-dos-aldeoes.md",
+      "pt": "docs/18-vozes-dos-aldeoes.md",
+      "english_sha256": "9a70c416560b042a482179fa2f39d685c50301b34222c103ac74a651d7c27d96",
+      "portuguese_sha256": "bf6f6a4c4eeaf9e3346879d205b98f7d25423078a73210c71f29262f6d450fee"
+    },
+    {
+      "en": "docs/en/19-instalador-windows.md",
+      "pt": "docs/19-instalador-windows.md",
+      "english_sha256": "42e9e2e8b5d49c2058fe71952c8985be81fa5ea2a4de9c261993e8d6f25e80d7",
+      "portuguese_sha256": "fe6f38a5ba7888f88e97e4cd05e1a3c9ae3046c84b1dc8a0bad274e7cf01975c"
+    },
+    {
+      "en": "docs/en/20-atualizacoes-manuais.md",
+      "pt": "docs/20-atualizacoes-manuais.md",
+      "english_sha256": "4c61f3fd53718e9f0388aa6ce373b43ff780c04b4a0aaf0c63b0333020d63913",
+      "portuguese_sha256": "146f583fcef65fc9d9723f122046bf992b6526c5adaf8c3704e24268f52da4d7"
+    },
+    {
+      "en": "docs/en/21-initiative-search-range.md",
+      "pt": "docs/21-initiative-search-range.md",
+      "english_sha256": "b3296df5a276151c47d9e64d5ecefc632e50e71650de549734697592ac5de5db",
+      "portuguese_sha256": "8a68a6b0e67d99a644d8384dd35847ad0447c8d584b4b8cfe0df5671dae5c7df"
+    },
+    {
+      "en": "docs/en/22-controles-circulares-locais.md",
+      "pt": "docs/22-controles-circulares-locais.md",
+      "english_sha256": "e1d8b9eedf8f227283bc36098615e8768b2c0a6390a9bcbb52028156924bfa88",
+      "portuguese_sha256": "8f9e50691f43bca485288007ab1cd16ac05aa4b72cc8bea19161e22656ac4c80"
+    },
+    {
+      "en": "docs/en/23-guia-de-funcoes-e-jogabilidade.md",
+      "pt": "docs/23-guia-de-funcoes-e-jogabilidade.md",
+      "english_sha256": "bb7b714912111a8cc3172b56e3be7a4afdaff63020fa8ef07e1896a3df475040",
+      "portuguese_sha256": "34269ccbd601b789f5c7e3cffb5aeb58bdd20982f47312c8350d7620e8baa3f2"
+    },
+    {
+      "en": "docs/en/24-new-horizons-e-atualizacao-ageofai.md",
+      "pt": "docs/24-new-horizons-e-atualizacao-ageofai.md",
+      "english_sha256": "a852d76bd5b1b1c4daa668561e1ad385256e9276af23bd7ffd66fc0899291aa8",
+      "portuguese_sha256": "5763eb4bcb50f12b077a914aefb6f4cdf2a820577d8998993b93592ba3d2f2cd"
+    },
+    {
+      "en": "docs/en/25-ambulancias-misseis-e-vozes-robotizadas.md",
+      "pt": "docs/25-ambulancias-misseis-e-vozes-robotizadas.md",
+      "english_sha256": "0e95e4a586889523d077b5be3938c2b69830c2e9aa5192f6f2cdbbaad08d384a",
+      "portuguese_sha256": "e169bf0a727323838a06c4db9453d33f197c943b448eceb76b53e109b2a79a17"
+    },
+    {
+      "en": "docs/en/26-atualizacao-ageofai-00166b37.md",
+      "pt": "docs/26-atualizacao-ageofai-00166b37.md",
+      "english_sha256": "7aff524d02125d949f6a892c82a416afc6582f54b5080f84e03b2124861378a5",
+      "portuguese_sha256": "c97f42fb1e08c197b8fdd1df83a8301b4399feeea2c1ec8841b05a49cf292356"
+    },
+    {
+      "en": "archive/scripts/citizen-voices/README.en.md",
+      "pt": "archive/scripts/citizen-voices/README.md",
+      "english_sha256": "1843fab5afd5f01ae7d7437df679d658a581b66a46950763aac05d6ef69ba0a0",
+      "portuguese_sha256": "636cf58f4212645c57cb40b1a79543c73d8499debd38ace062d630b0cca9a489"
+    },
+    {
+      "en": "archive/scripts/README.en.md",
+      "pt": "archive/scripts/README.md",
+      "english_sha256": "646211789dc2001a3ea801b2ad0feb4e27ae61d4fd416f4ac3e843b02dc5284a",
+      "portuguese_sha256": "62ee52c04b16268f9947daa03a7cd3aaf6eb5e38c29031f8114220c3d4612054"
+    },
+    {
+      "en": "archive/source/circular-initiative/README.en.md",
+      "pt": "archive/source/circular-initiative/README.md",
+      "english_sha256": "f44afc9c8b6fbfee5197c5a5edc52dfd70df3780f45323e4f9dcaeeaed126f32",
+      "portuguese_sha256": "9080d40b61946594d785d84ef6e300029ee6479b8bebcc0347b2706633ca3bc5"
+    },
+    {
+      "en": "archive/source/gold-initiative/README.en.md",
+      "pt": "archive/source/gold-initiative/README.md",
+      "english_sha256": "4706f0017f6f268362742ed9916bc6cc631979ed76fa318d137860028dc250bd",
+      "portuguese_sha256": "ba47e18b015221c94660abdb0503a4ef94d8037204e544a15799d89ebf5f45d7"
+    },
+    {
+      "en": "archive/source/gold-mining/README.en.md",
+      "pt": "archive/source/gold-mining/README.md",
+      "english_sha256": "f71417df2217722dd290fa2d597360009e18d00be731f043fb032cae3392a5f8",
+      "portuguese_sha256": "0b135214716c87898624f2d934e2543b2fc6e696c6a114121ad12194636d60e4"
+    },
+    {
+      "en": "archive/source/new-horizons-00166b37/README.en.md",
+      "pt": "archive/source/new-horizons-00166b37/README.md",
+      "english_sha256": "483fa5685589637091c3d231e9f724280779843f4ee8f123ade4f6109e3d6a43",
+      "portuguese_sha256": "14c811de8ee714ab0a10d4a4346e149e042e8d9a1c82f10aa310c06f0ab12a3b"
+    },
+    {
+      "en": "archive/source/new-horizons-7e6164b/README.en.md",
+      "pt": "archive/source/new-horizons-7e6164b/README.md",
+      "english_sha256": "dfde0ed02a22cd09d7bb51c907b78a2109fa9bdbb6fd0f8aa7cbd323916b4cfa",
+      "portuguese_sha256": "291d05c8be4210674b3c4e838f84602c87ae549d877ea31e5573ac199a10f6d9"
+    },
+    {
+      "en": "archive/source/new-horizons-medical-7e6164b/README.en.md",
+      "pt": "archive/source/new-horizons-medical-7e6164b/README.md",
+      "english_sha256": "e9adf68fe11be9f06f38db5b09acf11890336c10387b0395aecc6b26d044808e",
+      "portuguese_sha256": "b072ee257cc7d3cd506b474763f0a0af92acda9d1a3bd3f2c293ba9c141edbdb"
+    },
+    {
+      "en": "catalogs/unidades-especiais.en.md",
+      "pt": "catalogs/unidades-especiais.md",
+      "english_sha256": "82e80407019f1912daf4e3280e186a543dc1c0a9b9e0cb8184e7c9866fda908f",
+      "portuguese_sha256": "7f0edbcb3739756e0dc9e1b168473a4c650eadbe91670751cb9e6a4029d2cf38"
+    },
+    {
+      "en": "installer/THIRD_PARTY.en.md",
+      "pt": "installer/THIRD_PARTY.md",
+      "english_sha256": "af2f0ada96856548a95a1c58e355473361469d2c8dcc668d9edd28d8d56ee428",
+      "portuguese_sha256": "5338803248e50ebda3c4355f4fa68893eb59e5619e2d7503f2b58e996f14ebbc"
+    },
+    {
+      "en": "packages/README.en.md",
+      "pt": "packages/README.md",
+      "english_sha256": "65f1cdec3c9bd24bed8f95c673cfc0d299521ee475d701cb95db98130c75a0ab",
+      "portuguese_sha256": "be6a8ad7f842576daedc4963487c09c69ac3e8221d579797269efe0ad8032252"
+    },
+    {
+      "en": "setup/licenses/README.en.md",
+      "pt": "setup/licenses/README.md",
+      "english_sha256": "23dd959d5b7516bfd64a10cbc35be8875da8bd3882fc989569ef9506a20bae57",
+      "portuguese_sha256": "d908c13fb299ed0485ca256355a35f257be6f07433c7b4d19718a0606785a6c1"
+    },
+    {
+      "en": "docs/README.md",
+      "pt": "docs/README.pt-BR.md",
+      "english_sha256": "4c431b924d9d089602810dfd04e8bd52627735765f101f662441e91a7c4be520",
+      "portuguese_sha256": "2a1463debb72b250e31052bb8b828780fb37dbed7e16a9a7d019f1e8b53dea8f"
+    },
+    {
+      "en": "reports/release-2.5-notes.en.md",
+      "pt": "reports/release-2.5-notes.md",
+      "english_sha256": "c4377d1a1bd3a4f20c4b1e16770edf8a6a9184335aba63118d0e8f7d02d222d7",
+      "portuguese_sha256": "80ad18d6a5ea7e56fc9f5daa24bddf6607265ae4a410cc5ad9777b8f71a481f0"
+    },
+    {
+      "en": "reports/release-2.6-notes.md",
+      "pt": "reports/release-2.6-notes.pt-BR.md",
+      "english_sha256": "c9168ffb617a22ed0a7974d7028aa107534c5dd6e862cc84ebef9588d2b03d47",
+      "portuguese_sha256": "fd687ab1d0973f1586d4157001ecd82e515b5796ee56d0fb257a8e96d010a377"
+    }
+  ],
+  "official_license_texts_unchanged": true,
+  "internal_maintenance": [
+    "AGENTS.md",
+    "HANDOFF.md"
+  ]
+}

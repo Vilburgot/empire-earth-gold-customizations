@@ -1,0 +1,36 @@
+[
+  {
+    "game": "ee",
+    "passed": true,
+    "previous_save_unchanged": true,
+    "policies": [
+      {
+        "serial": 16777217,
+        "initiative": 0,
+        "range": 30
+      },
+      {
+        "serial": 16777219,
+        "initiative": 1,
+        "range": 15
+      }
+    ]
+  },
+  {
+    "game": "aoc",
+    "passed": true,
+    "previous_save_unchanged": true,
+    "policies": [
+      {
+        "serial": 16777217,
+        "initiative": 0,
+        "range": 30
+      },
+      {
+        "serial": 16777219,
+        "initiative": 1,
+        "range": 15
+      }
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 # Licenças Tcl/Tk
 
+[English](README.en.md) | **Português (Brasil)**
+
 Textos obtidos das árvores oficiais, preservados integralmente no pacote:
 
 - [Tcl9](https://raw.githubusercontent.com/tcltk/tcl/core-9-0-branch/license.terms).

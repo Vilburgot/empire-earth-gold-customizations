@@ -1,5 +1,7 @@
 # Fontes da etapa de vozes dos cidadãos
 
+[English](README.en.md) | **Português (Brasil)**
+
 Estes scripts registram o desenvolvimento local. Não são um instalador portátil. Foram executados a partir de `WORKSPACE/work`, com os diretórios de ferramentas, fontes do Age of AI, modelos e referências locais indicados no código. Para reconstruir esse ambiente, copie os scripts para essa posição e forneça as dependências; as referências originais e os modelos não são distribuídos aqui.
 
 Ordem usada: plano → geração inglesa → refinamento latino → verificação final → verificação das vozes futuras → preparação dos bancos/EXEs → emulação do seletor → instalação com backup → teste nativo. A etapa futura ampliou o plano inicial de 64 para 80 WAVs. O script de verificação final inicial conserva sua função histórica; o relatório definitivo de 80 arquivos foi produzido pela verificação seguinte.

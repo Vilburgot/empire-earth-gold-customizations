@@ -1,5 +1,7 @@
 # Scripts históricos selecionados
 
+[English](README.en.md) | **Português (Brasil)**
+
 Os arquivos preservam operações do workspace original. **Não execute toda a pasta em ordem alfabética.** Há etapas intermediárias, condições de bytes, caminhos do layout original e dependências externas não vendorizadas.
 
 | Scripts | Papel |

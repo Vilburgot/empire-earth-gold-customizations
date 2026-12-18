@@ -1,5 +1,7 @@
 # Rock Thrower com coleta de pedra, ouro e ferro
 
+[English](en/16-rock-thrower-minerador.md) | **Português (Brasil)**
+
 ## Primeira implementação
 
 A primeira implementação, em 13/12/2026, deu ao Rock Thrower da Idade da Pedra uma segunda função: coletar pedra, ouro e ferro. Isso permite aproveitá-lo depois que perde espaço no combate. Este capítulo registra o estado inicial, ainda local e sem animação de mineração.

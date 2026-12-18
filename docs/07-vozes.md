@@ -1,5 +1,7 @@
 # Vozes: levantamento, geração e integração
 
+[English](en/07-vozes.md) | **Português (Brasil)**
+
 ## Escopo e cobertura
 
 O primeiro pacote acrescenta cerca de cinco falas às vozes das unidades comuns, mantendo o idioma original. O levantamento cobriu **211 unidades normais** e seus sons de seleção e ação.

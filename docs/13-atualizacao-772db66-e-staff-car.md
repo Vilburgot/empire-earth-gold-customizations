@@ -1,5 +1,7 @@
 # Atualização para o código 772db66 e Staff Car 18–21
 
+[English](en/13-atualizacao-772db66-e-staff-car.md) | **Português (Brasil)**
+
 ## Versão adotada
 
 Em 13/12/2026, o Age of AI foi atualizado sem substituir as personalizações existentes. A mesma etapa aumentou a velocidade do Staff Car e acrescentou suas melhorias.

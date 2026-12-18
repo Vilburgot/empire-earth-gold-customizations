@@ -1,5 +1,7 @@
 # Initiative e Search Range — 2.2.0
 
+[English](en/21-initiative-search-range.md) | **Português (Brasil)**
+
 Para aprender a usar os controles, comece pelo [guia de funções e jogabilidade](23-guia-de-funcoes-e-jogabilidade.md). Este capítulo registra as regras e a implementação da 2.2.0; na 2.3.0, os botões passaram para os círculos acima e à direita de Stop, conforme o [capítulo 22](22-controles-circulares-locais.md). As imagens do painel abaixo são históricas.
 
 ## Controles por aldeão

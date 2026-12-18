@@ -1,5 +1,7 @@
 # Instalação, desempenho, atualização e memória
 
+[English](en/02-desempenho-e-memoria.md) | **Português (Brasil)**
+
 ## Estrutura de instalação
 
 Há dois executáveis independentes: `Empire Earth/Empire Earth.exe` e `Empire Earth - The Art of Conquest/EE-AOC.exe`. Os componentes do Age of AI foram colocados junto a cada um; estarem apenas na raiz da coleção não assegurava o carregamento em ambos.

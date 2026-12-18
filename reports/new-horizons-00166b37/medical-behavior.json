@@ -1,0 +1,46 @@
+[
+  {
+    "game": "ee",
+    "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+    "healing_from_10": 40,
+    "moving_hp": [
+      10,
+      10
+    ],
+    "graphics": [
+      "1dc514b8",
+      "1dc514b8",
+      "1dc514b8",
+      "1dc50aa8"
+    ],
+    "save": "NHMedicalTest1797616504103330600",
+    "checks": [
+      "native hospital production completed",
+      "stationary healing",
+      "no healing during observed movement",
+      "Digital graphic transition"
+    ]
+  },
+  {
+    "game": "aoc",
+    "queue": "available=1 queueable=1 stock=10100,10100 after=9600,9300\n",
+    "healing_from_10": 40,
+    "moving_hp": [
+      10,
+      10
+    ],
+    "graphics": [
+      "07c8c958",
+      "07c8c958",
+      "07c8c958",
+      "07c8f198"
+    ],
+    "save": "NHMedicalTest1797616554232000500",
+    "checks": [
+      "native hospital production completed",
+      "stationary healing",
+      "no healing during observed movement",
+      "Digital graphic transition"
+    ]
+  }
+]

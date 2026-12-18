@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "version": "2.6.0",
+  "exe_sha256": "819d56dc2888eccb1377ece9d9db266a1dc3e08ccd8851d189c483103aed6790",
+  "isolated_fixture": "${TEMP}/eegc-setup-i_7wf6_w",
+  "cases": [
+    "Frozen GUI constructed; button bindings and busy states checked",
+    "Vanilla/no-Age-of-AI dry-run: all outputs validated without game mutations",
+    "Unknown EXE, database override and Age of AI DLL refused before writes",
+    "Vanilla install and idempotent repeat: all patch outputs equal tested game byte-for-byte",
+    "220/226 WAVs and complete pinned runtime verified in each game; no Python needed by EXE",
+    "Later edits protected; uninstall dry-run and full restore preserve all original bytes",
+    "Individual EE/AoC selection and optional performance profile install/restore correctly",
+    "Injected mid-install write failure restores originals and leaves no active installation",
+    "Known Age of AI 0.2 upgraded and restored with original DLL/INI intact",
+    "Previous published EXE upgraded in place, INI preferences preserved, rollback exact, re-update and original uninstall passed"
+  ],
+  "actual_game_written": false,
+  "patched_files": 29,
+  "voices_per_game": {
+    "ee": 220,
+    "aoc": 226
+  },
+  "gui_visual_review": false,
+  "native_fixture_tested": false,
+  "target_has_python_requirement": false,
+  "previous_release_upgrade_tested": true,
+  "previous_exe_sha256": "100d2d33f42b6754f0e9f6cf50c00612f1001d1e8bdec514a281c39246c677e9",
+  "previous_exe_name": "EmpireEarthNewHorizons-Setup-2.4.0.exe"
+}
